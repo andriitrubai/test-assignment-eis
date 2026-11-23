@@ -1,0 +1,98 @@
+{
+  "6- Border radius (Tailwind CSS)": {
+    "border-radius": {
+      "rounded-none": {
+        "$type": "dimension",
+        "$value": {
+          "value": 0,
+          "unit": "px"
+        },
+        "$description": "",
+        "scopes": ["CORNER_RADIUS"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "rounded-xs": {
+        "$type": "dimension",
+        "$value": {
+          "value": 4,
+          "unit": "px"
+        },
+        "$description": "– Use for checkboxes and other extra-small elements where sm does not work.",
+        "scopes": ["CORNER_RADIUS"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "rounded-sm": {
+        "$type": "dimension",
+        "$value": {
+          "value": 10,
+          "unit": "px"
+        },
+        "$description": "Use: inputs, form element, tooltips etc",
+        "scopes": ["CORNER_RADIUS"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "rounded-md": {
+        "$type": "dimension",
+        "$value": {
+          "value": 16,
+          "unit": "px"
+        },
+        "$description": "Use: cards",
+        "scopes": ["CORNER_RADIUS"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "rounded-lg": {
+        "$type": "dimension",
+        "$value": {
+          "value": 32,
+          "unit": "px"
+        },
+        "$description": "Use: only extended cards",
+        "scopes": ["CORNER_RADIUS"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "rounded-full": {
+        "$type": "dimension",
+        "$value": {
+          "value": 9999,
+          "unit": "px"
+        },
+        "$description": "Use: buttons and other round element",
+        "scopes": ["CORNER_RADIUS"],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "$extensions": {
+      "tokens-bruecke-meta": {
+        "useDTCG": true,
+        "spec": "https://www.designtokens.org/tr/2025.10/format/",
+        "colorMode": "rgba-object",
+        "variableCollections": [
+          "4. Sizes (Tailwind CSS)",
+          "Typography & container • base",
+          "7. Device",
+          "5. Stroke",
+          "2. Colour • theme",
+          "1. Colour • mode",
+          "3. Colour • base",
+          "6. Blur",
+          "5. Opacity (Tailwind CSS)",
+          "6. Border radius (Tailwind CSS)"
+        ],
+        "createdAt": "2026-11-23T18:05:39.925Z"
+      }
+    }
+  }
+}

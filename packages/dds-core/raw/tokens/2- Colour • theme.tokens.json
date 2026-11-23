@@ -1,0 +1,1132 @@
+{
+  "2- Colour • theme": {
+    "dark-main": {
+      "$type": "color",
+      "$value": "{3- Colour • base.brand.bays.estonian-blue.$value}",
+      "$description": "active elements, CTA backgrounds",
+      "scopes": ["ALL_SCOPES"],
+      "$extensions": {
+        "mode": {
+          "Bay": "{3- Colour • base.brand.bays.estonian-blue.$value}",
+          "Park": "{3- Colour • base.brand.parks.vilsandi.$value}",
+          "Beach": "{3- Colour • base.brand.beaches.kabli.$value}",
+          "Waterfall": "{3- Colour • base.brand.islands.naissaar.$value}",
+          "Bog": "{3- Colour • base.brand.bogs.parika.$value}",
+          "Neutral": "{3- Colour • base.grey.700-majakivi.$value}",
+          "EIS (old)": "{3- Colour • base.brand.bays.liivi.$value}",
+          "E-residency": "{3- Colour • base.brand.bays.paldiski.$value}"
+        }
+      }
+    },
+    "Illustrations": {
+      "main": {
+        "$type": "color",
+        "$value": "{3- Colour • base.brand.bays.estonian-blue.$value}",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {
+            "Bay": "{3- Colour • base.brand.bays.estonian-blue.$value}",
+            "Park": "{3- Colour • base.brand.parks.vilsandi.$value}",
+            "Beach": "{3- Colour • base.brand.beaches.kabli.$value}",
+            "Waterfall": "{3- Colour • base.brand.islands.naissaar.$value}",
+            "Bog": "{3- Colour • base.brand.bogs.parika.$value}",
+            "Neutral": "{3- Colour • base.grey.700-majakivi.$value}",
+            "EIS (old)": "{3- Colour • base.brand.bays.estonian-blue.$value}",
+            "E-residency": "{3- Colour • base.brand.bays.estonian-blue.$value}"
+          }
+        }
+      },
+      "dark": {
+        "$type": "color",
+        "$value": "{3- Colour • base.brand.bays.liivi.$value}",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {
+            "Bay": "{3- Colour • base.brand.bays.liivi.$value}",
+            "Park": "{3- Colour • base.brand.parks.matsalu.$value}",
+            "Beach": "{3- Colour • base.brand.beaches.pirita.$value}",
+            "Waterfall": "{3- Colour • base.brand.islands.prangli.$value}",
+            "Bog": "{3- Colour • base.brand.bogs.meenikunno.$value}",
+            "Neutral": "{3- Colour • base.grey.900-mustkivi.$value}",
+            "EIS (old)": "{3- Colour • base.brand.bays.liivi.$value}",
+            "E-residency": "{3- Colour • base.brand.bays.liivi.$value}"
+          }
+        }
+      },
+      "light": {
+        "$type": "color",
+        "$value": "{3- Colour • base.brand.bays.parnu.$value}",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {
+            "Bay": "{3- Colour • base.brand.bays.parnu.$value}",
+            "Park": "{3- Colour • base.brand.parks.alutaguse.$value}",
+            "Beach": "{3- Colour • base.brand.beaches.roosta.$value}",
+            "Waterfall": "{3- Colour • base.brand.islands.ruhnu.$value}",
+            "Bog": "{3- Colour • base.brand.bogs.kakerdaja.$value}",
+            "Neutral": "{3- Colour • base.grey.300-hellamaa.$value}",
+            "EIS (old)": "{3- Colour • base.brand.bays.parnu.$value}",
+            "E-residency": "{3- Colour • base.brand.bays.parnu.$value}"
+          }
+        }
+      },
+      "highlight": {
+        "$type": "color",
+        "$value": "{3- Colour • base.brand.bays.paldiski.$value}",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {
+            "Bay": "{3- Colour • base.brand.bays.paldiski.$value}",
+            "Park": "{3- Colour • base.brand.parks.lahemaa.$value}",
+            "Beach": "{3- Colour • base.brand.beaches.võsu.$value}",
+            "Waterfall": "{3- Colour • base.brand.islands.abruka.$value}",
+            "Bog": "{3- Colour • base.brand.bogs.marimetsa.$value}",
+            "Neutral": "{3- Colour • base.grey.600.$value}",
+            "EIS (old)": "{3- Colour • base.brand.bays.paldiski.$value}",
+            "E-residency": "{3- Colour • base.brand.bays.paldiski.$value}"
+          }
+        }
+      },
+      "accent": {
+        "$type": "color",
+        "$value": "{3- Colour • base.brand.bays.narva.$value}",
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {
+            "Bay": "{3- Colour • base.brand.bays.narva.$value}",
+            "Park": "{3- Colour • base.brand.parks.karula.$value}",
+            "Beach": "{3- Colour • base.brand.beaches.narva-joesuu.$value}",
+            "Waterfall": "{3- Colour • base.brand.islands.kihnu.$value}",
+            "Bog": "{3- Colour • base.brand.bogs.mukri.$value}",
+            "Neutral": "{3- Colour • base.grey.450.$value}",
+            "EIS (old)": "{3- Colour • base.brand.bays.narva.$value}",
+            "E-residency": "{3- Colour • base.brand.bays.narva.$value}"
+          }
+        }
+      }
+    },
+    "dark-darkest": {
+      "$type": "color",
+      "$value": "{3- Colour • base.brand.bays.liivi.$value}",
+      "$description": "active elements, CTA backgrounds",
+      "scopes": ["ALL_SCOPES"],
+      "$extensions": {
+        "mode": {
+          "Bay": "{3- Colour • base.brand.bays.liivi.$value}",
+          "Park": "{3- Colour • base.brand.parks.matsalu.$value}",
+          "Beach": "{3- Colour • base.brand.beaches.pirita.$value}",
+          "Waterfall": "{3- Colour • base.brand.islands.prangli.$value}",
+          "Bog": "{3- Colour • base.brand.bogs.meenikunno.$value}",
+          "Neutral": "{3- Colour • base.grey.900-mustkivi.$value}",
+          "EIS (old)": {
+            "r": 0,
+            "g": 0,
+            "b": 82,
+            "a": 1
+          },
+          "E-residency": "{3- Colour • base.brand.bays.estonian-blue.$value}"
+        }
+      }
+    },
+    "dark-darkest-active": {
+      "$type": "color",
+      "$value": {
+        "r": 0,
+        "g": 0,
+        "b": 82,
+        "a": 1
+      },
+      "$description": "active elements, CTA backgrounds",
+      "scopes": ["ALL_SCOPES"],
+      "$extensions": {
+        "mode": {
+          "Bay": {
+            "r": 0,
+            "g": 0,
+            "b": 82,
+            "a": 1
+          },
+          "Park": {
+            "r": 8,
+            "g": 18,
+            "b": 14,
+            "a": 1
+          },
+          "Beach": {
+            "r": 26,
+            "g": 8,
+            "b": 18,
+            "a": 1
+          },
+          "Waterfall": {
+            "r": 24,
+            "g": 2,
+            "b": 46,
+            "a": 1
+          },
+          "Bog": {
+            "r": 5,
+            "g": 22,
+            "b": 33,
+            "a": 1
+          },
+          "Neutral": "{3- Colour • base.grey.950.$value}",
+          "EIS (old)": {
+            "r": 0,
+            "g": 0,
+            "b": 57,
+            "a": 1
+          },
+          "E-residency": "{3- Colour • base.brand.bays.liivi.$value}"
+        }
+      }
+    },
+    "dark-contrast": {
+      "$type": "color",
+      "$value": "{3- Colour • base.brand.bays.liivi.$value}",
+      "$description": "Graphs, illustrative elements",
+      "scopes": ["ALL_SCOPES"],
+      "$extensions": {
+        "mode": {
+          "Bay": "{3- Colour • base.brand.bays.liivi.$value}",
+          "Park": "{3- Colour • base.brand.parks.lahemaa.$value}",
+          "Beach": "{3- Colour • base.brand.beaches.võsu.$value}",
+          "Waterfall": "{3- Colour • base.brand.islands.abruka.$value}",
+          "Bog": "{3- Colour • base.brand.bogs.marimetsa.$value}",
+          "Neutral": "{3- Colour • base.grey.500-kabelikivi.$value}",
+          "EIS (old)": {
+            "r": 0,
+            "g": 0,
+            "b": 82,
+            "a": 1
+          },
+          "E-residency": "{3- Colour • base.brand.bays.estonian-blue.$value}"
+        }
+      }
+    },
+    "highlight": {
+      "$type": "color",
+      "$value": "{3- Colour • base.brand.bays.estonian-blue.$value}",
+      "$description": "text highlight",
+      "scopes": ["ALL_SCOPES"],
+      "$extensions": {
+        "mode": {
+          "Bay": "{3- Colour • base.brand.bays.estonian-blue.$value}",
+          "Park": "{3- Colour • base.brand.parks.lahemaa.$value}",
+          "Beach": "{3- Colour • base.brand.beaches.võsu.$value}",
+          "Waterfall": "{3- Colour • base.brand.islands.abruka.$value}",
+          "Bog": "{3- Colour • base.brand.bogs.marimetsa.$value}",
+          "Neutral": "{3- Colour • base.grey.600.$value}",
+          "EIS (old)": "{3- Colour • base.brand.bays.paldiski.$value}",
+          "E-residency": "{3- Colour • base.brand.bays.paldiski.$value}"
+        }
+      }
+    },
+    "highlight-40": {
+      "$type": "color",
+      "$value": {
+        "r": 0,
+        "g": 98,
+        "b": 245,
+        "a": 0.4
+      },
+      "$description": "light theme, buttoons and interactive elements",
+      "scopes": [],
+      "$extensions": {
+        "mode": {
+          "Bay": {
+            "r": 0,
+            "g": 98,
+            "b": 245,
+            "a": 0.4
+          },
+          "Park": {
+            "r": 53,
+            "g": 117,
+            "b": 73,
+            "a": 0.4
+          },
+          "Beach": {
+            "r": 175,
+            "g": 66,
+            "b": 102,
+            "a": 0.4
+          },
+          "Waterfall": {
+            "r": 155,
+            "g": 83,
+            "b": 189,
+            "a": 0.4
+          },
+          "Bog": {
+            "r": 42,
+            "g": 136,
+            "b": 182,
+            "a": 0.4
+          },
+          "Neutral": {
+            "r": 71,
+            "g": 85,
+            "b": 105,
+            "a": 0.4
+          },
+          "EIS (old)": {
+            "r": 0,
+            "g": 98,
+            "b": 245,
+            "a": 0.4
+          },
+          "E-residency": {
+            "r": 0,
+            "g": 98,
+            "b": 245,
+            "a": 0.4
+          }
+        }
+      }
+    },
+    "highlight-20": {
+      "$type": "color",
+      "$value": {
+        "r": 0,
+        "g": 98,
+        "b": 245,
+        "a": 0.2
+      },
+      "$description": "light theme, buttoons and interactive elements",
+      "scopes": [],
+      "$extensions": {
+        "mode": {
+          "Bay": {
+            "r": 0,
+            "g": 98,
+            "b": 245,
+            "a": 0.2
+          },
+          "Park": {
+            "r": 53,
+            "g": 117,
+            "b": 73,
+            "a": 0.2
+          },
+          "Beach": {
+            "r": 175,
+            "g": 66,
+            "b": 102,
+            "a": 0.2
+          },
+          "Waterfall": {
+            "r": 155,
+            "g": 83,
+            "b": 189,
+            "a": 0.2
+          },
+          "Bog": {
+            "r": 42,
+            "g": 136,
+            "b": 182,
+            "a": 0.2
+          },
+          "Neutral": {
+            "r": 71,
+            "g": 85,
+            "b": 105,
+            "a": 0.2
+          },
+          "EIS (old)": {
+            "r": 0,
+            "g": 98,
+            "b": 245,
+            "a": 0.4
+          },
+          "E-residency": {
+            "r": 0,
+            "g": 98,
+            "b": 245,
+            "a": 0.4
+          }
+        }
+      }
+    },
+    "light-main": {
+      "$type": "color",
+      "$value": "{3- Colour • base.brand.bays.parnu.$value}",
+      "$description": "hovers and boulders",
+      "scopes": ["ALL_SCOPES"],
+      "$extensions": {
+        "mode": {
+          "Bay": "{3- Colour • base.brand.bays.parnu.$value}",
+          "Park": "{3- Colour • base.brand.parks.alutaguse.$value}",
+          "Beach": "{3- Colour • base.brand.beaches.roosta.$value}",
+          "Waterfall": "{3- Colour • base.brand.islands.ruhnu.$value}",
+          "Bog": "{3- Colour • base.brand.bogs.kakerdaja.$value}",
+          "Neutral": "{3- Colour • base.grey.200.$value}",
+          "EIS (old)": "{3- Colour • base.brand.bays.parnu.$value}",
+          "E-residency": "{3- Colour • base.brand.bays.parnu.$value}"
+        }
+      }
+    },
+    "light-main-lighter": {
+      "$type": "color",
+      "$value": {
+        "r": 231,
+        "g": 241,
+        "b": 254,
+        "a": 1
+      },
+      "$description": "hovers and boulders",
+      "scopes": ["ALL_SCOPES"],
+      "$extensions": {
+        "mode": {
+          "Bay": {
+            "r": 231,
+            "g": 241,
+            "b": 254,
+            "a": 1
+          },
+          "Park": {
+            "r": 236,
+            "g": 241,
+            "b": 227,
+            "a": 1
+          },
+          "Beach": {
+            "r": 255,
+            "g": 235,
+            "b": 219,
+            "a": 1
+          },
+          "Waterfall": {
+            "r": 242,
+            "g": 237,
+            "b": 247,
+            "a": 1
+          },
+          "Bog": {
+            "r": 221,
+            "g": 243,
+            "b": 243,
+            "a": 1
+          },
+          "Neutral": "{3- Colour • base.grey.100-pahkla.$value}",
+          "EIS (old)": {
+            "r": 231,
+            "g": 241,
+            "b": 254,
+            "a": 1
+          },
+          "E-residency": {
+            "r": 231,
+            "g": 241,
+            "b": 254,
+            "a": 1
+          }
+        }
+      }
+    },
+    "light-main-active": {
+      "$type": "color",
+      "$value": {
+        "r": 191,
+        "g": 216,
+        "b": 253,
+        "a": 1
+      },
+      "$description": "hovers and boulders",
+      "scopes": ["ALL_SCOPES"],
+      "$extensions": {
+        "mode": {
+          "Bay": {
+            "r": 191,
+            "g": 216,
+            "b": 253,
+            "a": 1
+          },
+          "Park": {
+            "r": 209,
+            "g": 218,
+            "b": 190,
+            "a": 1
+          },
+          "Beach": {
+            "r": 253,
+            "g": 204,
+            "b": 167,
+            "a": 1
+          },
+          "Waterfall": {
+            "r": 215,
+            "g": 200,
+            "b": 229,
+            "a": 1
+          },
+          "Bog": {
+            "r": 175,
+            "g": 217,
+            "b": 222,
+            "a": 1
+          },
+          "Neutral": {
+            "r": 191,
+            "g": 201,
+            "b": 215,
+            "a": 1
+          },
+          "EIS (old)": {
+            "r": 191,
+            "g": 216,
+            "b": 253,
+            "a": 1
+          },
+          "E-residency": {
+            "r": 191,
+            "g": 216,
+            "b": 253,
+            "a": 1
+          }
+        }
+      }
+    },
+    "light-main-active-2": {
+      "$type": "color",
+      "$value": {
+        "r": 176,
+        "g": 206,
+        "b": 252,
+        "a": 1
+      },
+      "$description": "hovers and boulders",
+      "scopes": ["ALL_SCOPES"],
+      "$extensions": {
+        "mode": {
+          "Bay": {
+            "r": 176,
+            "g": 206,
+            "b": 252,
+            "a": 1
+          },
+          "Park": {
+            "r": 200,
+            "g": 209,
+            "b": 182,
+            "a": 1
+          },
+          "Beach": {
+            "r": 250,
+            "g": 193,
+            "b": 152,
+            "a": 1
+          },
+          "Waterfall": {
+            "r": 201,
+            "g": 182,
+            "b": 219,
+            "a": 1
+          },
+          "Bog": {
+            "r": 160,
+            "g": 211,
+            "b": 219,
+            "a": 1
+          },
+          "Neutral": {
+            "r": 179,
+            "g": 190,
+            "b": 205,
+            "a": 1
+          },
+          "EIS (old)": {
+            "r": 176,
+            "g": 206,
+            "b": 252,
+            "a": 1
+          },
+          "E-residency": {
+            "r": 176,
+            "g": 206,
+            "b": 252,
+            "a": 1
+          }
+        }
+      }
+    },
+    "light-contrast": {
+      "$type": "color",
+      "$value": {
+        "r": 140,
+        "g": 207,
+        "b": 255,
+        "a": 1
+      },
+      "$description": "Dark: Buttons and interactive elements",
+      "scopes": ["ALL_SCOPES"],
+      "$extensions": {
+        "mode": {
+          "Bay": {
+            "r": 140,
+            "g": 207,
+            "b": 255,
+            "a": 1
+          },
+          "Park": {
+            "r": 153,
+            "g": 217,
+            "b": 151,
+            "a": 1
+          },
+          "Beach": {
+            "r": 236,
+            "g": 119,
+            "b": 135,
+            "a": 1
+          },
+          "Waterfall": {
+            "r": 240,
+            "g": 171,
+            "b": 211,
+            "a": 1
+          },
+          "Bog": {
+            "r": 114,
+            "g": 205,
+            "b": 231,
+            "a": 1
+          },
+          "Neutral": "{3- Colour • base.grey.500-kabelikivi.$value}",
+          "EIS (old)": {
+            "r": 140,
+            "g": 207,
+            "b": 255,
+            "a": 1
+          },
+          "E-residency": {
+            "r": 140,
+            "g": 207,
+            "b": 255,
+            "a": 1
+          }
+        }
+      }
+    },
+    "light-lightest": {
+      "$type": "color",
+      "$value": "{3- Colour • base.brand.bays.haapsalu.$value}",
+      "$description": "",
+      "scopes": ["ALL_SCOPES"],
+      "$extensions": {
+        "mode": {
+          "Bay": "{3- Colour • base.brand.bays.haapsalu.$value}",
+          "Park": "{3- Colour • base.brand.parks.soomaa.$value}",
+          "Beach": "{3- Colour • base.brand.beaches.ristna.$value}",
+          "Waterfall": "{3- Colour • base.brand.islands.aegna.$value}",
+          "Bog": "{3- Colour • base.brand.bogs.viru.$value}",
+          "Neutral": "{3- Colour • base.grey.50.$value}",
+          "EIS (old)": "{3- Colour • base.brand.bays.haapsalu.$value}",
+          "E-residency": "{3- Colour • base.brand.bays.haapsalu.$value}"
+        }
+      }
+    },
+    "accent": {
+      "$type": "color",
+      "$value": "{3- Colour • base.brand.bays.narva.$value}",
+      "$description": "",
+      "scopes": ["ALL_SCOPES"],
+      "$extensions": {
+        "mode": {
+          "Bay": "{3- Colour • base.brand.bays.narva.$value}",
+          "Park": "{3- Colour • base.brand.parks.karula.$value}",
+          "Beach": "{3- Colour • base.brand.beaches.narva-joesuu.$value}",
+          "Waterfall": "{3- Colour • base.brand.islands.kihnu.$value}",
+          "Bog": "{3- Colour • base.brand.bogs.mukri.$value}",
+          "Neutral": "{3- Colour • base.grey.400.$value}",
+          "EIS (old)": "{3- Colour • base.brand.bays.narva.$value}",
+          "E-residency": "{3- Colour • base.brand.bays.narva.$value}"
+        }
+      }
+    },
+    "accent-alpha": {
+      "$type": "color",
+      "$value": {
+        "r": 0,
+        "g": 195,
+        "b": 255,
+        "a": 0.24
+      },
+      "$description": "",
+      "scopes": ["ALL_SCOPES"],
+      "$extensions": {
+        "mode": {
+          "Bay": {
+            "r": 0,
+            "g": 195,
+            "b": 255,
+            "a": 0.24
+          },
+          "Park": {
+            "r": 202,
+            "g": 225,
+            "b": 34,
+            "a": 0.14
+          },
+          "Beach": {
+            "r": 255,
+            "g": 117,
+            "b": 75,
+            "a": 0.16
+          },
+          "Waterfall": {
+            "r": 252,
+            "g": 94,
+            "b": 199,
+            "a": 0.16
+          },
+          "Bog": {
+            "r": 81,
+            "g": 222,
+            "b": 62,
+            "a": 0.12
+          },
+          "Neutral": {
+            "r": 148,
+            "g": 163,
+            "b": 184,
+            "a": 0.16
+          },
+          "EIS (old)": {
+            "r": 0,
+            "g": 195,
+            "b": 255,
+            "a": 0.24
+          },
+          "E-residency": {
+            "r": 0,
+            "g": 195,
+            "b": 255,
+            "a": 0.24
+          }
+        }
+      }
+    },
+    "glass": {
+      "$type": "color",
+      "$value": {
+        "r": 0,
+        "g": 48,
+        "b": 222,
+        "a": 0.8
+      },
+      "$description": "active elements, CTA backgrounds",
+      "scopes": ["ALL_SCOPES"],
+      "$extensions": {
+        "mode": {
+          "Bay": {
+            "r": 0,
+            "g": 48,
+            "b": 222,
+            "a": 0.8
+          },
+          "Park": {
+            "r": 29,
+            "g": 68,
+            "b": 50,
+            "a": 0.8
+          },
+          "Beach": {
+            "r": 101,
+            "g": 38,
+            "b": 75,
+            "a": 0.8
+          },
+          "Waterfall": {
+            "r": 76,
+            "g": 22,
+            "b": 130,
+            "a": 0.8
+          },
+          "Bog": {
+            "r": 25,
+            "g": 79,
+            "b": 118,
+            "a": 0.8
+          },
+          "Neutral": {
+            "r": 61,
+            "g": 75,
+            "b": 94,
+            "a": 0.8
+          },
+          "EIS (old)": {
+            "r": 0,
+            "g": 0,
+            "b": 135,
+            "a": 0.8
+          },
+          "E-residency": {
+            "r": 0,
+            "g": 98,
+            "b": 245,
+            "a": 0.8
+          }
+        }
+      }
+    },
+    "dark-focus": {
+      "$type": "color",
+      "$value": "{3- Colour • base.brand.bays.paldiski.$value}",
+      "$description": "light theme, buttons and interactive elements",
+      "scopes": [],
+      "$extensions": {
+        "mode": {
+          "Bay": "{3- Colour • base.brand.bays.paldiski.$value}",
+          "Park": "{3- Colour • base.brand.parks.lahemaa.$value}",
+          "Beach": "{3- Colour • base.brand.beaches.võsu.$value}",
+          "Waterfall": "{3- Colour • base.brand.islands.abruka.$value}",
+          "Bog": "{3- Colour • base.brand.bogs.marimetsa.$value}",
+          "Neutral": "{3- Colour • base.grey.600.$value}",
+          "EIS (old)": "{3- Colour • base.brand.bays.paldiski.$value}",
+          "E-residency": "{3- Colour • base.brand.bays.paldiski.$value}"
+        }
+      }
+    },
+    "dark-focus-alpha": {
+      "$type": "color",
+      "$value": {
+        "r": 0,
+        "g": 98,
+        "b": 245,
+        "a": 0.4
+      },
+      "$description": "light theme, buttoons and interactive elements",
+      "scopes": [],
+      "$extensions": {
+        "mode": {
+          "Bay": {
+            "r": 0,
+            "g": 98,
+            "b": 245,
+            "a": 0.4
+          },
+          "Park": {
+            "r": 53,
+            "g": 117,
+            "b": 73,
+            "a": 0.4
+          },
+          "Beach": {
+            "r": 175,
+            "g": 66,
+            "b": 102,
+            "a": 0.4
+          },
+          "Waterfall": {
+            "r": 155,
+            "g": 83,
+            "b": 189,
+            "a": 0.4
+          },
+          "Bog": {
+            "r": 42,
+            "g": 136,
+            "b": 182,
+            "a": 0.4
+          },
+          "Neutral": {
+            "r": 71,
+            "g": 85,
+            "b": 105,
+            "a": 0.4
+          },
+          "EIS (old)": {
+            "r": 0,
+            "g": 98,
+            "b": 245,
+            "a": 0.4
+          },
+          "E-residency": {
+            "r": 0,
+            "g": 98,
+            "b": 245,
+            "a": 0.4
+          }
+        }
+      }
+    },
+    "light-focus": {
+      "$type": "color",
+      "$value": {
+        "r": 140,
+        "g": 207,
+        "b": 255,
+        "a": 1
+      },
+      "$description": "Dark: Buttons and interactive elements",
+      "scopes": [],
+      "$extensions": {
+        "mode": {
+          "Bay": {
+            "r": 140,
+            "g": 207,
+            "b": 255,
+            "a": 1
+          },
+          "Park": {
+            "r": 153,
+            "g": 217,
+            "b": 151,
+            "a": 1
+          },
+          "Beach": {
+            "r": 250,
+            "g": 193,
+            "b": 152,
+            "a": 1
+          },
+          "Waterfall": {
+            "r": 255,
+            "g": 194,
+            "b": 229,
+            "a": 1
+          },
+          "Bog": {
+            "r": 197,
+            "g": 241,
+            "b": 243,
+            "a": 1
+          },
+          "Neutral": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1
+          },
+          "EIS (old)": {
+            "r": 140,
+            "g": 207,
+            "b": 255,
+            "a": 1
+          },
+          "E-residency": {
+            "r": 140,
+            "g": 207,
+            "b": 255,
+            "a": 1
+          }
+        }
+      }
+    },
+    "light-focus-alpha": {
+      "$type": "color",
+      "$value": {
+        "r": 140,
+        "g": 207,
+        "b": 255,
+        "a": 0.5
+      },
+      "$description": "Dark: Buttons and interactive elements",
+      "scopes": [],
+      "$extensions": {
+        "mode": {
+          "Bay": {
+            "r": 140,
+            "g": 207,
+            "b": 255,
+            "a": 0.5
+          },
+          "Park": {
+            "r": 153,
+            "g": 217,
+            "b": 151,
+            "a": 0.5
+          },
+          "Beach": {
+            "r": 250,
+            "g": 193,
+            "b": 152,
+            "a": 0.5
+          },
+          "Waterfall": {
+            "r": 240,
+            "g": 171,
+            "b": 211,
+            "a": 0.5
+          },
+          "Bog": {
+            "r": 186,
+            "g": 230,
+            "b": 232,
+            "a": 0.5
+          },
+          "Neutral": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 0.5
+          },
+          "EIS (old)": {
+            "r": 140,
+            "g": 207,
+            "b": 255,
+            "a": 0.5
+          },
+          "E-residency": {
+            "r": 140,
+            "g": 207,
+            "b": 255,
+            "a": 0.5
+          }
+        }
+      }
+    },
+    "dark-main-a-0": {
+      "$type": "color",
+      "$value": {
+        "r": 0,
+        "g": 48,
+        "b": 222,
+        "a": 0
+      },
+      "$description": "active elements, CTA backgrounds",
+      "scopes": ["ALL_SCOPES"],
+      "$extensions": {
+        "mode": {
+          "Bay": {
+            "r": 0,
+            "g": 48,
+            "b": 222,
+            "a": 0
+          },
+          "Park": {
+            "r": 29,
+            "g": 68,
+            "b": 50,
+            "a": 0
+          },
+          "Beach": {
+            "r": 101,
+            "g": 38,
+            "b": 75,
+            "a": 0
+          },
+          "Waterfall": {
+            "r": 76,
+            "g": 22,
+            "b": 130,
+            "a": 0
+          },
+          "Bog": {
+            "r": 25,
+            "g": 79,
+            "b": 118,
+            "a": 0
+          },
+          "Neutral": {
+            "r": 61,
+            "g": 75,
+            "b": 94,
+            "a": 0
+          },
+          "EIS (old)": {
+            "r": 0,
+            "g": 0,
+            "b": 135,
+            "a": 0
+          },
+          "E-residency": {
+            "r": 0,
+            "g": 98,
+            "b": 245,
+            "a": 0
+          }
+        }
+      }
+    },
+    "dark-darkest-a-0": {
+      "$type": "color",
+      "$value": {
+        "r": 0,
+        "g": 0,
+        "b": 135,
+        "a": 0
+      },
+      "$description": "active elements, CTA backgrounds",
+      "scopes": ["ALL_SCOPES"],
+      "$extensions": {
+        "mode": {
+          "Bay": {
+            "r": 0,
+            "g": 0,
+            "b": 135,
+            "a": 0
+          },
+          "Park": {
+            "r": 18,
+            "g": 37,
+            "b": 28,
+            "a": 0
+          },
+          "Beach": {
+            "r": 54,
+            "g": 18,
+            "b": 39,
+            "a": 0
+          },
+          "Waterfall": {
+            "r": 47,
+            "g": 14,
+            "b": 79,
+            "a": 0
+          },
+          "Bog": {
+            "r": 13,
+            "g": 40,
+            "b": 59,
+            "a": 0
+          },
+          "Neutral": {
+            "r": 15,
+            "g": 23,
+            "b": 42,
+            "a": 0
+          },
+          "EIS (old)": {
+            "r": 0,
+            "g": 0,
+            "b": 82,
+            "a": 0
+          },
+          "E-residency": {
+            "r": 0,
+            "g": 48,
+            "b": 222,
+            "a": 0
+          }
+        }
+      }
+    },
+    "$extensions": {
+      "tokens-bruecke-meta": {
+        "useDTCG": true,
+        "spec": "https://www.designtokens.org/tr/2025.10/format/",
+        "colorMode": "rgba-object",
+        "variableCollections": [
+          "4. Sizes (Tailwind CSS)",
+          "Typography & container • base",
+          "7. Device",
+          "5. Stroke",
+          "2. Colour • theme",
+          "1. Colour • mode",
+          "3. Colour • base",
+          "6. Blur",
+          "5. Opacity (Tailwind CSS)",
+          "6. Border radius (Tailwind CSS)"
+        ],
+        "createdAt": "2026-11-23T18:05:39.925Z"
+      }
+    }
+  }
+}

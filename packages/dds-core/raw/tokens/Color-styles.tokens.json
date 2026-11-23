@@ -1,0 +1,50 @@
+{
+  "Color-styles": {
+    "Gradient": {
+      "vertical": {
+        "$type": "gradient",
+        "$value": [
+          {
+            "color": "{3- Colour • base.grey.900-mustkivi.$value}",
+            "position": 0
+          },
+          {
+            "color": {
+              "r": 15,
+              "g": 23,
+              "b": 42,
+              "a": 0
+            },
+            "position": 1
+          }
+        ],
+        "$extensions": {
+          "gradient": {
+            "type": "linear",
+            "angle": 359.46
+          }
+        }
+      }
+    },
+    "$extensions": {
+      "tokens-bruecke-meta": {
+        "useDTCG": true,
+        "spec": "https://www.designtokens.org/tr/2025.10/format/",
+        "colorMode": "rgba-object",
+        "variableCollections": [
+          "4. Sizes (Tailwind CSS)",
+          "Typography & container • base",
+          "7. Device",
+          "5. Stroke",
+          "2. Colour • theme",
+          "1. Colour • mode",
+          "3. Colour • base",
+          "6. Blur",
+          "5. Opacity (Tailwind CSS)",
+          "6. Border radius (Tailwind CSS)"
+        ],
+        "createdAt": "2026-11-23T18:05:39.925Z"
+      }
+    }
+  }
+}

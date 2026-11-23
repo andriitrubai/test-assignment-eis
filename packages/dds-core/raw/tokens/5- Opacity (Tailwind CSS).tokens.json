@@ -1,0 +1,69 @@
+{
+  "5- Opacity (Tailwind CSS)": {
+    "opacity-0": {
+      "$type": "string",
+      "$value": "0%",
+      "$description": "",
+      "scopes": ["OPACITY"],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "opacity-50": {
+      "$type": "string",
+      "$value": "50%",
+      "$description": "",
+      "scopes": ["OPACITY"],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "opacity-60": {
+      "$type": "string",
+      "$value": "60%",
+      "$description": "",
+      "scopes": ["OPACITY"],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "opacity-80": {
+      "$type": "string",
+      "$value": "80%",
+      "$description": "",
+      "scopes": ["OPACITY"],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "opacity-100": {
+      "$type": "string",
+      "$value": "100%",
+      "$description": "",
+      "scopes": ["OPACITY"],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "$extensions": {
+      "tokens-bruecke-meta": {
+        "useDTCG": true,
+        "spec": "https://www.designtokens.org/tr/2025.10/format/",
+        "colorMode": "rgba-object",
+        "variableCollections": [
+          "4. Sizes (Tailwind CSS)",
+          "Typography & container • base",
+          "7. Device",
+          "5. Stroke",
+          "2. Colour • theme",
+          "1. Colour • mode",
+          "3. Colour • base",
+          "6. Blur",
+          "5. Opacity (Tailwind CSS)",
+          "6. Border radius (Tailwind CSS)"
+        ],
+        "createdAt": "2026-11-23T18:05:39.925Z"
+      }
+    }
+  }
+}

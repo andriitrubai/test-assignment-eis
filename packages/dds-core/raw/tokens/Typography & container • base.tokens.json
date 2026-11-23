@@ -1,0 +1,704 @@
+{
+  "Typography & container • base": {
+    "container": {
+      "4xs": {
+        "$type": "dimension",
+        "$value": {
+          "value": 128,
+          "unit": "px"
+        },
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "3xs": {
+        "$type": "dimension",
+        "$value": {
+          "value": 172,
+          "unit": "px"
+        },
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "2xs": {
+        "$type": "dimension",
+        "$value": {
+          "value": 256,
+          "unit": "px"
+        },
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "xs": {
+        "$type": "dimension",
+        "$value": {
+          "value": 320,
+          "unit": "px"
+        },
+        "$description": "– meta item",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": {
+          "value": 384,
+          "unit": "px"
+        },
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": {
+          "value": 448,
+          "unit": "px"
+        },
+        "$description": "– download files",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": {
+          "value": 512,
+          "unit": "px"
+        },
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": {
+          "value": 576,
+          "unit": "px"
+        },
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "2xl": {
+        "$type": "dimension",
+        "$value": {
+          "value": 672,
+          "unit": "px"
+        },
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "3xl": {
+        "$type": "dimension",
+        "$value": {
+          "value": 720,
+          "unit": "px"
+        },
+        "$description": "– text 16px max",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "4xl": {
+        "$type": "dimension",
+        "$value": {
+          "value": 896,
+          "unit": "px"
+        },
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "5xl": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1024,
+          "unit": "px"
+        },
+        "$description": "",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "6xl": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1288,
+          "unit": "px"
+        },
+        "$description": "Main container/default max-width",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "7xl": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1432,
+          "unit": "px"
+        },
+        "$description": "Main container/extended max-width",
+        "scopes": [],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "font": {
+      "font-sans": {
+        "$type": "fontFamily",
+        "$value": "Aino",
+        "$description": "",
+        "scopes": ["FONT_FAMILY"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "font-keyboard-symbols": {
+        "$type": "fontFamily",
+        "$value": "Inter",
+        "$description": "",
+        "scopes": ["FONT_FAMILY"],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "font-weight": {
+      "normal": {
+        "$type": "fontWeight",
+        "$value": 400,
+        "$description": "",
+        "scopes": ["FONT_WEIGHT"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "bold": {
+        "$type": "fontWeight",
+        "$value": 700,
+        "$description": "",
+        "scopes": ["FONT_WEIGHT"],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "text": {
+      "xxs": {
+        "font-size": {
+          "$type": "dimension",
+          "$value": {
+            "value": 10,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["FONT_SIZE", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "line-height": {
+          "$type": "dimension",
+          "$value": {
+            "value": 14,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["LINE_HEIGHT", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        }
+      },
+      "xs": {
+        "font-size": {
+          "$type": "dimension",
+          "$value": {
+            "value": 12,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["FONT_SIZE", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "line-height": {
+          "$type": "dimension",
+          "$value": {
+            "value": 16,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["LINE_HEIGHT", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        }
+      },
+      "sm": {
+        "font-size": {
+          "$type": "dimension",
+          "$value": {
+            "value": 14,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["FONT_SIZE", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "line-height": {
+          "$type": "dimension",
+          "$value": {
+            "value": 20,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["LINE_HEIGHT", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        }
+      },
+      "base": {
+        "font-size": {
+          "$type": "dimension",
+          "$value": {
+            "value": 16,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["FONT_SIZE", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "line-height": {
+          "$type": "dimension",
+          "$value": {
+            "value": 24,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["LINE_HEIGHT", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        }
+      },
+      "lg": {
+        "font-size": {
+          "$type": "dimension",
+          "$value": {
+            "value": 18,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["FONT_SIZE", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "line-height": {
+          "$type": "dimension",
+          "$value": {
+            "value": 28,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["LINE_HEIGHT", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        }
+      },
+      "xl": {
+        "font-size": {
+          "$type": "dimension",
+          "$value": {
+            "value": 20,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["FONT_SIZE", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "line-height": {
+          "$type": "dimension",
+          "$value": {
+            "value": 30,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["LINE_HEIGHT", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        }
+      },
+      "2xl": {
+        "font-size": {
+          "$type": "dimension",
+          "$value": {
+            "value": 22,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["FONT_SIZE", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "line-height": {
+          "$type": "dimension",
+          "$value": {
+            "value": 32,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["LINE_HEIGHT", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        }
+      },
+      "3xl": {
+        "font-size": {
+          "$type": "dimension",
+          "$value": {
+            "value": 24,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["FONT_SIZE", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "line-height": {
+          "$type": "dimension",
+          "$value": {
+            "value": 34,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["LINE_HEIGHT", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        }
+      },
+      "4xl": {
+        "font-size": {
+          "$type": "dimension",
+          "$value": {
+            "value": 26,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["FONT_SIZE", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "line-height": {
+          "$type": "dimension",
+          "$value": {
+            "value": 36,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["LINE_HEIGHT", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        }
+      },
+      "5xl": {
+        "font-size": {
+          "$type": "dimension",
+          "$value": {
+            "value": 32,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["FONT_SIZE", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "line-height": {
+          "$type": "dimension",
+          "$value": {
+            "value": 42,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["LINE_HEIGHT", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        }
+      },
+      "6xl(new)": {
+        "font-size": {
+          "$type": "dimension",
+          "$value": {
+            "value": 36,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["FONT_SIZE", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "line-height": {
+          "$type": "dimension",
+          "$value": {
+            "value": 46,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["LINE_HEIGHT", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        }
+      },
+      "7xl": {
+        "font-size": {
+          "$type": "dimension",
+          "$value": {
+            "value": 40,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["FONT_SIZE", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "line-height": {
+          "$type": "dimension",
+          "$value": {
+            "value": 52,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["LINE_HEIGHT", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        }
+      },
+      "8xl": {
+        "font-size": {
+          "$type": "dimension",
+          "$value": {
+            "value": 44,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["FONT_SIZE", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "line-height": {
+          "$type": "dimension",
+          "$value": {
+            "value": 54,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["LINE_HEIGHT", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        }
+      },
+      "9xl": {
+        "font-size": {
+          "$type": "dimension",
+          "$value": {
+            "value": 46,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["FONT_SIZE", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "line-height": {
+          "$type": "dimension",
+          "$value": {
+            "value": 56,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["LINE_HEIGHT", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        }
+      },
+      "10xl": {
+        "font-size": {
+          "$type": "dimension",
+          "$value": {
+            "value": 48,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["FONT_SIZE", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "line-height": {
+          "$type": "dimension",
+          "$value": {
+            "value": 58,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["LINE_HEIGHT", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        }
+      },
+      "11xl": {
+        "font-size": {
+          "$type": "dimension",
+          "$value": {
+            "value": 56,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["FONT_SIZE", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "line-height": {
+          "$type": "dimension",
+          "$value": {
+            "value": 64,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["LINE_HEIGHT", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        }
+      },
+      "12xl": {
+        "font-size": {
+          "$type": "dimension",
+          "$value": {
+            "value": 72,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["FONT_SIZE", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "line-height": {
+          "$type": "dimension",
+          "$value": {
+            "value": 82,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["LINE_HEIGHT", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        }
+      },
+      "max": {
+        "font-size": {
+          "$type": "dimension",
+          "$value": {
+            "value": 168,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["FONT_SIZE", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "line-height": {
+          "$type": "dimension",
+          "$value": {
+            "value": 185,
+            "unit": "px"
+          },
+          "$description": "",
+          "scopes": ["LINE_HEIGHT", "PARAGRAPH_SPACING"],
+          "$extensions": {
+            "mode": {}
+          }
+        }
+      }
+    },
+    "$extensions": {
+      "tokens-bruecke-meta": {
+        "useDTCG": true,
+        "spec": "https://www.designtokens.org/tr/2025.10/format/",
+        "colorMode": "rgba-object",
+        "variableCollections": [
+          "4. Sizes (Tailwind CSS)",
+          "Typography & container • base",
+          "7. Device",
+          "5. Stroke",
+          "2. Colour • theme",
+          "1. Colour • mode",
+          "3. Colour • base",
+          "6. Blur",
+          "5. Opacity (Tailwind CSS)",
+          "6. Border radius (Tailwind CSS)"
+        ],
+        "createdAt": "2026-11-23T18:05:39.925Z"
+      }
+    }
+  }
+}

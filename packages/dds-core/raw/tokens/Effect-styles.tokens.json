@@ -1,0 +1,264 @@
+{
+  "Effect-styles": {
+    "Focus": {
+      "Default": {
+        "$type": "shadow",
+        "$value": [
+          {
+            "inset": false,
+            "color": "{1- Colour • mode.accessibility.focus-ring.$value}",
+            "offsetX": {
+              "value": 0,
+              "unit": "px"
+            },
+            "offsetY": {
+              "value": 0,
+              "unit": "px"
+            },
+            "blur": {
+              "value": 0,
+              "unit": "px"
+            },
+            "spread": {
+              "value": 2,
+              "unit": "px"
+            }
+          }
+        ]
+      },
+      "Forms": {
+        "$type": "shadow",
+        "$value": [
+          {
+            "inset": false,
+            "color": "{1- Colour • mode.accessibility.focus-ring-alpha.$value}",
+            "offsetX": {
+              "value": 0,
+              "unit": "px"
+            },
+            "offsetY": {
+              "value": 0,
+              "unit": "px"
+            },
+            "blur": {
+              "value": 6,
+              "unit": "px"
+            },
+            "spread": {
+              "value": 0,
+              "unit": "px"
+            }
+          }
+        ]
+      },
+      "Forms-strong": {
+        "$type": "shadow",
+        "$value": [
+          {
+            "inset": false,
+            "color": "{1- Colour • mode.accessibility.focus-ring-alpha.$value}",
+            "offsetX": {
+              "value": 0,
+              "unit": "px"
+            },
+            "offsetY": {
+              "value": 0,
+              "unit": "px"
+            },
+            "blur": {
+              "value": 6,
+              "unit": "px"
+            },
+            "spread": {
+              "value": 2,
+              "unit": "px"
+            }
+          }
+        ]
+      }
+    },
+    "Blur-ui": {
+      "blur-image": {
+        "$type": "blur",
+        "$value": {
+          "role": "background",
+          "blur": "{6- Blur.sm.$value}"
+        }
+      },
+      "blur-glass": {
+        "$type": "blur",
+        "$value": {
+          "role": "background",
+          "blur": "{6- Blur.md.$value}"
+        }
+      }
+    },
+    "Blur-bg": {
+      "blur-sm": {
+        "$type": "blur",
+        "$value": {
+          "role": "layer",
+          "blur": "{6- Blur.md.$value}"
+        }
+      },
+      "blur-md": {
+        "$type": "blur",
+        "$value": {
+          "role": "layer",
+          "blur": "{6- Blur.lg.$value}"
+        }
+      },
+      "blur-lg": {
+        "$type": "blur",
+        "$value": {
+          "role": "layer",
+          "blur": "{6- Blur.xl.$value}"
+        }
+      }
+    },
+    "Content-overflow": {
+      "right": {
+        "$type": "shadow",
+        "$value": [
+          {
+            "inset": true,
+            "color": "{1- Colour • mode.bg.surface.$value}",
+            "offsetX": {
+              "value": -16,
+              "unit": "px"
+            },
+            "offsetY": {
+              "value": 0,
+              "unit": "px"
+            },
+            "blur": {
+              "value": 8,
+              "unit": "px"
+            },
+            "spread": {
+              "value": -8,
+              "unit": "px"
+            }
+          }
+        ]
+      },
+      "top": {
+        "$type": "shadow",
+        "$value": [
+          {
+            "inset": true,
+            "color": "{1- Colour • mode.custom.form-element-bg.$value}",
+            "offsetX": {
+              "value": 0,
+              "unit": "px"
+            },
+            "offsetY": {
+              "value": 16,
+              "unit": "px"
+            },
+            "blur": {
+              "value": 16,
+              "unit": "px"
+            },
+            "spread": {
+              "value": -16,
+              "unit": "px"
+            }
+          }
+        ]
+      },
+      "bottom": {
+        "$type": "shadow",
+        "$value": [
+          {
+            "inset": true,
+            "color": "{1- Colour • mode.custom.form-element-bg.$value}",
+            "offsetX": {
+              "value": 0,
+              "unit": "px"
+            },
+            "offsetY": {
+              "value": -16,
+              "unit": "px"
+            },
+            "blur": {
+              "value": 16,
+              "unit": "px"
+            },
+            "spread": {
+              "value": 16,
+              "unit": "px"
+            }
+          }
+        ]
+      }
+    },
+    "Shadow": {
+      "default": {
+        "$type": "shadow",
+        "$value": [
+          {
+            "inset": false,
+            "color": "{1- Colour • mode.custom.shadow.$value}",
+            "offsetX": {
+              "value": 0,
+              "unit": "px"
+            },
+            "offsetY": {
+              "value": 1,
+              "unit": "px"
+            },
+            "blur": {
+              "value": 2,
+              "unit": "px"
+            },
+            "spread": {
+              "value": 0,
+              "unit": "px"
+            }
+          },
+          {
+            "inset": false,
+            "color": "{1- Colour • mode.custom.shadow.$value}",
+            "offsetX": {
+              "value": 0,
+              "unit": "px"
+            },
+            "offsetY": {
+              "value": 2,
+              "unit": "px"
+            },
+            "blur": {
+              "value": 10,
+              "unit": "px"
+            },
+            "spread": {
+              "value": 0,
+              "unit": "px"
+            }
+          }
+        ]
+      }
+    },
+    "$extensions": {
+      "tokens-bruecke-meta": {
+        "useDTCG": true,
+        "spec": "https://www.designtokens.org/tr/2025.10/format/",
+        "colorMode": "rgba-object",
+        "variableCollections": [
+          "4. Sizes (Tailwind CSS)",
+          "Typography & container • base",
+          "7. Device",
+          "5. Stroke",
+          "2. Colour • theme",
+          "1. Colour • mode",
+          "3. Colour • base",
+          "6. Blur",
+          "5. Opacity (Tailwind CSS)",
+          "6. Border radius (Tailwind CSS)"
+        ],
+        "createdAt": "2026-11-23T18:05:39.925Z"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+dist/
+coverage/
+.next/
+storybook-static/
+styled-system/
+out-tsc/
+
+.nx/cache
+.nx/workspace-data
+.nx/self-healing
+
+pnpm-lock.yaml
+
+.claude/
+
+next-env.d.ts

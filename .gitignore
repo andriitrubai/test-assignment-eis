@@ -17,8 +17,7 @@ styled-system/
 .DS_Store
 
 .idea/
-.vscode/*
-!.vscode/extensions.json
+.vscode/
 
 .nx/migrate-runs
 .nx/polygraph

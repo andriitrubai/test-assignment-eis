@@ -1,114 +1,349 @@
 # EIS Platform
 
-A unified, modular, headless web platform for Enterprise Estonia (EIS): a Directus CMS, a Next.js
-frontend and the DDS 2.0 design system, in one Nx monorepo.
+> A test assignment. The project description is a work in progress.
+
+## Tech stack
+
+The list covers the main technologies and tools only. The full dependency list is in the
+`package.json` files and `pnpm-workspace.yaml`.
+
+### Environment
+
+- Node.js 24
+- pnpm 12.21.0
+- Nx 24.0.6
+- Docker
+- TypeScript 6.0.3
+
+### Frontend
+
+- Next.js 16.4.6 (App Router)
+- React 19.3.0
+- React Aria Components 1.22.1
+- Panda CSS 2.6.0
+- Storybook 10.6.8
+
+### Backend
+
+- Directus 12.7.0
+
+### Database
+
+- PostgreSQL 18.7
+
+### Tooling
+
+- ESLint 10.15.0
+- Prettier 3.10.1
+- Husky 9.1.7
+- lint-staged 17.6.2
+
+### Testing
+
+Not set up yet.
 
 ## Run it
 
-Requirements: Docker with Docker Compose v2.
+1. Clone the repository over HTTPS or SSH and go into it:
 
-```bash
-git clone <repository-url> eis
-cd eis
-docker compose up
+   ```bash
+   git clone https://github.com/andriitrubai/test-assignment-eis.git eis
+   ```
+
+   ```bash
+   git clone git@github.com:andriitrubai/test-assignment-eis.git eis
+   ```
+
+   ```bash
+   cd eis
+   ```
+
+2. Start the services (requires Docker with Docker Compose v2):
+
+   ```bash
+   docker compose up
+   ```
+
+   > The first start builds the images and takes a few minutes.
+
+Defaults live in `compose.yaml`. To override them, copy `.env.example` to `.env` and edit it.
+
+## Services
+
+| Service              | URL                   |
+| -------------------- | --------------------- |
+| Web App (Next.js 16) | http://localhost:3000 |
+| Directus CMS         | http://localhost:8055 |
+| Storybook Host       | http://localhost:6006 |
+
+### Directus CMS credentials
+
+```
+login: admin@example.com
+pass: admin
 ```
 
-The first start builds the images, which takes a few minutes. No `.env` file, SQL import, migration
-command or manual Directus setup is needed: the database is created and migrated on start.
+Change them with `DIRECTUS_ADMIN_EMAIL` and `DIRECTUS_ADMIN_PASSWORD` in `.env` before the first start.
 
-| Service                | URL                   |
-| ---------------------- | --------------------- |
-| Website (Next.js)      | http://localhost:3000 |
-| Directus admin panel   | http://localhost:8055 |
-| Storybook (all in one) | http://localhost:6006 |
+## Repository structure
 
-Directus admin: `admin@example.com` / `admin`.
+The tree shows the key parts of the system only.
 
-Defaults live in `compose.yaml`; to override them, copy `.env.example` to `.env` and edit it.
+```
+.
+├── apps/
+│   ├── web/                 Next.js app
+│   ├── cms/                 Directus image: extensions, schema snapshot, start script
+│   └── storybook/           Storybook host that composes the other Storybooks
+└── packages/
+    ├── dds-core/            DDS 2.0 design system on Panda CSS
+    ├── dds-ui/              React components on React Aria, styled with dds-core recipes
+    └── dds-icons/           Icon components
+```
 
-Stop with `docker compose down`; add `-v` to also delete the database and uploads.
+## Developing
 
-## Repository
+Requirements: Node.js 24, pnpm 12 (`npm install --global pnpm@12`), Docker with Docker Compose v2.
 
-| Path                 | What it is                                                                   |
-| -------------------- | ---------------------------------------------------------------------------- |
-| `apps/web`           | Next.js 16 site (App Router, SSR), reads content from Directus               |
-| `apps/cms`           | Directus 12 image: extensions and the schema snapshot applied on start       |
-| `apps/storybook`     | Storybook host that composes the Storybooks below into one                   |
-| `packages/dds-core`  | DDS 2.0 design system on Panda CSS: tokens, semantic tokens, themes, recipes |
-| `packages/dds-ui`    | React components on React Aria, styled with the `dds-core` recipes           |
-| `packages/dds-icons` | Icon components (to be filled)                                               |
-
-Stack: Nx 24, pnpm 12, TypeScript 6, React 19, Next.js 16, Panda CSS 2, React Aria Components,
-Storybook 10, Directus 12, PostgreSQL 18.
-
-## Develop locally
-
-Requirements: Node.js 24 and pnpm 12 (`npm install --global pnpm@12`).
+Install the dependencies. The command also installs the git hooks.
 
 ```bash
 pnpm install
 ```
 
+The dev servers use the same ports as the Docker stack. Stop the matching containers first, for
+example `docker compose stop web storybook`.
+
+### Frontend
+
+#### Web app with the design system
+
+Starts Next.js on http://localhost:3000 and rebuilds `dds-core` and `dds-ui` on every change:
+
 ```bash
-docker compose up database cms
+pnpm nx run-many -t dev lib:watch -p @eis/web @eis/dds-core @eis/dds-ui
 ```
+
+Web app only, with the libraries built once:
 
 ```bash
 pnpm nx dev @eis/web
 ```
 
-| Command                            | What it does                                                    |
-| ---------------------------------- | --------------------------------------------------------------- |
-| `pnpm storybook`                   | All Storybooks: host on 6006, dds-ui 6007, icons 6008, web 6009 |
-| `pnpm storybook:build`             | Static composed Storybook in `apps/storybook/dist`              |
-| `pnpm nx run @eis/dds-core:studio` | Panda Studio for the design system                              |
-| `pnpm lint`                        | ESLint in every project                                         |
-| `pnpm typecheck`                   | TypeScript in every project                                     |
-| `pnpm format`                      | Prettier over the repository                                    |
+#### Storybook
+
+All Storybooks composed in the host on http://localhost:6006:
+
+```bash
+pnpm storybook
+```
+
+| Project          | Command                            | URL                   |
+| ---------------- | ---------------------------------- | --------------------- |
+| `@eis/dds-ui`    | `pnpm nx storybook @eis/dds-ui`    | http://localhost:6007 |
+| `@eis/dds-icons` | `pnpm nx storybook @eis/dds-icons` | http://localhost:6008 |
+| `@eis/web`       | `pnpm nx storybook @eis/web`       | http://localhost:6009 |
+
+Static build of the composed Storybook into `apps/storybook/dist`:
+
+```bash
+pnpm storybook:build
+```
+
+#### Design system packages
+
+| Command                               | Result                                              |
+| ------------------------------------- | --------------------------------------------------- |
+| `pnpm nx run @eis/dds-core:lib:watch` | Rebuilds tokens, recipes and themes on every change |
+| `pnpm nx run @eis/dds-ui:lib:watch`   | Rebuilds the component styles on every change       |
+| `pnpm nx run @eis/dds-core:studio`    | Panda Studio, local server on port 6420             |
+
+### Backend
+
+#### Directus
+
+Starts PostgreSQL and Directus on http://localhost:8055 with [`compose.dev.yaml`](compose.dev.yaml)
+on top of `compose.yaml`:
+
+```bash
+pnpm nx dev @eis/cms
+```
+
+The dev file mounts `apps/cms/extensions/` and `apps/cms/schema/` into the container and turns on
+`EXTENSIONS_AUTO_RELOAD`. Plain `docker compose up` does not load it.
+
+#### Extensions
+
+Build an extension into `apps/cms/extensions/` in watch mode (`npm run dev` in its package).
+Directus reloads it after every build without a restart.
+
+#### Data model
+
+The data model lives in `apps/cms/schema/snapshot.yaml`. Every CMS start applies it with
+`directus schema apply --yes`. Without the file the step is skipped.
+
+Edit collections and fields in the admin panel, then write the snapshot from the running dev stack
+(`pnpm nx dev @eis/cms`):
+
+```bash
+pnpm nx run @eis/cms:schema:snapshot
+```
+
+The command runs `directus schema snapshot --yes` inside the container and overwrites
+`snapshot.yaml`. Review its diff before you commit it: every environment applies a broken or
+incomplete snapshot on its next start.
+
+### Checks
+
+| Command             | Result                         |
+| ------------------- | ------------------------------ |
+| `pnpm lint`         | ESLint in every project        |
+| `pnpm typecheck`    | TypeScript in every project    |
+| `pnpm format`       | Prettier over the repository   |
+| `pnpm format:check` | Prettier check without writing |
+
+The git hooks run these checks on commit and push, see [Git hooks](#git-hooks).
 
 ## Code style
 
-Formatting and naming are enforced by tools, not by review. Git hooks ([Husky](https://typicode.github.io/husky/)
-in `.husky/`) are installed by `pnpm install`, and any ESLint error or warning stops the commit or
-the push:
+Prettier and ESLint enforce the rules below. The git hooks run both before every commit and push.
 
-| Hook         | What runs                                                                                                |
-| ------------ | -------------------------------------------------------------------------------------------------------- |
-| `pre-commit` | [lint-staged](lint-staged.config.ts) on staged files: `prettier --write`, then `eslint --max-warnings=0` |
-| `pre-push`   | `pnpm format:check` and `pnpm lint` (ESLint with `--max-warnings=0` in every project)                    |
+### Formatting
 
-`pre-push` checks the working copy, so uncommitted files can fail it too. Docker builds skip the
-hooks (`HUSKY=0`).
+One Prettier config for the whole repository, [`prettier.config.ts`](prettier.config.ts):
 
-**Formatting.** One Prettier config for the whole repository, [`prettier.config.ts`](prettier.config.ts):
-double quotes, semicolons, trailing commas, 120-character lines, 2-space indentation. Tool configs
-are written in TypeScript (`*.config.ts`) wherever the tool supports it.
+- double quotes
+- semicolons
+- trailing commas
+- 120-character lines
+- 2-space indentation
 
-**File and folder names** are kebab-case: `button.tsx`, `button.stories.tsx`,
-`panda.lib.config.ts`, `font-sizes.ts`, `dds-core/`. Only the part before the first dot is checked,
-so suffixes such as `.stories` or `.config` are fine. Next.js App Router folders also allow route
-syntax: `[serviceSlug]`, `(marketing)`, `@modal`, `_private`. Conventional names stay as they are
-(`README.md`, `Dockerfile`, `.storybook/`).
+Tool configs are written in TypeScript (`*.config.ts`) wherever the tool supports it.
 
-**Names in code:**
+### File and folder names
+
+File and folder names are kebab-case: `button.tsx`, `button.stories.tsx`, `panda.lib.config.ts`,
+`font-sizes.ts`, `dds-core/`.
+
+- ESLint checks only the part before the first dot, so suffixes such as `.stories` or `.config`
+  pass.
+- Next.js App Router folders also allow route syntax: `[serviceSlug]`, `(marketing)`, `@modal`,
+  `_private`.
+- Conventional names keep their form: `README.md`, `Dockerfile`, `.storybook/`.
+
+### Names in code
 
 | What                             | Case                        | Example                      |
 | -------------------------------- | --------------------------- | ---------------------------- |
 | Variables, functions, parameters | camelCase                   | `fontSizes`, `isUp`          |
 | React components                 | PascalCase                  | `Button`, `RootLayout`       |
 | Types, interfaces, enums         | PascalCase                  | `ButtonProps`                |
+| Enum members                     | PascalCase                  | `Primary`                    |
 | Object keys                      | any (tokens, CSS selectors) | `"2xl"`, `"&[data-hovered]"` |
 
-**React components** are arrow functions assigned to a `const`, never `function` declarations:
+A leading underscore is allowed for unused parameters: `_event`.
 
-```tsx
-const HomePage = () => <main />;
+### Functions
 
-export default HomePage;
+Functions are arrow functions assigned to a `const`, never `function` declarations. Callbacks are
+arrow functions too.
+
+```ts
+const isUp = async (port: number): Promise<boolean> => {
+  const response = await fetch(`http://localhost:${port}/index.json`);
+  return response.ok;
+};
 ```
 
-The ESLint rules behind this, in [`eslint.config.ts`](eslint.config.ts):
-`check-file/filename-naming-convention` and `check-file/folder-naming-convention`
-([eslint-plugin-check-file](https://github.com/dukeluo/eslint-plugin-check-file)),
-`@typescript-eslint/naming-convention` and `react/function-component-definition`.
+### React components
+
+React components follow the same rule:
+
+```tsx
+export const Button = () => {
+  return <button type="button">Save</button>;
+};
+```
+
+### ESLint rules
+
+The config, [`eslint.config.ts`](eslint.config.ts), extends the Nx base, TypeScript, JavaScript and
+React presets, `eslint-config-prettier` and the Storybook recommended rules. The project adds these
+rules:
+
+| Rule                                    | Enforces                                            |
+| --------------------------------------- | --------------------------------------------------- |
+| `check-file/filename-naming-convention` | kebab-case file names                               |
+| `check-file/folder-naming-convention`   | kebab-case folders, App Router syntax in `app/`     |
+| `@typescript-eslint/naming-convention`  | the case rules from [Names in code](#names-in-code) |
+| `func-style` (`expression`)             | no `function` declarations                          |
+| `prefer-arrow-callback`                 | arrow functions as callbacks                        |
+| `react/function-component-definition`   | arrow-function components                           |
+| `@nx/enforce-module-boundaries`         | allowed dependencies between projects by tag        |
+
+`check-file` comes from [eslint-plugin-check-file](https://github.com/dukeluo/eslint-plugin-check-file).
+ESLint runs with `--max-warnings=0`: a warning fails the run like an error.
+
+### Git hooks
+
+`pnpm install` installs the [Husky](https://typicode.github.io/husky/) hooks from `.husky/`. Any
+ESLint error or warning stops the commit or the push.
+
+| Hook         | Runs                                                                                                     |
+| ------------ | -------------------------------------------------------------------------------------------------------- |
+| `pre-commit` | [lint-staged](lint-staged.config.ts) on staged files: `prettier --write`, then `eslint --max-warnings=0` |
+| `pre-push`   | `pnpm format:check` and `pnpm lint`                                                                      |
+
+`pre-push` checks the working copy, so uncommitted files can fail it too. Docker builds skip the
+hooks (`HUSKY=0`).
+
+## Git flow
+
+### Branches
+
+- `main` is the base branch. Nobody commits to it directly.
+- Every task gets its own branch from an up-to-date `main`, named `<type>/<slug>`:
+  `build/setup-nx-monorepo`, `feat/service-page`, `fix/header-focus`.
+- `<type>` is one of the commit types below and matches the main effect of the task. `<slug>` is a
+  short kebab-case name of the task.
+- All work on the task, code and docs, goes to its branch.
+
+### Commits
+
+Commit messages follow [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/):
+
+```
+<type>(<scope>)!: <description>
+```
+
+| Type       | Use for                                      |
+| ---------- | -------------------------------------------- |
+| `feat`     | A new feature                                |
+| `fix`      | A bug fix                                    |
+| `refactor` | Restructuring code without changing behavior |
+| `perf`     | A performance improvement                    |
+| `docs`     | Documentation only                           |
+| `style`    | Formatting, no change in behavior            |
+| `test`     | Adding or correcting tests                   |
+| `build`    | Build system, Docker, external dependencies  |
+| `ci`       | CI configuration and scripts                 |
+| `chore`    | Maintenance that fits no other type          |
+
+- `<scope>` is optional: the project or area affected, for example `web`, `cms`, `dds-ui`, `docker`.
+  Leave it out for repository-wide changes.
+- `!` before the colon marks a breaking change.
+- `<description>` uses the imperative mood, starts with a lowercase letter and has no trailing
+  period.
+- One logical change per commit. Split a change that does not fit in one line.
+
+Examples from the history:
+
+```
+build: set up nx workspace with pnpm and typescript
+feat(dds-ui): add react aria component library with storybook
+feat(cms): add directus image with schema bootstrap
+build(docker): add compose stack for database, cms, web and storybook
+```
+
+The [git hooks](#git-hooks) run Prettier and ESLint before every commit and push. They do not
+check the commit message.

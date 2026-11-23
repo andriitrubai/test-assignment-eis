@@ -5,13 +5,13 @@ import { createRequire } from "node:module";
 const directusRoot = "/directus";
 const snapshot = "/directus/eis/schema/snapshot.yaml";
 
-function directus(...args: string[]): void {
+const directus = (...args: string[]): void => {
   const result = spawnSync(process.execPath, ["cli.js", ...args], { cwd: directusRoot, stdio: "inherit" });
 
   if (result.status !== 0) {
     process.exit(result.status ?? 1);
   }
-}
+};
 
 directus("bootstrap");
 

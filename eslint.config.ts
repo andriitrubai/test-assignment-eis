@@ -84,6 +84,13 @@ export default [
     },
   },
   {
+    files: ["**/*.ts", "**/*.tsx", "**/*.cts", "**/*.mts", "**/*.js", "**/*.jsx", "**/*.cjs", "**/*.mjs"],
+    rules: {
+      "func-style": ["error", "expression"],
+      "prefer-arrow-callback": "error",
+    },
+  },
+  {
     files: ["**/*.tsx", "**/*.jsx"],
     rules: {
       "react/function-component-definition": [

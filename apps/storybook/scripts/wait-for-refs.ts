@@ -2,14 +2,14 @@ const ports = [6007, 6008, 6009];
 const timeoutMs = 180_000;
 const startedAt = Date.now();
 
-async function isUp(port: number): Promise<boolean> {
+const isUp = async (port: number): Promise<boolean> => {
   try {
     const response = await fetch(`http://localhost:${port}/index.json`);
     return response.ok;
   } catch {
     return false;
   }
-}
+};
 
 while (true) {
   const states = await Promise.all(ports.map(isUp));

@@ -1,0 +1,23 @@
+{
+  "name": "@eis/cms",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "catalog:"
+  },
+  "nx": {
+    "tags": [
+      "type:cms"
+    ],
+    "targets": {
+      "dev": {
+        "command": "docker compose -f compose.yaml -f compose.dev.yaml up --build database cms",
+        "continuous": true
+      },
+      "schema:snapshot": {
+        "command": "docker compose -f compose.yaml -f compose.dev.yaml exec -w /directus cms node cli.js schema snapshot --yes /directus/eis/schema/snapshot.yaml"
+      }
+    }
+  }
+}

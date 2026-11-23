@@ -1,0 +1,113 @@
+import { type FixupConfigArray, fixupConfigRules } from "@eslint/compat";
+import nx from "@nx/eslint-plugin";
+import prettier from "eslint-config-prettier/flat";
+import checkFile from "eslint-plugin-check-file";
+import storybook from "eslint-plugin-storybook";
+
+export default [
+  ...nx.configs["flat/base"],
+  ...nx.configs["flat/typescript"],
+  ...nx.configs["flat/javascript"],
+  ...fixupConfigRules(nx.configs["flat/react"] as FixupConfigArray),
+  {
+    ignores: [
+      "**/dist",
+      "**/build",
+      "**/out-tsc",
+      "**/.next",
+      "**/storybook-static",
+      "**/styled-system",
+      "**/vite.config.*.timestamp*",
+      "**/vitest.config.*.timestamp*",
+      "**/test-output",
+    ],
+  },
+  {
+    files: ["**/*.ts", "**/*.tsx", "**/*.cts", "**/*.mts", "**/*.js", "**/*.jsx", "**/*.cjs", "**/*.mjs"],
+    rules: {
+      "@nx/enforce-module-boundaries": [
+        "error",
+        {
+          enforceBuildableLibDependency: true,
+          allow: ["^.*/eslint(\\.base)?\\.config\\.[cm]?[jt]s$"],
+          depConstraints: [
+            { sourceTag: "type:app", onlyDependOnLibsWithTags: ["type:ui", "type:icons", "type:tokens"] },
+            { sourceTag: "type:ui", onlyDependOnLibsWithTags: ["type:icons", "type:tokens"] },
+            { sourceTag: "type:icons", onlyDependOnLibsWithTags: ["type:tokens"] },
+            { sourceTag: "type:tokens", onlyDependOnLibsWithTags: [] },
+            { sourceTag: "type:storybook-host", onlyDependOnLibsWithTags: [] },
+            { sourceTag: "type:cms", onlyDependOnLibsWithTags: [] },
+            { sourceTag: "type:e2e", onlyDependOnLibsWithTags: [] },
+          ],
+        },
+      ],
+    },
+  },
+  {
+    files: ["**/*.ts", "**/*.tsx", "**/*.cts", "**/*.mts", "**/*.js", "**/*.jsx", "**/*.cjs", "**/*.mjs"],
+    plugins: { "check-file": checkFile },
+    rules: {
+      "check-file/filename-naming-convention": [
+        "error",
+        { "**/*.{ts,tsx,cts,mts,js,jsx,cjs,mjs}": "KEBAB_CASE" },
+        { ignoreMiddleExtensions: true },
+      ],
+    },
+  },
+  {
+    files: ["**/*.ts", "**/*.tsx", "**/*.cts", "**/*.mts", "**/*.js", "**/*.jsx", "**/*.cjs", "**/*.mjs"],
+    ignores: ["**/src/app/**"],
+    plugins: { "check-file": checkFile },
+    rules: {
+      "check-file/folder-naming-convention": ["error", { "**/": "KEBAB_CASE" }, { ignoreWords: [".storybook"] }],
+    },
+  },
+  {
+    files: ["**/src/app/**/*.{ts,tsx,js,jsx}"],
+    plugins: { "check-file": checkFile },
+    rules: {
+      "check-file/folder-naming-convention": ["error", { "**/": "NEXT_JS_APP_ROUTER_CASE" }],
+    },
+  },
+  {
+    files: ["**/*.ts", "**/*.tsx", "**/*.cts", "**/*.mts"],
+    rules: {
+      "@typescript-eslint/naming-convention": [
+        "error",
+        { selector: "default", format: ["camelCase"], leadingUnderscore: "allow" },
+        { selector: "variable", format: ["camelCase", "PascalCase"] },
+        { selector: "function", format: ["camelCase", "PascalCase"] },
+        { selector: "parameter", format: ["camelCase"], leadingUnderscore: "allow" },
+        { selector: "import", format: ["camelCase", "PascalCase"] },
+        { selector: "typeLike", format: ["PascalCase"] },
+        { selector: "enumMember", format: ["PascalCase"] },
+        { selector: ["objectLiteralProperty", "typeProperty"], format: null },
+      ],
+    },
+  },
+  {
+    files: ["**/*.ts", "**/*.tsx", "**/*.cts", "**/*.mts", "**/*.js", "**/*.jsx", "**/*.cjs", "**/*.mjs"],
+    rules: {
+      "func-style": ["error", "expression"],
+      "prefer-arrow-callback": "error",
+    },
+  },
+  {
+    files: ["**/*.tsx", "**/*.jsx"],
+    rules: {
+      "react/function-component-definition": [
+        "error",
+        { namedComponents: "arrow-function", unnamedComponents: "arrow-function" },
+      ],
+    },
+  },
+  {
+    settings: { react: { version: "19.3" } },
+  },
+  prettier,
+  ...storybook.configs["flat/recommended"],
+  {
+    files: ["**/.storybook/main.ts"],
+    rules: { "storybook/no-uninstalled-addons": "off" },
+  },
+];

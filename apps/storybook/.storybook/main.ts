@@ -1,0 +1,23 @@
+import type { StorybookConfig } from "@storybook/react-vite";
+
+const composed = {
+  "dds-ui": { title: "DDS UI", port: 6007, path: "ui" },
+  "dds-icons": { title: "DDS Icons", port: 6008, path: "icons" },
+  web: { title: "Web app", port: 6009, path: "web" },
+} as const;
+
+const config: StorybookConfig = {
+  stories: ["../src/**/*.mdx"],
+  addons: ["@storybook/addon-docs"],
+  framework: "@storybook/react-vite",
+  core: { disableTelemetry: true },
+  refs: (_config, { configType }) =>
+    Object.fromEntries(
+      Object.entries(composed).map(([id, { title, port, path }]) => [
+        id,
+        { title, url: configType === "DEVELOPMENT" ? `http://localhost:${port}` : `/${path}`, expanded: true },
+      ]),
+    ),
+};
+
+export default config;

@@ -1,0 +1,68 @@
+{
+  "name": "@eis/storybook",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@storybook/addon-docs": "catalog:",
+    "@storybook/react-vite": "catalog:",
+    "@types/node": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "storybook": "catalog:",
+    "vite": "catalog:"
+  },
+  "nx": {
+    "tags": [
+      "type:storybook-host"
+    ],
+    "targets": {
+      "storybook": {
+        "options": {
+          "port": 6006
+        }
+      },
+      "build-composed": {
+        "command": "node scripts/build-composed.ts",
+        "options": {
+          "cwd": "{projectRoot}"
+        },
+        "cache": true,
+        "dependsOn": [
+          "build-storybook",
+          {
+            "projects": [
+              "@eis/dds-ui",
+              "@eis/dds-icons",
+              "@eis/web"
+            ],
+            "target": "build-storybook"
+          }
+        ],
+        "inputs": [
+          "{projectRoot}/scripts/build-composed.ts"
+        ],
+        "outputs": [
+          "{projectRoot}/dist"
+        ]
+      },
+      "storybook:all": {
+        "command": "node scripts/wait-for-refs.ts && storybook dev --port 6006",
+        "options": {
+          "cwd": "{projectRoot}"
+        },
+        "continuous": true,
+        "dependsOn": [
+          {
+            "projects": [
+              "@eis/dds-ui",
+              "@eis/dds-icons",
+              "@eis/web"
+            ],
+            "target": "storybook"
+          }
+        ]
+      }
+    }
+  }
+}

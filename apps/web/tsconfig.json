@@ -1,0 +1,45 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "preserve",
+    "noEmit": true,
+    "emitDeclarationOnly": false,
+    "composite": false,
+    "declarationMap": false,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "allowImportingTsExtensions": true,
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "incremental": true,
+    "tsBuildInfoFile": "out-tsc/tsconfig.tsbuildinfo",
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "types": ["node"]
+  },
+  "include": [
+    "src/**/*.ts",
+    "src/**/*.tsx",
+    ".next/types/**/*.ts",
+    "next-env.d.ts",
+    "next.config.ts",
+    "panda.config.ts",
+    "eslint.config.ts",
+    ".storybook/**/*.ts",
+    "panda.storybook.config.ts",
+    "postcss.config.ts"
+  ],
+  "exclude": ["node_modules", ".next", "out-tsc"],
+  "references": [
+    {
+      "path": "../../packages/dds-ui"
+    },
+    {
+      "path": "../../packages/dds-core"
+    }
+  ]
+}

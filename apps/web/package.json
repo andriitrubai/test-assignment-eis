@@ -1,0 +1,72 @@
+{
+  "name": "@eis/web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@eis/dds-core": "workspace:*",
+    "@eis/dds-ui": "workspace:*",
+    "next": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:"
+  },
+  "devDependencies": {
+    "@pandacss/dev": "catalog:",
+    "@pandacss/postcss": "catalog:",
+    "@pandacss/vite": "catalog:",
+    "@storybook/addon-a11y": "catalog:",
+    "@storybook/addon-docs": "catalog:",
+    "@storybook/addon-mcp": "catalog:",
+    "@storybook/addon-vitest": "catalog:",
+    "@storybook/nextjs-vite": "catalog:",
+    "@types/node": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "@vitejs/plugin-react": "catalog:",
+    "@vitest/browser-playwright": "catalog:",
+    "playwright": "catalog:",
+    "storybook": "catalog:",
+    "vite": "catalog:",
+    "vitest": "catalog:"
+  },
+  "nx": {
+    "tags": [
+      "type:app"
+    ],
+    "targets": {
+      "typecheck": {
+        "command": "tsc -p tsconfig.json --noEmit",
+        "options": {
+          "cwd": "{projectRoot}"
+        },
+        "cache": true,
+        "dependsOn": [
+          "^lib"
+        ],
+        "inputs": [
+          "production",
+          "^production"
+        ]
+      },
+      "build": {
+        "dependsOn": [
+          "^lib",
+          "^typecheck"
+        ]
+      },
+      "dev": {
+        "dependsOn": [
+          "^lib"
+        ]
+      },
+      "storybook": {
+        "options": {
+          "port": 6009,
+          "args": [
+            "--no-open"
+          ]
+        }
+      }
+    }
+  }
+}

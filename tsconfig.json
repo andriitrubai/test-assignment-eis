@@ -1,0 +1,26 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./packages/dds-core"
+    },
+    {
+      "path": "./packages/dds-ui"
+    },
+    {
+      "path": "./packages/dds-icons"
+    },
+    {
+      "path": "./apps/storybook"
+    },
+    {
+      "path": "./apps/cms"
+    },
+    {
+      "path": "./apps/web-e2e"
+    }
+  ],
+  "compilerOptions": {}
+}

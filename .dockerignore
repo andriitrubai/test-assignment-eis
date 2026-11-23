@@ -1,0 +1,14 @@
+.git
+.claude
+.nx
+**/node_modules
+**/dist
+**/out-tsc
+**/.next
+**/storybook-static
+**/styled-system
+**/*.log
+.env
+.env.*
+!.env.example
+apps/cms

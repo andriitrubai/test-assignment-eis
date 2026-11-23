@@ -1,5 +1,5 @@
 import { defineConfig } from "@pandacss/dev";
-import { ddsPreset } from "./src/index.ts";
+import { ddsPreset } from "./src";
 
 export default defineConfig({
   presets: ["@pandacss/preset-base", ddsPreset],

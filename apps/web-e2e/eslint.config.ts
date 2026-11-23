@@ -1,5 +1,5 @@
 import playwright from "eslint-plugin-playwright";
-import baseConfig from "../../eslint.config.ts";
+import baseConfig from "../../eslint.config";
 
 export default [
   ...baseConfig,

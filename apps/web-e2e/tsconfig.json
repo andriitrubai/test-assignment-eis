@@ -3,8 +3,7 @@
   "compilerOptions": {
     "outDir": "out-tsc",
     "tsBuildInfoFile": "out-tsc/tsconfig.tsbuildinfo",
-    "types": ["node"],
-    "allowImportingTsExtensions": true
+    "types": ["node"]
   },
   "include": ["src/**/*.ts", "playwright.config.ts"],
   "exclude": ["out-tsc", "test-output"]

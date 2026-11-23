@@ -3,7 +3,10 @@
   "compilerOptions": {
     "outDir": "out-tsc",
     "tsBuildInfoFile": "out-tsc/tsconfig.tsbuildinfo",
-    "types": ["node"]
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "types": ["node"],
+    "allowImportingTsExtensions": true
   },
   "include": ["docker/**/*.ts"]
 }

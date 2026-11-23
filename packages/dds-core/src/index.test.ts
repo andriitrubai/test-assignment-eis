@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { ddsPreset } from "./index.ts";
+import { ddsPreset } from ".";
 
 describe("ddsPreset", () => {
   it("registers the button recipe", () => {

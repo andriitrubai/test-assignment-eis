@@ -1,11 +1,11 @@
 import { defineTokens } from "@pandacss/dev";
-import { colors } from "./colors.ts";
-import { fontSizes } from "./font-sizes.ts";
-import { fontWeights } from "./font-weights.ts";
-import { fonts } from "./fonts.ts";
-import { radii } from "./radii.ts";
-import { sizes } from "./sizes.ts";
-import { spacing } from "./spacing.ts";
+import { colors } from "./colors";
+import { fontSizes } from "./font-sizes";
+import { fontWeights } from "./font-weights";
+import { fonts } from "./fonts";
+import { radii } from "./radii";
+import { sizes } from "./sizes";
+import { spacing } from "./spacing";
 
 export const tokens = defineTokens({
   colors,

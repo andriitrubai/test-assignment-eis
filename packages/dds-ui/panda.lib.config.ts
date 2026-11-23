@@ -1,5 +1,5 @@
 import { defineConfig } from "@pandacss/dev";
-import config from "./panda.config.ts";
+import config from "./panda.config";
 
 export default defineConfig({
   ...config,

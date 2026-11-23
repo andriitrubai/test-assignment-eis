@@ -19,6 +19,7 @@ export default [
       "**/styled-system",
       "**/vite.config.*.timestamp*",
       "**/vitest.config.*.timestamp*",
+      "**/test-output",
     ],
   },
   {
@@ -36,6 +37,7 @@ export default [
             { sourceTag: "type:tokens", onlyDependOnLibsWithTags: [] },
             { sourceTag: "type:storybook-host", onlyDependOnLibsWithTags: [] },
             { sourceTag: "type:cms", onlyDependOnLibsWithTags: [] },
+            { sourceTag: "type:e2e", onlyDependOnLibsWithTags: [] },
           ],
         },
       ],

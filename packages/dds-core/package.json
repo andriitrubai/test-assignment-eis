@@ -53,7 +53,8 @@
   },
   "devDependencies": {
     "@pandacss/dev": "catalog:",
-    "@pandacss/preset-base": "catalog:"
+    "@pandacss/preset-base": "catalog:",
+    "vitest": "catalog:"
   },
   "nx": {
     "tags": [

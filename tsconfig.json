@@ -17,6 +17,9 @@
     },
     {
       "path": "./apps/cms"
+    },
+    {
+      "path": "./apps/web-e2e"
     }
   ],
   "compilerOptions": {}

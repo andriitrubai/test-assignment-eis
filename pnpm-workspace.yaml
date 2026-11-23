@@ -3,27 +3,33 @@ packages:
   - "packages/*"
 
 catalog:
+  "@axe-core/playwright": 4.14.0
   "@pandacss/dev": 2.6.0
   "@pandacss/mcp": 2.6.0
   "@pandacss/postcss": 2.6.0
   "@pandacss/preset-base": 2.6.0
   "@pandacss/vite": 2.6.0
+  "@playwright/test": 1.65.1
   "@storybook/addon-a11y": 10.6.8
   "@storybook/addon-docs": 10.6.8
   "@storybook/addon-mcp": 10.6.8
+  "@storybook/addon-vitest": 10.6.8
   "@storybook/nextjs-vite": 10.6.8
   "@storybook/react-vite": 10.6.8
   "@types/node": 24.19.2
   "@types/react": 19.3.0
   "@types/react-dom": 19.3.0
   "@vitejs/plugin-react": 6.3.0
+  "@vitest/browser-playwright": 5.1.1
   next: 16.4.6
+  playwright: 1.65.1
   react-aria-components: 1.22.1
   react-dom: 19.3.0
   react: 19.3.0
   storybook: 10.6.8
   typescript: 6.0.3
   vite: 8.3.8
+  vitest: 5.1.1
 allowBuilds:
   esbuild: true
   nx: true

@@ -1,0 +1,14 @@
+{
+  "name": "@eis/cms",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "catalog:"
+  },
+  "nx": {
+    "tags": [
+      "type:cms"
+    ]
+  }
+}

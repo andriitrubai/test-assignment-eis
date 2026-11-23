@@ -40,7 +40,10 @@ The list covers the main technologies and tools only. The full dependency list i
 
 ### Testing
 
-Not set up yet.
+- Vitest 5.1.1
+- Storybook Vitest addon 10.6.8 (browser mode, Chromium)
+- Playwright 1.65.1
+- axe-core 4.14 (`@storybook/addon-a11y`, `@axe-core/playwright`)
 
 ## Run it
 
@@ -93,6 +96,7 @@ The tree shows the key parts of the system only.
 .
 ├── apps/
 │   ├── web/                 Next.js app
+│   ├── web-e2e/             Playwright E2E tests against the Docker stack
 │   ├── cms/                 Directus image: extensions, schema snapshot, start script
 │   └── storybook/           Storybook host that composes the other Storybooks
 └── packages/
@@ -193,6 +197,41 @@ The command runs `directus schema snapshot --yes` inside the container and overw
 `snapshot.yaml`. Review its diff before you commit it: every environment applies a broken or
 incomplete snapshot on its next start.
 
+### Testing
+
+#### Setup
+
+Install the browser for the Storybook and E2E tests once:
+
+```bash
+pnpm --filter @eis/web-e2e exec playwright install chromium
+```
+
+#### Unit and Storybook tests
+
+Unit tests are `*.test.ts` and `*.test.tsx` files next to the code they cover. Every story is a
+test too: Vitest renders it in Chromium and runs axe on it. An accessibility violation fails the
+test.
+
+| Command                                           | Runs                                      |
+| ------------------------------------------------- | ----------------------------------------- |
+| `pnpm test`                                       | Unit and Storybook tests in every project |
+| `pnpm nx test @eis/dds-ui`                        | Tests of one project                      |
+| `pnpm nx test @eis/dds-ui -- --project storybook` | Storybook tests of one project only       |
+
+#### E2E tests
+
+```bash
+pnpm e2e
+```
+
+Playwright runs `apps/web-e2e` in Chromium against the Docker stack. If the stack is not running,
+Playwright builds and starts it with `docker compose up --build` and stops it after the run. A
+running stack is reused. Ports 3000, 8055 and 6006 must be free or taken by this stack.
+
+The E2E tests scan pages with axe against WCAG 2.2 AA. Set `BASE_URL` to test another address,
+for example `BASE_URL=https://staging.example.com pnpm e2e`.
+
 ### Checks
 
 | Command             | Result                         |
@@ -202,7 +241,8 @@ incomplete snapshot on its next start.
 | `pnpm format`       | Prettier over the repository   |
 | `pnpm format:check` | Prettier check without writing |
 
-The git hooks run these checks on commit and push, see [Git hooks](#git-hooks).
+The git hooks run these checks on commit and push, see [Git hooks](#git-hooks). They do not run
+the tests, see [Testing](#testing-1).
 
 ## Code style
 

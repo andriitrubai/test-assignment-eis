@@ -1,0 +1,7 @@
+services:
+  cms:
+    environment:
+      EXTENSIONS_AUTO_RELOAD: "true"
+    volumes:
+      - ./apps/cms/extensions:/directus/extensions
+      - ./apps/cms/schema:/directus/eis/schema

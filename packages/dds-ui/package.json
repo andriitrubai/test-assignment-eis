@@ -1,0 +1,72 @@
+{
+  "name": "@eis/dds-ui",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./panda/*": "./dist/panda/*"
+  },
+  "scripts": {
+    "lib": "panda lib -c panda.lib.config.ts",
+    "lib:watch": "panda lib -c panda.lib.config.ts --watch"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "dependencies": {
+    "@eis/dds-core": "workspace:*",
+    "react-aria-components": "catalog:"
+  },
+  "devDependencies": {
+    "@pandacss/dev": "catalog:",
+    "@pandacss/vite": "catalog:",
+    "@storybook/addon-a11y": "catalog:",
+    "@storybook/addon-docs": "catalog:",
+    "@storybook/addon-mcp": "catalog:",
+    "@storybook/react-vite": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "@vitejs/plugin-react": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "storybook": "catalog:",
+    "vite": "catalog:"
+  },
+  "nx": {
+    "tags": [
+      "type:ui"
+    ],
+    "targets": {
+      "lib": {
+        "cache": true,
+        "dependsOn": [
+          "^lib"
+        ],
+        "inputs": [
+          "{projectRoot}/panda.config.ts",
+          "{projectRoot}/panda.lib.config.ts",
+          "{projectRoot}/src/**/*",
+          "^production"
+        ],
+        "outputs": [
+          "{projectRoot}/dist",
+          "{projectRoot}/package.json"
+        ]
+      },
+      "lib:watch": {
+        "continuous": true,
+        "dependsOn": [
+          "^lib"
+        ]
+      },
+      "storybook": {
+        "options": {
+          "port": 6007
+        }
+      }
+    }
+  }
+}

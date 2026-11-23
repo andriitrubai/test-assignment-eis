@@ -1,5 +1,5 @@
 import nextPlugin from "@next/eslint-plugin-next";
-import baseConfig from "../../eslint.config.ts";
+import baseConfig from "../../eslint.config";
 
 export default [
   ...baseConfig,

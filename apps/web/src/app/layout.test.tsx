@@ -1,6 +1,6 @@
 import { isValidElement } from "react";
 import { describe, expect, it } from "vitest";
-import RootLayout, { metadata } from "./layout.tsx";
+import RootLayout, { metadata } from "./layout";
 
 describe("RootLayout", () => {
   it("sets the document title", () => {

@@ -28,7 +28,10 @@
     "targets": {
       "storybook": {
         "options": {
-          "port": 6008
+          "port": 6008,
+          "args": [
+            "--no-open"
+          ]
         }
       }
     }

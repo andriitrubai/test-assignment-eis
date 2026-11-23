@@ -56,7 +56,10 @@
       },
       "storybook": {
         "options": {
-          "port": 6009
+          "port": 6009,
+          "args": [
+            "--no-open"
+          ]
         }
       }
     }

@@ -1,0 +1,14 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+import { ScalePreview, TokenTable } from "@eis/storybook-utils";
+import { primitiveTokens } from "../data";
+
+<Meta title="Foundations/Opacity" />
+
+# Opacity
+
+Opacity values from `src/tokens/primitives/opacity.ts`.
+
+<TokenTable
+  rows={primitiveTokens("opacity")}
+  preview={(row) => <ScalePreview kind="opacity" value={`var(${row.cssVar})`} />}
+/>

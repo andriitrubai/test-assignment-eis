@@ -1,0 +1,23 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+import { ScalePreview, TokenTable } from "@eis/storybook-utils";
+import { inGroup, outsideGroup, primitiveTokens } from "../data";
+
+export const widths = primitiveTokens("borderWidths");
+
+export const line = (row) => <ScalePreview kind="border" value={`var(${row.cssVar})`} />;
+
+<Meta title="Foundations/Borders" />
+
+# Border widths
+
+Border widths from `src/tokens/primitives/border-widths.ts`, in px.
+
+## Borders
+
+<TokenTable rows={outsideGroup(widths, "icon")} preview={line} />
+
+## Icon strokes
+
+Stroke width per icon size.
+
+<TokenTable rows={inGroup(widths, "icon")} preview={line} />

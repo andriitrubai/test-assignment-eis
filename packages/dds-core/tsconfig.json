@@ -7,12 +7,10 @@
     "lib": ["es2022", "dom", "dom.iterable"],
     "types": ["node"]
   },
-  "include": [
-    "src/**/*.ts",
-    "stories/**/*.ts",
-    "stories/**/*.tsx",
-    ".storybook/**/*.ts",
-    "panda.config.ts",
-    "panda.storybook.config.ts"
+  "include": ["src/**/*.ts", "src/**/*.tsx", ".storybook/**/*.ts", "panda.config.ts", "panda.storybook.config.ts"],
+  "references": [
+    {
+      "path": "../storybook-utils"
+    }
   ]
 }

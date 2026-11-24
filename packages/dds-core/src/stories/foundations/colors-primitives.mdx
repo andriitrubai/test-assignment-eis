@@ -1,0 +1,60 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+import { ColorSwatchGrid } from "@eis/storybook-utils";
+import { inGroup, inSubgroup, primitiveTokens, subgroups } from "../data";
+
+export const colors = primitiveTokens("colors");
+
+<Meta title="Foundations/Colors/Primitives" />
+
+# Primitive colors
+
+Raw color scales from `src/tokens/primitives/colors.ts`. Components use the semantic colors, not these values.
+The description under a swatch is the Figma name of the color.
+
+## Base
+
+<ColorSwatchGrid rows={inGroup(colors, "white", "black", "transparent")} />
+
+## Grey
+
+<ColorSwatchGrid rows={inGroup(colors, "grey", "grey-alpha")} />
+
+## White and black alpha
+
+<ColorSwatchGrid rows={inGroup(colors, "white-alpha", "black-alpha")} />
+
+## Brand
+
+{subgroups(colors, "brand").map((name) => (
+
+  <div key={name}>
+    <h3>{name}</h3>
+    <ColorSwatchGrid rows={inSubgroup(colors, "brand", name)} />
+  </div>
+))}
+
+## Status
+
+### Error
+
+<ColorSwatchGrid rows={inGroup(colors, "error", "error-alpha")} />
+
+### Success
+
+<ColorSwatchGrid rows={inGroup(colors, "success", "success-alpha")} />
+
+### Info
+
+<ColorSwatchGrid rows={inGroup(colors, "info", "info-alpha")} />
+
+### Warning
+
+<ColorSwatchGrid rows={inGroup(colors, "warning", "warning-alpha")} />
+
+### Yellow
+
+<ColorSwatchGrid rows={inGroup(colors, "yellow", "yellow-alpha")} />
+
+## Accessibility
+
+<ColorSwatchGrid rows={inGroup(colors, "accessibility")} />

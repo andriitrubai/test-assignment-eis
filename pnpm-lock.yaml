@@ -480,6 +480,9 @@ importers:
 
   packages/dds-core:
     devDependencies:
+      '@eis/storybook-utils':
+        specifier: workspace:*
+        version: link:../storybook-utils
       '@pandacss/dev':
         specifier: 'catalog:'
         version: 2.6.0(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)(postcss@8.5.33)

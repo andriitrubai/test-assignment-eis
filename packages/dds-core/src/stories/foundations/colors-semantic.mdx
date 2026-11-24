@@ -1,0 +1,63 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+import { Swatch, TokenTable } from "@eis/storybook-utils";
+import { colorModeColumns, inGroup, semanticTokens } from "../data";
+
+export const colors = semanticTokens("colors");
+
+export const swatch = (row) => <Swatch color={`var(${row.cssVar})`} />;
+
+export const Section = ({ groups }) => (
+  <TokenTable rows={inGroup(colors, ...groups)} preview={swatch} baseLabel="Light" conditions={colorModeColumns} />
+);
+
+<Meta title="Foundations/Colors/Semantic" />
+
+# Semantic colors
+
+Color roles from `src/tokens/semantic/colors/`, each with a value per color mode. Light is the base value, Bold and
+Dark apply under `data-color-mode="bold"` and `data-color-mode="dark"`. The Light column follows the color mode
+selected in the toolbar. Values that reference `theme.*` follow the brand theme selected in the toolbar.
+
+## Surface
+
+<Section groups={["bg", "fg", "border"]} />
+
+## UI
+
+<Section groups={["ui"]} />
+
+## Boulder
+
+<Section groups={["boulder"]} />
+
+## Status
+
+<Section groups={["error", "success", "info", "warning", "attention"]} />
+
+## Disabled
+
+<Section groups={["disabled"]} />
+
+## Custom
+
+<Section groups={["custom"]} />
+
+## Accessibility
+
+<Section groups={["accessibility"]} />
+
+## DS
+
+<Section groups={["ds"]} />
+
+## Other
+
+<Section groups={["other"]} />
+
+## Illustrations
+
+<Section groups={["illustrations"]} />
+
+## Experimental
+
+<Section groups={["graph-experimental", "map-experimental"]} />

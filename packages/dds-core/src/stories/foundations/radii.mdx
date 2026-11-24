@@ -1,0 +1,14 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+import { ScalePreview, TokenTable } from "@eis/storybook-utils";
+import { primitiveTokens } from "../data";
+
+<Meta title="Foundations/Radii" />
+
+# Radii
+
+Corner radii from `src/tokens/primitives/radii.ts`.
+
+<TokenTable
+  rows={primitiveTokens("radii")}
+  preview={(row) => <ScalePreview kind="radius" value={`var(${row.cssVar})`} />}
+/>

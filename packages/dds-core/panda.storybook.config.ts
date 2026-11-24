@@ -3,5 +3,6 @@ import config from "./panda.config";
 
 export default defineConfig({
   ...config,
-  include: [...(config.include ?? []), "stories/**/*.{ts,tsx}"],
+  include: [...(config.include ?? []), "src/stories/**/*.{ts,tsx}"],
+  exclude: [],
 });

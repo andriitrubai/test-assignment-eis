@@ -1,6 +1,11 @@
 # EIS Platform
 
-> A test assignment. The project description is a work in progress.
+> [!WARNING]
+> Read [DDS troubleshooting](DDS-TROUBLESHOOTING.md) before you work with the design system. The
+> Figma tokens were renamed when they were ported to Panda CSS. The file maps every Figma
+> variable to its token in code and lists the known issues in the Figma export.
+
+Work in progress.
 
 ## Tech stack
 

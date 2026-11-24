@@ -26,3 +26,5 @@ export const tokens = defineTokens({
   fontWeights,
   lineHeights,
 });
+
+export { breakpoints } from "./breakpoints";

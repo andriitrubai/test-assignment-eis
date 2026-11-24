@@ -1,5 +1,12 @@
 node_modules/
 
+apps/cms/generated/*
+!apps/cms/generated/.gitkeep
+!apps/cms/generated/schema.ts
+
+apps/cms/extensions/*
+!apps/cms/extensions/.gitkeep
+
 dist/
 out-tsc/
 .next/

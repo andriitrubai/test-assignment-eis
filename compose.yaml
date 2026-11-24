@@ -18,7 +18,8 @@ services:
 
   cms:
     build:
-      context: apps/cms
+      context: .
+      dockerfile: apps/cms/Dockerfile
     depends_on:
       database:
         condition: service_healthy
@@ -36,6 +37,7 @@ services:
       ADMIN_EMAIL: ${DIRECTUS_ADMIN_EMAIL:-admin@example.com}
       ADMIN_PASSWORD: ${DIRECTUS_ADMIN_PASSWORD:-admin}
       MCP_ENABLED: "true"
+      PHASE: ${PHASE:-development}
     volumes:
       - cms-uploads:/directus/uploads
     healthcheck:
@@ -55,7 +57,7 @@ services:
     ports:
       - "127.0.0.1:${WEB_PORT:-3000}:3000"
     environment:
-      DIRECTUS_URL: http://cms:${CMS_PORT:-8055}
+      DIRECTUS_URL: http://cms:8055
     healthcheck:
       test: ["CMD-SHELL", "wget --spider -q http://127.0.0.1:3000/ || exit 1"]
       interval: 10s

@@ -1,5 +1,6 @@
 packages:
   - "apps/*"
+  - "apps/cms/src/*"
   - "packages/*"
 
 catalog:
@@ -34,6 +35,7 @@ catalog:
 allowBuilds:
   esbuild: true
   nx: true
+  vue-demi: true
   "@parcel/watcher": false
   sharp: false
   unrs-resolver: false

@@ -1,0 +1,19 @@
+data:
+  0a058326-670f-4f1a-a889-6d7479c6c714:
+    enabled: true
+    id: 0a058326-670f-4f1a-a889-6d7479c6c714
+    folder: init
+    source: local
+    bundle: 122fc6f1-a129-4422-acf0-d9d82a228f3b
+  122fc6f1-a129-4422-acf0-d9d82a228f3b:
+    enabled: true
+    id: 122fc6f1-a129-4422-acf0-d9d82a228f3b
+    folder: bundle-migrator
+    source: local
+    bundle: null
+  5876736b-325c-4c21-b4de-871f249f6575:
+    enabled: true
+    id: 5876736b-325c-4c21-b4de-871f249f6575
+    folder: migrator-api
+    source: local
+    bundle: 122fc6f1-a129-4422-acf0-d9d82a228f3b

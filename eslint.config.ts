@@ -12,6 +12,8 @@ export default [
   {
     ignores: [
       "**/dist",
+      "apps/cms/generated/**",
+      "apps/cms/extensions/**",
       "**/build",
       "**/out-tsc",
       "**/.next",
@@ -29,7 +31,7 @@ export default [
         "error",
         {
           enforceBuildableLibDependency: true,
-          allow: ["^.*/eslint(\\.base)?\\.config(\\.[cm]?[jt]s)?$"],
+          allow: ["^.*/eslint(\\.base)?\\.config(\\.[cm]?[jt]s)?$", "^.*/generated/schema$"],
           depConstraints: [
             {
               sourceTag: "type:app",
@@ -40,7 +42,8 @@ export default [
             { sourceTag: "type:tokens", onlyDependOnLibsWithTags: ["type:storybook-utils"] },
             { sourceTag: "type:storybook-utils", onlyDependOnLibsWithTags: [] },
             { sourceTag: "type:storybook-host", onlyDependOnLibsWithTags: [] },
-            { sourceTag: "type:cms", onlyDependOnLibsWithTags: [] },
+            { sourceTag: "type:cms", onlyDependOnLibsWithTags: ["type:cms-common"] },
+            { sourceTag: "type:cms-common", onlyDependOnLibsWithTags: [] },
             { sourceTag: "type:e2e", onlyDependOnLibsWithTags: [] },
           ],
         },

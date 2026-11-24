@@ -13,10 +13,18 @@
     "targets": {
       "dev": {
         "command": "docker compose -f compose.yaml -f compose.dev.yaml up --build database cms",
-        "continuous": true
+        "continuous": true,
+        "dependsOn": [
+          {
+            "projects": [
+              "@eis/bundle-migrator"
+            ],
+            "target": "build"
+          }
+        ]
       },
       "schema:snapshot": {
-        "command": "docker compose -f compose.yaml -f compose.dev.yaml exec -w /directus cms node cli.js schema snapshot --yes /directus/eis/schema/snapshot.yaml"
+        "command": "docker compose -f compose.yaml -f compose.dev.yaml exec cms wget -q -O /dev/null http://127.0.0.1:8055/migrator-api/generate"
       }
     }
   }

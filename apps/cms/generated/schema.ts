@@ -1,0 +1,461 @@
+/* eslint-disable prettier/prettier */
+/* eslint-disable @typescript-eslint/no-unused-vars */
+/* eslint-disable @typescript-eslint/no-explicit-any */
+/* eslint-disable spellcheck/spell-checker */
+/* eslint-disable @typescript-eslint/ban-ts-comment */
+// @ts-nocheck because it's generated file
+
+export type Json =
+  | string
+  | number
+  | boolean
+  | null
+  | Json[]
+  | {
+      [key: string]: Json;
+    };
+
+export interface DirectusAccessEntity {
+  id: string;
+  policy: string | DirectusPoliciesEntity;
+  role: string | DirectusRolesEntity | null;
+  sort: number | null;
+  user: string | DirectusUsersEntity | null;
+}
+
+export interface DirectusActivityEntity {
+  action: string;
+  collection: string;
+  id: number;
+  ip: string | null;
+  item: string;
+  origin: string | null;
+  revisions: number[] | DirectusRevisionsEntity[];
+  timestamp: string;
+  user: string | DirectusUsersEntity | null;
+  user_agent: string | null;
+}
+
+export interface DirectusCollectionsEntity {
+  accountability: string | null;
+  archive_app_filter: boolean;
+  archive_field: string | null;
+  archive_value: string | null;
+  collapse: string;
+  collection: string;
+  color: string | null;
+  display_template: string | null;
+  group: string | DirectusCollectionsEntity | null;
+  hidden: boolean;
+  icon: string | null;
+  item_duplication_fields: Json | null;
+  note: string | null;
+  preview_url: string | null;
+  singleton: boolean;
+  sort: number | null;
+  sort_field: string | null;
+  translations: Json | null;
+  unarchive_value: string | null;
+  versioning: boolean;
+}
+
+export interface DirectusCommentsEntity {
+  collection: string | DirectusCollectionsEntity;
+  comment: string;
+  date_created: string | null;
+  date_updated: string | null;
+  id: string;
+  item: string;
+  user_created: string | DirectusUsersEntity | null;
+  user_updated: string | DirectusUsersEntity | null;
+}
+
+export interface DirectusDashboardsEntity {
+  color: string | null;
+  date_created: string | null;
+  icon: string;
+  id: string;
+  name: string;
+  note: string | null;
+  panels: string[] | DirectusPanelsEntity[];
+  user_created: string | DirectusUsersEntity | null;
+}
+
+export interface DirectusExtensionsEntity {
+  bundle: string | null;
+  enabled: boolean;
+  folder: string;
+  id: string;
+  source: string;
+}
+
+export interface DirectusFieldsEntity {
+  collection: string | DirectusCollectionsEntity;
+  conditions: Json | null;
+  display: string | null;
+  display_options: Json | null;
+  field: string;
+  group: string | DirectusFieldsEntity | null;
+  hidden: boolean;
+  id: number;
+  interface: string | null;
+  note: string | null;
+  options: Json | null;
+  readonly: boolean;
+  required: boolean | null;
+  searchable: boolean;
+  sort: number | null;
+  special: any | null;
+  translations: Json | null;
+  validation: Json | null;
+  validation_message: string | null;
+  width: string | null;
+}
+
+export interface DirectusFilesEntity {
+  charset: string | null;
+  created_on: string;
+  description: string | null;
+  duration: number | null;
+  embed: string | null;
+  filename_disk: string | null;
+  filename_download: string;
+  filesize: number | null;
+  focal_point_x: number | null;
+  focal_point_y: number | null;
+  folder: string | DirectusFoldersEntity | null;
+  height: number | null;
+  id: string;
+  location: string | null;
+  metadata: Json | null;
+  modified_by: string | DirectusUsersEntity | null;
+  modified_on: string;
+  storage: string;
+  tags: Json | null;
+  title: string | null;
+  tus_data: Json | null;
+  tus_id: string | null;
+  type: string | null;
+  uploaded_by: string | DirectusUsersEntity | null;
+  uploaded_on: string | null;
+  width: number | null;
+}
+
+export interface DirectusFlowsEntity {
+  accountability: string | null;
+  color: string | null;
+  date_created: string | null;
+  description: string | null;
+  icon: string | null;
+  id: string;
+  name: string;
+  operation: string | DirectusOperationsEntity | null;
+  operations: string[] | DirectusOperationsEntity[];
+  options: Json | null;
+  status: string;
+  trigger: string | null;
+  user_created: string | DirectusUsersEntity | null;
+}
+
+export interface DirectusFoldersEntity {
+  id: string;
+  name: string;
+  parent: string | DirectusFoldersEntity | null;
+}
+
+export interface DirectusMigrationsEntity {
+  name: string;
+  timestamp: string | null;
+  version: string;
+}
+
+export interface DirectusNotificationsEntity {
+  collection: string | null;
+  id: number;
+  item: string | null;
+  message: string | null;
+  recipient: string | DirectusUsersEntity;
+  sender: string | DirectusUsersEntity | null;
+  status: string | null;
+  subject: string;
+  timestamp: string | null;
+}
+
+export interface DirectusOperationsEntity {
+  date_created: string | null;
+  flow: string | DirectusFlowsEntity;
+  id: string;
+  key: string;
+  name: string | null;
+  options: Json | null;
+  position_x: number;
+  position_y: number;
+  reject: string | DirectusOperationsEntity | null;
+  resolve: string | DirectusOperationsEntity | null;
+  type: string;
+  user_created: string | DirectusUsersEntity | null;
+}
+
+export interface DirectusPanelsEntity {
+  color: string | null;
+  dashboard: string | DirectusDashboardsEntity;
+  date_created: string | null;
+  height: number;
+  icon: string | null;
+  id: string;
+  name: string | null;
+  note: string | null;
+  options: Json | null;
+  position_x: number;
+  position_y: number;
+  show_header: boolean;
+  type: string;
+  user_created: string | DirectusUsersEntity | null;
+  width: number;
+}
+
+export interface DirectusPermissionsEntity {
+  action: string;
+  collection: string;
+  fields: any | null;
+  id: number;
+  permissions: Json | null;
+  policy: string | DirectusPoliciesEntity;
+  presets: Json | null;
+  validation: Json | null;
+}
+
+export interface DirectusPoliciesEntity {
+  admin_access: boolean;
+  app_access: boolean;
+  description: string | null;
+  enforce_tfa: boolean;
+  icon: string;
+  id: string;
+  ip_access: any | null;
+  name: string;
+  permissions: number[] | DirectusPermissionsEntity[];
+  roles: string[] | DirectusAccessEntity[];
+  users: string[] | DirectusAccessEntity[];
+}
+
+export interface DirectusPresetsEntity {
+  bookmark: string | null;
+  collection: string | null;
+  color: string | null;
+  filter: Json | null;
+  icon: string | null;
+  id: number;
+  layout: string | null;
+  layout_options: Json | null;
+  layout_query: Json | null;
+  refresh_interval: number | null;
+  role: string | DirectusRolesEntity | null;
+  search: string | null;
+  user: string | DirectusUsersEntity | null;
+}
+
+export interface DirectusRelationsEntity {
+  id: number;
+  junction_field: string | null;
+  many_collection: string;
+  many_field: string;
+  one_allowed_collections: any | null;
+  one_collection: string | null;
+  one_collection_field: string | null;
+  one_deselect_action: string;
+  one_field: string | null;
+  sort_field: string | null;
+}
+
+export interface DirectusRevisionsEntity {
+  activity: number | DirectusActivityEntity;
+  collection: string;
+  data: Json | null;
+  delta: Json | null;
+  id: number;
+  item: string;
+  parent: number | DirectusRevisionsEntity | null;
+  version: string | DirectusVersionsEntity | null;
+}
+
+export interface DirectusRolesEntity {
+  children: string[] | DirectusRolesEntity[];
+  description: string | null;
+  icon: string;
+  id: string;
+  name: string;
+  parent: string | DirectusRolesEntity | null;
+  policies: string[] | DirectusAccessEntity[];
+  users: string[] | DirectusUsersEntity[];
+}
+
+export interface DirectusSessionsEntity {
+  expires: string;
+  ip: string | null;
+  next_token: string | null;
+  origin: string | null;
+  share: string | DirectusSharesEntity | null;
+  token: string;
+  user: string | DirectusUsersEntity | null;
+  user_agent: string | null;
+}
+
+export interface DirectusSettingsEntity {
+  auth_login_attempts: number | null;
+  auth_password_policy: string | null;
+  basemaps: Json | null;
+  custom_aspect_ratios: Json | null;
+  custom_css: string | null;
+  default_appearance: string;
+  default_language: string;
+  default_theme_dark: string | null;
+  default_theme_light: string | null;
+  id: number;
+  mapbox_key: string | null;
+  mcp_allow_deletes: boolean;
+  mcp_enabled: boolean;
+  mcp_prompts_collection: string | null;
+  mcp_system_prompt: string | null;
+  mcp_system_prompt_enabled: boolean;
+  module_bar: Json | null;
+  org_name: string | null;
+  product_updates: boolean | null;
+  project_color: string;
+  project_descriptor: string | null;
+  project_id: string | null;
+  project_logo: string | DirectusFilesEntity | null;
+  project_name: string;
+  project_owner: string | null;
+  project_status: string | null;
+  project_url: string | null;
+  project_usage: string | null;
+  public_background: string | DirectusFilesEntity | null;
+  public_favicon: string | DirectusFilesEntity | null;
+  public_foreground: string | DirectusFilesEntity | null;
+  public_note: string | null;
+  public_registration: boolean;
+  public_registration_email_filter: Json | null;
+  public_registration_role: string | DirectusRolesEntity | null;
+  public_registration_verify_email: boolean;
+  report_bug_url: string | null;
+  report_error_url: string | null;
+  report_feature_url: string | null;
+  storage_asset_presets: Json | null;
+  storage_asset_transform: string | null;
+  storage_default_folder: string | DirectusFoldersEntity | null;
+  theme_dark_overrides: Json | null;
+  theme_light_overrides: Json | null;
+  visual_editor_urls: Json | null;
+}
+
+export interface DirectusSharesEntity {
+  collection: string | DirectusCollectionsEntity;
+  date_created: string | null;
+  date_end: string | null;
+  date_start: string | null;
+  id: string;
+  item: string;
+  max_uses: number | null;
+  name: string | null;
+  password: any | null;
+  role: string | DirectusRolesEntity | null;
+  times_used: number | null;
+  user_created: string | DirectusUsersEntity | null;
+}
+
+export interface DirectusTranslationsEntity {
+  id: string;
+  key: string;
+  language: string;
+  value: string;
+}
+
+export interface DirectusUsersEntity {
+  appearance: string | null;
+  auth_data: Json | null;
+  avatar: string | DirectusFilesEntity | null;
+  description: string | null;
+  email: string | null;
+  email_notifications: boolean | null;
+  external_identifier: string | null;
+  first_name: string | null;
+  id: string;
+  language: string | null;
+  last_access: string | null;
+  last_name: string | null;
+  last_page: string | null;
+  location: string | null;
+  password: any | null;
+  policies: string[] | DirectusAccessEntity[];
+  provider: string;
+  role: string | DirectusRolesEntity | null;
+  status: string;
+  tags: Json | null;
+  text_direction: string;
+  tfa_secret: string | null;
+  theme_dark: string | null;
+  theme_dark_overrides: Json | null;
+  theme_light: string | null;
+  theme_light_overrides: Json | null;
+  title: string | null;
+  token: string | null;
+}
+
+export interface DirectusVersionsEntity {
+  collection: string | DirectusCollectionsEntity;
+  date_created: string | null;
+  date_updated: string | null;
+  delta: Json | null;
+  hash: string | null;
+  id: string;
+  item: string;
+  key: string;
+  name: string | null;
+  user_created: string | DirectusUsersEntity | null;
+  user_updated: string | DirectusUsersEntity | null;
+}
+
+export interface DirectusWebhooksEntity {
+  actions: any;
+  collections: any;
+  data: boolean;
+  headers: Json | null;
+  id: number;
+  method: string;
+  migrated_flow: string | DirectusFlowsEntity | null;
+  name: string;
+  status: string;
+  url: string;
+  was_active_before_deprecation: boolean;
+}
+
+export type Schema = {
+  directus_access: DirectusAccessEntity;
+  directus_activity: DirectusActivityEntity;
+  directus_collections: DirectusCollectionsEntity;
+  directus_comments: DirectusCommentsEntity;
+  directus_dashboards: DirectusDashboardsEntity;
+  directus_extensions: DirectusExtensionsEntity;
+  directus_fields: DirectusFieldsEntity;
+  directus_files: DirectusFilesEntity;
+  directus_flows: DirectusFlowsEntity;
+  directus_folders: DirectusFoldersEntity;
+  directus_migrations: DirectusMigrationsEntity;
+  directus_notifications: DirectusNotificationsEntity;
+  directus_operations: DirectusOperationsEntity;
+  directus_panels: DirectusPanelsEntity;
+  directus_permissions: DirectusPermissionsEntity;
+  directus_policies: DirectusPoliciesEntity;
+  directus_presets: DirectusPresetsEntity;
+  directus_relations: DirectusRelationsEntity;
+  directus_revisions: DirectusRevisionsEntity;
+  directus_roles: DirectusRolesEntity;
+  directus_sessions: DirectusSessionsEntity;
+  directus_settings: DirectusSettingsEntity;
+  directus_shares: DirectusSharesEntity;
+  directus_translations: DirectusTranslationsEntity;
+  directus_users: DirectusUsersEntity;
+  directus_versions: DirectusVersionsEntity;
+  directus_webhooks: DirectusWebhooksEntity;
+};

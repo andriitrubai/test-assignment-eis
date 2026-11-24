@@ -30,7 +30,7 @@ The list covers the main technologies and tools only. The full dependency list i
 
 ### Backend
 
-- Directus 12.7.0
+- Directus 11.13.0
 
 ### Database
 
@@ -102,7 +102,7 @@ The tree shows the key parts of the system only.
 ├── apps/
 │   ├── web/                 Next.js app
 │   ├── web-e2e/             Playwright E2E tests against the Docker stack
-│   ├── cms/                 Directus image: extensions, schema snapshot, start script
+│   ├── cms/                 Directus image, bundle-migrator and snapshot
 │   └── storybook/           Storybook host that composes the other Storybooks
 └── packages/
     ├── dds-core/            DDS 2.0 design system on Panda CSS
@@ -179,29 +179,50 @@ on top of `compose.yaml`:
 pnpm nx dev @eis/cms
 ```
 
-The dev file mounts `apps/cms/extensions/` and `apps/cms/schema/` into the container and turns on
-`EXTENSIONS_AUTO_RELOAD`. Plain `docker compose up` does not load it.
+The dev file mounts the built extensions in `apps/cms/extensions/`, plus `apps/cms/snapshot/`,
+`apps/cms/snapshot.config.json`, `apps/cms/generated/` and `apps/cms/uploads/`, and turns on
+`EXTENSIONS_AUTO_RELOAD`. Plain `docker compose up` does not load that file, and keeps uploads in
+the `cms-uploads` volume. The image build compiles the extensions and copies `apps/cms/extensions/`
+into `/directus/extensions`.
 
 #### Extensions
 
-Build an extension into `apps/cms/extensions/` in watch mode (`npm run dev` in its package).
-Directus reloads it after every build without a restart.
+Extension sources live in `apps/cms/src`. `@eis/bundle-migrator` is `apps/cms/src/bundle-migrator`.
+Shared helpers, including `itemsServiceFactory`, live in `@eis/cms-common` (`apps/cms/src/common`).
+Its build writes `apps/cms/extensions/bundle-migrator`, which the dev stack mounts into Directus.
+`pnpm nx dev @eis/cms` builds it before the containers start. Rebuild it on every change with:
+
+```bash
+pnpm nx dev @eis/bundle-migrator
+```
+
+Directus reloads the extension after every build without a restart. In development the admin UI
+shows a toolbar with **Generate Snapshot**.
 
 #### Data model
 
-The data model lives in `apps/cms/schema/snapshot.yaml`. Every CMS start applies it with
-`directus schema apply --yes`. Without the file the step is skipped.
+The data model lives in `apps/cms/snapshot/`, one folder of YAML files per collection, plus
+`root.yml`. `apps/cms/snapshot.config.json` says which collection data to skip or apply for
+`development` and `production` (`PHASE` in `.env`).
 
-Edit collections and fields in the admin panel, then write the snapshot from the running dev stack
-(`pnpm nx dev @eis/cms`):
+On every CMS start the migrator compares that snapshot with the database and applies the difference.
+Schema changes always apply. In development, collection rows apply too. In production only the
+collections listed for that phase apply, together with Directus roles, permissions, dashboards,
+panels, flows and operations.
+
+There is no snapshot until the first generate. The dev stack then writes one from the current
+database (`pnpm nx dev @eis/cms`):
 
 ```bash
 pnpm nx run @eis/cms:schema:snapshot
 ```
 
-The command runs `directus schema snapshot --yes` inside the container and overwrites
-`snapshot.yaml`. Review its diff before you commit it: every environment applies a broken or
-incomplete snapshot on its next start.
+The same action is `GET /migrator-api/generate`. Review the YAML diff before you commit it: every
+environment applies that snapshot on its next start. The generate also writes TypeScript types to
+`apps/cms/generated/schema.ts` outside production.
+
+`GET /migrator-api/diff` shows the pending diff. `GET /migrator-api/apply` applies the snapshot
+again without a restart. Outside development those routes require an admin session.
 
 ### Testing
 

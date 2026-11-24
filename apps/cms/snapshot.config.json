@@ -1,0 +1,15 @@
+{
+  "production": {
+    "ignore_collections": [],
+    "apply_data_for": [
+      "directus_translations",
+      "directus_presets",
+      "directus_policies",
+      "directus_roles",
+      "directus_permissions"
+    ]
+  },
+  "development": {
+    "ignore_collections": []
+  }
+}

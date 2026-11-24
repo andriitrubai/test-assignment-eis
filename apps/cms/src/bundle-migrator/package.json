@@ -1,0 +1,76 @@
+{
+  "name": "@eis/bundle-migrator",
+  "version": "1.0.12",
+  "private": true,
+  "type": "module",
+  "description": "Directus bundle that stores schema and collection data as YAML and applies the diff on startup.",
+  "author": {
+    "name": "Andrii Trubai",
+    "email": "andrii.trubai@zagroza.agency"
+  },
+  "license": "ISC",
+  "directus:extension": {
+    "type": "bundle",
+    "path": {
+      "app": "../../extensions/bundle-migrator/app.js",
+      "api": "../../extensions/bundle-migrator/api.js"
+    },
+    "host": "^11.13.0",
+    "entries": [
+      {
+        "type": "hook",
+        "name": "init",
+        "source": "src/init/index.ts"
+      },
+      {
+        "type": "endpoint",
+        "name": "migrator-api",
+        "source": "src/migrator-api/index.ts"
+      }
+    ]
+  },
+  "scripts": {
+    "build": "mkdir -p ../../extensions/bundle-migrator && directus-extension build && cp package.json ../../extensions/bundle-migrator/",
+    "dev": "mkdir -p ../../extensions/bundle-migrator && cp package.json ../../extensions/bundle-migrator/ && directus-extension build -w --no-minify"
+  },
+  "nx": {
+    "tags": [
+      "type:cms"
+    ],
+    "targets": {
+      "build": {
+        "command": "mkdir -p ../../extensions/bundle-migrator && directus-extension build && cp package.json ../../extensions/bundle-migrator/",
+        "cache": true,
+        "outputs": [
+          "{workspaceRoot}/apps/cms/extensions/bundle-migrator"
+        ]
+      },
+      "dev": {
+        "command": "mkdir -p ../../extensions/bundle-migrator && cp package.json ../../extensions/bundle-migrator/ && directus-extension build -w --no-minify",
+        "continuous": true
+      }
+    }
+  },
+  "dependencies": {
+    "deep-diff": "1.0.2",
+    "fs-extra": "11.3.2",
+    "js-yaml": "4.1.0",
+    "lodash-es": "4.17.21",
+    "object-hash": "3.0.0",
+    "uuid": "11.1.0",
+    "zod": "4.1.12"
+  },
+  "devDependencies": {
+    "@directus/errors": "2.0.5",
+    "@directus/extensions": "3.0.12",
+    "@directus/extensions-sdk": "17.0.0",
+    "@directus/types": "13.3.0",
+    "@types/deep-diff": "1.0.5",
+    "@types/express": "4.17.21",
+    "@types/fs-extra": "11.0.4",
+    "@types/js-yaml": "4.0.9",
+    "@types/lodash-es": "4.17.12",
+    "@types/node": "catalog:",
+    "@types/object-hash": "3.0.6"
+  }
+}

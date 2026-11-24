@@ -45,8 +45,7 @@
   "scripts": {
     "codegen": "panda codegen --spec",
     "lib": "panda codegen --spec && panda lib",
-    "lib:watch": "panda codegen --spec && panda lib --watch",
-    "studio": "panda studio"
+    "lib:watch": "panda codegen --spec && panda lib --watch"
   },
   "peerDependencies": {
     "@pandacss/dev": "^2.6.0"
@@ -100,9 +99,6 @@
         ]
       },
       "lib:watch": {
-        "continuous": true
-      },
-      "studio": {
         "continuous": true
       },
       "storybook": {

@@ -161,7 +161,6 @@ pnpm storybook:build
 | ------------------------------------- | --------------------------------------------------- |
 | `pnpm nx run @eis/dds-core:lib:watch` | Rebuilds tokens, recipes and themes on every change |
 | `pnpm nx run @eis/dds-ui:lib:watch`   | Rebuilds the component styles on every change       |
-| `pnpm nx run @eis/dds-core:studio`    | Panda Studio, local server on port 6420             |
 
 ### Backend
 

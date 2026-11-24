@@ -9,8 +9,8 @@ The Figma export lives in `packages/dds-core/raw/tokens/` in W3C DTCG format. We
 Panda token by hand from these files. No converter runs in the build.
 
 Figma names follow Tailwind class names and Estonian words. We renamed them when porting. The
-original Figma name of a renamed color stays in the token's `description`, so Panda Studio and
-the generated `styled-system/specs/design-system.json` show it next to the new name.
+original Figma name of a renamed color stays in the token's `description`, so the `dds-core`
+Storybook and the generated `styled-system/specs/design-system.json` show it next to the new name.
 
 A later stage can automate the sync. A job reads the variables through the Figma Variables REST
 API, and a parser maps them onto the Panda theme using the rename dictionary below. The current

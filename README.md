@@ -147,6 +147,7 @@ pnpm storybook
 | `@eis/dds-ui`    | `pnpm nx storybook @eis/dds-ui`    | http://localhost:6007 |
 | `@eis/dds-icons` | `pnpm nx storybook @eis/dds-icons` | http://localhost:6008 |
 | `@eis/web`       | `pnpm nx storybook @eis/web`       | http://localhost:6009 |
+| `@eis/dds-core`  | `pnpm nx storybook @eis/dds-core`  | http://localhost:6010 |
 
 Static build of the composed Storybook into `apps/storybook/dist`:
 

@@ -1,6 +1,18 @@
 import { defineSemanticTokens } from "@pandacss/dev";
 
 export const spacing = defineSemanticTokens.spacing({
+  grid: {
+    page: {
+      gap: { value: { base: "{spacing.4}", xs: "{spacing.8}", lg: "{spacing.8}" } },
+      margin: { value: { base: "{spacing.4}", xs: "{spacing.8}", lg: "{spacing.26}", xl: "{spacing.0}" } },
+    },
+    gap: {
+      xs: { value: "{spacing.4}" },
+      sm: { value: "{spacing.6}" },
+      md: { value: "{spacing.8}" },
+      lg: { value: "{spacing.12}" },
+    },
+  },
   layout: {
     "page-padding-x": {
       default: { value: { base: "{spacing.4}", xs: "{spacing.8}", lg: "{spacing.26}" } },

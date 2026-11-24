@@ -2,6 +2,7 @@ import { definePreset } from "@pandacss/dev";
 import { breakpoints } from "./breakpoints";
 import { conditions } from "./conditions";
 import { button } from "./recipes/button";
+import { pageGrid } from "./recipes/page-grid";
 import { layerStyles, textStyles } from "./styles";
 import { themes } from "./themes";
 import { tokens } from "./tokens/primitives";
@@ -16,7 +17,7 @@ export const ddsPreset = definePreset({
     semanticTokens,
     textStyles,
     layerStyles,
-    recipes: { button },
+    recipes: { button, pageGrid },
   },
   themes,
   staticCss: {

@@ -27,5 +27,8 @@ styled-system/
 debug-storybook.log
 
 .next
+next-env.d.ts
 out
 test-output
+
+.figma/

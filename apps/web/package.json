@@ -3,12 +3,16 @@
   "version": "0.0.0",
   "private": true,
   "type": "module",
+  "scripts": {
+    "codegen": "next typegen"
+  },
   "dependencies": {
     "@eis/dds-core": "workspace:*",
     "@eis/dds-ui": "workspace:*",
     "next": "catalog:",
     "react": "catalog:",
-    "react-dom": "catalog:"
+    "react-dom": "catalog:",
+    "server-only": "catalog:"
   },
   "devDependencies": {
     "@pandacss/dev": "catalog:",
@@ -34,6 +38,16 @@
       "type:app"
     ],
     "targets": {
+      "codegen": {
+        "cache": true,
+        "inputs": [
+          "{projectRoot}/src/app/**/*",
+          "{projectRoot}/next.config.ts"
+        ],
+        "outputs": [
+          "{projectRoot}/.next/types"
+        ]
+      },
       "typecheck": {
         "command": "tsc -p tsconfig.json --noEmit",
         "options": {
@@ -41,6 +55,7 @@
         },
         "cache": true,
         "dependsOn": [
+          "codegen",
           "^lib"
         ],
         "inputs": [

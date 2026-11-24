@@ -29,3 +29,5 @@ debug-storybook.log
 .next
 out
 test-output
+
+.figma/

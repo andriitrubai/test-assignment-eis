@@ -1,0 +1,58 @@
+{
+  "name": "@eis/storybook-utils",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./styles.css": "./dist/styles.css"
+  },
+  "scripts": {
+    "codegen": "panda codegen",
+    "lib": "panda codegen && panda cssgen --outfile dist/styles.css"
+  },
+  "peerDependencies": {
+    "@storybook/addon-docs": "^10.6.0",
+    "react": "^19.0.0",
+    "storybook": "^10.6.0"
+  },
+  "devDependencies": {
+    "@pandacss/dev": "catalog:",
+    "@pandacss/preset-base": "catalog:",
+    "@pandacss/preset-panda": "catalog:",
+    "@storybook/addon-docs": "catalog:",
+    "@types/react": "catalog:",
+    "react": "catalog:",
+    "storybook": "catalog:",
+    "vitest": "catalog:"
+  },
+  "nx": {
+    "tags": [
+      "type:storybook-utils"
+    ],
+    "targets": {
+      "codegen": {
+        "cache": true,
+        "inputs": [
+          "{projectRoot}/panda.config.ts",
+          "{projectRoot}/src/**/*"
+        ],
+        "outputs": [
+          "{projectRoot}/styled-system"
+        ]
+      },
+      "lib": {
+        "cache": true,
+        "inputs": [
+          "{projectRoot}/panda.config.ts",
+          "{projectRoot}/src/**/*"
+        ],
+        "outputs": [
+          "{projectRoot}/styled-system",
+          "{projectRoot}/dist"
+        ]
+      }
+    }
+  }
+}

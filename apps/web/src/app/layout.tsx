@@ -1,15 +1,11 @@
-import type { Metadata } from "next";
-import type { ReactNode } from "react";
-import "./app.css";
+import { AppRootEntry } from "@/bootstrap/entries/app/app.root.entry";
 
-export const metadata: Metadata = {
-  title: "EIS Platform",
+import type { App } from "@/infra/types";
+
+export const metadata: App.Metadata = { title: "EIS Platform" };
+
+const Layout: App.Layout<"/"> = ({ children }) => {
+  return <AppRootEntry>{children}</AppRootEntry>;
 };
 
-const RootLayout = ({ children }: { children: ReactNode }) => (
-  <html lang="et">
-    <body>{children}</body>
-  </html>
-);
-
-export default RootLayout;
+export default Layout;

@@ -19,5 +19,4 @@ export const fontSizes = defineTokens.fontSizes({
   "11xl": { value: "3.5rem" },
   "12xl": { value: "4.5rem" },
   max: { value: "10.5rem" },
-  md: { value: "1rem" },
 });

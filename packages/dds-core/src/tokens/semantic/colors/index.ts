@@ -13,9 +13,4 @@ export const colors = defineSemanticTokens.colors({
   ...custom,
   ...other,
   ...illustrations,
-  accent: {
-    DEFAULT: { value: "{colors.blue.600}" },
-    hover: { value: "{colors.blue.700}" },
-  },
-  focusRing: { value: "{colors.blue.500}" },
 });

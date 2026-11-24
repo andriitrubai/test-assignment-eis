@@ -53,8 +53,4 @@ export const sizes = defineTokens.sizes({
     "6xl": { value: "80.5rem", description: "Main container/default max-width" },
     "7xl": { value: "89.5rem", description: "Main container/extended max-width" },
   },
-  control: {
-    sm: { value: "2.5rem" },
-    md: { value: "2.75rem" },
-  },
 });

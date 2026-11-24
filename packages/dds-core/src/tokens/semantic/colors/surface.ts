@@ -17,7 +17,6 @@ export const surface = defineSemanticTokens.colors({
         _dark: "{colors.theme.accent}",
       },
     },
-    onAccent: { value: "{colors.white}" },
   },
   bg: {
     main: {
@@ -38,7 +37,6 @@ export const surface = defineSemanticTokens.colors({
         _dark: "{colors.grey.800}",
       },
     },
-    subtle: { value: "{colors.neutral.50}" },
   },
   border: {
     main: {

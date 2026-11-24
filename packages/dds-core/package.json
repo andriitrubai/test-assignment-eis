@@ -89,7 +89,8 @@
         "cache": true,
         "inputs": [
           "{projectRoot}/panda.config.ts",
-          "{projectRoot}/src/**/*"
+          "{projectRoot}/src/**/*",
+          "{projectRoot}/package.json"
         ],
         "outputs": [
           "{projectRoot}/styled-system",

@@ -41,7 +41,10 @@
           }
         ],
         "inputs": [
-          "{projectRoot}/scripts/build-composed.ts"
+          "{projectRoot}/scripts/build-composed.ts",
+          {
+            "dependentTasksOutputFiles": "**/*"
+          }
         ],
         "outputs": [
           "{projectRoot}/dist"

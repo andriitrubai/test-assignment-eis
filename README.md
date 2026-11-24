@@ -102,7 +102,8 @@ The tree shows the key parts of the system only.
 └── packages/
     ├── dds-core/            DDS 2.0 design system on Panda CSS
     ├── dds-ui/              React components on React Aria, styled with dds-core recipes
-    └── dds-icons/           Icon components
+    ├── dds-icons/           Icon components
+    └── storybook-utils/     Storybook docs blocks, token reader and theme toolbar
 ```
 
 ## Developing

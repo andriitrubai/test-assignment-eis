@@ -5,5 +5,6 @@ export default defineConfig({
     name: "dds-core",
     environment: "node",
     include: ["src/**/*.test.ts"],
+    passWithNoTests: true,
   },
 });

@@ -1,0 +1,36 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+import { BreakpointTable, TokenTable } from "@eis/storybook-utils";
+import { breakpoints, inGroup, semanticTokens, wideDeviceColumns } from "../data";
+
+export const spacing = semanticTokens("spacing");
+
+<Meta title="Foundations/Layout" />
+
+# Layout
+
+Breakpoints from `src/tokens/primitives/breakpoints.ts` and responsive layout tokens from
+`src/tokens/semantic/layout.ts`. A value applies from its breakpoint up to the next value.
+
+## Breakpoints
+
+<BreakpointTable breakpoints={breakpoints} />
+
+## Page grid
+
+<TokenTable rows={inGroup(spacing, "grid")} baseLabel="Mobile" conditions={wideDeviceColumns} />
+
+## Page layout
+
+<TokenTable rows={inGroup(spacing, "layout")} baseLabel="Mobile" conditions={wideDeviceColumns} />
+
+## Components
+
+<TokenTable rows={inGroup(spacing, "component")} baseLabel="Mobile" conditions={wideDeviceColumns} />
+
+## Application layout
+
+<TokenTable rows={inGroup(spacing, "application-layout")} baseLabel="Mobile" conditions={wideDeviceColumns} />
+
+## Content widths
+
+<TokenTable rows={semanticTokens("sizes")} />

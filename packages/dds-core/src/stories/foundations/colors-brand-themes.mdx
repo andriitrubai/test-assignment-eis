@@ -1,0 +1,13 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+import { ThemeMatrix } from "@eis/storybook-utils";
+import { brandThemeColumns, tokenIndex } from "../data";
+
+<Meta title="Foundations/Colors/Brand themes" />
+
+# Brand themes
+
+The 27 `theme.*` color roles of every brand theme. Bay is the default and ships in the semantic tokens. The other
+themes live in `src/themes/` and apply with `data-panda-theme="<name>"` on `<html>`. Each swatch shows the value the
+theme defines, independent of the theme selected in the toolbar.
+
+<ThemeMatrix themes={brandThemeColumns} index={tokenIndex} />

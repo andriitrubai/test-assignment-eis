@@ -45,15 +45,29 @@
   "scripts": {
     "codegen": "panda codegen --spec",
     "lib": "panda codegen --spec && panda lib",
-    "lib:watch": "panda codegen --spec && panda lib --watch",
-    "studio": "panda studio"
+    "lib:watch": "panda codegen --spec && panda lib --watch"
   },
   "peerDependencies": {
     "@pandacss/dev": "^2.6.0"
   },
   "devDependencies": {
+    "@eis/storybook-utils": "workspace:*",
     "@pandacss/dev": "catalog:",
     "@pandacss/preset-base": "catalog:",
+    "@pandacss/vite": "catalog:",
+    "@storybook/addon-a11y": "catalog:",
+    "@storybook/addon-docs": "catalog:",
+    "@storybook/addon-mcp": "catalog:",
+    "@storybook/addon-vitest": "catalog:",
+    "@storybook/react-vite": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "@vitest/browser-playwright": "catalog:",
+    "playwright": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "storybook": "catalog:",
+    "vite": "catalog:",
     "vitest": "catalog:"
   },
   "nx": {
@@ -75,7 +89,8 @@
         "cache": true,
         "inputs": [
           "{projectRoot}/panda.config.ts",
-          "{projectRoot}/src/**/*"
+          "{projectRoot}/src/**/*",
+          "{projectRoot}/package.json"
         ],
         "outputs": [
           "{projectRoot}/styled-system",
@@ -86,8 +101,13 @@
       "lib:watch": {
         "continuous": true
       },
-      "studio": {
-        "continuous": true
+      "storybook": {
+        "options": {
+          "port": 6010,
+          "args": [
+            "--no-open"
+          ]
+        }
       }
     }
   }

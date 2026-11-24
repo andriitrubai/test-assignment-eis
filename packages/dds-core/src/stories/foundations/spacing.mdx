@@ -1,0 +1,19 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+import { ScalePreview, TokenTable, lengthRatios } from "@eis/storybook-utils";
+import { byLength, primitiveTokens } from "../data";
+
+export const spacing = byLength(primitiveTokens("spacing"));
+
+export const ratios = lengthRatios(spacing);
+
+<Meta title="Foundations/Spacing" />
+
+# Spacing
+
+The spacing scale from `src/tokens/primitives/spacing.ts`, in rem. Panda adds the negative values (`-4` and so on)
+itself. Semantic spacing for layout is on the Layout page. Bars are drawn relative to the largest value of the table.
+
+<TokenTable
+  rows={spacing}
+  preview={(row) => <ScalePreview kind="width" value={`var(${row.cssVar})`} ratio={ratios.get(row.token)} />}
+/>

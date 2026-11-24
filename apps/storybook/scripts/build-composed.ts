@@ -8,6 +8,7 @@ const outDir = join(projectRoot, "dist");
 
 const parts: [source: string, target: string][] = [
   ["apps/storybook/storybook-static", "."],
+  ["packages/dds-core/storybook-static", "core"],
   ["packages/dds-ui/storybook-static", "ui"],
   ["packages/dds-icons/storybook-static", "icons"],
   ["apps/web/storybook-static", "web"],

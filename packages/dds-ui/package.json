@@ -53,6 +53,7 @@
           "{projectRoot}/panda.config.ts",
           "{projectRoot}/panda.lib.config.ts",
           "{projectRoot}/src/**/*",
+          "{projectRoot}/package.json",
           "^production"
         ],
         "outputs": [

@@ -1,0 +1,1834 @@
+{
+  "1- Colour • mode": {
+    "fg": {
+      "main": {
+        "$type": "color",
+        "$value": "{3- Colour • base.grey.900-mustkivi.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.grey.900-mustkivi.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.white-a.white-ehakivi.$value}",
+            "Dark mode": "{3- Colour • base.white-a.white-ehakivi.$value}"
+          }
+        }
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "{3- Colour • base.grey.700-majakivi.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.grey.700-majakivi.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.white-a.800.$value}",
+            "Dark mode": "{3- Colour • base.white-a.800.$value}"
+          }
+        }
+      },
+      "highlight": {
+        "$type": "color",
+        "$value": "{2- Colour • theme.highlight.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{2- Colour • theme.highlight.$value}",
+            "Bold -> CTA sections & present": "{2- Colour • theme.accent.$value}",
+            "Dark mode": "{2- Colour • theme.accent.$value}"
+          }
+        }
+      }
+    },
+    "bg": {
+      "main": {
+        "$type": "color",
+        "$value": "{3- Colour • base.grey.100-pahkla.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.grey.100-pahkla.$value}",
+            "Bold -> CTA sections & present": "{2- Colour • theme.dark-darkest.$value}",
+            "Dark mode": "{3- Colour • base.grey.900-mustkivi.$value}"
+          }
+        }
+      },
+      "surface": {
+        "$type": "color",
+        "$value": "{3- Colour • base.white-a.white-ehakivi.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.white-a.white-ehakivi.$value}",
+            "Bold -> CTA sections & present": "{2- Colour • theme.dark-main.$value}",
+            "Dark mode": "{3- Colour • base.grey.850.$value}"
+          }
+        }
+      },
+      "surface-highlight": {
+        "$type": "color",
+        "$value": "{2- Colour • theme.light-main.$value}",
+        "$description": "card hover",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{2- Colour • theme.light-main.$value}",
+            "Bold -> CTA sections & present": "{2- Colour • theme.highlight.$value}",
+            "Dark mode": "{3- Colour • base.grey.800.$value}"
+          }
+        }
+      }
+    },
+    "border": {
+      "main": {
+        "$type": "color",
+        "$value": "{3- Colour • base.grey-a.300-hellamaa.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.grey-a.300-hellamaa.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.white-a.300.$value}",
+            "Dark mode": "{3- Colour • base.white-a.200.$value}"
+          }
+        }
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{3- Colour • base.grey.450.$value}",
+        "$description": "– inputs, form elements",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.grey.450.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.white-a.white-ehakivi.$value}",
+            "Dark mode": "{3- Colour • base.grey.400.$value}"
+          }
+        }
+      }
+    },
+    "ui": {
+      "brand": {
+        "main": {
+          "$type": "color",
+          "$value": "{2- Colour • theme.dark-main.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Default": "{2- Colour • theme.dark-main.$value}",
+              "Bold -> CTA sections & present": "{3- Colour • base.white-a.white-ehakivi.$value}",
+              "Dark mode": "{3- Colour • base.white-a.white-ehakivi.$value}"
+            }
+          }
+        },
+        "main-active": {
+          "$type": "color",
+          "$value": "{2- Colour • theme.dark-darkest.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Default": "{2- Colour • theme.dark-darkest.$value}",
+              "Bold -> CTA sections & present": "{3- Colour • base.white-a.900.$value}",
+              "Dark mode": "{3- Colour • base.white-a.900.$value}"
+            }
+          }
+        },
+        "main-pressed": {
+          "$type": "color",
+          "$value": "{2- Colour • theme.dark-darkest-active.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Default": "{2- Colour • theme.dark-darkest-active.$value}",
+              "Bold -> CTA sections & present": "{3- Colour • base.white-a.950.$value}",
+              "Dark mode": "{3- Colour • base.white-a.950.$value}"
+            }
+          }
+        },
+        "on-brand": {
+          "$type": "color",
+          "$value": "{3- Colour • base.white-a.white-ehakivi.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Default": "{3- Colour • base.white-a.white-ehakivi.$value}",
+              "Bold -> CTA sections & present": "{2- Colour • theme.dark-main.$value}",
+              "Dark mode": "{3- Colour • base.grey.900-mustkivi.$value}"
+            }
+          }
+        }
+      },
+      "neutral": {
+        "main": {
+          "$type": "color",
+          "$value": "{3- Colour • base.grey.900-mustkivi.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Default": "{3- Colour • base.grey.900-mustkivi.$value}",
+              "Bold -> CTA sections & present": "{3- Colour • base.white-a.white-ehakivi.$value}",
+              "Dark mode": "{3- Colour • base.white-a.white-ehakivi.$value}"
+            }
+          }
+        },
+        "main-active": {
+          "$type": "color",
+          "$value": "{3- Colour • base.grey.950.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Default": "{3- Colour • base.grey.950.$value}",
+              "Bold -> CTA sections & present": "{3- Colour • base.white-a.800.$value}",
+              "Dark mode": "{3- Colour • base.white-a.800.$value}"
+            }
+          }
+        },
+        "main-pressed": {
+          "$type": "color",
+          "$value": "{3- Colour • base.grey.800.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Default": "{3- Colour • base.grey.800.$value}",
+              "Bold -> CTA sections & present": "{3- Colour • base.white-a.950.$value}",
+              "Dark mode": "{3- Colour • base.white-a.950.$value}"
+            }
+          }
+        },
+        "on-neutral": {
+          "$type": "color",
+          "$value": "{3- Colour • base.white-a.white-ehakivi.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Default": "{3- Colour • base.white-a.white-ehakivi.$value}",
+              "Bold -> CTA sections & present": "{2- Colour • theme.dark-main.$value}",
+              "Dark mode": "{3- Colour • base.grey.900-mustkivi.$value}"
+            }
+          }
+        }
+      },
+      "brand-subtle": {
+        "main": {
+          "$type": "color",
+          "$value": "{2- Colour • theme.light-main.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Default": "{2- Colour • theme.light-main.$value}",
+              "Bold -> CTA sections & present": "{3- Colour • base.white-a.100.$value}",
+              "Dark mode": "{3- Colour • base.grey.700-majakivi.$value}"
+            }
+          }
+        },
+        "main-active": {
+          "$type": "color",
+          "$value": "{2- Colour • theme.light-main-active.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Default": "{2- Colour • theme.light-main-active.$value}",
+              "Bold -> CTA sections & present": "{3- Colour • base.white-a.200.$value}",
+              "Dark mode": "{3- Colour • base.grey.600.$value}"
+            }
+          }
+        },
+        "main-pressed": {
+          "$type": "color",
+          "$value": "{2- Colour • theme.light-main-active-2.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Default": "{2- Colour • theme.light-main-active-2.$value}",
+              "Bold -> CTA sections & present": "{3- Colour • base.white-a.300.$value}",
+              "Dark mode": "{3- Colour • base.grey.500-kabelikivi.$value}"
+            }
+          }
+        },
+        "on-brand-subtle": {
+          "$type": "color",
+          "$value": "{2- Colour • theme.dark-main.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Default": "{2- Colour • theme.dark-main.$value}",
+              "Bold -> CTA sections & present": "{3- Colour • base.white-a.white-ehakivi.$value}",
+              "Dark mode": "{3- Colour • base.white-a.white-ehakivi.$value}"
+            }
+          }
+        }
+      },
+      "neutral-subtle-alpha": {
+        "main": {
+          "$type": "color",
+          "$value": "{3- Colour • base.grey-a.100-pahkla.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Default": "{3- Colour • base.grey-a.100-pahkla.$value}",
+              "Bold -> CTA sections & present": "{3- Colour • base.white-a.200.$value}",
+              "Dark mode": "{3- Colour • base.grey.700-majakivi.$value}"
+            }
+          }
+        },
+        "main-active": {
+          "$type": "color",
+          "$value": "{3- Colour • base.grey-a.200.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Default": "{3- Colour • base.grey-a.200.$value}",
+              "Bold -> CTA sections & present": "{3- Colour • base.white-a.300.$value}",
+              "Dark mode": "{3- Colour • base.grey.600.$value}"
+            }
+          }
+        },
+        "main-pressed": {
+          "$type": "color",
+          "$value": "{3- Colour • base.grey-a.300-hellamaa.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Default": "{3- Colour • base.grey-a.300-hellamaa.$value}",
+              "Bold -> CTA sections & present": "{3- Colour • base.white-a.400.$value}",
+              "Dark mode": "{3- Colour • base.grey.500-kabelikivi.$value}"
+            }
+          }
+        },
+        "on-neutral-subtle": {
+          "$type": "color",
+          "$value": "{3- Colour • base.grey.900-mustkivi.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Default": "{3- Colour • base.grey.900-mustkivi.$value}",
+              "Bold -> CTA sections & present": "{3- Colour • base.white-a.white-ehakivi.$value}",
+              "Dark mode": "{3- Colour • base.white-a.white-ehakivi.$value}"
+            }
+          }
+        }
+      },
+      "inverted-alpha": {
+        "main": {
+          "$type": "color",
+          "$value": "{3- Colour • base.white-a.100.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Default": "{3- Colour • base.white-a.100.$value}",
+              "Bold -> CTA sections & present": "{3- Colour • base.grey-a.100-pahkla.$value}",
+              "Dark mode": "{3- Colour • base.grey-a.100-pahkla.$value}"
+            }
+          }
+        },
+        "main-active": {
+          "$type": "color",
+          "$value": "{3- Colour • base.white-a.200.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Default": "{3- Colour • base.white-a.200.$value}",
+              "Bold -> CTA sections & present": "{3- Colour • base.grey-a.200.$value}",
+              "Dark mode": "{3- Colour • base.grey-a.200.$value}"
+            }
+          }
+        },
+        "main-pressed": {
+          "$type": "color",
+          "$value": "{3- Colour • base.white-a.300.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Default": "{3- Colour • base.white-a.300.$value}",
+              "Bold -> CTA sections & present": "{3- Colour • base.grey-a.300-hellamaa.$value}",
+              "Dark mode": "{3- Colour • base.grey-a.300-hellamaa.$value}"
+            }
+          }
+        },
+        "on-inverted": {
+          "$type": "color",
+          "$value": "{3- Colour • base.white-a.white-ehakivi.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Default": "{3- Colour • base.white-a.white-ehakivi.$value}",
+              "Bold -> CTA sections & present": "{3- Colour • base.grey.900-mustkivi.$value}",
+              "Dark mode": "{3- Colour • base.grey.900-mustkivi.$value}"
+            }
+          }
+        }
+      },
+      "popover": {
+        "main": {
+          "$type": "color",
+          "$value": "{3- Colour • base.white-a.white-ehakivi.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Default": "{3- Colour • base.white-a.white-ehakivi.$value}",
+              "Bold -> CTA sections & present": "{3- Colour • base.white-a.white-ehakivi.$value}",
+              "Dark mode": "{3- Colour • base.grey.750.$value}"
+            }
+          }
+        },
+        "main-active": {
+          "$type": "color",
+          "$value": "{3- Colour • base.grey.100-pahkla.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Default": "{3- Colour • base.grey.100-pahkla.$value}",
+              "Bold -> CTA sections & present": "{3- Colour • base.grey.150.$value}",
+              "Dark mode": "{3- Colour • base.grey.600.$value}"
+            }
+          }
+        },
+        "main-pressed": {
+          "$type": "color",
+          "$value": "{3- Colour • base.grey.200.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Default": "{3- Colour • base.grey.200.$value}",
+              "Bold -> CTA sections & present": "{3- Colour • base.grey.200.$value}",
+              "Dark mode": "{3- Colour • base.grey.500-kabelikivi.$value}"
+            }
+          }
+        },
+        "on-popover": {
+          "$type": "color",
+          "$value": "{3- Colour • base.grey.900-mustkivi.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Default": "{3- Colour • base.grey.900-mustkivi.$value}",
+              "Bold -> CTA sections & present": "{3- Colour • base.grey.900-mustkivi.$value}",
+              "Dark mode": "{3- Colour • base.grey.300-hellamaa.$value}"
+            }
+          }
+        },
+        "on-popover-subtle": {
+          "$type": "color",
+          "$value": "{3- Colour • base.grey.700-majakivi.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Default": "{3- Colour • base.grey.700-majakivi.$value}",
+              "Bold -> CTA sections & present": "{3- Colour • base.grey.700-majakivi.$value}",
+              "Dark mode": "{3- Colour • base.grey.450.$value}"
+            }
+          }
+        }
+      },
+      "glass": {
+        "main": {
+          "$type": "color",
+          "$value": "{3- Colour • base.white-a.800.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Default": "{3- Colour • base.white-a.800.$value}",
+              "Bold -> CTA sections & present": "{2- Colour • theme.glass.$value}",
+              "Dark mode": {
+                "r": 22,
+                "g": 32,
+                "b": 51,
+                "a": 0.85
+              }
+            }
+          }
+        },
+        "main-active": {
+          "$type": "color",
+          "$value": "{3- Colour • base.white-a.white-ehakivi.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Default": "{3- Colour • base.white-a.white-ehakivi.$value}",
+              "Bold -> CTA sections & present": "{2- Colour • theme.dark-main.$value}",
+              "Dark mode": "{3- Colour • base.grey.900-mustkivi.$value}"
+            }
+          }
+        },
+        "main-pressed": {
+          "$type": "color",
+          "$value": "{3- Colour • base.white-a.700.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Default": "{3- Colour • base.white-a.700.$value}",
+              "Bold -> CTA sections & present": "{2- Colour • theme.glass.$value}",
+              "Dark mode": {
+                "r": 22,
+                "g": 32,
+                "b": 51,
+                "a": 0.7
+              }
+            }
+          }
+        },
+        "light": {
+          "$type": "color",
+          "$value": "{3- Colour • base.white-a.500.$value}",
+          "$description": "Use: card thumnail (no photos)",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Default": "{3- Colour • base.white-a.500.$value}",
+              "Bold -> CTA sections & present": "{2- Colour • theme.highlight-40.$value}",
+              "Dark mode": {
+                "r": 22,
+                "g": 32,
+                "b": 51,
+                "a": 0.6
+              }
+            }
+          }
+        },
+        "on-glass": {
+          "$type": "color",
+          "$value": "{3- Colour • base.grey.900-mustkivi.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Default": "{3- Colour • base.grey.900-mustkivi.$value}",
+              "Bold -> CTA sections & present": "{3- Colour • base.white-a.white-ehakivi.$value}",
+              "Dark mode": "{3- Colour • base.white-a.white-ehakivi.$value}"
+            }
+          }
+        }
+      }
+    },
+    "boulder": {
+      "primary": {
+        "$type": "color",
+        "$value": "{2- Colour • theme.light-main.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{2- Colour • theme.light-main.$value}",
+            "Bold -> CTA sections & present": "{2- Colour • theme.highlight-40.$value}",
+            "Dark mode": "{2- Colour • theme.highlight-20.$value}"
+          }
+        }
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{2- Colour • theme.light-lightest.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{2- Colour • theme.light-lightest.$value}",
+            "Bold -> CTA sections & present": "{2- Colour • theme.accent-alpha.$value}",
+            "Dark mode": "{3- Colour • base.grey.800.$value}"
+          }
+        }
+      },
+      "surface": {
+        "$type": "color",
+        "$value": "{3- Colour • base.white-a.white-ehakivi.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.white-a.white-ehakivi.$value}",
+            "Bold -> CTA sections & present": "{2- Colour • theme.dark-main.$value}",
+            "Dark mode": "{3- Colour • base.grey.850.$value}"
+          }
+        }
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{2- Colour • theme.dark-main.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{2- Colour • theme.dark-main.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.white-a.white-ehakivi.$value}",
+            "Dark mode": "{2- Colour • theme.dark-main.$value}"
+          }
+        }
+      },
+      "accent": {
+        "$type": "color",
+        "$value": "{2- Colour • theme.accent.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{2- Colour • theme.accent.$value}",
+            "Bold -> CTA sections & present": "{2- Colour • theme.accent.$value}",
+            "Dark mode": "{2- Colour • theme.highlight.$value}"
+          }
+        }
+      }
+    },
+    "disabled": {
+      "fg": {
+        "$type": "color",
+        "$value": "{3- Colour • base.grey-a.300-hellamaa.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.grey-a.300-hellamaa.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.white-a.300.$value}",
+            "Dark mode": "{3- Colour • base.white-a.300.$value}"
+          }
+        }
+      },
+      "bg": {
+        "$type": "color",
+        "$value": "{3- Colour • base.grey-a.100-pahkla.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.grey-a.100-pahkla.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.white-a.100.$value}",
+            "Dark mode": "{3- Colour • base.white-a.100.$value}"
+          }
+        }
+      }
+    },
+    "accessibility": {
+      "focus-ring": {
+        "$type": "color",
+        "$value": "{2- Colour • theme.dark-focus.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{2- Colour • theme.dark-focus.$value}",
+            "Bold -> CTA sections & present": "{2- Colour • theme.light-focus.$value}",
+            "Dark mode": "{3- Colour • base.white-a.950.$value}"
+          }
+        }
+      },
+      "focus-ring-alpha": {
+        "$type": "color",
+        "$value": "{2- Colour • theme.highlight-40.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{2- Colour • theme.highlight-40.$value}",
+            "Bold -> CTA sections & present": "{2- Colour • theme.light-focus-alpha.$value}",
+            "Dark mode": "{3- Colour • base.white-a.400.$value}"
+          }
+        }
+      }
+    },
+    "ds": {
+      "transparent": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 0
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 0
+            },
+            "Bold -> CTA sections & present": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 0
+            },
+            "Dark mode": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 0
+            }
+          }
+        }
+      },
+      "figma": {
+        "$type": "color",
+        "$value": {
+          "r": 151,
+          "g": 71,
+          "b": 255,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": {
+              "r": 151,
+              "g": 71,
+              "b": 255,
+              "a": 1
+            },
+            "Bold -> CTA sections & present": {
+              "r": 201,
+              "g": 160,
+              "b": 254,
+              "a": 1
+            },
+            "Dark mode": {
+              "r": 201,
+              "g": 160,
+              "b": 254,
+              "a": 1
+            }
+          }
+        }
+      },
+      "figma-transparent": {
+        "$type": "color",
+        "$value": {
+          "r": 151,
+          "g": 71,
+          "b": 255,
+          "a": 0.5
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": {
+              "r": 151,
+              "g": 71,
+              "b": 255,
+              "a": 0.5
+            },
+            "Bold -> CTA sections & present": {
+              "r": 201,
+              "g": 160,
+              "b": 254,
+              "a": 0.5
+            },
+            "Dark mode": {
+              "r": 201,
+              "g": 160,
+              "b": 254,
+              "a": 0.5
+            }
+          }
+        }
+      },
+      "overflow-gradient-gb-main": {
+        "$type": "color",
+        "$value": "{3- Colour • base.other.pahkla-a-0.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.other.pahkla-a-0.$value}",
+            "Bold -> CTA sections & present": "{2- Colour • theme.dark-darkest-a-0.$value}",
+            "Dark mode": "{3- Colour • base.other.grey-900-a-0.$value}"
+          }
+        }
+      },
+      "overflow-gradient-gb-surface": {
+        "$type": "color",
+        "$value": "{3- Colour • base.other.white-a-0.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.other.white-a-0.$value}",
+            "Bold -> CTA sections & present": "{2- Colour • theme.dark-main-a-0.$value}",
+            "Dark mode": "{3- Colour • base.other.grey-850-a-0.$value}"
+          }
+        }
+      }
+    },
+    "other": {
+      "page-overlay-solid": {
+        "$type": "color",
+        "$value": "{3- Colour • base.grey.800.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.grey.800.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.grey.800.$value}",
+            "Dark mode": "{3- Colour • base.grey.800.$value}"
+          }
+        }
+      },
+      "page-overlay": {
+        "$type": "color",
+        "$value": {
+          "r": 14,
+          "g": 23,
+          "b": 42,
+          "a": 0.8
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": {
+              "r": 14,
+              "g": 23,
+              "b": 42,
+              "a": 0.8
+            },
+            "Bold -> CTA sections & present": {
+              "r": 14,
+              "g": 23,
+              "b": 42,
+              "a": 0.8
+            },
+            "Dark mode": {
+              "r": 14,
+              "g": 23,
+              "b": 42,
+              "a": 0.8
+            }
+          }
+        }
+      },
+      "page-overlay-subtle": {
+        "$type": "color",
+        "$value": "{3- Colour • base.grey-a.200.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.grey-a.200.$value}",
+            "Bold -> CTA sections & present": {
+              "r": 14,
+              "g": 23,
+              "b": 42,
+              "a": 0.3
+            },
+            "Dark mode": {
+              "r": 14,
+              "g": 23,
+              "b": 42,
+              "a": 0.3
+            }
+          }
+        }
+      },
+      "media-overlay": {
+        "$type": "color",
+        "$value": {
+          "r": 14,
+          "g": 23,
+          "b": 42,
+          "a": 0.5
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": {
+              "r": 14,
+              "g": 23,
+              "b": 42,
+              "a": 0.5
+            },
+            "Bold -> CTA sections & present": {
+              "r": 51,
+              "g": 65,
+              "b": 85,
+              "a": 0.7
+            },
+            "Dark mode": {
+              "r": 51,
+              "g": 65,
+              "b": 85,
+              "a": 0.7
+            }
+          }
+        }
+      },
+      "on-overlay": {
+        "$type": "color",
+        "$value": "{3- Colour • base.white-a.white-ehakivi.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.white-a.white-ehakivi.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.white-a.white-ehakivi.$value}",
+            "Dark mode": "{3- Colour • base.white-a.white-ehakivi.$value}"
+          }
+        }
+      },
+      "skeleton": {
+        "$type": "color",
+        "$value": "{3- Colour • base.grey-a.100-pahkla.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.grey-a.100-pahkla.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.white-a.200.$value}",
+            "Dark mode": "{3- Colour • base.white-a.200.$value}"
+          }
+        }
+      }
+    },
+    "error": {
+      "main": {
+        "$type": "color",
+        "$value": "{3- Colour • base.error.500-dark.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.error.500-dark.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.error.25.$value}",
+            "Dark mode": "{3- Colour • base.error.25.$value}"
+          }
+        }
+      },
+      "main-active": {
+        "$type": "color",
+        "$value": "{3- Colour • base.error.600.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.error.600.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.error.100.$value}",
+            "Dark mode": "{3- Colour • base.error.100.$value}"
+          }
+        }
+      },
+      "main-pressed": {
+        "$type": "color",
+        "$value": "{3- Colour • base.error.700.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.error.700.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.error.50-light.$value}",
+            "Dark mode": "{3- Colour • base.error.50-light.$value}"
+          }
+        }
+      },
+      "on-main": {
+        "$type": "color",
+        "$value": "{3- Colour • base.white-a.white-ehakivi.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.white-a.white-ehakivi.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.error.500-dark.$value}",
+            "Dark mode": "{3- Colour • base.error.500-dark.$value}"
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{3- Colour • base.error-a.100.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.error-a.100.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.error.25.$value}",
+            "Dark mode": "{3- Colour • base.error.50-light.$value}"
+          }
+        }
+      },
+      "subtle-active": {
+        "$type": "color",
+        "$value": "{3- Colour • base.error-a.200.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.error-a.200.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.error.100.$value}",
+            "Dark mode": "{3- Colour • base.error.200.$value}"
+          }
+        }
+      },
+      "subtle-pressed": {
+        "$type": "color",
+        "$value": "{3- Colour • base.error-a.300.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.error-a.300.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.error.50-light.$value}",
+            "Dark mode": "{3- Colour • base.error.100.$value}"
+          }
+        }
+      },
+      "on-subtle": {
+        "$type": "color",
+        "$value": "{3- Colour • base.error.600.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.error.600.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.error.500-dark.$value}",
+            "Dark mode": "{3- Colour • base.error.500-dark.$value}"
+          }
+        }
+      }
+    },
+    "success": {
+      "main": {
+        "$type": "color",
+        "$value": "{3- Colour • base.success.500-dark.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.success.500-dark.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.success.25.$value}",
+            "Dark mode": "{3- Colour • base.success.25.$value}"
+          }
+        }
+      },
+      "main-active": {
+        "$type": "color",
+        "$value": "{3- Colour • base.success.600.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.success.600.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.success.100.$value}",
+            "Dark mode": "{3- Colour • base.success.100.$value}"
+          }
+        }
+      },
+      "main-pressed": {
+        "$type": "color",
+        "$value": "{3- Colour • base.success.700.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.success.700.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.success.50-light.$value}",
+            "Dark mode": "{3- Colour • base.success.200.$value}"
+          }
+        }
+      },
+      "on-main": {
+        "$type": "color",
+        "$value": "{3- Colour • base.white-a.white-ehakivi.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.white-a.white-ehakivi.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.success.500-dark.$value}",
+            "Dark mode": "{3- Colour • base.success.500-dark.$value}"
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{3- Colour • base.success-a.100.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.success-a.100.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.success.25.$value}",
+            "Dark mode": "{3- Colour • base.success.25.$value}"
+          }
+        }
+      },
+      "subtle-active": {
+        "$type": "color",
+        "$value": "{3- Colour • base.success-a.200.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.success-a.200.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.success.100.$value}",
+            "Dark mode": "{3- Colour • base.success.100.$value}"
+          }
+        }
+      },
+      "subtle-pressed": {
+        "$type": "color",
+        "$value": "{3- Colour • base.success-a.300.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.success-a.300.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.success.50-light.$value}",
+            "Dark mode": "{3- Colour • base.success.200.$value}"
+          }
+        }
+      },
+      "on-subtle": {
+        "$type": "color",
+        "$value": "{3- Colour • base.success.600.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.success.600.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.success.500-dark.$value}",
+            "Dark mode": "{3- Colour • base.success.500-dark.$value}"
+          }
+        }
+      }
+    },
+    "info": {
+      "main": {
+        "$type": "color",
+        "$value": "{3- Colour • base.info.500-dark.$value}",
+        "$description": "– interactive elements (link, buttons, tabs, radio buttons etc). Default",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.info.500-dark.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.info.25.$value}",
+            "Dark mode": "{3- Colour • base.info.25.$value}"
+          }
+        }
+      },
+      "main-active": {
+        "$type": "color",
+        "$value": "{3- Colour • base.info.600.$value}",
+        "$description": "– interactive elements. Hover",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.info.600.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.info.100.$value}",
+            "Dark mode": "{3- Colour • base.info.100.$value}"
+          }
+        }
+      },
+      "main-pressed": {
+        "$type": "color",
+        "$value": "{3- Colour • base.info.700.$value}",
+        "$description": "– interactive elements. active/pressed",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.info.700.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.info.50-light.$value}",
+            "Dark mode": "{3- Colour • base.info.200.$value}"
+          }
+        }
+      },
+      "on-main": {
+        "$type": "color",
+        "$value": "{3- Colour • base.white-a.white-ehakivi.$value}",
+        "$description": "– interactive elements. active/pressed",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.white-a.white-ehakivi.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.info.500-dark.$value}",
+            "Dark mode": "{3- Colour • base.info.500-dark.$value}"
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{3- Colour • base.info-a.100.$value}",
+        "$description": "– interactive elements (link, buttons, tabs, radio buttons etc). Default",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.info-a.100.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.info.25.$value}",
+            "Dark mode": "{3- Colour • base.info.25.$value}"
+          }
+        }
+      },
+      "subtle-active": {
+        "$type": "color",
+        "$value": "{3- Colour • base.info-a.200.$value}",
+        "$description": "– interactive elements. Hover",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.info-a.200.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.info.100.$value}",
+            "Dark mode": "{3- Colour • base.info.100.$value}"
+          }
+        }
+      },
+      "subtle-pressed": {
+        "$type": "color",
+        "$value": "{3- Colour • base.info-a.300.$value}",
+        "$description": "– interactive elements. Hover",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.info-a.300.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.info.50-light.$value}",
+            "Dark mode": "{3- Colour • base.info.200.$value}"
+          }
+        }
+      },
+      "on-subtle": {
+        "$type": "color",
+        "$value": "{3- Colour • base.info.600.$value}",
+        "$description": "– interactive elements. active/pressed",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.info.600.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.info.500-dark.$value}",
+            "Dark mode": "{3- Colour • base.info.500-dark.$value}"
+          }
+        }
+      }
+    },
+    "warning": {
+      "main": {
+        "$type": "color",
+        "$value": "{3- Colour • base.warning.500-dark.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.warning.500-dark.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.warning.25.$value}",
+            "Dark mode": "{3- Colour • base.warning.25.$value}"
+          }
+        }
+      },
+      "main-active": {
+        "$type": "color",
+        "$value": "{3- Colour • base.warning.600.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.warning.600.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.warning.100.$value}",
+            "Dark mode": "{3- Colour • base.warning.100.$value}"
+          }
+        }
+      },
+      "main-pressed": {
+        "$type": "color",
+        "$value": "{3- Colour • base.warning.700.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.warning.700.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.warning.50-light.$value}",
+            "Dark mode": "{3- Colour • base.warning.200.$value}"
+          }
+        }
+      },
+      "on-main": {
+        "$type": "color",
+        "$value": "{3- Colour • base.white-a.white-ehakivi.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.white-a.white-ehakivi.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.warning.500-dark.$value}",
+            "Dark mode": "{3- Colour • base.warning.500-dark.$value}"
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{3- Colour • base.warning-a.100.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.warning-a.100.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.warning.25.$value}",
+            "Dark mode": "{3- Colour • base.warning.25.$value}"
+          }
+        }
+      },
+      "subtle-active": {
+        "$type": "color",
+        "$value": "{3- Colour • base.warning-a.200.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.warning-a.200.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.warning.100.$value}",
+            "Dark mode": "{3- Colour • base.warning.100.$value}"
+          }
+        }
+      },
+      "subtle-pressed": {
+        "$type": "color",
+        "$value": "{3- Colour • base.warning-a.300.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.warning-a.300.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.warning.50-light.$value}",
+            "Dark mode": "{3- Colour • base.warning.200.$value}"
+          }
+        }
+      },
+      "on-subtle": {
+        "$type": "color",
+        "$value": "{3- Colour • base.warning.600.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.warning.600.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.warning.500-dark.$value}",
+            "Dark mode": "{3- Colour • base.warning.500-dark.$value}"
+          }
+        }
+      }
+    },
+    "attention": {
+      "subtle": {
+        "$type": "color",
+        "$value": "{3- Colour • base.yellow-a.100.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.yellow-a.100.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.yellow.25.$value}",
+            "Dark mode": "{3- Colour • base.yellow.25.$value}"
+          }
+        }
+      },
+      "subtle-active": {
+        "$type": "color",
+        "$value": "{3- Colour • base.yellow-a.200.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.yellow-a.200.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.yellow.100.$value}",
+            "Dark mode": "{3- Colour • base.yellow.100.$value}"
+          }
+        }
+      },
+      "subtle-pressed": {
+        "$type": "color",
+        "$value": "{3- Colour • base.yellow-a.300.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.yellow-a.300.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.yellow.50-light.$value}",
+            "Dark mode": "{3- Colour • base.yellow.200.$value}"
+          }
+        }
+      },
+      "on-subtle": {
+        "$type": "color",
+        "$value": "{3- Colour • base.yellow.700.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.yellow.700.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.yellow.700.$value}",
+            "Dark mode": "{3- Colour • base.yellow.700.$value}"
+          }
+        }
+      }
+    },
+    "custom": {
+      "form-element-bg": {
+        "$type": "color",
+        "$value": "{3- Colour • base.white-a.white-ehakivi.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.white-a.white-ehakivi.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.white-a.white-ehakivi.$value}",
+            "Dark mode": "{3- Colour • base.grey.800.$value}"
+          }
+        }
+      },
+      "form-droparea-bg": {
+        "$type": "color",
+        "$value": "{2- Colour • theme.light-main-lighter.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{2- Colour • theme.light-main-lighter.$value}",
+            "Bold -> CTA sections & present": "{2- Colour • theme.highlight.$value}",
+            "Dark mode": "{3- Colour • base.grey.800.$value}"
+          }
+        }
+      },
+      "logo-bg": {
+        "$type": "color",
+        "$value": "{3- Colour • base.white-a.white-ehakivi.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.white-a.white-ehakivi.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.white-a.white-ehakivi.$value}",
+            "Dark mode": "{3- Colour • base.white-a.white-ehakivi.$value}"
+          }
+        }
+      },
+      "form-element-border": {
+        "$type": "color",
+        "$value": "{3- Colour • base.grey.450.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.grey.450.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.white-a.600.$value}",
+            "Dark mode": "{3- Colour • base.grey.450.$value}"
+          }
+        }
+      },
+      "form-element-border-hover": {
+        "$type": "color",
+        "$value": "{3- Colour • base.grey.600.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.grey.600.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.white-a.800.$value}",
+            "Dark mode": "{3- Colour • base.grey.400.$value}"
+          }
+        }
+      },
+      "form-element-border-strong": {
+        "$type": "color",
+        "$value": "{2- Colour • theme.dark-main.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{2- Colour • theme.dark-main.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.white-a.white-ehakivi.$value}",
+            "Dark mode": "{3- Colour • base.grey.50.$value}"
+          }
+        }
+      },
+      "form-element-border-error": {
+        "$type": "color",
+        "$value": "{3- Colour • base.error.500-dark.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.error.500-dark.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.error.500-dark.$value}",
+            "Dark mode": "{3- Colour • base.error.500-dark.$value}"
+          }
+        }
+      },
+      "form-element-text": {
+        "$type": "color",
+        "$value": "{3- Colour • base.grey.900-mustkivi.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.grey.900-mustkivi.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.grey.900-mustkivi.$value}",
+            "Dark mode": "{3- Colour • base.white-a.white-ehakivi.$value}"
+          }
+        }
+      },
+      "form-element-placeholder": {
+        "$type": "color",
+        "$value": "{3- Colour • base.grey.450.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.grey.450.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.grey.450.$value}",
+            "Dark mode": "{3- Colour • base.grey.400.$value}"
+          }
+        }
+      },
+      "search-filter-placeholder": {
+        "$type": "color",
+        "$value": "{3- Colour • base.grey.450.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.grey.450.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.white-a.500.$value}",
+            "Dark mode": "{3- Colour • base.grey.400.$value}"
+          }
+        }
+      },
+      "pressed-overlay-on-light-bg": {
+        "$type": "color",
+        "$value": "{3- Colour • base.grey-a.200.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.grey-a.200.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.white-a.100.$value}",
+            "Dark mode": "{3- Colour • base.white-a.100.$value}"
+          }
+        }
+      },
+      "pressed-overlay-on-dark-bg": {
+        "$type": "color",
+        "$value": "{3- Colour • base.black-a.300.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.black-a.300.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.white-a.100.$value}",
+            "Dark mode": "{3- Colour • base.white-a.100.$value}"
+          }
+        }
+      },
+      "table-active": {
+        "$type": "color",
+        "$value": "{3- Colour • base.grey-a.50.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.grey-a.50.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.white-a.50.$value}",
+            "Dark mode": "{3- Colour • base.white-a.50.$value}"
+          }
+        }
+      },
+      "shadow": {
+        "$type": "color",
+        "$value": {
+          "r": 14,
+          "g": 23,
+          "b": 42,
+          "a": 0.08
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": {
+              "r": 14,
+              "g": 23,
+              "b": 42,
+              "a": 0.08
+            },
+            "Bold -> CTA sections & present": {
+              "r": 14,
+              "g": 23,
+              "b": 42,
+              "a": 0.1
+            },
+            "Dark mode": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 0.08
+            }
+          }
+        }
+      },
+      "tabs-panel-backdrop": {
+        "$type": "color",
+        "$value": "{3- Colour • base.grey.150.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{3- Colour • base.grey.150.$value}",
+            "Bold -> CTA sections & present": {
+              "components": "{2- Colour • theme.dark-main.$value}",
+              "alpha": "50%"
+            },
+            "Dark mode": "{3- Colour • base.grey.900-mustkivi.$value}"
+          }
+        }
+      }
+    },
+    "Illustrations": {
+      "main": {
+        "$type": "color",
+        "$value": "{2- Colour • theme.Illustrations.main.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{2- Colour • theme.Illustrations.main.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.white-a.white-ehakivi.$value}",
+            "Dark mode": "{2- Colour • theme.Illustrations.light.$value}"
+          }
+        }
+      },
+      "dark": {
+        "$type": "color",
+        "$value": "{2- Colour • theme.Illustrations.dark.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{2- Colour • theme.Illustrations.dark.$value}",
+            "Bold -> CTA sections & present": "{2- Colour • theme.Illustrations.highlight.$value}",
+            "Dark mode": "{2- Colour • theme.Illustrations.dark.$value}"
+          }
+        }
+      },
+      "light": {
+        "$type": "color",
+        "$value": "{2- Colour • theme.Illustrations.light.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{2- Colour • theme.Illustrations.light.$value}",
+            "Bold -> CTA sections & present": "{2- Colour • theme.Illustrations.dark.$value}",
+            "Dark mode": "{2- Colour • theme.Illustrations.light.$value}"
+          }
+        }
+      },
+      "highlight": {
+        "$type": "color",
+        "$value": "{2- Colour • theme.Illustrations.highlight.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{2- Colour • theme.Illustrations.highlight.$value}",
+            "Bold -> CTA sections & present": "{2- Colour • theme.Illustrations.accent.$value}",
+            "Dark mode": "{2- Colour • theme.Illustrations.highlight.$value}"
+          }
+        }
+      },
+      "dark-on-highlight": {
+        "$type": "color",
+        "$value": "{2- Colour • theme.Illustrations.main.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{2- Colour • theme.Illustrations.main.$value}",
+            "Bold -> CTA sections & present": "{2- Colour • theme.Illustrations.highlight.$value}",
+            "Dark mode": "{2- Colour • theme.Illustrations.main.$value}"
+          }
+        }
+      },
+      "accent": {
+        "$type": "color",
+        "$value": "{2- Colour • theme.Illustrations.accent.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{2- Colour • theme.Illustrations.accent.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.brand.bays.narva.$value}",
+            "Dark mode": "{2- Colour • theme.Illustrations.accent.$value}"
+          }
+        }
+      }
+    },
+    "graph(experimental)": {
+      "primary": {
+        "$type": "color",
+        "$value": "{2- Colour • theme.dark-main.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{2- Colour • theme.dark-main.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.white-a.white-ehakivi.$value}",
+            "Dark mode": "{3- Colour • base.white-a.white-ehakivi.$value}"
+          }
+        }
+      },
+      "highlight": {
+        "$type": "color",
+        "$value": "{2- Colour • theme.highlight.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{2- Colour • theme.highlight.$value}",
+            "Bold -> CTA sections & present": "{2- Colour • theme.accent.$value}",
+            "Dark mode": "{2- Colour • theme.accent.$value}"
+          }
+        }
+      }
+    },
+    "map(experimental)": {
+      "primary": {
+        "$type": "color",
+        "$value": "{2- Colour • theme.dark-main.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{2- Colour • theme.dark-main.$value}",
+            "Bold -> CTA sections & present": "{3- Colour • base.white-a.white-ehakivi.$value}",
+            "Dark mode": "{3- Colour • base.white-a.white-ehakivi.$value}"
+          }
+        }
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{2- Colour • theme.dark-darkest.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{2- Colour • theme.dark-darkest.$value}",
+            "Bold -> CTA sections & present": "{2- Colour • theme.light-contrast.$value}",
+            "Dark mode": "{3- Colour • base.white-a.700.$value}"
+          }
+        }
+      },
+      "tertiary": {
+        "$type": "color",
+        "$value": "{2- Colour • theme.highlight.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{2- Colour • theme.highlight.$value}",
+            "Bold -> CTA sections & present": "{2- Colour • theme.light-main.$value}",
+            "Dark mode": "{2- Colour • theme.light-main.$value}"
+          }
+        }
+      },
+      "accent": {
+        "$type": "color",
+        "$value": "{2- Colour • theme.accent.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{2- Colour • theme.accent.$value}",
+            "Bold -> CTA sections & present": "{2- Colour • theme.accent.$value}",
+            "Dark mode": "{2- Colour • theme.accent.$value}"
+          }
+        }
+      },
+      "light": {
+        "$type": "color",
+        "$value": "{2- Colour • theme.light-main.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{2- Colour • theme.light-main.$value}",
+            "Bold -> CTA sections & present": "{2- Colour • theme.highlight.$value}",
+            "Dark mode": "{3- Colour • base.grey.600.$value}"
+          }
+        }
+      },
+      "light 2": {
+        "$type": "color",
+        "$value": "{2- Colour • theme.light-lightest.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{2- Colour • theme.light-lightest.$value}",
+            "Bold -> CTA sections & present": "{2- Colour • theme.dark-darkest.$value}",
+            "Dark mode": "{3- Colour • base.grey.600.$value}"
+          }
+        }
+      },
+      "additional": {
+        "$type": "color",
+        "$value": "{2- Colour • theme.light-contrast.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Default": "{2- Colour • theme.light-contrast.$value}",
+            "Bold -> CTA sections & present": "{2- Colour • theme.dark-darkest.$value}",
+            "Dark mode": "{3- Colour • base.grey.600.$value}"
+          }
+        }
+      }
+    },
+    "$extensions": {
+      "tokens-bruecke-meta": {
+        "useDTCG": true,
+        "spec": "https://www.designtokens.org/tr/2025.10/format/",
+        "colorMode": "rgba-object",
+        "variableCollections": [
+          "4. Sizes (Tailwind CSS)",
+          "Typography & container • base",
+          "7. Device",
+          "5. Stroke",
+          "2. Colour • theme",
+          "1. Colour • mode",
+          "3. Colour • base",
+          "6. Blur",
+          "5. Opacity (Tailwind CSS)",
+          "6. Border radius (Tailwind CSS)"
+        ],
+        "createdAt": "2026-11-23T18:05:39.925Z"
+      }
+    }
+  }
+}

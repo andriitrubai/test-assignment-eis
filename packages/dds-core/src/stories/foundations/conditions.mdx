@@ -1,0 +1,31 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+import { conditions } from "../data";
+
+<Meta title="Foundations/Conditions" />
+
+# Conditions
+
+Conditions the preset adds on top of `@pandacss/preset-base`, from `src/conditions/`. Color modes switch the semantic
+colors. React Aria conditions match the `data-*` state attributes React Aria Components set, next to the native
+pseudo-classes.
+
+<table>
+  <thead>
+    <tr>
+      <th>Condition</th>
+      <th>Selector</th>
+    </tr>
+  </thead>
+  <tbody>
+    {conditions.map((condition) => (
+      <tr key={condition.name}>
+        <td>
+          <code>_{condition.name}</code>
+        </td>
+        <td>
+          <code>{condition.selector}</code>
+        </td>
+      </tr>
+    ))}
+  </tbody>
+</table>

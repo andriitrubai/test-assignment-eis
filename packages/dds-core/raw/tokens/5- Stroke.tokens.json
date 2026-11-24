@@ -1,0 +1,180 @@
+{
+  "5- Stroke": {
+    "stroke-0": {
+      "$type": "dimension",
+      "$value": {
+        "value": 0,
+        "unit": "px"
+      },
+      "$description": "",
+      "scopes": ["STROKE_FLOAT"],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "stroke-1 • 12px icon": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1,
+        "unit": "px"
+      },
+      "$description": "icon:12px",
+      "scopes": ["STROKE_FLOAT"],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "stroke-[1-17] • 14px icon": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1.17,
+        "unit": "px"
+      },
+      "$description": "icon:14px",
+      "scopes": ["STROKE_FLOAT"],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "stroke-[1-33] • 16px icon": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1.33,
+        "unit": "px"
+      },
+      "$description": "icon:16px",
+      "scopes": ["STROKE_FLOAT"],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "stroke-[1-5] • 18px icon": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1.5,
+        "unit": "px"
+      },
+      "$description": "icon:18px",
+      "scopes": ["STROKE_FLOAT"],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "stroke-[1-67] • 20px icon": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1.67,
+        "unit": "px"
+      },
+      "$description": "icon:20px",
+      "scopes": ["STROKE_FLOAT"],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "stroke-[1-83] • 22px icon": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1.83,
+        "unit": "px"
+      },
+      "$description": "icon:22px",
+      "scopes": ["STROKE_FLOAT"],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "stroke-2 • 24px icon": {
+      "$type": "dimension",
+      "$value": {
+        "value": 2,
+        "unit": "px"
+      },
+      "$description": "icon:24px",
+      "scopes": ["STROKE_FLOAT"],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "stroke-[2-17] • 26px icon": {
+      "$type": "dimension",
+      "$value": {
+        "value": 2.17,
+        "unit": "px"
+      },
+      "$description": "icon:26px",
+      "scopes": ["STROKE_FLOAT"],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "stroke-[2-33] • 28px icon": {
+      "$type": "dimension",
+      "$value": {
+        "value": 2.33,
+        "unit": "px"
+      },
+      "$description": "icon:28px",
+      "scopes": ["STROKE_FLOAT"],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "stroke-[2-67] • 32px icon": {
+      "$type": "dimension",
+      "$value": {
+        "value": 2.67,
+        "unit": "px"
+      },
+      "$description": "icon:32px",
+      "scopes": ["STROKE_FLOAT"],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "stroke-[3-17] • 38px icon": {
+      "$type": "dimension",
+      "$value": {
+        "value": 3.17,
+        "unit": "px"
+      },
+      "$description": "icon:38px",
+      "scopes": ["STROKE_FLOAT"],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "stroke-[3-33] • 40px icon": {
+      "$type": "dimension",
+      "$value": {
+        "value": 3.33,
+        "unit": "px"
+      },
+      "$description": "icon:40px",
+      "scopes": ["STROKE_FLOAT"],
+      "$extensions": {
+        "mode": {}
+      }
+    },
+    "$extensions": {
+      "tokens-bruecke-meta": {
+        "useDTCG": true,
+        "spec": "https://www.designtokens.org/tr/2025.10/format/",
+        "colorMode": "rgba-object",
+        "variableCollections": [
+          "4. Sizes (Tailwind CSS)",
+          "Typography & container • base",
+          "7. Device",
+          "5. Stroke",
+          "2. Colour • theme",
+          "1. Colour • mode",
+          "3. Colour • base",
+          "6. Blur",
+          "5. Opacity (Tailwind CSS)",
+          "6. Border radius (Tailwind CSS)"
+        ],
+        "createdAt": "2026-11-23T18:05:39.925Z"
+      }
+    }
+  }
+}

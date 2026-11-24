@@ -1,0 +1,77 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+import { TextPreview, TokenTable, TypeSpecimen, resolveStyle } from "@eis/storybook-utils";
+import { deviceColumns, primitiveTokens, semanticTokens, textStyles, tokenIndex } from "../data";
+
+export const text = (property) => (row) => <TextPreview property={property} value={`var(${row.cssVar})`} />;
+
+export const Specimens = ({ group }) =>
+  textStyles
+    .filter((style) => style.segments[0] === group)
+    .map((style) => (
+      <TypeSpecimen
+        key={style.name}
+        name={style.name}
+        style={resolveStyle(style.properties, tokenIndex)}
+        properties={style.properties}
+        description={style.description}
+      />
+    ));
+
+<Meta title="Foundations/Typography" />
+
+# Typography
+
+Font primitives from `src/tokens/primitives/`, responsive typography tokens from `src/tokens/semantic/typography.ts`
+and text styles from `src/styles/text-styles.ts`. Sizes are in rem. Responsive values change from the `xs` breakpoint.
+
+## Font families
+
+<TokenTable rows={primitiveTokens("fonts")} preview={text("fontFamily")} />
+
+## Font sizes
+
+<TokenTable rows={primitiveTokens("fontSizes")} preview={text("fontSize")} />
+
+## Font weights
+
+<TokenTable rows={primitiveTokens("fontWeights")} preview={text("fontWeight")} />
+
+## Line heights
+
+<TokenTable rows={primitiveTokens("lineHeights")} preview={text("lineHeight")} />
+
+## Responsive tokens
+
+Display and heading tokens with a Mobile base value and a Tablet value from `xs`.
+
+### Font sizes
+
+<TokenTable rows={semanticTokens("fontSizes")} baseLabel="Mobile" conditions={deviceColumns} />
+
+### Line heights
+
+<TokenTable rows={semanticTokens("lineHeights")} baseLabel="Mobile" conditions={deviceColumns} />
+
+### Letter spacings
+
+<TokenTable rows={semanticTokens("letterSpacings")} baseLabel="Mobile" conditions={deviceColumns} />
+
+### Font families and weights
+
+<TokenTable rows={[...semanticTokens("fonts"), ...semanticTokens("fontWeights")]} />
+
+## Text styles
+
+Use a text style with `css({ textStyle: "heading.xl" })`. Samples render at the current viewport width.
+
+### Display
+
+<Specimens group="display" />
+
+### Heading
+
+<Specimens group="heading" />
+
+### Text
+
+<Specimens group="text" />

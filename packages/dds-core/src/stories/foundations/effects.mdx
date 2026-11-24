@@ -1,0 +1,64 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+import { ScalePreview, StylePreview, TokenTable, formatValue, resolveStyle } from "@eis/storybook-utils";
+import { colorModeColumns, layerStyles, primitiveTokens, semanticTokens, tokenIndex } from "../data";
+
+<Meta title="Foundations/Effects" />
+
+# Effects
+
+Shadows from `src/tokens/semantic/shadows.ts`, blurs and gradients from `src/tokens/primitives/`, layer styles from
+`src/styles/layer-styles.ts`.
+
+## Shadows
+
+Shadow colors reference mode colors, so each mode column renders its own value.
+
+<TokenTable
+  rows={semanticTokens("shadows")}
+  preview={(row) => <ScalePreview kind="shadow" value={`var(${row.cssVar})`} />}
+  baseLabel="Light"
+  conditions={colorModeColumns}
+/>
+
+## Blurs
+
+<TokenTable
+  rows={primitiveTokens("blurs")}
+  preview={(row) => <ScalePreview kind="blur" value={`var(${row.cssVar})`} />}
+/>
+
+## Layer styles
+
+Use a layer style with `css({ layerStyle: "blur-ui.glass" })`.
+
+<table>
+  <thead>
+    <tr>
+      <th>Layer style</th>
+      <th>Preview</th>
+      <th>Properties</th>
+    </tr>
+  </thead>
+  <tbody>
+    {layerStyles.map((style) => (
+      <tr key={style.name}>
+        <td>
+          <code>{style.name}</code>
+        </td>
+        <td>
+          <StylePreview style={resolveStyle(style.properties, tokenIndex)} />
+        </td>
+        <td>
+          <code>{formatValue(style.properties)}</code>
+        </td>
+      </tr>
+    ))}
+  </tbody>
+</table>
+
+## Gradients
+
+<TokenTable
+  rows={primitiveTokens("gradients")}
+  preview={(row) => <ScalePreview kind="gradient" value={`var(${row.cssVar})`} />}
+/>

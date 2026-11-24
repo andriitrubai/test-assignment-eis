@@ -1,0 +1,1902 @@
+{
+  "3- Colour • base": {
+    "brand": {
+      "bays": {
+        "estonian-blue": {
+          "$type": "color",
+          "$value": {
+            "r": 0,
+            "g": 48,
+            "b": 222,
+            "a": 1
+          },
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "liivi": {
+          "$type": "color",
+          "$value": {
+            "r": 0,
+            "g": 0,
+            "b": 135,
+            "a": 1
+          },
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "paldiski": {
+          "$type": "color",
+          "$value": {
+            "r": 0,
+            "g": 98,
+            "b": 245,
+            "a": 1
+          },
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "narva": {
+          "$type": "color",
+          "$value": {
+            "r": 0,
+            "g": 195,
+            "b": 255,
+            "a": 1
+          },
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "parnu": {
+          "$type": "color",
+          "$value": {
+            "r": 206,
+            "g": 226,
+            "b": 253,
+            "a": 1
+          },
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "haapsalu": {
+          "$type": "color",
+          "$value": {
+            "r": 252,
+            "g": 238,
+            "b": 200,
+            "a": 1
+          },
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {}
+          }
+        }
+      },
+      "parks": {
+        "vilsandi": {
+          "$type": "color",
+          "$value": {
+            "r": 29,
+            "g": 68,
+            "b": 50,
+            "a": 1
+          },
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "matsalu": {
+          "$type": "color",
+          "$value": {
+            "r": 18,
+            "g": 37,
+            "b": 28,
+            "a": 1
+          },
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "lahemaa": {
+          "$type": "color",
+          "$value": {
+            "r": 53,
+            "g": 117,
+            "b": 73,
+            "a": 1
+          },
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "karula": {
+          "$type": "color",
+          "$value": {
+            "r": 202,
+            "g": 225,
+            "b": 34,
+            "a": 1
+          },
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "alutaguse": {
+          "$type": "color",
+          "$value": {
+            "r": 217,
+            "g": 227,
+            "b": 198,
+            "a": 1
+          },
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "soomaa": {
+          "$type": "color",
+          "$value": {
+            "r": 252,
+            "g": 224,
+            "b": 252,
+            "a": 1
+          },
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {}
+          }
+        }
+      },
+      "beaches": {
+        "kabli": {
+          "$type": "color",
+          "$value": {
+            "r": 101,
+            "g": 38,
+            "b": 75,
+            "a": 1
+          },
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "pirita": {
+          "$type": "color",
+          "$value": {
+            "r": 54,
+            "g": 18,
+            "b": 39,
+            "a": 1
+          },
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "võsu": {
+          "$type": "color",
+          "$value": {
+            "r": 175,
+            "g": 66,
+            "b": 102,
+            "a": 1
+          },
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "narva-joesuu": {
+          "$type": "color",
+          "$value": {
+            "r": 255,
+            "g": 117,
+            "b": 75,
+            "a": 1
+          },
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "roosta": {
+          "$type": "color",
+          "$value": {
+            "r": 255,
+            "g": 215,
+            "b": 183,
+            "a": 1
+          },
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "ristna": {
+          "$type": "color",
+          "$value": {
+            "r": 218,
+            "g": 250,
+            "b": 250,
+            "a": 1
+          },
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {}
+          }
+        }
+      },
+      "islands": {
+        "naissaar": {
+          "$type": "color",
+          "$value": {
+            "r": 76,
+            "g": 22,
+            "b": 130,
+            "a": 1
+          },
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "prangli": {
+          "$type": "color",
+          "$value": {
+            "r": 47,
+            "g": 14,
+            "b": 79,
+            "a": 1
+          },
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "abruka": {
+          "$type": "color",
+          "$value": {
+            "r": 155,
+            "g": 83,
+            "b": 189,
+            "a": 1
+          },
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "kihnu": {
+          "$type": "color",
+          "$value": {
+            "r": 252,
+            "g": 94,
+            "b": 199,
+            "a": 1
+          },
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "ruhnu": {
+          "$type": "color",
+          "$value": {
+            "r": 229,
+            "g": 218,
+            "b": 238,
+            "a": 1
+          },
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "aegna": {
+          "$type": "color",
+          "$value": {
+            "r": 218,
+            "g": 250,
+            "b": 218,
+            "a": 1
+          },
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {}
+          }
+        }
+      },
+      "bogs": {
+        "parika": {
+          "$type": "color",
+          "$value": {
+            "r": 25,
+            "g": 79,
+            "b": 118,
+            "a": 1
+          },
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "meenikunno": {
+          "$type": "color",
+          "$value": {
+            "r": 13,
+            "g": 40,
+            "b": 59,
+            "a": 1
+          },
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "marimetsa": {
+          "$type": "color",
+          "$value": {
+            "r": 42,
+            "g": 136,
+            "b": 182,
+            "a": 1
+          },
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "mukri": {
+          "$type": "color",
+          "$value": {
+            "r": 81,
+            "g": 222,
+            "b": 62,
+            "a": 1
+          },
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "kakerdaja": {
+          "$type": "color",
+          "$value": {
+            "r": 186,
+            "g": 230,
+            "b": 232,
+            "a": 1
+          },
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {}
+          }
+        },
+        "viru": {
+          "$type": "color",
+          "$value": {
+            "r": 250,
+            "g": 234,
+            "b": 218,
+            "a": 1
+          },
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {}
+          }
+        }
+      }
+    },
+    "grey": {
+      "50": {
+        "$type": "color",
+        "$value": {
+          "r": 249,
+          "g": 250,
+          "b": 252,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "150": {
+        "$type": "color",
+        "$value": {
+          "r": 233,
+          "g": 239,
+          "b": 245,
+          "a": 1
+        },
+        "$description": "Pahkla",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "200": {
+        "$type": "color",
+        "$value": {
+          "r": 226,
+          "g": 232,
+          "b": 240,
+          "a": 1
+        },
+        "$description": "Hellamaa",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "400": {
+        "$type": "color",
+        "$value": {
+          "r": 148,
+          "g": 163,
+          "b": 184,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "450": {
+        "$type": "color",
+        "$value": {
+          "r": 124,
+          "g": 140,
+          "b": 161,
+          "a": 1
+        },
+        "$description": "input border",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": {
+          "r": 71,
+          "g": 85,
+          "b": 105,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "750": {
+        "$type": "color",
+        "$value": {
+          "r": 46,
+          "g": 58,
+          "b": 77,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "800": {
+        "$type": "color",
+        "$value": {
+          "r": 30,
+          "g": 41,
+          "b": 59,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "850": {
+        "$type": "color",
+        "$value": {
+          "r": 22,
+          "g": 32,
+          "b": 51,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "950": {
+        "$type": "color",
+        "$value": {
+          "r": 2,
+          "g": 6,
+          "b": 23,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "100-pahkla": {
+        "$type": "color",
+        "$value": {
+          "r": 241,
+          "g": 245,
+          "b": 249,
+          "a": 1
+        },
+        "$description": "Pahkla",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "300-hellamaa": {
+        "$type": "color",
+        "$value": {
+          "r": 203,
+          "g": 213,
+          "b": 225,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "500-kabelikivi": {
+        "$type": "color",
+        "$value": {
+          "r": 100,
+          "g": 117,
+          "b": 139,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "700-majakivi": {
+        "$type": "color",
+        "$value": {
+          "r": 61,
+          "g": 75,
+          "b": 94,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "900-mustkivi": {
+        "$type": "color",
+        "$value": {
+          "r": 15,
+          "g": 23,
+          "b": 42,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "black-süsimust": {
+        "$type": "color",
+        "$value": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "grey-a": {
+      "50": {
+        "$type": "color",
+        "$value": {
+          "r": 0,
+          "g": 45,
+          "b": 114,
+          "a": 0.04
+        },
+        "$description": "Pahkla",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "200": {
+        "$type": "color",
+        "$value": {
+          "r": 0,
+          "g": 45,
+          "b": 114,
+          "a": 0.12
+        },
+        "$description": "Hellamaa",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "100-pahkla": {
+        "$type": "color",
+        "$value": {
+          "r": 0,
+          "g": 45,
+          "b": 114,
+          "a": 0.08
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "300-hellamaa": {
+        "$type": "color",
+        "$value": {
+          "r": 0,
+          "g": 45,
+          "b": 114,
+          "a": 0.2
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "error": {
+      "25": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 246,
+          "b": 246,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "100": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 220,
+          "b": 220,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "200": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 211,
+          "b": 211,
+          "a": 1
+        },
+        "$description": "Hellamaa",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": {
+          "r": 180,
+          "g": 26,
+          "b": 26,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "700": {
+        "$type": "color",
+        "$value": {
+          "r": 155,
+          "g": 23,
+          "b": 23,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "50-light": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 235,
+          "b": 235,
+          "a": 1
+        },
+        "$description": "Pahkla",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "500-dark": {
+        "$type": "color",
+        "$value": {
+          "r": 204,
+          "g": 30,
+          "b": 30,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "error-a": {
+      "25": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 35,
+          "b": 35,
+          "a": 0.04
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "100": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 35,
+          "b": 35,
+          "a": 0.16
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "200": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 35,
+          "b": 35,
+          "a": 0.2
+        },
+        "$description": "Hellamaa",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "300": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 35,
+          "b": 35,
+          "a": 0.28
+        },
+        "$description": "Hellamaa",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "50-light": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 35,
+          "b": 35,
+          "a": 0.08
+        },
+        "$description": "Pahkla",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "success": {
+      "25": {
+        "$type": "color",
+        "$value": {
+          "r": 245,
+          "g": 250,
+          "b": 247,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "100": {
+        "$type": "color",
+        "$value": {
+          "r": 214,
+          "g": 237,
+          "b": 221,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "200": {
+        "$type": "color",
+        "$value": {
+          "r": 204,
+          "g": 232,
+          "b": 213,
+          "a": 1
+        },
+        "$description": "Hellamaa",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": {
+          "r": 18,
+          "g": 106,
+          "b": 46,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "700": {
+        "$type": "color",
+        "$value": {
+          "r": 16,
+          "g": 92,
+          "b": 40,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "50-light": {
+        "$type": "color",
+        "$value": {
+          "r": 235,
+          "g": 246,
+          "b": 238,
+          "a": 1
+        },
+        "$description": "Pahkla",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "500-dark": {
+        "$type": "color",
+        "$value": {
+          "r": 21,
+          "g": 121,
+          "b": 52,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "success-a": {
+      "25": {
+        "$type": "color",
+        "$value": {
+          "r": 1,
+          "g": 140,
+          "b": 45,
+          "a": 0.04
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "100": {
+        "$type": "color",
+        "$value": {
+          "r": 1,
+          "g": 140,
+          "b": 45,
+          "a": 0.16
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "200": {
+        "$type": "color",
+        "$value": {
+          "r": 1,
+          "g": 140,
+          "b": 45,
+          "a": 0.2
+        },
+        "$description": "Hellamaa",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "300": {
+        "$type": "color",
+        "$value": {
+          "r": 1,
+          "g": 140,
+          "b": 45,
+          "a": 0.28
+        },
+        "$description": "Hellamaa",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "50-light": {
+        "$type": "color",
+        "$value": {
+          "r": 1,
+          "g": 140,
+          "b": 45,
+          "a": 0.08
+        },
+        "$description": "Pahkla",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "info": {
+      "25": {
+        "$type": "color",
+        "$value": {
+          "r": 240,
+          "g": 246,
+          "b": 254,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "100": {
+        "$type": "color",
+        "$value": {
+          "r": 214,
+          "g": 230,
+          "b": 253,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "200": {
+        "$type": "color",
+        "$value": {
+          "r": 176,
+          "g": 206,
+          "b": 252,
+          "a": 1
+        },
+        "$description": "Hellamaa",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": {
+          "r": 0,
+          "g": 83,
+          "b": 207,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "700": {
+        "$type": "color",
+        "$value": {
+          "r": 0,
+          "g": 71,
+          "b": 179,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "50-light": {
+        "$type": "color",
+        "$value": {
+          "r": 232,
+          "g": 241,
+          "b": 254,
+          "a": 1
+        },
+        "$description": "Pahkla",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "500-dark": {
+        "$type": "color",
+        "$value": {
+          "r": 0,
+          "g": 94,
+          "b": 235,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "info-a": {
+      "25": {
+        "$type": "color",
+        "$value": {
+          "r": 0,
+          "g": 98,
+          "b": 245,
+          "a": 0.04
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "100": {
+        "$type": "color",
+        "$value": {
+          "r": 0,
+          "g": 98,
+          "b": 245,
+          "a": 0.16
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "200": {
+        "$type": "color",
+        "$value": {
+          "r": 0,
+          "g": 98,
+          "b": 245,
+          "a": 0.2
+        },
+        "$description": "Hellamaa",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "300": {
+        "$type": "color",
+        "$value": {
+          "r": 0,
+          "g": 98,
+          "b": 245,
+          "a": 0.28
+        },
+        "$description": "Hellamaa",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "50-light": {
+        "$type": "color",
+        "$value": {
+          "r": 0,
+          "g": 98,
+          "b": 245,
+          "a": 0.08
+        },
+        "$description": "Pahkla",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "warning": {
+      "25": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 250,
+          "b": 245,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "100": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 213,
+          "b": 172,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "200": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 190,
+          "b": 133,
+          "a": 1
+        },
+        "$description": "Hellamaa",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": {
+          "r": 154,
+          "g": 66,
+          "b": 9,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "700": {
+        "$type": "color",
+        "$value": {
+          "r": 110,
+          "g": 58,
+          "b": 15,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "50-light": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 239,
+          "b": 223,
+          "a": 1
+        },
+        "$description": "Pahkla",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "500-dark": {
+        "$type": "color",
+        "$value": {
+          "r": 194,
+          "g": 80,
+          "b": 0,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "warning-a": {
+      "25": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 126,
+          "b": 0,
+          "a": 0.04
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "100": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 126,
+          "b": 0,
+          "a": 0.16
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "200": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 126,
+          "b": 0,
+          "a": 0.24
+        },
+        "$description": "Hellamaa",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "300": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 126,
+          "b": 0,
+          "a": 0.32
+        },
+        "$description": "Hellamaa",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "50-light": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 126,
+          "b": 0,
+          "a": 0.08
+        },
+        "$description": "Pahkla",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "white-a": {
+      "50": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 0.08
+        },
+        "$description": "Pahkla",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "100": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 0.12
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "200": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 0.2
+        },
+        "$description": "Hellamaa",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "300": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 0.3
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "400": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 0.4
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "500": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 0.5
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 0.6
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "700": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 0.7
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "800": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 0.8
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "900": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 0.9
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "950": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 0.95
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "white-ehakivi": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "accessibility": {
+      "focus": {
+        "$type": "color",
+        "$value": {
+          "r": 51,
+          "g": 129,
+          "b": 247,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "focus-inverted": {
+        "$type": "color",
+        "$value": {
+          "r": 252,
+          "g": 237,
+          "b": 197,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "black-a": {
+      "50": {
+        "$type": "color",
+        "$value": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 0.08
+        },
+        "$description": "Pahkla",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "300": {
+        "$type": "color",
+        "$value": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 0.3
+        },
+        "$description": "Pahkla",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "500": {
+        "$type": "color",
+        "$value": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 0.5
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "other": {
+      "grey-900-a-0": {
+        "$type": "color",
+        "$value": {
+          "r": 15,
+          "g": 23,
+          "b": 42,
+          "a": 0
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "grey-850-a-0": {
+        "$type": "color",
+        "$value": {
+          "r": 22,
+          "g": 32,
+          "b": 51,
+          "a": 0
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "white-a-0": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 0
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "pahkla-a-0": {
+        "$type": "color",
+        "$value": {
+          "r": 241,
+          "g": 245,
+          "b": 249,
+          "a": 0
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "yellow": {
+      "25": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 252,
+          "b": 242,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "100": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 233,
+          "b": 172,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "200": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 220,
+          "b": 122,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": {
+          "r": 143,
+          "g": 92,
+          "b": 20,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "700": {
+        "$type": "color",
+        "$value": {
+          "r": 110,
+          "g": 69,
+          "b": 15,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "800": {
+        "$type": "color",
+        "$value": {
+          "r": 87,
+          "g": 54,
+          "b": 8,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "50-light": {
+        "$type": "color",
+        "$value": {
+          "r": 255,
+          "g": 246,
+          "b": 219,
+          "a": 1
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "yellow-a": {
+      "25": {
+        "$type": "color",
+        "$value": {
+          "r": 254,
+          "g": 187,
+          "b": 0,
+          "a": 0.04
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "100": {
+        "$type": "color",
+        "$value": {
+          "r": 254,
+          "g": 187,
+          "b": 0,
+          "a": 0.18
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "200": {
+        "$type": "color",
+        "$value": {
+          "r": 254,
+          "g": 187,
+          "b": 0,
+          "a": 0.26
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "300": {
+        "$type": "color",
+        "$value": {
+          "r": 254,
+          "g": 187,
+          "b": 0,
+          "a": 0.34
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      },
+      "50-light": {
+        "$type": "color",
+        "$value": {
+          "r": 254,
+          "g": 187,
+          "b": 0,
+          "a": 0.08
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {}
+        }
+      }
+    },
+    "$extensions": {
+      "tokens-bruecke-meta": {
+        "useDTCG": true,
+        "spec": "https://www.designtokens.org/tr/2025.10/format/",
+        "colorMode": "rgba-object",
+        "variableCollections": [
+          "4. Sizes (Tailwind CSS)",
+          "Typography & container • base",
+          "7. Device",
+          "5. Stroke",
+          "2. Colour • theme",
+          "1. Colour • mode",
+          "3. Colour • base",
+          "6. Blur",
+          "5. Opacity (Tailwind CSS)",
+          "6. Border radius (Tailwind CSS)"
+        ],
+        "createdAt": "2026-11-23T18:05:39.925Z"
+      }
+    }
+  }
+}

@@ -1,0 +1,1060 @@
+{
+  "Typography-styles": {
+    "Heading": {
+      "heading-max": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{7- Device.heading-max.font-family.$value}",
+          "fontWeight": 400,
+          "fontStyle": "normal",
+          "fontSize": "{7- Device.heading-max.font-size.$value}",
+          "lineHeight": "{7- Device.heading-max.line-height.$value}",
+          "letterSpacing": "{7- Device.heading-max.letter-spacing.$value}",
+          "paragraphSpacing": "{7- Device.heading-max.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:35c22da47907b9b2918da794671712ae92e68e94,"
+        }
+      },
+      "heading-xxl": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{7- Device.heading-xxl.font-family.$value}",
+          "fontWeight": 400,
+          "fontStyle": "normal",
+          "fontSize": "{7- Device.heading-xxl.font-size.$value}",
+          "lineHeight": "{7- Device.heading-xxl.line-height.$value}",
+          "letterSpacing": "{7- Device.heading-xxl.letter-spacing.$value}",
+          "paragraphSpacing": "{7- Device.heading-xxl.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:e99bc8b1f738a3f495aa84b6182b3c65f073b9fc,"
+        }
+      },
+      "heading-xl": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{7- Device.heading-xl.font-family.$value}",
+          "fontWeight": "{Typography & container • base.font-weight.normal.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{7- Device.heading-xl.font-size.$value}",
+          "lineHeight": "{7- Device.heading-xl.line-height.$value}",
+          "letterSpacing": "{7- Device.heading-xl.letter-spacing.$value}",
+          "paragraphSpacing": "{7- Device.heading-xl.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:b5eeba908f6c39a2bc3a05ae0872826f8941d52d,"
+        }
+      },
+      "heading-lg (new)": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{7- Device.heading-md.font-family.$value}",
+          "fontWeight": "{7- Device.heading-md.font-weight.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{7- Device.heading-lg(new).font-size.$value}",
+          "lineHeight": "{7- Device.heading-lg(new).line-height.$value}",
+          "letterSpacing": "{7- Device.heading-md.letter-spacing.$value}",
+          "paragraphSpacing": "{7- Device.heading-md.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:0118a8cb0df6cdb79575880de9a9dd6b387c77be,"
+        }
+      },
+      "heading-md": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{7- Device.heading-md.font-family.$value}",
+          "fontWeight": "{7- Device.heading-md.font-weight.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{7- Device.heading-md.font-size.$value}",
+          "lineHeight": "{7- Device.heading-md.line-height.$value}",
+          "letterSpacing": "{7- Device.heading-md.letter-spacing.$value}",
+          "paragraphSpacing": "{7- Device.heading-md.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:ae1aa1cb64da519da9f5612886d35e8d080cc3b6,"
+        }
+      },
+      "heading-sm": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{7- Device.heading-sm.font-family.$value}",
+          "fontWeight": "{7- Device.heading-sm.font-weight.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{7- Device.heading-sm.font-size.$value}",
+          "lineHeight": "{7- Device.heading-sm.line-height.$value}",
+          "letterSpacing": "{7- Device.heading-sm.letter-spacing.$value}",
+          "paragraphSpacing": "{7- Device.heading-sm.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:8aaa87e0a860fd63c16af302132cd34cd63aa10a,"
+        }
+      },
+      "heading-xs": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{7- Device.heading-sm.font-family.$value}",
+          "fontWeight": "{7- Device.heading-sm.font-weight.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.xl.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.xl.line-height.$value}",
+          "letterSpacing": "{7- Device.heading-sm.letter-spacing.$value}",
+          "paragraphSpacing": "{Typography & container • base.text.xl.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:424ea5e9124d7474f45768b480c66fdc901f8afe,"
+        }
+      },
+      "heading-xxs": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{7- Device.heading-sm.font-family.$value}",
+          "fontWeight": "{7- Device.heading-sm.font-weight.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.lg.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.lg.line-height.$value}",
+          "letterSpacing": "{7- Device.heading-sm.letter-spacing.$value}",
+          "paragraphSpacing": "{Typography & container • base.text.lg.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:f1b16c0690dbd43d2e94134dcec9aa9c6ccb0f23,"
+        }
+      }
+    },
+    "Text-2xl": {
+      "normal": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": "{Typography & container • base.font-weight.normal.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.3xl.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.3xl.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.3xl.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:54f111c92a21c4f66715fab4fdeb5112e567065f,"
+        }
+      },
+      "bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": "{Typography & container • base.font-weight.bold.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.3xl.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.3xl.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.3xl.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:39a44bd35e27f71ab54cd6781d6efc6d9b8a2f98,"
+        }
+      },
+      "bold underline": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": "{Typography & container • base.font-weight.bold.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.3xl.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.3xl.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.3xl.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "UNDERLINE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:11dda8c24366ea80fedd83438ffd9cfe69493e01,"
+        }
+      },
+      "italic": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": 400,
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.3xl.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.3xl.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.3xl.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:3a5894c823838bb9701d1d66534c4baea0821074,"
+        }
+      },
+      "underline": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": "{Typography & container • base.font-weight.normal.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.3xl.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.3xl.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.3xl.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "UNDERLINE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:70179195a959731ea1b9d41439cf4a9a0d378f2c,"
+        }
+      }
+    },
+    "Text-xl": {
+      "normal": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": "{Typography & container • base.font-weight.normal.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.xl.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.xl.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.xl.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:b6a33b6eccc8ee6c7c91d27b4ab4e1e7e6bf5065,"
+        }
+      },
+      "bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": "{Typography & container • base.font-weight.bold.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.xl.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.xl.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.xl.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:a6b604fec3417dd43d676b5117a6bff4ed26b99f,"
+        }
+      },
+      "bold underline": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": "{Typography & container • base.font-weight.bold.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.xl.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.xl.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.xl.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "UNDERLINE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:6dd60970a07e564f5f80568f66d5c94e2778918f,"
+        }
+      },
+      "italic": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": 400,
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.xl.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.xl.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.xl.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:24f5d51f88e80571461dc57fd6b0ccf9f2038954,"
+        }
+      },
+      "underline": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": "{Typography & container • base.font-weight.normal.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.xl.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.xl.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.xl.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "UNDERLINE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:3356702b7f2a602a018d7ee2b473b9a4cb99a41e,"
+        }
+      }
+    },
+    "Text-lg": {
+      "normal": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": "{Typography & container • base.font-weight.normal.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.lg.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.lg.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.lg.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:b10b1cc978450540877ae9e9f77bf295a6c6dcec,"
+        }
+      },
+      "bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": "{Typography & container • base.font-weight.bold.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.lg.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.lg.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.lg.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:a68f5fa3e68e3aa8846414f754b0154d6a65f05e,"
+        }
+      },
+      "bold underline": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": "{Typography & container • base.font-weight.bold.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.lg.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.lg.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.lg.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "UNDERLINE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:5bd982d67ed1aa2d90e2af8f65f829aa4d5be08a,"
+        }
+      },
+      "italic": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": 400,
+          "fontStyle": "italic",
+          "fontSize": "{Typography & container • base.text.lg.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.lg.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.lg.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:5d800833109609dee70c5084c6e480b183727707,"
+        }
+      },
+      "underline": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": "{Typography & container • base.font-weight.normal.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.lg.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.lg.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.lg.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "UNDERLINE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:fcfeef08b7b362ef7247438a251801bc1f5f7288,"
+        }
+      }
+    },
+    "Text-base": {
+      "normal": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": "{Typography & container • base.font-weight.normal.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.base.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.base.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.base.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:5992f09a8da0ea64ddcaacd7bf73ce81a1095bce,"
+        }
+      },
+      "bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": "{Typography & container • base.font-weight.bold.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.base.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.base.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.base.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:8ff651b49878823cb034ac670885b8ce498ed74b,"
+        }
+      },
+      "bold underline": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": "{Typography & container • base.font-weight.bold.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.base.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.base.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.base.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "UNDERLINE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:4ab4d6a82b6561b9896bfbb98e57ea9c65dea79e,"
+        }
+      },
+      "italic": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": 400,
+          "fontStyle": "italic",
+          "fontSize": "{Typography & container • base.text.base.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.base.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.base.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:131494bdcf37fc845e391987fd896fd86eb3b520,"
+        }
+      },
+      "underline": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": "{Typography & container • base.font-weight.normal.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.base.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.base.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.base.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "UNDERLINE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:d3622d7bb150f3d2ee91f2753bc405b9ed4a166c,"
+        }
+      }
+    },
+    "Text-sm": {
+      "normal": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": "{Typography & container • base.font-weight.normal.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.sm.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.sm.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.sm.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:b4b1ca91cca05e6035894c0eefd233dc39e015db,"
+        }
+      },
+      "bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": "{Typography & container • base.font-weight.bold.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.sm.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.sm.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.sm.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:c32ebc108fdec762ff85f3e9936f70e0bda9dfa3,"
+        }
+      },
+      "bold underline": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": "{Typography & container • base.font-weight.bold.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.sm.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.sm.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.sm.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "UNDERLINE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:6a8e9b6bf8fe1651c5a7c898a8a5c8aafd0b2935,"
+        }
+      },
+      "italic": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": 400,
+          "fontStyle": "italic",
+          "fontSize": "{Typography & container • base.text.sm.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.sm.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.sm.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:02898932bde23799b3b497724aae23b36455635a,"
+        }
+      },
+      "underline": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": "{Typography & container • base.font-weight.normal.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.sm.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.sm.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.sm.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "UNDERLINE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:4c5051bd5a78cb973733a338545176da9da1ea4a,"
+        }
+      },
+      "UPPERCASE": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": 700,
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.sm.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.sm.line-height.$value}",
+          "letterSpacing": {
+            "value": 0.20000000298023224,
+            "unit": "px"
+          },
+          "paragraphSpacing": "{Typography & container • base.text.sm.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "UPPER"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:01ef96b961a127597b08b54dcb56aa871927519a,"
+        }
+      }
+    },
+    "Text-xs": {
+      "normal": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": "{Typography & container • base.font-weight.normal.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.xs.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.xs.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.xs.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:ec0fa90e90f67716ec0b1a0f1311123815f03d19,"
+        }
+      },
+      "bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": "{Typography & container • base.font-weight.bold.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.xs.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.xs.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.xs.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:c436e3dcae6ceb212d5a89c2aff1ac7530aa7a6d,"
+        }
+      },
+      "bold underline": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": "{Typography & container • base.font-weight.bold.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.xs.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.xs.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.xs.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "UNDERLINE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:f343194e346a83cc9a2fee76ff8caf09fc8d5d15,"
+        }
+      },
+      "italic": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": 400,
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.xs.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.xs.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.xs.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:5e8bd2814b98ae5e96419e0550fac4c8616c2144,"
+        }
+      },
+      "underline": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": "{Typography & container • base.font-weight.normal.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.xs.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.xs.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.xs.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "UNDERLINE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:8fef7f7baa9f054778a02b0a748d64575d0bb143,"
+        }
+      },
+      "UPPERCASE": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": "{Typography & container • base.font-weight.bold.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.xs.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.xs.line-height.$value}",
+          "letterSpacing": "0.5%",
+          "paragraphSpacing": "{Typography & container • base.text.xs.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "UPPER"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:f44c4b5e09947932ec56928b46ebac5363c99140,"
+        }
+      },
+      "Kbd-symbols": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-keyboard-symbols.$value}",
+          "fontWeight": "{Typography & container • base.font-weight.normal.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.xs.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.xs.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.xs.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "Used only in Kbd component in order to show keyboard symbols properly. Aino does not support all symbols.",
+        "$extensions": {
+          "styleId": "S:c77f50b2bafc0b041373c4c00ef906d2e8c3262e,"
+        }
+      }
+    },
+    "Text-xxs": {
+      "normal": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": "{Typography & container • base.font-weight.normal.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.xxs.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.xxs.line-height.$value}",
+          "letterSpacing": "0%",
+          "paragraphSpacing": "{Typography & container • base.text.xs.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "Avoid. DS only",
+        "$extensions": {
+          "styleId": "S:ac55b3ff19f442048a7d7ec3fa74d6e34d34d02a,"
+        }
+      },
+      "UPPERCASE": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Typography & container • base.font.font-sans.$value}",
+          "fontWeight": "{Typography & container • base.font-weight.bold.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{Typography & container • base.text.xxs.font-size.$value}",
+          "lineHeight": "{Typography & container • base.text.xxs.line-height.$value}",
+          "letterSpacing": "1%",
+          "paragraphSpacing": "{Typography & container • base.text.xs.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "UPPER"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:2345e5b7f0753c5357a2ce4ada50dae536707d67,"
+        }
+      }
+    },
+    "Display": {
+      "display-max": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{7- Device.display-max.font-family.$value}",
+          "fontWeight": 400,
+          "fontStyle": "normal",
+          "fontSize": "{7- Device.display-max.font-size.$value}",
+          "lineHeight": "{7- Device.display-max.line-height.$value}",
+          "letterSpacing": "{7- Device.display-max.letter-spacing.$value}",
+          "paragraphSpacing": "{7- Device.heading-max.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:e883d3eb3afbd5834b3542ed91390a9a17ea2064,"
+        }
+      },
+      "display-md": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{7- Device.display-md.font-family.$value}",
+          "fontWeight": 400,
+          "fontStyle": "normal",
+          "fontSize": "{7- Device.display-md.font-size.$value}",
+          "lineHeight": "{7- Device.display-md.line-height.$value}",
+          "letterSpacing": "{7- Device.display-md.letter-spacing.$value}",
+          "paragraphSpacing": "{7- Device.heading-xxl.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:b55ce77521629264d8b6609a6b6eb7adfd81d78e,"
+        }
+      },
+      "display-sm": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{7- Device.display-md.font-family.$value}",
+          "fontWeight": "{Typography & container • base.font-weight.normal.$value}",
+          "fontStyle": "normal",
+          "fontSize": "{7- Device.display-sm.font-size.$value}",
+          "lineHeight": "{7- Device.display-sm.line-height.$value}",
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "paragraphSpacing": "{7- Device.heading-xxl.font-size.$value}",
+          "paragraphIndent": {
+            "value": 0,
+            "unit": "px"
+          },
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL"
+        },
+        "$description": "",
+        "$extensions": {
+          "styleId": "S:18851e0f04a0baf8b8aa5297e8728b34e6c05130,"
+        }
+      }
+    },
+    "$extensions": {
+      "tokens-bruecke-meta": {
+        "useDTCG": true,
+        "spec": "https://www.designtokens.org/tr/2025.10/format/",
+        "colorMode": "rgba-object",
+        "variableCollections": [
+          "4. Sizes (Tailwind CSS)",
+          "Typography & container • base",
+          "7. Device",
+          "5. Stroke",
+          "2. Colour • theme",
+          "1. Colour • mode",
+          "3. Colour • base",
+          "6. Blur",
+          "5. Opacity (Tailwind CSS)",
+          "6. Border radius (Tailwind CSS)"
+        ],
+        "createdAt": "2026-11-23T18:05:39.925Z"
+      }
+    }
+  }
+}

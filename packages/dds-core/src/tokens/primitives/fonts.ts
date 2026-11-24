@@ -1,5 +1,6 @@
 import { defineTokens } from "@pandacss/dev";
 
 export const fonts = defineTokens.fonts({
-  body: { value: "Aino, system-ui, sans-serif" },
+  sans: { value: "Aino, sans-serif" },
+  "keyboard-symbols": { value: "Inter, sans-serif" },
 });

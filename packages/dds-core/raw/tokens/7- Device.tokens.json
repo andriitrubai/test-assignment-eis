@@ -1,0 +1,1101 @@
+{
+  "7- Device": {
+    "heading-max": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{Typography & container • base.font.font-sans.$value}",
+        "$description": "",
+        "scopes": ["FONT_FAMILY"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.font.font-sans.$value}",
+            "Tablet": "{Typography & container • base.font.font-sans.$value}",
+            "Mobile": "{Typography & container • base.font.font-sans.$value}"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{Typography & container • base.text.12xl.font-size.$value}",
+        "$description": "",
+        "scopes": ["FONT_SIZE"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.text.12xl.font-size.$value}",
+            "Tablet": "{Typography & container • base.text.12xl.font-size.$value}",
+            "Mobile": "{Typography & container • base.text.9xl.font-size.$value}"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{Typography & container • base.text.12xl.line-height.$value}",
+        "$description": "",
+        "scopes": ["LINE_HEIGHT"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.text.12xl.line-height.$value}",
+            "Tablet": "{Typography & container • base.text.12xl.line-height.$value}",
+            "Mobile": "{Typography & container • base.text.9xl.line-height.$value}"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{Typography & container • base.font-weight.headline.$value}",
+        "$description": "",
+        "scopes": ["FONT_WEIGHT"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.font-weight.headline.$value}",
+            "Tablet": "{Typography & container • base.font-weight.headline.$value}",
+            "Mobile": "{Typography & container • base.font-weight.headline.$value}"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": {
+          "value": -1,
+          "unit": "px"
+        },
+        "$description": "",
+        "scopes": ["LETTER_SPACING"],
+        "$extensions": {
+          "mode": {
+            "Desktop": {
+              "value": -1,
+              "unit": "px"
+            },
+            "Tablet": {
+              "value": -1,
+              "unit": "px"
+            },
+            "Mobile": {
+              "value": -0.2,
+              "unit": "px"
+            }
+          }
+        }
+      }
+    },
+    "heading-xxl": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{Typography & container • base.font.font-sans.$value}",
+        "$description": "",
+        "scopes": ["FONT_FAMILY"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.font.font-sans.$value}",
+            "Tablet": "{Typography & container • base.font.font-sans.$value}",
+            "Mobile": "{Typography & container • base.font.font-sans.$value}"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{Typography & container • base.text.11xl.font-size.$value}",
+        "$description": "",
+        "scopes": ["FONT_SIZE"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.text.11xl.font-size.$value}",
+            "Tablet": "{Typography & container • base.text.11xl.font-size.$value}",
+            "Mobile": "{Typography & container • base.text.7xl.font-size.$value}"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{Typography & container • base.text.11xl.line-height.$value}",
+        "$description": "",
+        "scopes": ["LINE_HEIGHT"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.text.11xl.line-height.$value}",
+            "Tablet": "{Typography & container • base.text.11xl.line-height.$value}",
+            "Mobile": "{Typography & container • base.text.7xl.line-height.$value}"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{Typography & container • base.font-weight.headline.$value}",
+        "$description": "",
+        "scopes": ["FONT_WEIGHT"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.font-weight.headline.$value}",
+            "Tablet": "{Typography & container • base.font-weight.headline.$value}",
+            "Mobile": "{Typography & container • base.font-weight.headline.$value}"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": {
+          "value": -0.5,
+          "unit": "px"
+        },
+        "$description": "",
+        "scopes": ["LETTER_SPACING"],
+        "$extensions": {
+          "mode": {
+            "Desktop": {
+              "value": -0.5,
+              "unit": "px"
+            },
+            "Tablet": {
+              "value": -0.5,
+              "unit": "px"
+            },
+            "Mobile": {
+              "value": -0.1,
+              "unit": "px"
+            }
+          }
+        }
+      }
+    },
+    "heading-xl": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{Typography & container • base.font.font-sans.$value}",
+        "$description": "",
+        "scopes": ["FONT_FAMILY"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.font.font-sans.$value}",
+            "Tablet": "{Typography & container • base.font.font-sans.$value}",
+            "Mobile": "{Typography & container • base.font.font-sans.$value}"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{Typography & container • base.text.8xl.font-size.$value}",
+        "$description": "",
+        "scopes": ["FONT_SIZE"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.text.8xl.font-size.$value}",
+            "Tablet": "{Typography & container • base.text.8xl.font-size.$value}",
+            "Mobile": "{Typography & container • base.text.6xl(new).font-size.$value}"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{Typography & container • base.text.8xl.line-height.$value}",
+        "$description": "",
+        "scopes": ["LINE_HEIGHT"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.text.8xl.line-height.$value}",
+            "Tablet": "{Typography & container • base.text.8xl.line-height.$value}",
+            "Mobile": "{Typography & container • base.text.6xl(new).line-height.$value}"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{Typography & container • base.font-weight.normal.$value}",
+        "$description": "",
+        "scopes": ["FONT_WEIGHT"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.font-weight.normal.$value}",
+            "Tablet": "{Typography & container • base.font-weight.normal.$value}",
+            "Mobile": "{Typography & container • base.font-weight.normal.$value}"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": {
+          "value": 0,
+          "unit": "px"
+        },
+        "$description": "",
+        "scopes": ["LETTER_SPACING"],
+        "$extensions": {
+          "mode": {
+            "Desktop": {
+              "value": 0,
+              "unit": "px"
+            },
+            "Tablet": {
+              "value": 0,
+              "unit": "px"
+            },
+            "Mobile": {
+              "value": 0,
+              "unit": "px"
+            }
+          }
+        }
+      }
+    },
+    "heading-lg(new)": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{Typography & container • base.font.font-sans.$value}",
+        "$description": "",
+        "scopes": ["FONT_FAMILY"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.font.font-sans.$value}",
+            "Tablet": "{Typography & container • base.font.font-sans.$value}",
+            "Mobile": "{Typography & container • base.font.font-sans.$value}"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{Typography & container • base.text.6xl(new).font-size.$value}",
+        "$description": "",
+        "scopes": ["FONT_SIZE"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.text.6xl(new).font-size.$value}",
+            "Tablet": "{Typography & container • base.text.6xl(new).font-size.$value}",
+            "Mobile": "{Typography & container • base.text.5xl.font-size.$value}"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{Typography & container • base.text.6xl(new).line-height.$value}",
+        "$description": "",
+        "scopes": ["LINE_HEIGHT"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.text.6xl(new).line-height.$value}",
+            "Tablet": "{Typography & container • base.text.6xl(new).line-height.$value}",
+            "Mobile": "{Typography & container • base.text.5xl.line-height.$value}"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{Typography & container • base.font-weight.normal.$value}",
+        "$description": "",
+        "scopes": ["FONT_WEIGHT"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.font-weight.normal.$value}",
+            "Tablet": "{Typography & container • base.font-weight.normal.$value}",
+            "Mobile": "{Typography & container • base.font-weight.normal.$value}"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": {
+          "value": 0,
+          "unit": "px"
+        },
+        "$description": "",
+        "scopes": ["LETTER_SPACING"],
+        "$extensions": {
+          "mode": {
+            "Desktop": {
+              "value": 0,
+              "unit": "px"
+            },
+            "Tablet": {
+              "value": 0,
+              "unit": "px"
+            },
+            "Mobile": {
+              "value": 0,
+              "unit": "px"
+            }
+          }
+        }
+      }
+    },
+    "heading-md": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{Typography & container • base.font.font-sans.$value}",
+        "$description": "",
+        "scopes": ["FONT_FAMILY"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.font.font-sans.$value}",
+            "Tablet": "{Typography & container • base.font.font-sans.$value}",
+            "Mobile": "{Typography & container • base.font.font-sans.$value}"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{Typography & container • base.text.5xl.font-size.$value}",
+        "$description": "",
+        "scopes": ["FONT_SIZE"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.text.5xl.font-size.$value}",
+            "Tablet": "{Typography & container • base.text.5xl.font-size.$value}",
+            "Mobile": "{Typography & container • base.text.4xl.font-size.$value}"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{Typography & container • base.text.5xl.line-height.$value}",
+        "$description": "",
+        "scopes": ["LINE_HEIGHT"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.text.5xl.line-height.$value}",
+            "Tablet": "{Typography & container • base.text.5xl.line-height.$value}",
+            "Mobile": "{Typography & container • base.text.4xl.line-height.$value}"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{Typography & container • base.font-weight.normal.$value}",
+        "$description": "",
+        "scopes": ["FONT_WEIGHT"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.font-weight.normal.$value}",
+            "Tablet": "{Typography & container • base.font-weight.normal.$value}",
+            "Mobile": "{Typography & container • base.font-weight.normal.$value}"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": {
+          "value": 0,
+          "unit": "px"
+        },
+        "$description": "",
+        "scopes": ["LETTER_SPACING"],
+        "$extensions": {
+          "mode": {
+            "Desktop": {
+              "value": 0,
+              "unit": "px"
+            },
+            "Tablet": {
+              "value": 0,
+              "unit": "px"
+            },
+            "Mobile": {
+              "value": 0,
+              "unit": "px"
+            }
+          }
+        }
+      }
+    },
+    "heading-sm": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{Typography & container • base.font.font-sans.$value}",
+        "$description": "",
+        "scopes": ["FONT_FAMILY"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.font.font-sans.$value}",
+            "Tablet": "{Typography & container • base.font.font-sans.$value}",
+            "Mobile": "{Typography & container • base.font.font-sans.$value}"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{Typography & container • base.text.3xl.font-size.$value}",
+        "$description": "",
+        "scopes": ["FONT_SIZE"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.text.3xl.font-size.$value}",
+            "Tablet": "{Typography & container • base.text.3xl.font-size.$value}",
+            "Mobile": "{Typography & container • base.text.2xl.font-size.$value}"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{Typography & container • base.text.3xl.line-height.$value}",
+        "$description": "",
+        "scopes": ["LINE_HEIGHT"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.text.3xl.line-height.$value}",
+            "Tablet": "{Typography & container • base.text.3xl.line-height.$value}",
+            "Mobile": "{Typography & container • base.text.2xl.line-height.$value}"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{Typography & container • base.font-weight.normal.$value}",
+        "$description": "",
+        "scopes": ["FONT_WEIGHT"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.font-weight.normal.$value}",
+            "Tablet": "{Typography & container • base.font-weight.normal.$value}",
+            "Mobile": "{Typography & container • base.font-weight.normal.$value}"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": {
+          "value": 0,
+          "unit": "px"
+        },
+        "$description": "",
+        "scopes": ["LETTER_SPACING"],
+        "$extensions": {
+          "mode": {
+            "Desktop": {
+              "value": 0,
+              "unit": "px"
+            },
+            "Tablet": {
+              "value": 0,
+              "unit": "px"
+            },
+            "Mobile": {
+              "value": 0,
+              "unit": "px"
+            }
+          }
+        }
+      }
+    },
+    "display-max": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{Typography & container • base.font.font-sans.$value}",
+        "$description": "",
+        "scopes": ["FONT_FAMILY"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.font.font-sans.$value}",
+            "Tablet": "{Typography & container • base.font.font-sans.$value}",
+            "Mobile": "{Typography & container • base.font.font-sans.$value}"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{Typography & container • base.text.max.font-size.$value}",
+        "$description": "",
+        "scopes": ["FONT_SIZE"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.text.max.font-size.$value}",
+            "Tablet": "{Typography & container • base.text.max.font-size.$value}",
+            "Mobile": "{Typography & container • base.text.12xl.font-size.$value}"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{Typography & container • base.text.max.line-height.$value}",
+        "$description": "",
+        "scopes": ["LINE_HEIGHT"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.text.max.line-height.$value}",
+            "Tablet": "{Typography & container • base.text.max.line-height.$value}",
+            "Mobile": "{Typography & container • base.text.12xl.line-height.$value}"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{Typography & container • base.font-weight.headline.$value}",
+        "$description": "",
+        "scopes": ["FONT_WEIGHT"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.font-weight.headline.$value}",
+            "Tablet": "{Typography & container • base.font-weight.headline.$value}",
+            "Mobile": "{Typography & container • base.font-weight.headline.$value}"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": {
+          "value": -5,
+          "unit": "px"
+        },
+        "$description": "",
+        "scopes": ["LETTER_SPACING"],
+        "$extensions": {
+          "mode": {
+            "Desktop": {
+              "value": -5,
+              "unit": "px"
+            },
+            "Tablet": {
+              "value": -5,
+              "unit": "px"
+            },
+            "Mobile": {
+              "value": -1,
+              "unit": "px"
+            }
+          }
+        }
+      }
+    },
+    "display-md": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{Typography & container • base.font.font-sans.$value}",
+        "$description": "",
+        "scopes": ["FONT_FAMILY"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.font.font-sans.$value}",
+            "Tablet": "{Typography & container • base.font.font-sans.$value}",
+            "Mobile": "{Typography & container • base.font.font-sans.$value}"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{Typography & container • base.text.10xl.font-size.$value}",
+        "$description": "",
+        "scopes": ["FONT_SIZE"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.text.10xl.font-size.$value}",
+            "Tablet": "{Typography & container • base.text.10xl.font-size.$value}",
+            "Mobile": "{Typography & container • base.text.7xl.font-size.$value}"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{Typography & container • base.text.10xl.line-height.$value}",
+        "$description": "",
+        "scopes": ["LINE_HEIGHT"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.text.10xl.line-height.$value}",
+            "Tablet": "{Typography & container • base.text.10xl.line-height.$value}",
+            "Mobile": "{Typography & container • base.text.7xl.line-height.$value}"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{Typography & container • base.font-weight.headline.$value}",
+        "$description": "",
+        "scopes": ["FONT_WEIGHT"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.font-weight.headline.$value}",
+            "Tablet": "{Typography & container • base.font-weight.headline.$value}",
+            "Mobile": "{Typography & container • base.font-weight.headline.$value}"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": {
+          "value": -0.5,
+          "unit": "px"
+        },
+        "$description": "",
+        "scopes": ["LETTER_SPACING"],
+        "$extensions": {
+          "mode": {
+            "Desktop": {
+              "value": -0.5,
+              "unit": "px"
+            },
+            "Tablet": {
+              "value": -0.5,
+              "unit": "px"
+            },
+            "Mobile": {
+              "value": -0.1,
+              "unit": "px"
+            }
+          }
+        }
+      }
+    },
+    "display-sm": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{Typography & container • base.font.font-sans.$value}",
+        "$description": "",
+        "scopes": ["FONT_FAMILY"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.font.font-sans.$value}",
+            "Tablet": "{Typography & container • base.font.font-sans.$value}",
+            "Mobile": "{Typography & container • base.font.font-sans.$value}"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{Typography & container • base.text.5xl.font-size.$value}",
+        "$description": "",
+        "scopes": ["FONT_SIZE"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.text.5xl.font-size.$value}",
+            "Tablet": "{Typography & container • base.text.5xl.font-size.$value}",
+            "Mobile": "{Typography & container • base.text.4xl.font-size.$value}"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{Typography & container • base.text.5xl.line-height.$value}",
+        "$description": "",
+        "scopes": ["LINE_HEIGHT"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.text.5xl.line-height.$value}",
+            "Tablet": "{Typography & container • base.text.5xl.line-height.$value}",
+            "Mobile": "{Typography & container • base.text.4xl.line-height.$value}"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{Typography & container • base.font-weight.normal.$value}",
+        "$description": "",
+        "scopes": ["FONT_WEIGHT"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{Typography & container • base.font-weight.normal.$value}",
+            "Tablet": "{Typography & container • base.font-weight.normal.$value}",
+            "Mobile": "{Typography & container • base.font-weight.normal.$value}"
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": {
+          "value": 0,
+          "unit": "px"
+        },
+        "$description": "",
+        "scopes": ["LETTER_SPACING"],
+        "$extensions": {
+          "mode": {
+            "Desktop": {
+              "value": 0,
+              "unit": "px"
+            },
+            "Tablet": {
+              "value": 0,
+              "unit": "px"
+            },
+            "Mobile": {
+              "value": 0,
+              "unit": "px"
+            }
+          }
+        }
+      }
+    },
+    "layout": {
+      "page-padding-x": {
+        "default": {
+          "$type": "dimension",
+          "$value": "{4- Sizes (Tailwind CSS).spacing.26.$value}",
+          "$description": "",
+          "scopes": ["GAP"],
+          "$extensions": {
+            "mode": {
+              "Desktop": "{4- Sizes (Tailwind CSS).spacing.26.$value}",
+              "Tablet": "{4- Sizes (Tailwind CSS).spacing.8.$value}",
+              "Mobile": "{4- Sizes (Tailwind CSS).spacing.4.$value}"
+            }
+          }
+        },
+        "extended": {
+          "$type": "dimension",
+          "$value": "{4- Sizes (Tailwind CSS).spacing.8.$value}",
+          "$description": "",
+          "scopes": ["GAP"],
+          "$extensions": {
+            "mode": {
+              "Desktop": "{4- Sizes (Tailwind CSS).spacing.8.$value}",
+              "Tablet": "{4- Sizes (Tailwind CSS).spacing.8.$value}",
+              "Mobile": "{4- Sizes (Tailwind CSS).spacing.4.$value}"
+            }
+          }
+        }
+      },
+      "content-max-width": {
+        "default": {
+          "$type": "dimension",
+          "$value": "{Typography & container • base.container.6xl.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Desktop": "{Typography & container • base.container.6xl.$value}",
+              "Tablet": "{Typography & container • base.container.6xl.$value}",
+              "Mobile": "{Typography & container • base.container.6xl.$value}"
+            }
+          }
+        },
+        "extended": {
+          "$type": "dimension",
+          "$value": "{Typography & container • base.container.7xl.$value}",
+          "$description": "",
+          "scopes": ["ALL_SCOPES"],
+          "$extensions": {
+            "mode": {
+              "Desktop": "{Typography & container • base.container.7xl.$value}",
+              "Tablet": "{Typography & container • base.container.7xl.$value}",
+              "Mobile": "{Typography & container • base.container.7xl.$value}"
+            }
+          }
+        }
+      },
+      "section-padding-y": {
+        "lg": {
+          "$type": "dimension",
+          "$value": "{4- Sizes (Tailwind CSS).spacing.32.$value}",
+          "$description": "Section: hero",
+          "scopes": ["GAP"],
+          "$extensions": {
+            "mode": {
+              "Desktop": "{4- Sizes (Tailwind CSS).spacing.32.$value}",
+              "Tablet": "{4- Sizes (Tailwind CSS).spacing.28.$value}",
+              "Mobile": "{4- Sizes (Tailwind CSS).spacing.16.$value}"
+            }
+          }
+        },
+        "md": {
+          "$type": "dimension",
+          "$value": "{4- Sizes (Tailwind CSS).spacing.16.$value}",
+          "$description": "default",
+          "scopes": ["GAP"],
+          "$extensions": {
+            "mode": {
+              "Desktop": "{4- Sizes (Tailwind CSS).spacing.16.$value}",
+              "Tablet": "{4- Sizes (Tailwind CSS).spacing.16.$value}",
+              "Mobile": "{4- Sizes (Tailwind CSS).spacing.16.$value}"
+            }
+          }
+        },
+        "sm": {
+          "$type": "dimension",
+          "$value": "{4- Sizes (Tailwind CSS).spacing.4.$value}",
+          "$description": "Extended hero sections",
+          "scopes": ["GAP"],
+          "$extensions": {
+            "mode": {
+              "Desktop": "{4- Sizes (Tailwind CSS).spacing.4.$value}",
+              "Tablet": "{4- Sizes (Tailwind CSS).spacing.4.$value}",
+              "Mobile": "{4- Sizes (Tailwind CSS).spacing.4.$value}"
+            }
+          }
+        }
+      },
+      "stack-gap": {
+        "xs": {
+          "$type": "dimension",
+          "$value": "{4- Sizes (Tailwind CSS).spacing.4.$value}",
+          "$description": "Use: between interactive cards in the carrousel",
+          "scopes": ["GAP"],
+          "$extensions": {
+            "mode": {
+              "Desktop": "{4- Sizes (Tailwind CSS).spacing.4.$value}",
+              "Tablet": "{4- Sizes (Tailwind CSS).spacing.4.$value}",
+              "Mobile": "{4- Sizes (Tailwind CSS).spacing.4.$value}"
+            }
+          }
+        },
+        "sm": {
+          "$type": "dimension",
+          "$value": "{4- Sizes (Tailwind CSS).spacing.6.$value}",
+          "$description": "Use: between interactive cards (blog, event, navigational etc)",
+          "scopes": ["GAP"],
+          "$extensions": {
+            "mode": {
+              "Desktop": "{4- Sizes (Tailwind CSS).spacing.6.$value}",
+              "Tablet": "{4- Sizes (Tailwind CSS).spacing.6.$value}",
+              "Mobile": "{4- Sizes (Tailwind CSS).spacing.4.$value}"
+            }
+          }
+        },
+        "md": {
+          "$type": "dimension",
+          "$value": "{4- Sizes (Tailwind CSS).spacing.8.$value}",
+          "$description": "Use: between items (data display)",
+          "scopes": ["GAP"],
+          "$extensions": {
+            "mode": {
+              "Desktop": "{4- Sizes (Tailwind CSS).spacing.8.$value}",
+              "Tablet": "{4- Sizes (Tailwind CSS).spacing.8.$value}",
+              "Mobile": "{4- Sizes (Tailwind CSS).spacing.4.$value}"
+            }
+          }
+        },
+        "lg": {
+          "$type": "dimension",
+          "$value": "{4- Sizes (Tailwind CSS).spacing.12.$value}",
+          "$description": "Use: between items with large inner padding or content dense ( profile item)",
+          "scopes": ["GAP"],
+          "$extensions": {
+            "mode": {
+              "Desktop": "{4- Sizes (Tailwind CSS).spacing.12.$value}",
+              "Tablet": "{4- Sizes (Tailwind CSS).spacing.12.$value}",
+              "Mobile": "{4- Sizes (Tailwind CSS).spacing.4.$value}"
+            }
+          }
+        }
+      },
+      "preview-width": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1440,
+          "unit": "px"
+        },
+        "$description": "Representative viewport width used to display responsive variants in Figma. Not an implementation constraint.",
+        "scopes": ["WIDTH_HEIGHT"],
+        "$extensions": {
+          "mode": {
+            "Desktop": {
+              "value": 1440,
+              "unit": "px"
+            },
+            "Tablet": {
+              "value": 834,
+              "unit": "px"
+            },
+            "Mobile": {
+              "value": 393,
+              "unit": "px"
+            }
+          }
+        }
+      },
+      "min-width": {
+        "$type": "dimension",
+        "$value": "{4- Sizes (Tailwind CSS).breakpoint.lg.$value}",
+        "$description": "Minimum viewport width at which the breakpoint applies.",
+        "scopes": ["WIDTH_HEIGHT"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{4- Sizes (Tailwind CSS).breakpoint.lg.$value}",
+            "Tablet": "{4- Sizes (Tailwind CSS).breakpoint.xs.$value}",
+            "Mobile": "{4- Sizes (Tailwind CSS).breakpoint.xxs.$value}"
+          }
+        }
+      },
+      "max-width": {
+        "$type": "dimension",
+        "$value": {
+          "value": 2400,
+          "unit": "px"
+        },
+        "$description": "Maximum viewport width at which the breakpoint applies.",
+        "scopes": ["WIDTH_HEIGHT"],
+        "$extensions": {
+          "mode": {
+            "Desktop": {
+              "value": 2400,
+              "unit": "px"
+            },
+            "Tablet": {
+              "value": 1279,
+              "unit": "px"
+            },
+            "Mobile": {
+              "value": 639,
+              "unit": "px"
+            }
+          }
+        }
+      }
+    },
+    "component": {
+      "card-extended": {
+        "padding-x": {
+          "$type": "dimension",
+          "$value": "{4- Sizes (Tailwind CSS).spacing.18.$value}",
+          "$description": "",
+          "scopes": ["GAP"],
+          "$extensions": {
+            "mode": {
+              "Desktop": "{4- Sizes (Tailwind CSS).spacing.18.$value}",
+              "Tablet": "{4- Sizes (Tailwind CSS).spacing.10.$value}",
+              "Mobile": "{4- Sizes (Tailwind CSS).spacing.6.$value}"
+            }
+          }
+        },
+        "padding-y": {
+          "$type": "dimension",
+          "$value": "{4- Sizes (Tailwind CSS).spacing.24.$value}",
+          "$description": "",
+          "scopes": ["GAP"],
+          "$extensions": {
+            "mode": {
+              "Desktop": "{4- Sizes (Tailwind CSS).spacing.24.$value}",
+              "Tablet": "{4- Sizes (Tailwind CSS).spacing.16.$value}",
+              "Mobile": "{4- Sizes (Tailwind CSS).spacing.12.$value}"
+            }
+          }
+        },
+        "padding-y-sm": {
+          "$type": "dimension",
+          "$value": "{4- Sizes (Tailwind CSS).spacing.16.$value}",
+          "$description": "",
+          "scopes": ["GAP"],
+          "$extensions": {
+            "mode": {
+              "Desktop": "{4- Sizes (Tailwind CSS).spacing.16.$value}",
+              "Tablet": "{4- Sizes (Tailwind CSS).spacing.14.$value}",
+              "Mobile": "{4- Sizes (Tailwind CSS).spacing.12.$value}"
+            }
+          }
+        }
+      },
+      "default": {
+        "padding-x-xl": {
+          "$type": "dimension",
+          "$value": "{4- Sizes (Tailwind CSS).spacing.12.$value}",
+          "$description": "Extra large feature cards",
+          "scopes": ["GAP"],
+          "$extensions": {
+            "mode": {
+              "Desktop": "{4- Sizes (Tailwind CSS).spacing.12.$value}",
+              "Tablet": "{4- Sizes (Tailwind CSS).spacing.12.$value}",
+              "Mobile": "{4- Sizes (Tailwind CSS).spacing.4.$value}"
+            }
+          }
+        },
+        "padding-x-lg": {
+          "$type": "dimension",
+          "$value": "{4- Sizes (Tailwind CSS).spacing.8.$value}",
+          "$description": "",
+          "scopes": ["GAP"],
+          "$extensions": {
+            "mode": {
+              "Desktop": "{4- Sizes (Tailwind CSS).spacing.8.$value}",
+              "Tablet": "{4- Sizes (Tailwind CSS).spacing.8.$value}",
+              "Mobile": "{4- Sizes (Tailwind CSS).spacing.4.$value}"
+            }
+          }
+        },
+        "padding-x": {
+          "$type": "dimension",
+          "$value": "{4- Sizes (Tailwind CSS).spacing.6.$value}",
+          "$description": "",
+          "scopes": ["GAP"],
+          "$extensions": {
+            "mode": {
+              "Desktop": "{4- Sizes (Tailwind CSS).spacing.6.$value}",
+              "Tablet": "{4- Sizes (Tailwind CSS).spacing.6.$value}",
+              "Mobile": "{4- Sizes (Tailwind CSS).spacing.4.$value}"
+            }
+          }
+        },
+        "padding-x-sm": {
+          "$type": "dimension",
+          "$value": "{4- Sizes (Tailwind CSS).spacing.4.$value}",
+          "$description": "",
+          "scopes": ["GAP"],
+          "$extensions": {
+            "mode": {
+              "Desktop": "{4- Sizes (Tailwind CSS).spacing.4.$value}",
+              "Tablet": "{4- Sizes (Tailwind CSS).spacing.4.$value}",
+              "Mobile": "{4- Sizes (Tailwind CSS).spacing.4.$value}"
+            }
+          }
+        }
+      }
+    },
+    "application-layout": {
+      "page-page-padding-with-sidebar": {
+        "$type": "dimension",
+        "$value": "{4- Sizes (Tailwind CSS).spacing.6.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{4- Sizes (Tailwind CSS).spacing.6.$value}",
+            "Tablet": "{4- Sizes (Tailwind CSS).spacing.4.$value}",
+            "Mobile": "{4- Sizes (Tailwind CSS).spacing.4.$value}"
+          }
+        }
+      },
+      "page-page-padding-without-sidebar": {
+        "$type": "dimension",
+        "$value": "{4- Sizes (Tailwind CSS).spacing.12.$value}",
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Desktop": "{4- Sizes (Tailwind CSS).spacing.12.$value}",
+            "Tablet": "{4- Sizes (Tailwind CSS).spacing.4.$value}",
+            "Mobile": "{4- Sizes (Tailwind CSS).spacing.4.$value}"
+          }
+        }
+      },
+      "content-max-width": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1312,
+          "unit": "px"
+        },
+        "$description": "",
+        "scopes": ["ALL_SCOPES"],
+        "$extensions": {
+          "mode": {
+            "Desktop": {
+              "value": 1312,
+              "unit": "px"
+            },
+            "Tablet": {
+              "value": 1312,
+              "unit": "px"
+            },
+            "Mobile": {
+              "value": 1312,
+              "unit": "px"
+            }
+          }
+        }
+      }
+    },
+    "$extensions": {
+      "tokens-bruecke-meta": {
+        "useDTCG": true,
+        "spec": "https://www.designtokens.org/tr/2025.10/format/",
+        "colorMode": "rgba-object",
+        "variableCollections": [
+          "4. Sizes (Tailwind CSS)",
+          "Typography & container • base",
+          "7. Device",
+          "5. Stroke",
+          "2. Colour • theme",
+          "1. Colour • mode",
+          "3. Colour • base",
+          "6. Blur",
+          "5. Opacity (Tailwind CSS)",
+          "6. Border radius (Tailwind CSS)"
+        ],
+        "createdAt": "2026-11-23T18:05:39.925Z"
+      }
+    }
+  }
+}

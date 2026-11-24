@@ -1,0 +1,31 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+import { ScalePreview, TokenTable, lengthRatios } from "@eis/storybook-utils";
+import { byLength, inGroup, outsideGroup, primitiveTokens } from "../data";
+
+export const sizes = primitiveTokens("sizes");
+
+export const scale = byLength(outsideGroup(sizes, "container"));
+
+export const containers = byLength(inGroup(sizes, "container"));
+
+export const bars = (rows) => {
+  const ratios = lengthRatios(rows);
+  return (row) => <ScalePreview kind="width" value={`var(${row.cssVar})`} ratio={ratios.get(row.token)} />;
+};
+
+<Meta title="Foundations/Sizes" />
+
+# Sizes
+
+Width and height values from `src/tokens/primitives/sizes.ts`, in rem. Bars are drawn relative to the largest value of
+each table.
+
+## Scale
+
+<TokenTable rows={scale} preview={bars(scale)} />
+
+## Containers
+
+Maximum widths of page content.
+
+<TokenTable rows={containers} preview={bars(containers)} />

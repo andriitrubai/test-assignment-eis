@@ -147,6 +147,7 @@ pnpm storybook
 | `@eis/dds-ui`    | `pnpm nx storybook @eis/dds-ui`    | http://localhost:6007 |
 | `@eis/dds-icons` | `pnpm nx storybook @eis/dds-icons` | http://localhost:6008 |
 | `@eis/web`       | `pnpm nx storybook @eis/web`       | http://localhost:6009 |
+| `@eis/dds-core`  | `pnpm nx storybook @eis/dds-core`  | http://localhost:6010 |
 
 Static build of the composed Storybook into `apps/storybook/dist`:
 
@@ -160,7 +161,6 @@ pnpm storybook:build
 | ------------------------------------- | --------------------------------------------------- |
 | `pnpm nx run @eis/dds-core:lib:watch` | Rebuilds tokens, recipes and themes on every change |
 | `pnpm nx run @eis/dds-ui:lib:watch`   | Rebuilds the component styles on every change       |
-| `pnpm nx run @eis/dds-core:studio`    | Panda Studio, local server on port 6420             |
 
 ### Backend
 

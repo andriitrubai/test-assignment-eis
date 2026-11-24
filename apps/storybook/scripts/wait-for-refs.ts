@@ -1,4 +1,4 @@
-const ports = [6007, 6008, 6009];
+const ports = [6007, 6008, 6009, 6010];
 const timeoutMs = 180_000;
 const startedAt = Date.now();
 

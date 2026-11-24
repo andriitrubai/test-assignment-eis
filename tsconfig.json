@@ -13,6 +13,9 @@
       "path": "./packages/dds-icons"
     },
     {
+      "path": "./packages/storybook-utils"
+    },
+    {
       "path": "./apps/storybook"
     },
     {

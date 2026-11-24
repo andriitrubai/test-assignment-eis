@@ -32,6 +32,7 @@
           "build-storybook",
           {
             "projects": [
+              "@eis/dds-core",
               "@eis/dds-ui",
               "@eis/dds-icons",
               "@eis/web"
@@ -40,7 +41,10 @@
           }
         ],
         "inputs": [
-          "{projectRoot}/scripts/build-composed.ts"
+          "{projectRoot}/scripts/build-composed.ts",
+          {
+            "dependentTasksOutputFiles": "**/*"
+          }
         ],
         "outputs": [
           "{projectRoot}/dist"
@@ -55,6 +59,7 @@
         "dependsOn": [
           {
             "projects": [
+              "@eis/dds-core",
               "@eis/dds-ui",
               "@eis/dds-icons",
               "@eis/web"

@@ -1,6 +1,7 @@
 import type { StorybookConfig } from "@storybook/react-vite";
 
 const composed = {
+  "dds-core": { title: "DDS Core", port: 6010, path: "core" },
   "dds-ui": { title: "DDS UI", port: 6007, path: "ui" },
   "dds-icons": { title: "DDS Icons", port: 6008, path: "icons" },
   web: { title: "Web app", port: 6009, path: "web" },

@@ -1,0 +1,314 @@
+{
+  "Grid-styles": {
+    "Desktop • Preset : 1440px": {
+      "$type": "grid",
+      "$value": {
+        "columnCount": 12,
+        "columnGap": {
+          "value": 32,
+          "unit": "px"
+        },
+        "columnMargin": {
+          "value": 104,
+          "unit": "px"
+        }
+      }
+    },
+    "Tablet • Preset : 834px": {
+      "$type": "grid",
+      "$value": {
+        "columnCount": 6,
+        "columnGap": {
+          "value": 32,
+          "unit": "px"
+        },
+        "columnMargin": {
+          "value": 32,
+          "unit": "px"
+        }
+      }
+    },
+    "Mobile • Preset : 375px": {
+      "$type": "grid",
+      "$value": {
+        "columnCount": 4,
+        "columnGap": {
+          "value": 16,
+          "unit": "px"
+        },
+        "columnMargin": {
+          "value": 16,
+          "unit": "px"
+        }
+      }
+    },
+    "Desktop wide • Preset : 1920px": {
+      "$type": "grid",
+      "$value": {
+        "columnCount": 1,
+        "columnGap": {
+          "value": 0,
+          "unit": "px"
+        },
+        "columnWidth": {
+          "value": 1432,
+          "unit": "px"
+        }
+      }
+    },
+    "container": {
+      "gap-lg": {
+        "4col": {
+          "$type": "grid",
+          "$value": {
+            "columnCount": 4,
+            "columnGap": {
+              "value": 48,
+              "unit": "px"
+            },
+            "columnMargin": {
+              "value": 0,
+              "unit": "px"
+            }
+          }
+        },
+        "3col": {
+          "$type": "grid",
+          "$value": {
+            "columnCount": 3,
+            "columnGap": {
+              "value": 48,
+              "unit": "px"
+            },
+            "columnMargin": {
+              "value": 0,
+              "unit": "px"
+            }
+          }
+        },
+        "2col": {
+          "$type": "grid",
+          "$value": {
+            "columnCount": 2,
+            "columnGap": {
+              "value": 48,
+              "unit": "px"
+            },
+            "columnMargin": {
+              "value": 0,
+              "unit": "px"
+            }
+          }
+        }
+      },
+      "gap-md": {
+        "4col": {
+          "$type": "grid",
+          "$value": {
+            "columnCount": 4,
+            "columnGap": {
+              "value": 32,
+              "unit": "px"
+            },
+            "columnMargin": {
+              "value": 0,
+              "unit": "px"
+            }
+          }
+        },
+        "3col": {
+          "$type": "grid",
+          "$value": {
+            "columnCount": 3,
+            "columnGap": {
+              "value": 32,
+              "unit": "px"
+            },
+            "columnMargin": {
+              "value": 0,
+              "unit": "px"
+            }
+          }
+        },
+        "2col": {
+          "$type": "grid",
+          "$value": {
+            "columnCount": 2,
+            "columnGap": {
+              "value": 32,
+              "unit": "px"
+            },
+            "columnMargin": {
+              "value": 0,
+              "unit": "px"
+            }
+          }
+        }
+      },
+      "gap-sm": {
+        "12col": {
+          "$type": "grid",
+          "$value": {
+            "columnCount": 12,
+            "columnGap": {
+              "value": 24,
+              "unit": "px"
+            },
+            "columnMargin": {
+              "value": 0,
+              "unit": "px"
+            }
+          }
+        },
+        "6col": {
+          "$type": "grid",
+          "$value": {
+            "columnCount": 6,
+            "columnGap": {
+              "value": 24,
+              "unit": "px"
+            },
+            "columnMargin": {
+              "value": 0,
+              "unit": "px"
+            }
+          }
+        },
+        "4col": {
+          "$type": "grid",
+          "$value": {
+            "columnCount": 4,
+            "columnGap": {
+              "value": 24,
+              "unit": "px"
+            },
+            "columnMargin": {
+              "value": 0,
+              "unit": "px"
+            }
+          }
+        },
+        "3col": {
+          "$type": "grid",
+          "$value": {
+            "columnCount": 3,
+            "columnGap": {
+              "value": 24,
+              "unit": "px"
+            },
+            "columnMargin": {
+              "value": 0,
+              "unit": "px"
+            }
+          }
+        },
+        "2col": {
+          "$type": "grid",
+          "$value": {
+            "columnCount": 2,
+            "columnGap": {
+              "value": 24,
+              "unit": "px"
+            },
+            "columnMargin": {
+              "value": 0,
+              "unit": "px"
+            }
+          }
+        }
+      },
+      "gap-xs": {
+        "12col": {
+          "$type": "grid",
+          "$value": {
+            "columnCount": 12,
+            "columnGap": {
+              "value": 16,
+              "unit": "px"
+            },
+            "columnMargin": {
+              "value": 0,
+              "unit": "px"
+            }
+          }
+        },
+        "6col": {
+          "$type": "grid",
+          "$value": {
+            "columnCount": 6,
+            "columnGap": {
+              "value": 16,
+              "unit": "px"
+            },
+            "columnMargin": {
+              "value": 0,
+              "unit": "px"
+            }
+          }
+        },
+        "4col": {
+          "$type": "grid",
+          "$value": {
+            "columnCount": 4,
+            "columnGap": {
+              "value": 16,
+              "unit": "px"
+            },
+            "columnMargin": {
+              "value": 0,
+              "unit": "px"
+            }
+          }
+        },
+        "3col": {
+          "$type": "grid",
+          "$value": {
+            "columnCount": 3,
+            "columnGap": {
+              "value": 16,
+              "unit": "px"
+            },
+            "columnMargin": {
+              "value": 0,
+              "unit": "px"
+            }
+          }
+        },
+        "2col": {
+          "$type": "grid",
+          "$value": {
+            "columnCount": 2,
+            "columnGap": {
+              "value": 16,
+              "unit": "px"
+            },
+            "columnMargin": {
+              "value": 0,
+              "unit": "px"
+            }
+          }
+        }
+      }
+    },
+    "$extensions": {
+      "tokens-bruecke-meta": {
+        "useDTCG": true,
+        "spec": "https://www.designtokens.org/tr/2025.10/format/",
+        "colorMode": "rgba-object",
+        "variableCollections": [
+          "4. Sizes (Tailwind CSS)",
+          "Typography & container • base",
+          "7. Device",
+          "5. Stroke",
+          "2. Colour • theme",
+          "1. Colour • mode",
+          "3. Colour • base",
+          "6. Blur",
+          "5. Opacity (Tailwind CSS)",
+          "6. Border radius (Tailwind CSS)"
+        ],
+        "createdAt": "2026-11-23T18:05:39.925Z"
+      }
+    }
+  }
+}

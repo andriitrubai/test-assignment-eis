@@ -31,10 +31,14 @@ export default [
           enforceBuildableLibDependency: true,
           allow: ["^.*/eslint(\\.base)?\\.config(\\.[cm]?[jt]s)?$"],
           depConstraints: [
-            { sourceTag: "type:app", onlyDependOnLibsWithTags: ["type:ui", "type:icons", "type:tokens"] },
-            { sourceTag: "type:ui", onlyDependOnLibsWithTags: ["type:icons", "type:tokens"] },
-            { sourceTag: "type:icons", onlyDependOnLibsWithTags: ["type:tokens"] },
-            { sourceTag: "type:tokens", onlyDependOnLibsWithTags: [] },
+            {
+              sourceTag: "type:app",
+              onlyDependOnLibsWithTags: ["type:ui", "type:icons", "type:tokens", "type:storybook-utils"],
+            },
+            { sourceTag: "type:ui", onlyDependOnLibsWithTags: ["type:icons", "type:tokens", "type:storybook-utils"] },
+            { sourceTag: "type:icons", onlyDependOnLibsWithTags: ["type:tokens", "type:storybook-utils"] },
+            { sourceTag: "type:tokens", onlyDependOnLibsWithTags: ["type:storybook-utils"] },
+            { sourceTag: "type:storybook-utils", onlyDependOnLibsWithTags: [] },
             { sourceTag: "type:storybook-host", onlyDependOnLibsWithTags: [] },
             { sourceTag: "type:cms", onlyDependOnLibsWithTags: [] },
             { sourceTag: "type:e2e", onlyDependOnLibsWithTags: [] },

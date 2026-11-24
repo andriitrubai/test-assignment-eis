@@ -3,7 +3,16 @@
   "compilerOptions": {
     "outDir": "out-tsc",
     "tsBuildInfoFile": "out-tsc/tsconfig.tsbuildinfo",
+    "jsx": "react-jsx",
+    "lib": ["es2022", "dom", "dom.iterable"],
     "types": ["node"]
   },
-  "include": ["src/**/*.ts", "panda.config.ts"]
+  "include": [
+    "src/**/*.ts",
+    "stories/**/*.ts",
+    "stories/**/*.tsx",
+    ".storybook/**/*.ts",
+    "panda.config.ts",
+    "panda.storybook.config.ts"
+  ]
 }

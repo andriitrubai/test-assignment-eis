@@ -54,6 +54,20 @@
   "devDependencies": {
     "@pandacss/dev": "catalog:",
     "@pandacss/preset-base": "catalog:",
+    "@pandacss/vite": "catalog:",
+    "@storybook/addon-a11y": "catalog:",
+    "@storybook/addon-docs": "catalog:",
+    "@storybook/addon-mcp": "catalog:",
+    "@storybook/addon-vitest": "catalog:",
+    "@storybook/react-vite": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "@vitest/browser-playwright": "catalog:",
+    "playwright": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "storybook": "catalog:",
+    "vite": "catalog:",
     "vitest": "catalog:"
   },
   "nx": {
@@ -88,6 +102,14 @@
       },
       "studio": {
         "continuous": true
+      },
+      "storybook": {
+        "options": {
+          "port": 6010,
+          "args": [
+            "--no-open"
+          ]
+        }
       }
     }
   }

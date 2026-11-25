@@ -109,6 +109,7 @@ The tree shows the key parts of the system only.
     ├── dds-ui/              React components on React Aria, styled with dds-core recipes
     ├── dds-icons/           Icon components
     ├── dds-fonts/           Aino and Inter font files, loaded via next/font or plain @font-face
+    ├── dds-utils/           Shared design system utilities
     └── storybook-utils/     Storybook docs blocks, token reader and theme toolbar
 ```
 

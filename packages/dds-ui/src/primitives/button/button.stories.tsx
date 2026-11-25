@@ -3,7 +3,7 @@ import { css } from "@eis/dds-core/css";
 import { Button } from "./button";
 
 const meta = {
-  title: "Components/Button",
+  title: "Primitives/Button",
   component: Button,
   args: { children: "Esita taotlus" },
   argTypes: {

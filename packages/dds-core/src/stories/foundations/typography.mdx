@@ -64,6 +64,27 @@ Display and heading tokens with a Mobile base value and a Tablet value from `xs`
 
 Use a text style with `css({ textStyle: "heading.xl" })`. Samples render at the current viewport width.
 
+In application code, render text with the `Typography` component from `@eis/dds-ui`. `size` selects the text style.
+The other props override single properties on top of it. `component` changes the rendered tag.
+
+```tsx
+import { Typography } from "@eis/dds-ui";
+
+<Typography.Display size="md">Page title</Typography.Display>
+
+<Typography.Heading size="xl" component="h2">
+  Section title
+</Typography.Heading>
+
+<Typography.Text size="sm" weight="bold" color="muted" lineClamp={2}>
+  Body text
+</Typography.Text>
+
+<Typography.Text size="xs" uppercase component="span">
+  Label
+</Typography.Text>
+```
+
 ### Display
 
 <Specimens group="display" />

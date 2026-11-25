@@ -1,0 +1,16 @@
+data:
+  "1":
+    id: 1
+    settings_id: 1
+    social_link_id: 1
+    sort: 1
+  "2":
+    id: 2
+    settings_id: 1
+    social_link_id: 2
+    sort: 2
+  "3":
+    id: 3
+    settings_id: 1
+    social_link_id: 3
+    sort: 3

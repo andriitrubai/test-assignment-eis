@@ -9,6 +9,8 @@ apps/cms/extensions/*
 !apps/cms/extensions/.registry/
 !apps/cms/extensions/.registry/**
 
+apps/cms/uploads/*__*.*
+
 dist/
 !apps/cms/extensions/.registry/**/dist/
 !apps/cms/extensions/.registry/**/dist/**

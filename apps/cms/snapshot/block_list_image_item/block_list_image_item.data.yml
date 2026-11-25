@@ -1,1 +1,22 @@
-data: {}
+data:
+  "1":
+    id: 1
+    title: 2+ mld
+    description: Meie teenuste abil loodud lisandväärtust
+    sort: 1
+    block_list_image_id: 1
+    icon: null
+  "2":
+    id: 2
+    title: "800"
+    description: Klienti meie kogenud kliendihaldurite hoole all
+    sort: 2
+    block_list_image_id: 1
+    icon: null
+  "3":
+    id: 3
+    title: "147"
+    description: Riiki, kuhu meie kliendid ekspordivad
+    sort: 3
+    block_list_image_id: 1
+    icon: null

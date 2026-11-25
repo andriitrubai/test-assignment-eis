@@ -1,1 +1,14 @@
-data: {}
+data:
+  "1":
+    id: 1
+    title: Toetame Eesti ettevõtete kasvu
+    content_1: >-
+      <p>EIS aitab ettev&otilde;tetel oma eesm&auml;rke ellu viia, pakkudes
+      rahastusv&otilde;imalusi, eksperdin&otilde;u ning tuge innovatsiooniks ja
+      ettev&otilde;tluse arendamiseks.</p>
+    content_2: >-
+      <p>Toetame nii kohalike ettev&otilde;tete arengut kui ka laienemist
+      v&auml;listurgudele, et tugevdada Eesti majanduse konkurentsiv&otilde;imet
+      ja innovatsiooniv&otilde;imet.</p>
+    direction: ltr
+    image: 659f7154-41e5-4641-9e65-305e9157733c

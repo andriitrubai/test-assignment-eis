@@ -2,6 +2,43 @@ data:
   "1":
     id: 1
     user_updated: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
-    date_updated: "2026-11-24T23:29:28.125Z"
+    date_updated: "2026-11-25T13:08:49.193Z"
     logo: 3ef5a5f4-492c-4c71-9668-9e551924525b
     favicon: 0bb96fac-0997-43e1-b9ce-7aadddec6091
+    robots_txt: |-
+      User-agent: *
+      Allow: /
+
+      Sitemap: http://127.0.0.1:3000/sitemap.xml
+    llms_txt: >-
+      # Estonian Business and Innovation Agency (EIS)
+
+
+      > The Estonian Business and Innovation Agency (EIS), also known as
+      Enterprise Estonia, is a public sector institution dedicated to
+      strengthening Estonia's international competitiveness, supporting
+      entrepreneurship, fostering innovation, and improving the living
+      environment.
+
+
+      EIS provides grants, loans, guarantees, advisory services, and development
+      programmes to support business growth, international expansion, research
+      and development, digital transformation, and sustainability.
+
+
+      The website also provides information about housing renovation, energy
+      efficiency, and financial support for individuals, housing associations,
+      and local municipalities.
+
+
+      The primary audiences include Estonian entrepreneurs, startups,
+      established companies, international investors, researchers, homeowners,
+      housing associations, and public sector organisations.
+
+
+      The website provides information about funding opportunities, eligibility
+      requirements, application procedures, business development services, news,
+      events, and research.
+
+
+      Official website: http://127.0.0.1:3000

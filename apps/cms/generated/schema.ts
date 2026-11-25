@@ -82,7 +82,7 @@ export interface BlockListImageEntity {
 export interface BlockListImageItemEntity {
   block_list_image_id: number | BlockListImageEntity | null;
   description: string;
-  icon: string | DirectusFilesEntity | null;
+  icon: string | null;
   id: number;
   sort: number | null;
   title: string;
@@ -556,6 +556,14 @@ export interface LanguagesEntity {
   name: string | null;
 }
 
+export interface LinkWithIconEntity {
+  icon_left: string | null;
+  icon_right: string | null;
+  id: number;
+  label: string;
+  link: number | AbstractLinkEntity | null;
+}
+
 export interface PagesEntity {
   date_created: string | null;
   date_updated: string | null;
@@ -592,15 +600,55 @@ export interface SettingsEntity {
   footer_translations: number[] | SettingsFooterTranslationsEntity[];
   header_translations: number[] | SettingsHeaderTranslationsEntity[];
   id: number;
+  llms_txt: string | null;
   logo: string | DirectusFilesEntity | null;
+  robots_txt: string | null;
   seo_translations: number[] | SettingsSeoTranslationsEntity[];
+  social_links: number[] | SettingsSocialLinkEntity[];
   user_updated: string | DirectusUsersEntity | null;
 }
 
 export interface SettingsFooterTranslationsEntity {
+  column1_content: string | null;
+  column1_links: number[] | SettingsFooterTranslationsLinkWithIconEntity[];
+  column1_title: string;
+  column2_links: number[] | SettingsFooterTranslationsLinkWithIcon1Entity[];
+  column2_title: string;
+  column3_links: number[] | SettingsFooterTranslationsLinkWithIcon2Entity[];
+  column3_title: string;
+  copyright: string | null;
   id: number;
   languages_code: string | LanguagesEntity | null;
+  policies_links: number[] | SettingsFooterTranslationsLinkWithIcon3Entity[];
   settings_id: number | SettingsEntity | null;
+}
+
+export interface SettingsFooterTranslationsLinkWithIconEntity {
+  id: number;
+  link_with_icon_id: number | LinkWithIconEntity | null;
+  settings_footer_translations_id: number | SettingsFooterTranslationsEntity | null;
+  sort: number | null;
+}
+
+export interface SettingsFooterTranslationsLinkWithIcon1Entity {
+  id: number;
+  link_with_icon_id: number | LinkWithIconEntity | null;
+  settings_footer_translations_id: number | SettingsFooterTranslationsEntity | null;
+  sort: number | null;
+}
+
+export interface SettingsFooterTranslationsLinkWithIcon2Entity {
+  id: number;
+  link_with_icon_id: number | LinkWithIconEntity | null;
+  settings_footer_translations_id: number | SettingsFooterTranslationsEntity | null;
+  sort: number | null;
+}
+
+export interface SettingsFooterTranslationsLinkWithIcon3Entity {
+  id: number;
+  link_with_icon_id: number | LinkWithIconEntity | null;
+  settings_footer_translations_id: number | SettingsFooterTranslationsEntity | null;
+  sort: number | null;
 }
 
 export interface SettingsHeaderTranslationsEntity {
@@ -612,10 +660,22 @@ export interface SettingsHeaderTranslationsEntity {
 export interface SettingsSeoTranslationsEntity {
   id: number;
   languages_code: string | LanguagesEntity | null;
-  llms_txt: string | null;
-  robots_txt: string | null;
   seo: Json | null;
   settings_id: number | SettingsEntity | null;
+}
+
+export interface SettingsSocialLinkEntity {
+  id: number;
+  settings_id: number | SettingsEntity | null;
+  social_link_id: number | SocialLinkEntity | null;
+  sort: number | null;
+}
+
+export interface SocialLinkEntity {
+  icon: string;
+  id: number;
+  label: string;
+  link: number | AbstractLinkEntity | null;
 }
 
 export type Schema = {
@@ -662,11 +722,18 @@ export type Schema = {
   directus_versions: DirectusVersionsEntity;
   directus_webhooks: DirectusWebhooksEntity;
   languages: LanguagesEntity;
+  link_with_icon: LinkWithIconEntity;
   pages: PagesEntity;
   pages_translations: PagesTranslationsEntity;
   pages_translations_blocks: PagesTranslationsBlocksEntity;
   settings: SettingsEntity;
   settings_footer_translations: SettingsFooterTranslationsEntity;
+  settings_footer_translations_link_with_icon: SettingsFooterTranslationsLinkWithIconEntity;
+  settings_footer_translations_link_with_icon_1: SettingsFooterTranslationsLinkWithIcon1Entity;
+  settings_footer_translations_link_with_icon_2: SettingsFooterTranslationsLinkWithIcon2Entity;
+  settings_footer_translations_link_with_icon_3: SettingsFooterTranslationsLinkWithIcon3Entity;
   settings_header_translations: SettingsHeaderTranslationsEntity;
   settings_seo_translations: SettingsSeoTranslationsEntity;
+  settings_social_link: SettingsSocialLinkEntity;
+  social_link: SocialLinkEntity;
 };

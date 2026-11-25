@@ -1,1 +1,37 @@
-data: {}
+data:
+  "1":
+    id: 1
+    title: "Kasvada\Lettevõttena"
+    description: >-
+      Leia rahastust, eksperdinõu ja praktilist tuge oma ettevõtte
+      kasvatamiseks.
+    image: 0ef75a68-a3d7-4b92-bfc5-cc859eaabe00
+    link: null
+    block_cards_grid_id: 1
+    sort: 1
+  "2":
+    id: 2
+    title: "Laieneda\Luutele turgudele"
+    description: "Avasta ekspordivõimalusi ja loo kontakte rahvusvahelistel turgudel.\L"
+    image: 9ae5e392-8c7d-4644-a243-6522cffcb8f9
+    link: null
+    block_cards_grid_id: 1
+    sort: 2
+  "3":
+    id: 3
+    title: Innoveerida ja kaitsta äri
+    description: Arenda uusi lahendusi, tugevda innovatsiooni ja kaitse oma ettevõtet.
+    image: 19692692-ad67-4b27-95b3-1efabd3c5eb8
+    link: null
+    block_cards_grid_id: 1
+    sort: 3
+  "4":
+    id: 4
+    title: "Muutuda\Lkestlikumaks"
+    description: >-
+      Leia nõu ja tuge kestlikumate ning ressursitõhusamate ärilahenduste
+      loomiseks.
+    image: 9a701297-442f-4121-b150-f0a6f43357ae
+    link: null
+    block_cards_grid_id: 1
+    sort: 4

@@ -8,7 +8,7 @@ collection:
     collapse: open
     collection: block_list_image
     color: null
-    display_template: null
+    display_template: "{{direction}} {{image}} {{title}}"
     group: blocks
     hidden: true
     icon: null

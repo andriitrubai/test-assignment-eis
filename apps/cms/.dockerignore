@@ -1,3 +1,4 @@
 node_modules
 *.md
 tsconfig.json
+uploads/*__*.*

@@ -1,0 +1,43 @@
+relations:
+  - collection: settings_footer_translations_link_with_icon_1
+    field: link_with_icon_id
+    related_collection: link_with_icon
+    meta:
+      junction_field: settings_footer_translations_id
+      many_collection: settings_footer_translations_link_with_icon_1
+      many_field: link_with_icon_id
+      one_allowed_collections: null
+      one_collection: link_with_icon
+      one_collection_field: null
+      one_deselect_action: nullify
+      one_field: null
+      sort_field: null
+    schema:
+      table: settings_footer_translations_link_with_icon_1
+      column: link_with_icon_id
+      foreign_key_table: link_with_icon
+      foreign_key_column: id
+      constraint_name: settings_footer_translations_link_with_ico__2a449929_foreign
+      on_update: NO ACTION
+      on_delete: CASCADE
+  - collection: settings_footer_translations_link_with_icon_1
+    field: settings_footer_translations_id
+    related_collection: settings_footer_translations
+    meta:
+      junction_field: link_with_icon_id
+      many_collection: settings_footer_translations_link_with_icon_1
+      many_field: settings_footer_translations_id
+      one_allowed_collections: null
+      one_collection: settings_footer_translations
+      one_collection_field: null
+      one_deselect_action: delete
+      one_field: column2_links
+      sort_field: sort
+    schema:
+      table: settings_footer_translations_link_with_icon_1
+      column: settings_footer_translations_id
+      foreign_key_table: settings_footer_translations
+      foreign_key_column: id
+      constraint_name: settings_footer_translations_link_with_ico__7c2a865a_foreign
+      on_update: NO ACTION
+      on_delete: CASCADE

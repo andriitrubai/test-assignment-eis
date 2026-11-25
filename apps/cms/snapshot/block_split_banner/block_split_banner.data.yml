@@ -1,1 +1,13 @@
-data: {}
+data:
+  "1":
+    id: 1
+    direction: ltr
+    title: Leiame koos sinu ettevõttele sobiva toe
+    content: >-
+      <p>Olenemata sellest, kas plaanid oma ettev&otilde;tet kasvatada, uusi
+      lahendusi arendada v&otilde;i v&auml;listurgudele laieneda, aitab EIS
+      leida sinu ettev&otilde;ttele sobivaid rahastusv&otilde;imalusi, teenuseid
+      ja eksperdin&otilde;u. V&otilde;ta meie meeskonnaga &uuml;hendust,
+      r&auml;&auml;gi oma eesm&auml;rkidest ning leiame koos k&otilde;ige
+      sobivamad j&auml;rgmised sammud.</p>
+    image: eb3fb358-99a4-478d-8cba-9b84d1313942

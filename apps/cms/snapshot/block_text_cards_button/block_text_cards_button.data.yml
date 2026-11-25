@@ -1,1 +1,11 @@
-data: {}
+data:
+  "1":
+    id: 1
+    block_text_cards_id: 1
+    button_id: 1
+    sort: 1
+  "2":
+    id: 2
+    block_text_cards_id: 1
+    button_id: 2
+    sort: 2

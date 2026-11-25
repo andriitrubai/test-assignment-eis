@@ -1,1 +1,16 @@
-data: {}
+data:
+  "1":
+    id: 1
+    label: Kõik teenused
+    link: null
+    appearance: primary
+  "2":
+    id: 2
+    label: Küsi nõu
+    link: null
+    appearance: secondary
+  "3":
+    id: 3
+    label: Võta ühendust
+    link: null
+    appearance: secondary

@@ -1,1 +1,46 @@
-data: {}
+data:
+  "1":
+    id: 1
+    type: raw_url
+    raw_url: https://maps.app.goo.gl/djHTwVXTWZ3VCUBM7
+    page: null
+  "2":
+    id: 2
+    type: raw_url
+    raw_url: tel:53 000 000
+    page: null
+  "3":
+    id: 3
+    type: raw_url
+    raw_url: mailto:info@estonia.ee
+    page: null
+  "4":
+    id: 4
+    type: raw_url
+    raw_url: https://www.linkedin.com/company/enterprise-estonia/
+    page: null
+  "5":
+    id: 5
+    type: raw_url
+    raw_url: https://www.facebook.com/EnterpriseEstonia/
+    page: null
+  "6":
+    id: 6
+    type: raw_url
+    raw_url: https://www.youtube.com/user/EnterpriseEstonia
+    page: null
+  "7":
+    id: 7
+    type: raw_url
+    raw_url: https://maps.app.goo.gl/mkRudAtKuFujHdYMA
+    page: null
+  "8":
+    id: 8
+    type: raw_url
+    raw_url: tel:53 000 000
+    page: null
+  "9":
+    id: 9
+    type: raw_url
+    raw_url: mailto:info@estonia.ee
+    page: null

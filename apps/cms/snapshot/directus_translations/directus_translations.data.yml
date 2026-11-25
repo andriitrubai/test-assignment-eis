@@ -14,6 +14,13 @@ data:
     language: en-US
     key: primary
     value: Primary
+  e6940865-7da0-4170-bf7b-a163d34785bc:
+    id: e6940865-7da0-4170-bf7b-a163d34785bc
+    language: en-US
+    key: notice_fallback_seo
+    value: >-
+      Please note that the following meta-tags settings will be used as a
+      fallback option if specific page dosn't have own SEO configuration
   ee4cf910-8e9b-426b-ac1f-9f59b7b4d344:
     id: ee4cf910-8e9b-426b-ac1f-9f59b7b4d344
     language: en-US

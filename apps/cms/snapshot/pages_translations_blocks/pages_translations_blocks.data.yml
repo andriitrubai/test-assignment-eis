@@ -1,1 +1,31 @@
-data: {}
+data:
+  "1":
+    id: 1
+    pages_translations_id: 2
+    item: "1"
+    sort: 1
+    collection: block_hero
+  "2":
+    id: 2
+    pages_translations_id: 2
+    item: "1"
+    sort: 2
+    collection: block_cards_grid
+  "3":
+    id: 3
+    pages_translations_id: 2
+    item: "1"
+    sort: 3
+    collection: block_text_cards
+  "4":
+    id: 4
+    pages_translations_id: 2
+    item: "1"
+    sort: 4
+    collection: block_list_image
+  "5":
+    id: 5
+    pages_translations_id: 2
+    item: "1"
+    sort: 5
+    collection: block_split_banner

@@ -1,1 +1,6 @@
-data: {}
+data:
+  "1":
+    id: 1
+    block_split_banner_id: 1
+    button_id: 3
+    sort: 1

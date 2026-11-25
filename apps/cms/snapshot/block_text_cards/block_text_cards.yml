@@ -8,7 +8,7 @@ collection:
     collapse: open
     collection: block_text_cards
     color: null
-    display_template: null
+    display_template: "{{title}} {{items}}"
     group: blocks
     hidden: true
     icon: null

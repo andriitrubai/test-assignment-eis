@@ -1,0 +1,11 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+import { AssetShowcase } from "@eis/storybook-utils";
+import { flagItems } from "./showcase-items";
+
+<Meta title="Assets/Flags" />
+
+# Flags
+
+Round country flags on a 64×64 grid, named by the lower-case ISO 3166-1 code. `Eu`, `Un` and `Nato` are organisations. Flags keep their own colors.
+
+<AssetShowcase items={flagItems} searchLabel="Search flags" />

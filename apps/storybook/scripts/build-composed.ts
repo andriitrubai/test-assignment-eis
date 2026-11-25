@@ -10,7 +10,7 @@ const parts: [source: string, target: string][] = [
   ["apps/storybook/storybook-static", "."],
   ["packages/dds-core/storybook-static", "core"],
   ["packages/dds-ui/storybook-static", "ui"],
-  ["packages/dds-icons/storybook-static", "icons"],
+  ["packages/dds-assets/storybook-static", "assets"],
   ["apps/web/storybook-static", "web"],
 ];
 

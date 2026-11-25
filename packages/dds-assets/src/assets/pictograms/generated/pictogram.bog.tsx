@@ -1,0 +1,20 @@
+import { createSVGComponent } from "@eis/dds-utils";
+import { SvgBase } from "../../../svg-base";
+
+export const PictogramBog = createSVGComponent()({
+  element: SvgBase,
+  Render: (Component, props) => (
+    <Component viewBox="0 0 64 64" size="64" {...props}>
+      <path
+        stroke="currentColor"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        strokeWidth="2"
+        d="M37.1703 61.5466C51.2736 59.0967 62 46.8004 62 32C62 15.4333 48.5666 2 32 2C15.4333 2 2 15.4333 2 32C2 48.5667 15.4333 62 32 62M49 22V15.375C49 14.8227 48.5523 14.375 48 14.375C47.4477 14.375 47 13.9273 47 13.375V12.6875C47 11.7555 46.2445 11 45.3125 11H43.6875C42.7555 11 42 11.7555 42 12.6875V13.375C42 13.9273 41.5523 14.375 41 14.375C40.4477 14.375 40 14.8227 40 15.375V19C40 19.5523 40.4477 20 41 20C41.5523 20 42 20.4477 42 21V23C42 23.8284 42.6716 24.5 43.5 24.5C44.3282 24.5 44.9997 23.8281 45 23M45 23V17.5625M45 23V27C45 28.1046 45.8954 29 47 29H53M35 41H50C51.6569 41 53 42.3431 53 44C53 45.6569 51.6569 47 50 47H47C45.3431 47 44 48.3431 44 50C44 51.6569 42.6569 53 41 53H32.134C29.9249 53 28.134 51.2091 28.134 49V45C28.134 42.7909 26.3432 41 24.134 41H15C12.7909 41 11 39.2091 11 37V33C11 30.7909 12.7909 29 15 29H39M17 35H33M33 47H39M39 35H49"
+        vectorEffect="non-scaling-stroke"
+      />
+    </Component>
+  ),
+});
+
+PictogramBog.displayName = "Pictogram.Bog";

@@ -34,7 +34,7 @@
             "projects": [
               "@eis/dds-core",
               "@eis/dds-ui",
-              "@eis/dds-icons",
+              "@eis/dds-assets",
               "@eis/web"
             ],
             "target": "build-storybook"
@@ -61,7 +61,7 @@
             "projects": [
               "@eis/dds-core",
               "@eis/dds-ui",
-              "@eis/dds-icons",
+              "@eis/dds-assets",
               "@eis/web"
             ],
             "target": "storybook"

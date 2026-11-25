@@ -36,7 +36,7 @@ export default [
               sourceTag: "type:app",
               onlyDependOnLibsWithTags: [
                 "type:ui",
-                "type:icons",
+                "type:assets",
                 "type:tokens",
                 "type:fonts",
                 "type:utils",
@@ -46,14 +46,17 @@ export default [
             {
               sourceTag: "type:ui",
               onlyDependOnLibsWithTags: [
-                "type:icons",
+                "type:assets",
                 "type:tokens",
                 "type:fonts",
                 "type:utils",
                 "type:storybook-utils",
               ],
             },
-            { sourceTag: "type:icons", onlyDependOnLibsWithTags: ["type:tokens", "type:storybook-utils"] },
+            {
+              sourceTag: "type:assets",
+              onlyDependOnLibsWithTags: ["type:tokens", "type:utils", "type:storybook-utils"],
+            },
             { sourceTag: "type:tokens", onlyDependOnLibsWithTags: ["type:fonts", "type:storybook-utils"] },
             { sourceTag: "type:fonts", onlyDependOnLibsWithTags: [] },
             { sourceTag: "type:utils", onlyDependOnLibsWithTags: [] },

@@ -11,6 +11,24 @@ data:
     folder: bundle-migrator
     source: local
     bundle: null
+  7c1a9e24-6b0d-4f58-9a31-2e8d4c6b91aa:
+    enabled: true
+    id: 7c1a9e24-6b0d-4f58-9a31-2e8d4c6b91aa
+    folder: bundle-dds-icons
+    source: local
+    bundle: null
+  8e2b0f35-7c1e-4069-ab42-3f9e5d7c02bb:
+    enabled: true
+    id: 8e2b0f35-7c1e-4069-ab42-3f9e5d7c02bb
+    folder: icon
+    source: local
+    bundle: 7c1a9e24-6b0d-4f58-9a31-2e8d4c6b91aa
+  9f3c1046-8d2f-4170-bc53-40af6e8d13cc:
+    enabled: true
+    id: 9f3c1046-8d2f-4170-bc53-40af6e8d13cc
+    folder: icon-display
+    source: local
+    bundle: 7c1a9e24-6b0d-4f58-9a31-2e8d4c6b91aa
   2d64a791-0274-441b-88d3-70675fb29335:
     enabled: true
     id: 2d64a791-0274-441b-88d3-70675fb29335

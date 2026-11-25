@@ -17,7 +17,8 @@
         "dependsOn": [
           {
             "projects": [
-              "@eis/bundle-migrator"
+              "@eis/bundle-migrator",
+              "@eis/bundle-dds-icons"
             ],
             "target": "build"
           }

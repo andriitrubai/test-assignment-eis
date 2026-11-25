@@ -1,5 +1,7 @@
 node_modules/
 
+apps/cms/src/bundle-dds-icons/src/icons.ts
+
 apps/cms/generated/*
 !apps/cms/generated/.gitkeep
 !apps/cms/generated/schema.ts

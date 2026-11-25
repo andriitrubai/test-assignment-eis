@@ -1,0 +1,65 @@
+{
+  "name": "@eis/bundle-dds-icons",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Directus interface and display for design system icons.",
+  "author": {
+    "name": "Andrii Trubai",
+    "email": "andrii.trubai@zagroza.agency"
+  },
+  "license": "ISC",
+  "directus:extension": {
+    "type": "bundle",
+    "path": {
+      "app": "../../extensions/bundle-dds-icons/app.js",
+      "api": "../../extensions/bundle-dds-icons/api.js"
+    },
+    "host": "^11.13.0",
+    "entries": [
+      {
+        "type": "interface",
+        "name": "icon",
+        "source": "src/interface/index.ts"
+      },
+      {
+        "type": "display",
+        "name": "icon-display",
+        "source": "src/display/index.ts"
+      }
+    ]
+  },
+  "scripts": {
+    "build": "node scripts/icons.mjs && mkdir -p ../../extensions/bundle-dds-icons && directus-extension build && cp package.json ../../extensions/bundle-dds-icons/",
+    "dev": "node scripts/icons.mjs && mkdir -p ../../extensions/bundle-dds-icons && cp package.json ../../extensions/bundle-dds-icons/ && directus-extension build -w --no-minify"
+  },
+  "nx": {
+    "tags": [
+      "type:cms"
+    ],
+    "targets": {
+      "build": {
+        "command": "node scripts/icons.mjs && mkdir -p ../../extensions/bundle-dds-icons && directus-extension build && cp package.json ../../extensions/bundle-dds-icons/",
+        "cache": true,
+        "inputs": [
+          "default",
+          "{workspaceRoot}/packages/dds-assets/src/catalog.ts"
+        ],
+        "outputs": [
+          "{workspaceRoot}/apps/cms/extensions/bundle-dds-icons"
+        ]
+      },
+      "dev": {
+        "command": "node scripts/icons.mjs && mkdir -p ../../extensions/bundle-dds-icons && cp package.json ../../extensions/bundle-dds-icons/ && directus-extension build -w --no-minify",
+        "continuous": true
+      }
+    }
+  },
+  "devDependencies": {
+    "@directus/extensions": "3.0.12",
+    "@directus/extensions-sdk": "17.0.0",
+    "@types/node": "catalog:",
+    "vue": "3.5.22",
+    "vue-i18n": "11.1.12"
+  }
+}

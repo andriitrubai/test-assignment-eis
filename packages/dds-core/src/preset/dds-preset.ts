@@ -13,6 +13,8 @@ export const ddsPreset = definePreset({
   globalCss: {
     html: {
       "--global-font-body": "fonts.sans",
+      WebkitFontSmoothing: "antialiased",
+      MozOsxFontSmoothing: "grayscale",
     },
   },
   theme: {

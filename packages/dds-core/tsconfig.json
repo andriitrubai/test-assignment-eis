@@ -10,6 +10,9 @@
   "include": ["src/**/*.ts", "src/**/*.tsx", ".storybook/**/*.ts", "panda.config.ts", "panda.storybook.config.ts"],
   "references": [
     {
+      "path": "../dds-fonts"
+    },
+    {
       "path": "../storybook-utils"
     }
   ]

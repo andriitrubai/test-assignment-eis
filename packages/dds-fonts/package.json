@@ -1,0 +1,27 @@
+{
+  "name": "@eis/dds-fonts",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "sideEffects": [
+    "*.css"
+  ],
+  "exports": {
+    "./next": "./src/next.ts",
+    "./fonts.css": "./src/fonts.css"
+  },
+  "peerDependencies": {
+    "next": "^16.0.0"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "catalog:"
+  },
+  "devDependencies": {
+    "next": "catalog:"
+  },
+  "nx": {
+    "tags": [
+      "type:fonts"
+    ]
+  }
+}

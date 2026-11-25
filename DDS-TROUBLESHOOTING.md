@@ -98,16 +98,30 @@ Icon strokes sit in `borderWidths` because the Panda `strokeWidth` utility reads
 
 ### Typography
 
-| Figma                         | Panda                                          |
-| ----------------------------- | ---------------------------------------------- |
-| `font.font-sans`              | `fonts.sans` (`Aino, sans-serif`)              |
-| `font.font-keyboard-symbols`  | `fonts.keyboard-symbols` (`Inter, sans-serif`) |
-| `font-weight.normal`, `.bold` | `fontWeights.normal`, `.bold`                  |
-| `text.<size>.font-size`       | `fontSizes.<size>`                             |
-| `text.<size>.line-height`     | `lineHeights.<size>`                           |
-| `text.6xl(new)`               | `fontSizes.6xl`, `lineHeights.6xl`             |
+| Figma                         | Panda                                                                 |
+| ----------------------------- | --------------------------------------------------------------------- |
+| `font.font-sans`              | `fonts.sans` (`var(--font-aino, Aino), sans-serif`)                   |
+| `font-weight.headline`        | `fonts.headline` (`var(--font-aino-headline, "Aino Headline"), ...`)  |
+| `font.font-keyboard-symbols`  | `fonts.keyboard-symbols` (`var(--font-inter, "Inter Variable"), ...`) |
+| `font-weight.normal`, `.bold` | `fontWeights.normal`, `.bold`                                         |
+| `text.<size>.font-size`       | `fontSizes.<size>`                                                    |
+| `text.<size>.line-height`     | `lineHeights.<size>`                                                  |
+| `text.6xl(new)`               | `fontSizes.6xl`, `lineHeights.6xl`                                    |
 
 We added the generic `sans-serif` fallback. Figma stores only the family name.
+
+`@eis/dds-fonts` loads the files. Under Next.js, `next/font` sets `--font-aino`,
+`--font-aino-headline` and `--font-inter` on `<html>`. Under Vite, the variables stay unset and
+the `var()` fallback picks the family from `@eis/dds-fonts/fonts.css`.
+
+The preset sets `--global-font-body` to `fonts.sans` on `html`. The Panda reset reads this
+variable for the `html` font family, so text without a text style or recipe renders in Aino.
+
+Figma treats Aino Headline as the weight `headline` of `Aino`. The Headline file has weight
+`400`, the same as Regular, and CSS can't select two faces with one family, weight and style.
+Code makes Headline its own family, `fonts.headline`. The semantic fonts `display-max`,
+`display-md`, `heading-max` and `heading-xxl` point to it, because their Figma weight is
+`font-weight.headline`. Their `fontWeights.*` tokens stay `400`.
 
 ### Brand themes
 
@@ -327,6 +341,10 @@ CSS after adding a token with a new breakpoint.
 - `Heading.heading-max`, `heading-xxl`, `Display.display-max` and `display-md` store the literal
   weight `400`, while their device tokens point to `font-weight.headline`. Code uses the device
   token (`fontWeights.heading-max` and so on), which resolves to `400`.
+- `Display.display-sm` takes its font family from `display-md` and its weight from
+  `font-weight.normal`. Code points `display-md` to Aino Headline, so the text style
+  `display.sm` uses `fonts.display-sm` (Aino) instead. That matches the `normal` weight. Ask the
+  designer whether `display-sm` should use Aino Headline.
 - `Text-2xl.*` styles use `text.3xl` (24px / 34px), not `text.2xl` (22px / 32px). Every other
   `Text-<size>` style uses the `text.<size>` scale step of its own name. Only `heading-sm` on
   Mobile (`7- Device`) uses `text.2xl`. Code copies Figma: `text.2xl` takes `fontSizes.3xl`.

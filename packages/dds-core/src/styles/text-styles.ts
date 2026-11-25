@@ -22,7 +22,7 @@ export const textStyles = defineTextStyles({
     },
     sm: {
       value: {
-        fontFamily: "display-md",
+        fontFamily: "display-sm",
         fontWeight: "normal",
         fontSize: "display-sm",
         lineHeight: "display-sm",

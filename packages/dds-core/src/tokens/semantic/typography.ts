@@ -1,11 +1,11 @@
 import { defineSemanticTokens } from "@pandacss/dev";
 
 export const fonts = defineSemanticTokens.fonts({
-  "display-max": { value: "{fonts.sans}" },
-  "display-md": { value: "{fonts.sans}" },
+  "display-max": { value: "{fonts.headline}" },
+  "display-md": { value: "{fonts.headline}" },
   "display-sm": { value: "{fonts.sans}" },
-  "heading-max": { value: "{fonts.sans}" },
-  "heading-xxl": { value: "{fonts.sans}" },
+  "heading-max": { value: "{fonts.headline}" },
+  "heading-xxl": { value: "{fonts.headline}" },
   "heading-xl": { value: "{fonts.sans}" },
   "heading-lg": { value: "{fonts.sans}" },
   "heading-md": { value: "{fonts.sans}" },

@@ -227,6 +227,16 @@ test.
 | `pnpm nx test @eis/dds-ui`                        | Tests of one project                      |
 | `pnpm nx test @eis/dds-ui -- --project storybook` | Storybook tests of one project only       |
 
+#### Figma comparison
+
+```bash
+pnpm nx run @eis/dds-ui:test:figma
+```
+
+Compares each design-system component with its Figma references, variant by variant. `pnpm test`
+does not run it. The report lands in `packages/dds-ui/test-output/figma/index.html` and in the
+"Diff" tab of the Storybook "Design" panel.
+
 #### E2E tests
 
 ```bash

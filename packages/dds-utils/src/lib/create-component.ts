@@ -34,3 +34,8 @@ export const createTextComponent = defineCreateComponent({
     "legend",
   ],
 });
+
+export const createSVGComponent = defineCreateComponent({
+  element: "svg",
+  polymorphic: false,
+});

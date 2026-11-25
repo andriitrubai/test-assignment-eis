@@ -1,0 +1,106 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+
+<Meta title="Overview" />
+
+# DDS assets
+
+SVG assets of DDS 2.0 as React components: 244 icons, 343 pictograms and 201 flags. The source is
+the Figma library "Brand • Icons and pictograms".
+
+## Sections
+
+- [Icons](?path=/docs/assets-icons--docs): 24×24 line icons for user interfaces.
+- [Pictograms](?path=/docs/assets-pictograms--docs): 64×64 line pictograms that illustrate a topic.
+- [Flags](?path=/docs/assets-flags--docs): 64×64 round flags of countries and organisations.
+- [Usage](?path=/story/assets-usage--decorative): stories with sizes, labels and color.
+
+## Usage
+
+Import a namespace and render a member. Each component is a separate module, so a bundle contains
+the assets you import and no others.
+
+```tsx
+import { Flag, Icon, Pictogram } from "@eis/dds-assets";
+
+<Icon.ArrowRight />
+<Pictogram.Book1 />
+<Flag.Ee />
+```
+
+## Props
+
+Every asset takes the same props and passes the rest to the `<svg>` element, `ref` included.
+
+- `size`: width and height in pixels, a value of the `icon` recipe or a responsive map of such
+  values. The default is `"24"` for icons and `"64"` for pictograms and flags.
+- `label`: accessible name. Without it the asset is decorative.
+- `className`: added after the recipe class.
+
+```tsx
+<Icon.Search size="20" />
+<Icon.Search size={{ base: "16", md: "20" }} />
+<Icon.Search label="Otsi" />
+```
+
+Types are available on the namespace and on each member:
+
+```tsx
+import type { Icon } from "@eis/dds-assets";
+
+type Props = Icon.Props;
+type HeartProps = Icon.Heart.Props;
+type Size = Icon.Size;
+type Name = Icon.Name;
+```
+
+`Icon.names`, `Pictogram.names` and `Flag.names` list the kebab-case names of the assets.
+
+## Size
+
+`size` accepts `12`, `14`, `16`, `18`, `20`, `22`, `24`, `28`, `32`, `48`, `64`, `72` and `96`, as strings.
+
+Icon sizes that pair with text sizes:
+
+- `lg`, 18px: `"20"`
+- `base`, 16px: `"18"`
+- `sm`, 14px: `"16"`
+- `xs`, 12px: `"14"`
+
+The stroke of an icon scales with its size: 2px at 24px, 1.67px at 20px, 1.33px at 16px. The stroke
+of a pictogram stays 2px at any size. Use pictograms at 48px or larger.
+
+## Color
+
+Icons and pictograms draw with `currentColor`. Set the text color on the asset or on a parent.
+
+```tsx
+import { css } from "@eis/dds-core/css";
+
+<Icon.Heart className={css({ color: "ui.brand.main" })} />;
+```
+
+The five `Emoticon…Filled` icons draw the face in a second color. It reads the CSS variable
+`--icon-contrast` and falls back to white.
+
+Flags keep their own colors.
+
+## Accessibility
+
+An asset without `label` renders with `aria-hidden="true"`. Use this form next to visible text.
+
+An asset with `label` renders with `role="img"` and `aria-label`. Use this form when the asset is
+the only content of a control or carries meaning on its own.
+
+```tsx
+<button type="button">
+  <Icon.Cross label="Sulge" />
+</button>
+```
+
+## Names
+
+Component names come from the Figma names: `Arrow right` is `Icon.ArrowRight`. Numeric suffixes of
+the library stay: `Icon.Check1`, `Icon.Check2`, `Pictogram.Book1`.
+
+Flags use the ISO 3166-1 alpha-2 code: `Flag.Ee`, `Flag.Fi`. The exceptions are `Flag.Eu`,
+`Flag.Un`, `Flag.Nato` and `Flag.Xk` for Kosovo.

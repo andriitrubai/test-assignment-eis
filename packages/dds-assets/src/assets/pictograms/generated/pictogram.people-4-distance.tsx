@@ -1,0 +1,20 @@
+import { createSVGComponent } from "@eis/dds-utils";
+import { SvgBase } from "../../../svg-base";
+
+export const PictogramPeople4Distance = createSVGComponent()({
+  element: SvgBase,
+  Render: (Component, props) => (
+    <Component viewBox="0 0 64 64" size="64" {...props}>
+      <path
+        stroke="currentColor"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        strokeWidth="2"
+        d="M37.1703 61.5466C51.2736 59.0967 62 46.8004 62 32C62 15.4333 48.5666 2 32 2C15.4333 2 2 15.4333 2 32C2 48.5667 15.4333 62 32 62M39 41L42 44L39.1154 47M25 41L22 44L24.8736 47M27 44H37M14.3695 22.1868C14.2072 19.4957 16.2022 17.1849 18.8272 17.0094C21.4617 16.8437 23.724 18.8815 23.8958 21.5628C24.0676 24.244 22.0631 26.5646 19.4381 26.7401C18.1304 26.8278 16.8417 26.3501 15.8776 25.4433M40.3695 22.1868C40.2072 19.4957 42.2022 17.1849 44.8272 17.0094C47.4617 16.8437 49.724 18.8815 49.8958 21.5628C50.0581 24.2538 48.0631 26.5646 45.4381 26.7401C44.1304 26.8278 42.8417 26.3501 41.8776 25.4433M27.2273 36.812V32.0637C24.8218 30.4549 21.9868 29.6261 19.1136 29.6944C16.2405 29.6261 13.4055 30.4549 11 32.0637V40.7121M37 36.812V32.0637C39.4055 30.4549 42.2405 29.6261 45.1136 29.6944C47.9868 29.6261 50.8218 30.4549 53.2273 32.0637V40.7121"
+        vectorEffect="non-scaling-stroke"
+      />
+    </Component>
+  ),
+});
+
+PictogramPeople4Distance.displayName = "Pictogram.People4Distance";

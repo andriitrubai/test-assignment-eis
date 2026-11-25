@@ -1,0 +1,20 @@
+import { createSVGComponent } from "@eis/dds-utils";
+import { SvgBase } from "../../../svg-base";
+
+export const PictogramFootball = createSVGComponent()({
+  element: SvgBase,
+  Render: (Component, props) => (
+    <Component viewBox="0 0 64 64" size="64" {...props}>
+      <path
+        stroke="currentColor"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        strokeWidth="2"
+        d="M37.1703 61.5466C51.2736 59.0967 62 46.8004 62 32C62 15.4333 48.5666 2 32 2C15.4333 2 2 15.4333 2 32C2 48.5667 15.4333 62 32 62M44.1348 28.2825L39.3057 43.0144L44.8497 50.5877M44.1348 28.2825L31.5047 19.1706M44.1348 28.2825L53.1058 25.3896M31.5047 19.1706L18.8653 28.2825M31.5047 19.1706L31.5047 9.81934M18.8653 28.2825L23.6945 43.0144M18.8653 28.2825L9.89407 25.3895M23.6945 43.0144H33.6315M23.6945 43.0144L18.15 50.5877M21.8461 37.3852H35.4793M19.9981 31.7465H37.1417M21.8742 26.1175H32.6098M31.5047 9.81934L24.4002 7.00005M31.5047 9.81934L38.5998 7.00005M9.89407 25.3895L5 31.2123M9.89407 25.3895L9.39265 17.8256M18.15 50.5877L22.227 57M18.15 50.5877L10.7393 48.7268M44.8497 50.5877L52.2606 48.7266M44.8497 50.5877L40.7821 57M53.1058 25.3896L53.6073 17.8256M53.1058 25.3896L58 31.2123"
+        vectorEffect="non-scaling-stroke"
+      />
+    </Component>
+  ),
+});
+
+PictogramFootball.displayName = "Pictogram.Football";

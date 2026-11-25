@@ -26,5 +26,8 @@ export const ddsPreset = definePreset({
   themes,
   staticCss: {
     themes: Object.keys(themes),
+    recipes: {
+      icon: [{ size: ["*"], responsive: true }],
+    },
   },
 });

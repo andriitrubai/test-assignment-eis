@@ -205,12 +205,12 @@ fields:
     meta:
       collection: block_list_image_item
       conditions: null
-      display: labels
+      display: dds-icon
       display_options: null
       field: icon
       group: null
       hidden: false
-      interface: input
+      interface: dds-icon
       note: null
       options: null
       readonly: false

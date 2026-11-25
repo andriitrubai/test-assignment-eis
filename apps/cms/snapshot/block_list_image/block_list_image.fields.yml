@@ -282,7 +282,8 @@ fields:
       collection: block_list_image
       conditions: null
       display: related-values
-      display_options: null
+      display_options:
+        template: "{{icon}} {{title}}"
       field: items
       group: null
       hidden: false
@@ -290,6 +291,7 @@ fields:
       note: null
       options:
         enableSelect: false
+        template: "{{icon}} {{title}}"
       readonly: false
       required: false
       searchable: true

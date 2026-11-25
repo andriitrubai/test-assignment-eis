@@ -12,3 +12,15 @@ data:
       ja innovatsiooniv&otilde;imet.</p>
     direction: ltr
     image: 659f7154-41e5-4641-9e65-305e9157733c
+  "2":
+    id: 2
+    title: Supporting Estonian business growth
+    content_1: >-
+      <p>EIS helps companies turn their ambitions into reality through funding,
+      expert advice and support for innovation and business development.</p>
+    content_2: >-
+      <p>From strengthening local businesses to opening doors to international
+      markets, our services contribute to a more competitive and innovative
+      Estonian economy.</p>
+    direction: ltr
+    image: 659f7154-41e5-4641-9e65-305e9157733c

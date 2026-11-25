@@ -35,3 +35,41 @@ data:
     link: null
     block_cards_grid_id: 1
     sort: 4
+  "5":
+    id: 5
+    title: "Grow as a\Lbusiness"
+    description: >-
+      Find funding, expert advice and practical support to help your business
+      grow.
+    image: 0ef75a68-a3d7-4b92-bfc5-cc859eaabe00
+    link: null
+    block_cards_grid_id: 2
+    sort: 1
+  "6":
+    id: 6
+    title: "Expand to new\Lmarkets"
+    description: >-
+      Discover export opportunities and build connections in international
+      markets.
+    image: 9ae5e392-8c7d-4644-a243-6522cffcb8f9
+    link: null
+    block_cards_grid_id: 2
+    sort: 2
+  "7":
+    id: 7
+    title: Innovate and safeguard your business
+    description: Develop new solutions, strengthen innovation and protect your business.
+    image: 19692692-ad67-4b27-95b3-1efabd3c5eb8
+    link: null
+    block_cards_grid_id: 2
+    sort: 3
+  "8":
+    id: 8
+    title: Become more sustainable
+    description: >-
+      Explore support for more sustainable and resource-efficient business
+      practices.
+    image: 9a701297-442f-4121-b150-f0a6f43357ae
+    link: null
+    block_cards_grid_id: 2
+    sort: 4

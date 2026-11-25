@@ -8,3 +8,12 @@ data:
       kujundada paremat elukeskkonda.</p>
     image: f755613b-9954-4e3a-8580-aadad25713a7
     show_search_bar: true
+  "2":
+    id: 2
+    sup_title: Estonian Business and Innovation Agency
+    title: Driving Estonia’s economic growth.
+    content: >-
+      <p>We help companies grow, expand into foreign markets, and shape a better
+      living environment</p>
+    image: f755613b-9954-4e3a-8580-aadad25713a7
+    show_search_bar: true

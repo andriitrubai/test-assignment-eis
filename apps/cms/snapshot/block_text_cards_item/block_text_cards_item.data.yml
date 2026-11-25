@@ -20,3 +20,24 @@ data:
     link: null
     block_text_cards_id: 1
     sort: 3
+  "4":
+    id: 4
+    title: Loan guarantee
+    description: Guarantee up to €25 million · Up to 80% of the obligation
+    link: null
+    block_text_cards_id: 2
+    sort: 1
+  "5":
+    id: 5
+    title: Support for digitalisation roadmap advisory and development activities
+    description: "Maximum grant: €35,000"
+    link: null
+    block_text_cards_id: 2
+    sort: 2
+  "6":
+    id: 6
+    title: IT procurement guidance / Tark tellija
+    description: Practical videos and guidance for commissioning IT solutions
+    link: null
+    block_text_cards_id: 2
+    sort: 3

@@ -22,6 +22,22 @@ export interface AbstractLinkEntity {
   type: string | null;
 }
 
+export interface BlockCardsGridEntity {
+  id: number;
+  items: number[] | BlockCardsGridItemEntity[];
+  title: string | null;
+}
+
+export interface BlockCardsGridItemEntity {
+  block_cards_grid_id: number | BlockCardsGridEntity | null;
+  description: string;
+  id: number;
+  image: string | DirectusFilesEntity | null;
+  link: number | AbstractLinkEntity | null;
+  sort: number | null;
+  title: string;
+}
+
 export interface BlockFaqEntity {
   id: number;
   items: number[] | BlockFaqItemEntity[];
@@ -34,6 +50,89 @@ export interface BlockFaqItemEntity {
   id: number;
   question: string | null;
   sort: number | null;
+}
+
+export interface BlockHeroEntity {
+  buttons: number[] | BlockHeroButtonEntity[];
+  content: string | null;
+  id: number;
+  image: string | DirectusFilesEntity | null;
+  show_search_bar: boolean | null;
+  sup_title: string | null;
+  title: string | null;
+}
+
+export interface BlockHeroButtonEntity {
+  block_hero_id: number | BlockHeroEntity | null;
+  button_id: number | ButtonEntity | null;
+  id: number;
+  sort: number | null;
+}
+
+export interface BlockListImageEntity {
+  content_1: string | null;
+  content_2: string | null;
+  direction: string;
+  id: number;
+  image: string | DirectusFilesEntity | null;
+  items: number[] | BlockListImageItemEntity[];
+  title: string;
+}
+
+export interface BlockListImageItemEntity {
+  block_list_image_id: number | BlockListImageEntity | null;
+  description: string;
+  icon: string | DirectusFilesEntity | null;
+  id: number;
+  sort: number | null;
+  title: string;
+}
+
+export interface BlockSplitBannerEntity {
+  buttons: number[] | BlockSplitBannerButtonEntity[];
+  content: string | null;
+  direction: string;
+  id: number;
+  image: string | DirectusFilesEntity | null;
+  title: string;
+}
+
+export interface BlockSplitBannerButtonEntity {
+  block_split_banner_id: number | BlockSplitBannerEntity | null;
+  button_id: number | ButtonEntity | null;
+  id: number;
+  sort: number | null;
+}
+
+export interface BlockTextCardsEntity {
+  buttons: number[] | BlockTextCardsButtonEntity[];
+  content: string | null;
+  id: number;
+  items: number[] | BlockTextCardsItemEntity[];
+  title: string;
+}
+
+export interface BlockTextCardsButtonEntity {
+  block_text_cards_id: number | BlockTextCardsEntity | null;
+  button_id: number | ButtonEntity | null;
+  id: number;
+  sort: number | null;
+}
+
+export interface BlockTextCardsItemEntity {
+  block_text_cards_id: number | BlockTextCardsEntity | null;
+  description: string;
+  id: number;
+  link: number | AbstractLinkEntity | null;
+  sort: number | null;
+  title: string;
+}
+
+export interface ButtonEntity {
+  appearance: string | null;
+  id: number;
+  label: string | null;
+  link: number | AbstractLinkEntity | null;
 }
 
 export interface DirectusAccessEntity {
@@ -482,7 +581,7 @@ export interface PagesTranslationsEntity {
 export interface PagesTranslationsBlocksEntity {
   collection: string | null;
   id: number;
-  item: string | BlockFaqEntity | null;
+  item: string | BlockFaqEntity | BlockHeroEntity | BlockCardsGridEntity | BlockTextCardsEntity | BlockListImageEntity | BlockSplitBannerEntity | null;
   pages_translations_id: number | PagesTranslationsEntity | null;
   sort: number | null;
 }
@@ -521,8 +620,20 @@ export interface SettingsSeoTranslationsEntity {
 
 export type Schema = {
   abstract_link: AbstractLinkEntity;
+  block_cards_grid: BlockCardsGridEntity;
+  block_cards_grid_item: BlockCardsGridItemEntity;
   block_faq: BlockFaqEntity;
   block_faq_item: BlockFaqItemEntity;
+  block_hero: BlockHeroEntity;
+  block_hero_button: BlockHeroButtonEntity;
+  block_list_image: BlockListImageEntity;
+  block_list_image_item: BlockListImageItemEntity;
+  block_split_banner: BlockSplitBannerEntity;
+  block_split_banner_button: BlockSplitBannerButtonEntity;
+  block_text_cards: BlockTextCardsEntity;
+  block_text_cards_button: BlockTextCardsButtonEntity;
+  block_text_cards_item: BlockTextCardsItemEntity;
+  button: ButtonEntity;
   directus_access: DirectusAccessEntity;
   directus_activity: DirectusActivityEntity;
   directus_collections: DirectusCollectionsEntity;

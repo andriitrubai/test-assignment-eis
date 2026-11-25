@@ -1,0 +1,43 @@
+relations:
+  - collection: block_text_cards_item
+    field: link
+    related_collection: abstract_link
+    meta:
+      junction_field: null
+      many_collection: block_text_cards_item
+      many_field: link
+      one_allowed_collections: null
+      one_collection: abstract_link
+      one_collection_field: null
+      one_deselect_action: nullify
+      one_field: null
+      sort_field: null
+    schema:
+      table: block_text_cards_item
+      column: link
+      foreign_key_table: abstract_link
+      foreign_key_column: id
+      constraint_name: block_text_cards_item_link_foreign
+      on_update: NO ACTION
+      on_delete: SET NULL
+  - collection: block_text_cards_item
+    field: block_text_cards_id
+    related_collection: block_text_cards
+    meta:
+      junction_field: null
+      many_collection: block_text_cards_item
+      many_field: block_text_cards_id
+      one_allowed_collections: null
+      one_collection: block_text_cards
+      one_collection_field: null
+      one_deselect_action: delete
+      one_field: items
+      sort_field: sort
+    schema:
+      table: block_text_cards_item
+      column: block_text_cards_id
+      foreign_key_table: block_text_cards
+      foreign_key_column: id
+      constraint_name: block_text_cards_item_block_text_cards_id_foreign
+      on_update: NO ACTION
+      on_delete: CASCADE

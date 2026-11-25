@@ -67,13 +67,22 @@ fields:
             value: page
           - text: Service
             value: service
+          - text: Contact popup
+            value: contact_us_popup
       readonly: false
       required: false
       searchable: true
       sort: 2
       special: null
       translations: null
-      validation: null
+      validation:
+        _and:
+          - type:
+              _in:
+                - raw_url
+                - page
+                - service
+                - contact_us_popup
       validation_message: null
       width: full
     schema:

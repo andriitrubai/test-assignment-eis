@@ -8,6 +8,11 @@ relations:
       many_field: item
       one_allowed_collections:
         - block_faq
+        - block_hero
+        - block_cards_grid
+        - block_text_cards
+        - block_list_image
+        - block_split_banner
       one_collection: null
       one_collection_field: collection
       one_deselect_action: nullify

@@ -97,7 +97,7 @@ fields:
       readonly: false
       required: false
       searchable: true
-      sort: 4
+      sort: 6
       special:
         - m2o
       translations: null
@@ -127,7 +127,7 @@ fields:
     meta:
       collection: button
       conditions: null
-      display: null
+      display: labels
       display_options: null
       field: appearance
       group: null
@@ -154,6 +154,86 @@ fields:
       table: button
       data_type: character varying
       default_value: secondary
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: button
+    field: icon_left
+    type: string
+    meta:
+      collection: button
+      conditions: null
+      display: dds-icon
+      display_options: null
+      field: icon_left
+      group: null
+      hidden: false
+      interface: dds-icon
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 4
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: icon_left
+      table: button
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: button
+    field: icon_right
+    type: string
+    meta:
+      collection: button
+      conditions: null
+      display: dds-icon
+      display_options: null
+      field: icon_right
+      group: null
+      hidden: false
+      interface: dds-icon
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 5
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: icon_right
+      table: button
+      data_type: character varying
+      default_value: null
       max_length: 255
       numeric_precision: null
       numeric_scale: null

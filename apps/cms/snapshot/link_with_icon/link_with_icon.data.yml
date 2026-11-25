@@ -3,86 +3,86 @@ data:
     id: 1
     label: Tatari 1, Tallinn 10116, Estoniat
     link: 1
-    icon_left: null
+    icon_left: Icon.LocationPin
     icon_right: null
   "2":
     id: 2
     label: "53 000 000  (E-R: 9.00-17.00)"
     link: 2
-    icon_left: null
+    icon_left: Icon.Phone
     icon_right: null
   "3":
     id: 3
     label: info@estonia.ee
     link: 3
-    icon_left: null
+    icon_left: Icon.Email
     icon_right: null
   "4":
     id: 4
     label: About us
     link: null
-    icon_left: null
+    icon_left: Icon.ArrowRight
     icon_right: null
   "5":
     id: 5
     label: Overview
     link: null
     icon_left: null
-    icon_right: null
+    icon_right: Icon.ArrowRight
   "6":
     id: 6
     label: Business
     link: null
     icon_left: null
-    icon_right: null
+    icon_right: Icon.ArrowRight
   "7":
     id: 7
     label: Work & Study
     link: null
     icon_left: null
-    icon_right: null
+    icon_right: Icon.ArrowRight
   "8":
     id: 8
     label: Visit
     link: null
     icon_left: null
-    icon_right: null
+    icon_right: Icon.ArrowRight
   "9":
     id: 9
     label: Stories
     link: null
     icon_left: null
-    icon_right: null
+    icon_right: Icon.ArrowRight
   "10":
     id: 10
     label: Estonia
-    link: null
+    link: 10
     icon_left: null
-    icon_right: null
+    icon_right: Icon.LinkExternal
   "11":
     id: 11
     label: Visit Estonia
-    link: null
+    link: 12
     icon_left: null
-    icon_right: null
+    icon_right: Icon.LinkExternal
   "12":
     id: 12
     label: e-Residency
-    link: null
+    link: 11
     icon_left: null
-    icon_right: null
+    icon_right: Icon.LinkExternal
   "13":
     id: 13
     label: Work in Estonia
-    link: null
+    link: 13
     icon_left: null
-    icon_right: null
+    icon_right: Icon.LinkExternal
   "14":
     id: 14
     label: Trade in Estonia
-    link: null
+    link: 14
     icon_left: null
-    icon_right: null
+    icon_right: Icon.LinkExternal
   "15":
     id: 15
     label: Terms of use
@@ -105,86 +105,86 @@ data:
     id: 18
     label: Tatari 1, 10116 Tallinn, Eesti
     link: 7
-    icon_left: null
+    icon_left: Icon.LocationPin
     icon_right: null
   "19":
     id: 19
     label: "53 000 000  (E-R: 9.00-17.00)"
     link: 8
-    icon_left: null
+    icon_left: Icon.Phone
     icon_right: null
   "20":
     id: 20
     label: info@estonia.ee
     link: 9
-    icon_left: null
+    icon_left: Icon.Email
     icon_right: null
   "21":
     id: 21
     label: Meist
     link: null
-    icon_left: null
+    icon_left: Icon.ArrowRight
     icon_right: null
   "22":
     id: 22
     label: Ülevaade
     link: null
     icon_left: null
-    icon_right: null
+    icon_right: Icon.ArrowRight
   "23":
     id: 23
     label: Ettevõtlus
     link: null
     icon_left: null
-    icon_right: null
+    icon_right: Icon.ArrowRight
   "24":
     id: 24
     label: Töö ja õpingud
     link: null
     icon_left: null
-    icon_right: null
+    icon_right: Icon.ArrowRight
   "25":
     id: 25
     label: Külasta Eestit
     link: null
     icon_left: null
-    icon_right: null
+    icon_right: Icon.ArrowRight
   "26":
     id: 26
     label: Lood
     link: null
     icon_left: null
-    icon_right: null
+    icon_right: Icon.ArrowRight
   "27":
     id: 27
     label: Eesti
-    link: null
+    link: 15
     icon_left: null
-    icon_right: null
+    icon_right: Icon.LinkExternal
   "28":
     id: 28
     label: Visit Estonia
-    link: null
+    link: 17
     icon_left: null
-    icon_right: null
+    icon_right: Icon.LinkExternal
   "29":
     id: 29
     label: e-Residency
-    link: null
+    link: 16
     icon_left: null
-    icon_right: null
+    icon_right: Icon.LinkExternal
   "30":
     id: 30
     label: Work in Estonia
-    link: null
+    link: 18
     icon_left: null
-    icon_right: null
+    icon_right: Icon.LinkExternal
   "31":
     id: 31
     label: Trade in Estonia
-    link: null
+    link: 19
     icon_left: null
-    icon_right: null
+    icon_right: Icon.LinkExternal
   "32":
     id: 32
     label: Kasutustingimused

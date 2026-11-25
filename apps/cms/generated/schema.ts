@@ -130,6 +130,8 @@ export interface BlockTextCardsItemEntity {
 
 export interface ButtonEntity {
   appearance: string | null;
+  icon_left: string | null;
+  icon_right: string | null;
   id: number;
   label: string | null;
   link: number | AbstractLinkEntity | null;

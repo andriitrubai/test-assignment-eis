@@ -8,7 +8,7 @@ collection:
     collapse: open
     collection: button
     color: null
-    display_template: "{{label}} {{link}}"
+    display_template: "{{appearance}} {{icon_left}} {{label}} {{icon_right}}"
     group: technical_collections
     hidden: true
     icon: null

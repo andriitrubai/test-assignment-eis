@@ -45,12 +45,12 @@ fields:
     meta:
       collection: social_link
       conditions: null
-      display: labels
+      display: dds-icon
       display_options: null
       field: icon
       group: null
       hidden: false
-      interface: input
+      interface: dds-icon
       note: null
       options: null
       readonly: false

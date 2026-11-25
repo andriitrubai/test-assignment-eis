@@ -4,13 +4,19 @@ data:
     label: Kõik teenused
     link: null
     appearance: primary
+    icon_left: null
+    icon_right: null
   "2":
     id: 2
     label: Küsi nõu
     link: null
     appearance: secondary
+    icon_left: null
+    icon_right: null
   "3":
     id: 3
     label: Võta ühendust
-    link: null
+    link: 20
     appearance: secondary
+    icon_left: Icon.Phone
+    icon_right: null

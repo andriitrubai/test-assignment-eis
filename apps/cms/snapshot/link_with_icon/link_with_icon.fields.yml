@@ -127,12 +127,12 @@ fields:
     meta:
       collection: link_with_icon
       conditions: null
-      display: labels
+      display: dds-icon
       display_options: null
       field: icon_left
       group: null
       hidden: false
-      interface: input
+      interface: dds-icon
       note: null
       options: null
       readonly: false
@@ -167,12 +167,12 @@ fields:
     meta:
       collection: link_with_icon
       conditions: null
-      display: labels
+      display: dds-icon
       display_options: null
       field: icon_right
       group: null
       hidden: false
-      interface: input
+      interface: dds-icon
       note: null
       options: null
       readonly: false

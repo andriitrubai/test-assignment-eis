@@ -1,16 +1,16 @@
 data:
   "1":
     id: 1
-    icon: LinkedIn
+    icon: Icon.SocialLinkedin
     link: 4
     label: LinkedIn
   "2":
     id: 2
-    icon: Facebook
+    icon: Icon.SocialFacebook
     link: 5
     label: Facebook
   "3":
     id: 3
-    icon: YouTube
+    icon: Icon.SocialYoutube
     link: 6
     label: YouTube

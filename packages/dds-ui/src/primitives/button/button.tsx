@@ -1,13 +1,56 @@
 "use client";
 
-import { Button as AriaButton, type ButtonProps as AriaButtonProps, composeRenderProps } from "react-aria-components";
+import { cloneElement, isValidElement, type ReactElement, type ReactNode } from "react";
+import { Button as AriaButton, composeRenderProps } from "react-aria-components";
 import { cx } from "@eis/dds-core/css";
-import { button, type ButtonVariantProps } from "@eis/dds-core/recipes";
+import { button } from "@eis/dds-core/recipes";
+import { createComponent } from "@eis/dds-utils";
+import { Typography } from "../../foundations";
+import { ButtonSpinner } from "./button.spinner";
+import type { ButtonBaseProps, ButtonSize } from "./button.types";
 
-export type ButtonProps = AriaButtonProps & ButtonVariantProps;
+const iconSizes = { xs: 16, sm: 20, md: 20, lg: 24 } as const satisfies Record<ButtonSize, number>;
+const labelSizes = { xs: "sm", sm: "sm", md: "base", lg: "xl" } as const satisfies Record<ButtonSize, string>;
 
-export const Button = ({ visual, size, className, ...props }: ButtonProps) => {
-  const styles = button({ visual, size });
-
-  return <AriaButton className={composeRenderProps(className, (className) => cx(styles, className))} {...props} />;
+const sized = (icon: ReactNode, size: ButtonSize): ReactNode => {
+  if (!isValidElement(icon)) return icon;
+  return cloneElement(icon as ReactElement<{ size?: number }>, { size: iconSizes[size] });
 };
+
+export const Button = createComponent<ButtonBaseProps>()({
+  element: AriaButton,
+  polymorphic: false,
+  Render: (Component, { tone, variant, size, iconOnly, iconLeft, iconRight, className, children, ...props }) => {
+    const styles = button({ tone, variant, size, iconOnly });
+    const scale = typeof size === "string" ? size : "md";
+    const leading = sized(iconOnly ? children : iconLeft, scale);
+
+    return (
+      <Component className={composeRenderProps(className, (value) => cx(styles.root, value))} {...props}>
+        {({ isPending }) => (
+          <>
+            {isPending ? (
+              <ButtonSpinner className={styles.spinner} />
+            ) : (
+              leading && <span className={styles.icon}>{leading}</span>
+            )}
+            {!iconOnly && (
+              <Typography.Text
+                component="span"
+                size={labelSizes[scale]}
+                weight="bold"
+                lineClamp={1}
+                className={styles.label}
+              >
+                {children}
+              </Typography.Text>
+            )}
+            {!iconOnly && iconRight && <span className={styles.icon}>{sized(iconRight, scale)}</span>}
+          </>
+        )}
+      </Component>
+    );
+  },
+});
+
+Button.displayName = "Button";

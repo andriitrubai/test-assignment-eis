@@ -85,7 +85,11 @@ export default [
     ignores: ["**/src/app/**"],
     plugins: { "check-file": checkFile },
     rules: {
-      "check-file/folder-naming-convention": ["error", { "**/": "KEBAB_CASE" }, { ignoreWords: [".storybook"] }],
+      "check-file/folder-naming-convention": [
+        "error",
+        { "**/": "KEBAB_CASE" },
+        { ignoreWords: [".storybook", "__figma__"] },
+      ],
     },
   },
   {
@@ -112,7 +116,29 @@ export default [
     },
   },
   {
+    files: ["**/*.ts", "**/*.tsx", "**/*.cts", "**/*.mts", "**/*.js", "**/*.jsx", "**/*.cjs", "**/*.mjs"],
+    rules: {
+      "no-restricted-imports": ["error", { patterns: ["**/__figma__", "**/__figma__/**", "**/*.figma"] }],
+    },
+  },
+  {
     files: ["packages/dds-ui/src/foundations/**/*.{ts,tsx}"],
+    rules: {
+      "no-restricted-imports": [
+        "error",
+        { patterns: ["**/primitives", "**/primitives/**", "**/__figma__", "**/__figma__/**", "**/*.figma"] },
+      ],
+    },
+  },
+  {
+    files: ["**/*.stories.tsx", "**/*.figma.tsx"],
+    ignores: ["packages/dds-ui/src/foundations/**"],
+    rules: {
+      "no-restricted-imports": "off",
+    },
+  },
+  {
+    files: ["packages/dds-ui/src/foundations/**/*.stories.tsx"],
     rules: {
       "no-restricted-imports": ["error", { patterns: ["**/primitives", "**/primitives/**"] }],
     },

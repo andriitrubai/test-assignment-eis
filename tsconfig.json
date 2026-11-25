@@ -16,6 +16,9 @@
       "path": "./packages/dds-fonts"
     },
     {
+      "path": "./packages/dds-utils"
+    },
+    {
       "path": "./packages/storybook-utils"
     },
     {

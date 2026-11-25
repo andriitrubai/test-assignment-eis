@@ -34,15 +34,29 @@ export default [
           depConstraints: [
             {
               sourceTag: "type:app",
-              onlyDependOnLibsWithTags: ["type:ui", "type:icons", "type:tokens", "type:fonts", "type:storybook-utils"],
+              onlyDependOnLibsWithTags: [
+                "type:ui",
+                "type:icons",
+                "type:tokens",
+                "type:fonts",
+                "type:utils",
+                "type:storybook-utils",
+              ],
             },
             {
               sourceTag: "type:ui",
-              onlyDependOnLibsWithTags: ["type:icons", "type:tokens", "type:fonts", "type:storybook-utils"],
+              onlyDependOnLibsWithTags: [
+                "type:icons",
+                "type:tokens",
+                "type:fonts",
+                "type:utils",
+                "type:storybook-utils",
+              ],
             },
             { sourceTag: "type:icons", onlyDependOnLibsWithTags: ["type:tokens", "type:storybook-utils"] },
             { sourceTag: "type:tokens", onlyDependOnLibsWithTags: ["type:fonts", "type:storybook-utils"] },
             { sourceTag: "type:fonts", onlyDependOnLibsWithTags: [] },
+            { sourceTag: "type:utils", onlyDependOnLibsWithTags: [] },
             { sourceTag: "type:storybook-utils", onlyDependOnLibsWithTags: [] },
             { sourceTag: "type:storybook-host", onlyDependOnLibsWithTags: [] },
             { sourceTag: "type:cms", onlyDependOnLibsWithTags: [] },

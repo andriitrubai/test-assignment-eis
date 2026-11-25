@@ -200,6 +200,9 @@ catalogs:
     '@playwright/test':
       specifier: 1.65.1
       version: 1.65.1
+    '@react-factory/create-component':
+      specifier: 0.3.0
+      version: 0.3.0
     '@storybook/addon-a11y':
       specifier: 10.6.8
       version: 10.6.8
@@ -671,6 +674,19 @@ importers:
       vitest:
         specifier: 'catalog:'
         version: 5.1.1(@types/node@24.19.2)(@vitest/browser-playwright@5.1.1)(@vitest/ui@5.1.1)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
+
+  packages/dds-utils:
+    dependencies:
+      '@react-factory/create-component':
+        specifier: 'catalog:'
+        version: 0.3.0(react@19.3.0)
+    devDependencies:
+      '@types/react':
+        specifier: 'catalog:'
+        version: 19.3.0
+      react:
+        specifier: 19.3.0
+        version: 19.3.0
 
   packages/storybook-utils:
     devDependencies:
@@ -2686,6 +2702,11 @@ packages:
 
   '@polka/url@1.0.0-next.29':
     resolution: {integrity: sha512-wwQAWhWSuHaag8c4q/KN/vCoeOJYshAIvMQwD4GpSb3OiZklFfvAgmj0VCBBImRpuF/aFgIRzllXlVX93Jevww==}
+
+  '@react-factory/create-component@0.3.0':
+    resolution: {integrity: sha512-vqt3LWu71fb0D6wtDFesu+mJSFBi7Fwq9+zeMN825eOaNbBkFU5De/xZNW7reYeUkNyx4snDeNW0gpo90bH5hg==}
+    peerDependencies:
+      react: 19.3.0
 
   '@react-types/shared@3.37.0':
     resolution: {integrity: sha512-VNlZuifu4tHdxWPfHvoMfKsHA9kVTCGkduv5vKVTdinm8wHFJNhyVB5RzIMiRFj0q3RKoCbP68u2zaoBSiFueg==}
@@ -8750,6 +8771,10 @@ snapshots:
       playwright: 1.65.1
 
   '@polka/url@1.0.0-next.29': {}
+
+  '@react-factory/create-component@0.3.0(react@19.3.0)':
+    dependencies:
+      react: 19.3.0
 
   '@react-types/shared@3.37.0(react@19.3.0)':
     dependencies:

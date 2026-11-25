@@ -22,19 +22,25 @@
     "react-aria-components": "catalog:"
   },
   "devDependencies": {
+    "@eis/dds-assets": "workspace:*",
     "@eis/dds-fonts": "workspace:*",
+    "@eis/storybook-utils": "workspace:*",
     "@pandacss/dev": "catalog:",
     "@pandacss/vite": "catalog:",
     "@storybook/addon-a11y": "catalog:",
+    "@storybook/addon-designs": "catalog:",
     "@storybook/addon-docs": "catalog:",
     "@storybook/addon-mcp": "catalog:",
     "@storybook/addon-vitest": "catalog:",
     "@storybook/react-vite": "catalog:",
+    "@types/pngjs": "catalog:",
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",
     "@vitejs/plugin-react": "catalog:",
     "@vitest/browser-playwright": "catalog:",
+    "pixelmatch": "catalog:",
     "playwright": "catalog:",
+    "pngjs": "catalog:",
     "react": "catalog:",
     "react-dom": "catalog:",
     "storybook": "catalog:",
@@ -65,6 +71,15 @@
       },
       "lib:watch": {
         "continuous": true,
+        "dependsOn": [
+          "^lib"
+        ]
+      },
+      "test:figma": {
+        "command": "vitest run -c vitest.figma.config.ts",
+        "options": {
+          "cwd": "{projectRoot}"
+        },
         "dependsOn": [
           "^lib"
         ]

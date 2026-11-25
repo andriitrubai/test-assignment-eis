@@ -4,11 +4,25 @@
     "outDir": "out-tsc",
     "tsBuildInfoFile": "out-tsc/tsconfig.tsbuildinfo",
     "jsx": "react-jsx",
+    "allowImportingTsExtensions": true,
     "lib": ["es2022", "dom", "dom.iterable"],
-    "types": ["node"]
+    "types": ["node", "vite/client"]
   },
-  "include": ["src/**/*.ts", "src/**/*.tsx", ".storybook/**/*.ts", "panda.config.ts", "panda.lib.config.ts"],
+  "include": [
+    "src/**/*.ts",
+    "src/**/*.tsx",
+    "src/**/__figma__/**/figma.json",
+    ".storybook/**/*.ts",
+    "test/**/*.ts",
+    "test/**/*.tsx",
+    "vitest.figma.config.ts",
+    "panda.config.ts",
+    "panda.lib.config.ts"
+  ],
   "references": [
+    {
+      "path": "../dds-assets"
+    },
     {
       "path": "../dds-core"
     },
@@ -17,6 +31,9 @@
     },
     {
       "path": "../dds-utils"
+    },
+    {
+      "path": "../storybook-utils"
     }
   ]
 }

@@ -1,1 +1,1 @@
-export { createComponent, createHeadingComponent, createTextComponent } from "./create-component";
+export { createComponent, createHeadingComponent, createSVGComponent, createTextComponent } from "./create-component";

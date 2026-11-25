@@ -1,14 +1,21 @@
-import Link from "next/link";
+import { useTranslations } from "next-intl";
+
+import { Link } from "@/infra/routing";
+
+import { LanguageSwitcher } from "./language-switcher";
 
 import type { PropsWithChildren } from "react";
 
 export const PublicLayout = ({ children }: PropsWithChildren) => {
+  const t = useTranslations("app");
+
   return (
     <>
       <header>
-        <nav aria-label="test">
-          <Link href="/">test</Link>
+        <nav aria-label={t("test")}>
+          <Link href="/">{t("test")}</Link>
         </nav>
+        <LanguageSwitcher />
       </header>
       <main>{children}</main>
     </>

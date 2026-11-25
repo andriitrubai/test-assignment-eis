@@ -22,6 +22,7 @@ export default [
       "**/vite.config.*.timestamp*",
       "**/vitest.config.*.timestamp*",
       "**/test-output",
+      "**/.figma",
     ],
   },
   {
@@ -35,11 +36,32 @@ export default [
           depConstraints: [
             {
               sourceTag: "type:app",
-              onlyDependOnLibsWithTags: ["type:ui", "type:icons", "type:tokens", "type:storybook-utils"],
+              onlyDependOnLibsWithTags: [
+                "type:ui",
+                "type:assets",
+                "type:tokens",
+                "type:fonts",
+                "type:utils",
+                "type:storybook-utils",
+              ],
             },
-            { sourceTag: "type:ui", onlyDependOnLibsWithTags: ["type:icons", "type:tokens", "type:storybook-utils"] },
-            { sourceTag: "type:icons", onlyDependOnLibsWithTags: ["type:tokens", "type:storybook-utils"] },
-            { sourceTag: "type:tokens", onlyDependOnLibsWithTags: ["type:storybook-utils"] },
+            {
+              sourceTag: "type:ui",
+              onlyDependOnLibsWithTags: [
+                "type:assets",
+                "type:tokens",
+                "type:fonts",
+                "type:utils",
+                "type:storybook-utils",
+              ],
+            },
+            {
+              sourceTag: "type:assets",
+              onlyDependOnLibsWithTags: ["type:tokens", "type:utils", "type:storybook-utils"],
+            },
+            { sourceTag: "type:tokens", onlyDependOnLibsWithTags: ["type:fonts", "type:storybook-utils"] },
+            { sourceTag: "type:fonts", onlyDependOnLibsWithTags: [] },
+            { sourceTag: "type:utils", onlyDependOnLibsWithTags: [] },
             { sourceTag: "type:storybook-utils", onlyDependOnLibsWithTags: [] },
             { sourceTag: "type:storybook-host", onlyDependOnLibsWithTags: [] },
             { sourceTag: "type:cms", onlyDependOnLibsWithTags: ["type:cms-common"] },
@@ -84,12 +106,24 @@ export default [
         { selector: "default", format: ["camelCase"], leadingUnderscore: "allow" },
         { selector: "variable", format: ["camelCase", "PascalCase"] },
         { selector: "function", format: ["camelCase", "PascalCase"] },
-        { selector: "parameter", format: ["camelCase"], leadingUnderscore: "allow" },
+        { selector: "parameter", format: ["camelCase", "PascalCase"], leadingUnderscore: "allow" },
         { selector: "import", format: ["camelCase", "PascalCase"] },
         { selector: "typeLike", format: ["PascalCase"] },
         { selector: "enumMember", format: ["PascalCase"] },
-        { selector: ["objectLiteralProperty", "typeProperty"], format: null },
+        { selector: ["objectLiteralProperty", "objectLiteralMethod", "typeProperty"], format: null },
       ],
+    },
+  },
+  {
+    files: ["packages/dds-ui/src/foundations/**/*.{ts,tsx}"],
+    rules: {
+      "no-restricted-imports": ["error", { patterns: ["**/primitives", "**/primitives/**"] }],
+    },
+  },
+  {
+    files: ["**/index.namespace.ts"],
+    rules: {
+      "@typescript-eslint/no-namespace": "off",
     },
   },
   {

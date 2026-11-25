@@ -18,6 +18,8 @@ COPY . .
 RUN --mount=type=cache,id=pnpm-store,target=/pnpm/store pnpm install --offline --frozen-lockfile
 
 FROM workspace AS build
+ARG WEB_PUBLIC_URL=http://localhost:3000
+ENV WEB_PUBLIC_URL=$WEB_PUBLIC_URL
 RUN pnpm nx run @eis/web:build --output-style=static
 
 FROM node:24.22.3-alpine AS runtime

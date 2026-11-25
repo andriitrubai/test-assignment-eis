@@ -1,1 +1,2 @@
-export * from "./button";
+export * from "./foundations";
+export * from "./primitives";

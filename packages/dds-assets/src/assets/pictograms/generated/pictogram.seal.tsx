@@ -1,0 +1,20 @@
+import { createSVGComponent } from "@eis/dds-utils";
+import { SvgBase } from "../../../svg-base";
+
+export const PictogramSeal = createSVGComponent()({
+  element: SvgBase,
+  Render: (Component, props) => (
+    <Component viewBox="0 0 64 64" size="64" {...props}>
+      <path
+        stroke="currentColor"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        strokeWidth="2"
+        d="M37.1703 61.5466C51.2736 59.0968 62 46.8004 62 32C62 15.4334 48.5666 2 32 2C15.4333 2 2 15.4334 2 32C2 48.5667 15.4333 62 32 62M42 31H45M22 31H19M42 34L45 36M22 28L19 26M42 28L45 26M22 34L19 36M53 47C49.5 47 49.5 44 46 44C42.5 44 42.5 47 39 47C35.5 47 35.5093 44 32.0093 44C28.5093 44 28.5093 47 25.0093 47C21.5093 47 21.5093 44 18 44C14.4907 44 14.5 47 11 47M46 50C42.5 50 42.5 53 39 53C35.5 53 35.5093 50 32.0093 50C28.5093 50 28.5093 53 25.0093 53C21.5093 53 21.5093 50 18 50M34.4799 34C32.8475 33.7115 31.7566 32.1444 32.0467 30.4992C32.333 28.8541 33.888 27.7547 35.5204 28.0471C36.9556 28.3005 38 29.5597 38 31.0255M15 41V28.1101C15 18.6577 22.6126 11 31.9997 11C41.3869 11 48.9995 18.662 48.9995 28.1101V41M26 25.1015V25M38 25.1015V25M32 31C32 32.6569 30.6569 34 29 34C27.3431 34 26 32.6569 26 31C26 29.3432 27.3431 28 29 28C30.6569 28 32 29.3432 32 31Z"
+        vectorEffect="non-scaling-stroke"
+      />
+    </Component>
+  ),
+});
+
+PictogramSeal.displayName = "Pictogram.Seal";

@@ -1,0 +1,8 @@
+{
+  "test": "Rakenduse test",
+  "notFound": {
+    "title": "Lehte ei leitud",
+    "description": "Otsitud lehte ei ole olemas või see on teisaldatud.",
+    "homeLink": "Mine avalehele"
+  }
+}

@@ -10,7 +10,13 @@
       "path": "./packages/dds-ui"
     },
     {
-      "path": "./packages/dds-icons"
+      "path": "./packages/dds-assets"
+    },
+    {
+      "path": "./packages/dds-fonts"
+    },
+    {
+      "path": "./packages/dds-utils"
     },
     {
       "path": "./packages/storybook-utils"

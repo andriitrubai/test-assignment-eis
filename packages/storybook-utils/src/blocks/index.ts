@@ -1,3 +1,4 @@
+export { AssetShowcase, type AssetShowcaseItem, type AssetShowcaseProps } from "./asset-showcase";
 export { BreakpointTable, type BreakpointTableProps } from "./breakpoint-table";
 export { ColorSwatchGrid, type ColorSwatchGridProps } from "./color-swatch-grid";
 export { type ScaleKind, ScalePreview, type ScalePreviewProps } from "./scale-preview";

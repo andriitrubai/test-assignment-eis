@@ -16,12 +16,17 @@
         "name": "next"
       }
     ],
-    "types": ["node"]
+    "types": ["node"],
+    "paths": {
+      "@/*": ["./src/*"],
+      "@next-generated/*": ["./.next/types/*", "./.next/dev/types/*"]
+    }
   },
   "include": [
     "src/**/*.ts",
     "src/**/*.tsx",
     ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts",
     "next-env.d.ts",
     "next.config.ts",
     "panda.config.ts",
@@ -37,6 +42,9 @@
     },
     {
       "path": "../../packages/dds-core"
+    },
+    {
+      "path": "../../packages/dds-fonts"
     }
   ]
 }

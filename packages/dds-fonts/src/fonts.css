@@ -1,0 +1,41 @@
+@import "@fontsource-variable/inter";
+
+@font-face {
+  font-family: "Aino";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../files/aino/AinoWeb-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Aino";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../files/aino/AinoWeb-Italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Aino";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../files/aino/AinoWeb-Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Aino";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../files/aino/AinoWeb-BoldItalic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Aino Headline";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../files/aino/AinoWeb-Headline.woff2") format("woff2");
+}

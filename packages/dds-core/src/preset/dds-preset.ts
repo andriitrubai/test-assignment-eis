@@ -10,6 +10,11 @@ export const ddsPreset = definePreset({
   name: "@eis/dds-core",
   plugins,
   conditions,
+  globalCss: {
+    html: {
+      "--global-font-body": "fonts.sans",
+    },
+  },
   theme: {
     breakpoints,
     tokens,
@@ -21,5 +26,8 @@ export const ddsPreset = definePreset({
   themes,
   staticCss: {
     themes: Object.keys(themes),
+    recipes: {
+      icon: [{ size: ["*"], responsive: true }],
+    },
   },
 });

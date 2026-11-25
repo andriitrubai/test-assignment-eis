@@ -13,10 +13,15 @@ export default defineConfig({
     projects: [
       {
         plugins: [react()],
+        resolve: {
+          tsconfigPaths: true,
+          alias: { "server-only": join(projectRoot, "node_modules/server-only/empty.js") },
+        },
         test: {
           name: "unit",
           environment: "node",
           include: ["src/**/*.test.{ts,tsx}"],
+          server: { deps: { inline: ["next-intl"] } },
         },
       },
       {

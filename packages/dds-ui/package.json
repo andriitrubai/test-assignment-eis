@@ -18,9 +18,11 @@
   },
   "dependencies": {
     "@eis/dds-core": "workspace:*",
+    "@eis/dds-utils": "workspace:*",
     "react-aria-components": "catalog:"
   },
   "devDependencies": {
+    "@eis/dds-fonts": "workspace:*",
     "@pandacss/dev": "catalog:",
     "@pandacss/vite": "catalog:",
     "@storybook/addon-a11y": "catalog:",

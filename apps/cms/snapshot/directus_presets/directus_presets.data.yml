@@ -1,0 +1,71 @@
+data:
+  "1":
+    id: 1
+    bookmark: null
+    user: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    role: null
+    collection: pages
+    search: null
+    layout: null
+    layout_query:
+      tabular:
+        fields:
+          - status
+          - translations
+    layout_options:
+      tabular:
+        widths:
+          status: 160
+          translations: 216.078125
+          translations.title: 180.91796875
+    refresh_interval: null
+    filter: null
+    icon: bookmark
+    color: null
+  "2":
+    id: 2
+    bookmark: null
+    user: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    role: null
+    collection: directus_users
+    search: null
+    layout: cards
+    layout_query:
+      cards:
+        sort:
+          - email
+        page: 1
+    layout_options:
+      cards:
+        icon: account_circle
+        title: "{{ first_name }} {{ last_name }}"
+        subtitle: "{{ email }}"
+        size: 4
+    refresh_interval: null
+    filter: null
+    icon: bookmark
+    color: null
+  "3":
+    id: 3
+    bookmark: null
+    user: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    role: null
+    collection: directus_files
+    search: null
+    layout: cards
+    layout_query:
+      cards:
+        sort:
+          - "-uploaded_on"
+        page: 1
+    layout_options:
+      cards:
+        icon: insert_drive_file
+        title: "{{ title }}"
+        subtitle: "{{ type }} • {{ filesize }}"
+        size: 4
+        imageFit: crop
+    refresh_interval: null
+    filter: null
+    icon: bookmark
+    color: null

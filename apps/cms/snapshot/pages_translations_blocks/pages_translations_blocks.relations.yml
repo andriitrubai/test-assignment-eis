@@ -1,0 +1,41 @@
+relations:
+  - collection: pages_translations_blocks
+    field: item
+    related_collection: null
+    meta:
+      junction_field: pages_translations_id
+      many_collection: pages_translations_blocks
+      many_field: item
+      one_allowed_collections:
+        - block_faq
+        - block_hero
+        - block_cards_grid
+        - block_text_cards
+        - block_list_image
+        - block_split_banner
+      one_collection: null
+      one_collection_field: collection
+      one_deselect_action: nullify
+      one_field: null
+      sort_field: null
+  - collection: pages_translations_blocks
+    field: pages_translations_id
+    related_collection: pages_translations
+    meta:
+      junction_field: item
+      many_collection: pages_translations_blocks
+      many_field: pages_translations_id
+      one_allowed_collections: null
+      one_collection: pages_translations
+      one_collection_field: null
+      one_deselect_action: delete
+      one_field: blocks
+      sort_field: sort
+    schema:
+      table: pages_translations_blocks
+      column: pages_translations_id
+      foreign_key_table: pages_translations
+      foreign_key_column: id
+      constraint_name: pages_translations_blocks_pages_translations_id_foreign
+      on_update: NO ACTION
+      on_delete: CASCADE

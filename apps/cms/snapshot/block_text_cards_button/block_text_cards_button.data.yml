@@ -1,0 +1,21 @@
+data:
+  "1":
+    id: 1
+    block_text_cards_id: 1
+    button_id: 1
+    sort: 1
+  "2":
+    id: 2
+    block_text_cards_id: 1
+    button_id: 2
+    sort: 2
+  "3":
+    id: 3
+    block_text_cards_id: 2
+    button_id: 4
+    sort: 1
+  "4":
+    id: 4
+    block_text_cards_id: 2
+    button_id: 5
+    sort: 2

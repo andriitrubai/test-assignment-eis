@@ -1,0 +1,25 @@
+collection:
+  collection: link_with_icon
+  meta:
+    accountability: all
+    archive_app_filter: true
+    archive_field: null
+    archive_value: null
+    collapse: open
+    collection: link_with_icon
+    color: null
+    display_template: "{{icon_left}} {{label}} {{icon_right}}"
+    group: technical_collections
+    hidden: true
+    icon: null
+    item_duplication_fields: null
+    note: null
+    preview_url: null
+    singleton: false
+    sort: 4
+    sort_field: null
+    translations: null
+    unarchive_value: null
+    versioning: false
+  schema:
+    name: link_with_icon

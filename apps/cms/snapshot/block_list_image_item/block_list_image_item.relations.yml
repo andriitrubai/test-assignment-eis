@@ -1,0 +1,22 @@
+relations:
+  - collection: block_list_image_item
+    field: block_list_image_id
+    related_collection: block_list_image
+    meta:
+      junction_field: null
+      many_collection: block_list_image_item
+      many_field: block_list_image_id
+      one_allowed_collections: null
+      one_collection: block_list_image
+      one_collection_field: null
+      one_deselect_action: delete
+      one_field: items
+      sort_field: sort
+    schema:
+      table: block_list_image_item
+      column: block_list_image_id
+      foreign_key_table: block_list_image
+      foreign_key_column: id
+      constraint_name: block_list_image_item_block_list_image_id_foreign
+      on_update: NO ACTION
+      on_delete: CASCADE

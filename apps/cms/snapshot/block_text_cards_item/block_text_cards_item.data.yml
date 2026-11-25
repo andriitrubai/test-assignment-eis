@@ -1,0 +1,43 @@
+data:
+  "1":
+    id: 1
+    title: Laenukäendus
+    description: Käenduse summa kuni 25 mln € · kuni 80% kohustusest
+    link: null
+    block_text_cards_id: 1
+    sort: 1
+  "2":
+    id: 2
+    title: Digitaliseerimise teekaardi nõustamis- ja arendustegevuste toetus
+    description: "Toetuse maksimaalne suurus: 35 000 €"
+    link: null
+    block_text_cards_id: 1
+    sort: 2
+  "3":
+    id: 3
+    title: Tark tellija
+    description: Videod ja praktilised juhendid IT-lahenduste tellimiseks
+    link: null
+    block_text_cards_id: 1
+    sort: 3
+  "4":
+    id: 4
+    title: Loan guarantee
+    description: Guarantee up to €25 million · Up to 80% of the obligation
+    link: null
+    block_text_cards_id: 2
+    sort: 1
+  "5":
+    id: 5
+    title: Support for digitalisation roadmap advisory and development activities
+    description: "Maximum grant: €35,000"
+    link: null
+    block_text_cards_id: 2
+    sort: 2
+  "6":
+    id: 6
+    title: IT procurement guidance / Tark tellija
+    description: Practical videos and guidance for commissioning IT solutions
+    link: null
+    block_text_cards_id: 2
+    sort: 3

@@ -3,6 +3,12 @@
 .nx
 **/node_modules
 **/dist
+!apps/cms/extensions/.registry/**/dist/
+!apps/cms/extensions/.registry/**/dist/**
+apps/cms/extensions/*
+!apps/cms/extensions/.registry/
+!apps/cms/extensions/.registry/**
+apps/cms/uploads
 **/out-tsc
 **/.next
 **/storybook-static

@@ -2,6 +2,10 @@ services:
   cms:
     environment:
       EXTENSIONS_AUTO_RELOAD: "true"
-    volumes:
+      PHASE: ${PHASE:-development}
+    volumes: !override
       - ./apps/cms/extensions:/directus/extensions
-      - ./apps/cms/schema:/directus/eis/schema
+      - ./apps/cms/snapshot:/directus/snapshot
+      - ./apps/cms/snapshot.config.json:/directus/snapshot.config.json
+      - ./apps/cms/generated:/directus/generated
+      - ./apps/cms/uploads:/directus/uploads

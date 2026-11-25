@@ -1,0 +1,7 @@
+data:
+  fceb9eba-1bbd-4240-b137-50c7881501a3:
+    id: fceb9eba-1bbd-4240-b137-50c7881501a3
+    name: Administrator
+    icon: verified
+    description: $t:admin_description
+    parent: null

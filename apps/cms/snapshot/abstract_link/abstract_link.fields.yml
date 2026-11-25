@@ -1,0 +1,201 @@
+fields:
+  - collection: abstract_link
+    field: id
+    type: integer
+    meta:
+      collection: abstract_link
+      conditions: null
+      display: null
+      display_options: null
+      field: id
+      group: null
+      hidden: true
+      interface: input
+      note: null
+      options: null
+      readonly: true
+      required: false
+      searchable: true
+      sort: 1
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: id
+      table: abstract_link
+      data_type: integer
+      default_value: nextval('abstract_link_id_seq'::regclass)
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: false
+      is_unique: true
+      is_indexed: false
+      is_primary_key: true
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: true
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: abstract_link
+    field: type
+    type: string
+    meta:
+      collection: abstract_link
+      conditions: null
+      display: labels
+      display_options:
+        choices:
+          - text: Raw URL
+            value: raw_url
+          - text: Page
+            value: page
+          - text: Service
+            value: service
+      field: type
+      group: null
+      hidden: false
+      interface: select-dropdown
+      note: null
+      options:
+        choices:
+          - text: Raw URL
+            value: raw_url
+          - text: Page
+            value: page
+          - text: Service
+            value: service
+          - text: Contact popup
+            value: contact_us_popup
+      readonly: false
+      required: false
+      searchable: true
+      sort: 2
+      special: null
+      translations: null
+      validation:
+        _and:
+          - type:
+              _in:
+                - raw_url
+                - page
+                - service
+                - contact_us_popup
+      validation_message: null
+      width: full
+    schema:
+      name: type
+      table: abstract_link
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: abstract_link
+    field: raw_url
+    type: string
+    meta:
+      collection: abstract_link
+      conditions:
+        - hidden: false
+          name: Show if type=raw_url
+          required: true
+          rule:
+            _and:
+              - type:
+                  _eq: raw_url
+      display: null
+      display_options: null
+      field: raw_url
+      group: null
+      hidden: true
+      interface: null
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 3
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: raw_url
+      table: abstract_link
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: abstract_link
+    field: page
+    type: integer
+    meta:
+      collection: abstract_link
+      conditions:
+        - hidden: false
+          name: Show if type=page
+          required: true
+          rule:
+            _and:
+              - type:
+                  _eq: page
+      display: related-values
+      display_options: null
+      field: page
+      group: null
+      hidden: true
+      interface: select-dropdown-m2o
+      note: null
+      options:
+        enableCreate: false
+        enableLink: true
+      readonly: false
+      required: false
+      searchable: true
+      sort: 4
+      special:
+        - m2o
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: page
+      table: abstract_link
+      data_type: integer
+      default_value: null
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: pages
+      foreign_key_column: id

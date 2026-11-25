@@ -25,7 +25,13 @@
       "path": "./apps/storybook"
     },
     {
-      "path": "./apps/cms"
+      "path": "./apps/cms/src/common"
+    },
+    {
+      "path": "./apps/cms/src/bundle-migrator"
+    },
+    {
+      "path": "./apps/cms/src/bundle-dds-icons"
     },
     {
       "path": "./apps/web-e2e"

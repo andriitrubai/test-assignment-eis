@@ -1,0 +1,43 @@
+data:
+  "1":
+    id: 1
+    title: 2+ mld
+    description: Meie teenuste abil loodud lisandväärtust
+    sort: 1
+    block_list_image_id: 1
+    icon: Pictogram.Briefcase1
+  "2":
+    id: 2
+    title: "800"
+    description: Klienti meie kogenud kliendihaldurite hoole all
+    sort: 2
+    block_list_image_id: 1
+    icon: Pictogram.People4Distance
+  "3":
+    id: 3
+    title: "147"
+    description: Riiki, kuhu meie kliendid ekspordivad
+    sort: 3
+    block_list_image_id: 1
+    icon: Icon.Globe
+  "4":
+    id: 4
+    title: 2+ bln
+    description: Of added value created through our services
+    sort: 1
+    block_list_image_id: 2
+    icon: Pictogram.Briefcase1
+  "5":
+    id: 5
+    title: "800"
+    description: Clients in the hands of our experienced account managers
+    sort: 2
+    block_list_image_id: 2
+    icon: Pictogram.People4Distance
+  "6":
+    id: 6
+    title: "147"
+    description: Different countries our clients export to
+    sort: 3
+    block_list_image_id: 2
+    icon: Icon.Globe

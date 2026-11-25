@@ -1,0 +1,43 @@
+data:
+  "1":
+    id: 1
+    label: Kõik teenused
+    link: null
+    appearance: primary
+    icon_left: null
+    icon_right: null
+  "2":
+    id: 2
+    label: Küsi nõu
+    link: null
+    appearance: secondary
+    icon_left: null
+    icon_right: null
+  "3":
+    id: 3
+    label: Võta ühendust
+    link: 20
+    appearance: secondary
+    icon_left: Icon.Phone
+    icon_right: null
+  "4":
+    id: 4
+    label: All services
+    link: null
+    appearance: primary
+    icon_left: null
+    icon_right: null
+  "5":
+    id: 5
+    label: Get advice
+    link: null
+    appearance: secondary
+    icon_left: null
+    icon_right: null
+  "6":
+    id: 6
+    label: Contact us
+    link: 21
+    appearance: secondary
+    icon_left: Icon.Phone
+    icon_right: null

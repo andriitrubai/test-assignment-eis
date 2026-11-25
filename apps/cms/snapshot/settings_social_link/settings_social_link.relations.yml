@@ -1,0 +1,43 @@
+relations:
+  - collection: settings_social_link
+    field: social_link_id
+    related_collection: social_link
+    meta:
+      junction_field: settings_id
+      many_collection: settings_social_link
+      many_field: social_link_id
+      one_allowed_collections: null
+      one_collection: social_link
+      one_collection_field: null
+      one_deselect_action: nullify
+      one_field: null
+      sort_field: null
+    schema:
+      table: settings_social_link
+      column: social_link_id
+      foreign_key_table: social_link
+      foreign_key_column: id
+      constraint_name: settings_social_link_social_link_id_foreign
+      on_update: NO ACTION
+      on_delete: CASCADE
+  - collection: settings_social_link
+    field: settings_id
+    related_collection: settings
+    meta:
+      junction_field: social_link_id
+      many_collection: settings_social_link
+      many_field: settings_id
+      one_allowed_collections: null
+      one_collection: settings
+      one_collection_field: null
+      one_deselect_action: delete
+      one_field: social_links
+      sort_field: sort
+    schema:
+      table: settings_social_link
+      column: settings_id
+      foreign_key_table: settings
+      foreign_key_column: id
+      constraint_name: settings_social_link_settings_id_foreign
+      on_update: NO ACTION
+      on_delete: CASCADE

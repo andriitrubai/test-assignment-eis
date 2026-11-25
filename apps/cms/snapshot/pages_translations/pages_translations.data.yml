@@ -1,0 +1,35 @@
+data:
+  "1":
+    id: 1
+    pages_id: 1
+    languages_code: en-US
+    slug: company-in-estonia
+    title: Company in Estonia
+    seo:
+      title: Company in Estonia | EIS
+      meta_description: ""
+      focus_keyphrase: ""
+      og_image: ""
+      sitemap:
+        priority: "0.5"
+        change_frequency: weekly
+      no_index: false
+      no_follow: false
+      additional_fields: {}
+  "2":
+    id: 2
+    pages_id: 1
+    languages_code: et-EE
+    slug: ettevote-eestis
+    title: Ettevõte Eestis
+    seo:
+      title: Ettevõte Eestis | EIS
+      meta_description: ""
+      focus_keyphrase: ""
+      og_image: ""
+      sitemap:
+        priority: "0.5"
+        change_frequency: weekly
+      no_index: false
+      no_follow: false
+      additional_fields: {}

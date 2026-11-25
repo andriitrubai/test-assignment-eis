@@ -1,0 +1,31 @@
+data:
+  "1":
+    id: 1
+    settings_footer_translations_id: 1
+    link_with_icon_id: 15
+    sort: 1
+  "2":
+    id: 2
+    settings_footer_translations_id: 1
+    link_with_icon_id: 16
+    sort: 2
+  "3":
+    id: 3
+    settings_footer_translations_id: 1
+    link_with_icon_id: 17
+    sort: 3
+  "4":
+    id: 4
+    settings_footer_translations_id: 2
+    link_with_icon_id: 32
+    sort: 1
+  "5":
+    id: 5
+    settings_footer_translations_id: 2
+    link_with_icon_id: 33
+    sort: 2
+  "6":
+    id: 6
+    settings_footer_translations_id: 2
+    link_with_icon_id: 34
+    sort: 3

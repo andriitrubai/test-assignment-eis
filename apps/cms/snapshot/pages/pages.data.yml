@@ -1,0 +1,10 @@
+data:
+  "1":
+    id: 1
+    status: published
+    user_created: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    date_created: "2026-11-24T23:54:28.807Z"
+    user_updated: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    date_updated: "2026-11-25T15:14:20.811Z"
+    use_as_homepage: true
+    parent: null

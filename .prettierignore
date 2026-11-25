@@ -1,4 +1,6 @@
 dist/
+apps/cms/generated/
+apps/cms/extensions/
 coverage/
 .next/
 storybook-static/

@@ -1,6 +1,21 @@
 node_modules/
 
+apps/cms/src/bundle-dds-icons/src/icons.ts
+
+apps/cms/generated/*
+!apps/cms/generated/.gitkeep
+!apps/cms/generated/schema.ts
+
+apps/cms/extensions/*
+!apps/cms/extensions/.gitkeep
+!apps/cms/extensions/.registry/
+!apps/cms/extensions/.registry/**
+
+apps/cms/uploads/*__*.*
+
 dist/
+!apps/cms/extensions/.registry/**/dist/
+!apps/cms/extensions/.registry/**/dist/**
 out-tsc/
 .next/
 storybook-static/

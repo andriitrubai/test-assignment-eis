@@ -1,0 +1,29 @@
+data:
+  "1":
+    id: 1
+    settings_id: 1
+    languages_code: en-US
+    column1_title: Estonia
+    column1_content: >-
+      <p>Estonia is a country where bright ideas meet a can-do spirit. It
+      combines a rich cultural heritage, a commitment to sustainability, and a
+      digital society making it a leader in innovation, environmental
+      consciousness, and independent thinking.</p>
+    column2_title: Explore
+    column3_title: Discover Estonia
+    copyright: <p>Managed by Estonian <a href="/">Business and Innovation Agency</a>.</p>
+  "2":
+    id: 2
+    settings_id: 1
+    languages_code: et-EE
+    column1_title: Estonia
+    column1_content: >-
+      <p>Eesti on riik, kus julged ideed kohtuvad teotahtelise vaimuga. Siin
+      p&otilde;imuvad rikkalik kultuurip&auml;rand, p&uuml;hendumus
+      kestlikkusele ja digitaalne &uuml;hiskond, mis teeb Eestist innovatsiooni,
+      keskkonnateadlikkuse ja iseseisva m&otilde;tlemise eestvedaja.</p>
+    column2_title: Avasta
+    column3_title: Avasta Eestit
+    copyright: >-
+      <p>Haldab Ettev&otilde;tluse ja <a href="/">Innovatsiooni
+      Sihtasutus</a>.</p>

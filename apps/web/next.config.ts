@@ -1,8 +1,11 @@
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import createNextIntlPlugin from "next-intl/plugin";
 import type { NextConfig } from "next";
 
 const workspaceRoot = join(dirname(fileURLToPath(import.meta.url)), "../..");
+
+const withNextIntl = createNextIntlPlugin("./src/infra/localization/localization.request.ts");
 
 const nextConfig: NextConfig = {
   output: "standalone",
@@ -11,4 +14,4 @@ const nextConfig: NextConfig = {
   agentRules: false,
 };
 
-export default nextConfig;
+export default withNextIntl(nextConfig);

@@ -11,6 +11,7 @@
     "@eis/dds-fonts": "workspace:*",
     "@eis/dds-ui": "workspace:*",
     "next": "catalog:",
+    "next-intl": "catalog:",
     "react": "catalog:",
     "react-dom": "catalog:",
     "server-only": "catalog:"
@@ -68,6 +69,22 @@
         "dependsOn": [
           "^lib",
           "^typecheck"
+        ],
+        "inputs": [
+          "default",
+          "^default",
+          {
+            "externalDependencies": [
+              "next"
+            ]
+          },
+          {
+            "dependentTasksOutputFiles": "**/*.d.ts",
+            "transitive": true
+          },
+          {
+            "env": "WEB_PUBLIC_URL"
+          }
         ]
       },
       "dev": {

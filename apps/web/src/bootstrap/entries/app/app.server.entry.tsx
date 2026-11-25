@@ -1,16 +1,25 @@
 import "server-only";
 
+import { NextIntlClientProvider } from "next-intl";
+
 import { cx } from "@eis/dds-core/css";
 import { fontVariables } from "@eis/dds-fonts/next";
 
+import { pickMessages } from "@/infra/localization";
+
 import { DocumentShell } from "../document.shell";
 
+import type { Locale, Messages } from "next-intl";
 import type { App } from "@/infra/types";
 
-export const AppServerEntry: App.Entry = ({ children }) => {
+export type AppServerEntryProps = { locale: Locale; messages: Messages };
+
+export const AppServerEntry: App.Entry<AppServerEntryProps> = ({ children, locale, messages }) => {
   return (
-    <DocumentShell lang="et" className={cx(...fontVariables)}>
-      {children}
+    <DocumentShell lang={locale} className={cx(...fontVariables)}>
+      <NextIntlClientProvider locale={locale} messages={pickMessages(messages, ["app"])}>
+        {children}
+      </NextIntlClientProvider>
     </DocumentShell>
   );
 };

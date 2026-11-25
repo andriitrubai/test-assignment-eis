@@ -21,6 +21,7 @@ export default defineConfig({
           name: "unit",
           environment: "node",
           include: ["src/**/*.test.{ts,tsx}"],
+          server: { deps: { inline: ["next-intl"] } },
         },
       },
       {

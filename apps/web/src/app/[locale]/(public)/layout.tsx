@@ -3,7 +3,7 @@ import { PublicLayout } from "@/screens/public";
 
 import type { App } from "@/infra/types";
 
-const Layout: App.Layout<"/"> = ({ children }) => {
+const Layout: App.Layout<"/[locale]"> = ({ children }) => {
   return (
     <PublicRootEntry>
       <PublicLayout>{children}</PublicLayout>

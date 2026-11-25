@@ -51,6 +51,7 @@
     "@pandacss/dev": "^2.6.0"
   },
   "devDependencies": {
+    "@eis/dds-fonts": "workspace:*",
     "@eis/storybook-utils": "workspace:*",
     "@pandacss/dev": "catalog:",
     "@pandacss/preset-base": "catalog:",

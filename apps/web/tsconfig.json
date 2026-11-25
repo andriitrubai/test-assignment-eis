@@ -42,6 +42,9 @@
     },
     {
       "path": "../../packages/dds-core"
+    },
+    {
+      "path": "../../packages/dds-fonts"
     }
   ]
 }

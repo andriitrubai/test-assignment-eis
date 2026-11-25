@@ -68,6 +68,22 @@
         "dependsOn": [
           "^lib",
           "^typecheck"
+        ],
+        "inputs": [
+          "default",
+          "^default",
+          {
+            "externalDependencies": [
+              "next"
+            ]
+          },
+          {
+            "dependentTasksOutputFiles": "**/*.d.ts",
+            "transitive": true
+          },
+          {
+            "env": "WEB_PUBLIC_URL"
+          }
         ]
       },
       "dev": {

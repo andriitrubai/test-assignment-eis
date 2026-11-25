@@ -8,7 +8,7 @@ import type { App } from "@/infra/types";
 export const generateMetadata = async (): Promise<App.Metadata> => {
   const t = await getTranslations("app");
 
-  return { title: t("test") };
+  return { metadataBase: new URL(process.env.WEB_PUBLIC_URL ?? "http://localhost:3000"), title: t("test") };
 };
 
 export const generateStaticParams = () => routing.locales.map((locale) => ({ locale }));

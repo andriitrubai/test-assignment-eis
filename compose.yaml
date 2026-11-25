@@ -49,6 +49,8 @@ services:
     build:
       context: .
       dockerfile: apps/web/Dockerfile
+      args:
+        WEB_PUBLIC_URL: ${WEB_PUBLIC_URL:-http://localhost:3000}
     depends_on:
       cms:
         condition: service_healthy
@@ -56,6 +58,7 @@ services:
       - "3000:3000"
     environment:
       DIRECTUS_URL: http://cms:8055
+      WEB_PUBLIC_URL: ${WEB_PUBLIC_URL:-http://localhost:3000}
     healthcheck:
       test: ["CMD-SHELL", "wget --spider -q http://127.0.0.1:3000/ || exit 1"]
       interval: 10s

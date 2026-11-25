@@ -52,6 +52,7 @@ const main = async (): Promise<void> => {
 
   const files = new Map<string, string>();
   const metaExports: string[] = [];
+  const catalogEntries: string[] = [];
   for (const kind of kindOrder) {
     const items = generated
       .filter((item) => item.asset.kind === kind)
@@ -59,7 +60,10 @@ const main = async (): Promise<void> => {
     const typeName = typeNames[kind];
     const dir = join("assets", sourceDirs[kind], "generated");
 
-    for (const { component } of items) files.set(join(dir, `${component.fileName}.tsx`), component.source);
+    for (const { component } of items) {
+      files.set(join(dir, `${component.fileName}.tsx`), component.source);
+      catalogEntries.push(`  ${JSON.stringify(component.displayName)}: ${JSON.stringify(component.markup)},`);
+    }
 
     files.set(
       join(dir, "index.namespace.ts"),
@@ -98,6 +102,8 @@ export type ${typeName}Name = (typeof ${kind}Names)[number];
 `,
     );
   }
+
+  files.set("catalog.ts", `export const catalog: Record<string, string> = {\n${catalogEntries.join("\n")}\n};\n`);
 
   files.set(
     join("stories", "generated", "meta.ts"),

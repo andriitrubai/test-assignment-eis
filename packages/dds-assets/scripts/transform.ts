@@ -4,7 +4,14 @@ export type AssetKind = "icon" | "pictogram" | "flag";
 
 export type Asset = { kind: AssetKind; name: string };
 
-export type Component = { exportName: string; alias: string; displayName: string; fileName: string; source: string };
+export type Component = {
+  exportName: string;
+  alias: string;
+  displayName: string;
+  fileName: string;
+  source: string;
+  markup: string;
+};
 
 type KindConfig = { prefix: string; size: string | null };
 
@@ -140,6 +147,8 @@ const reactName = (name: string): string => {
   return converted;
 };
 
+const htmlName = (name: string): string => name.replace(/[A-Z]/g, (letter) => `-${letter.toLowerCase()}`);
+
 const paint = (kind: AssetKind, value: string): string => {
   if (kind === "flag" || value === "none") return value;
   const color = value.toLowerCase();
@@ -148,31 +157,47 @@ const paint = (kind: AssetKind, value: string): string => {
   throw new Error(`Unsupported colour "${value}"`);
 };
 
-const renderElement = (kind: AssetKind, node: XastElement, inheritedStroke: boolean): string => {
+const renderElement = (kind: AssetKind, node: XastElement, inheritedStroke: boolean): { jsx: string; html: string } => {
   if (!allowedElements.has(node.name)) throw new Error(`Unsupported element <${node.name}>`);
 
-  const attributes: string[] = [];
-  const style: string[] = [];
+  const jsxAttributes: string[] = [];
+  const htmlAttributes: string[] = [];
+  const style: { property: string; value: string }[] = [];
   for (const [name, raw] of Object.entries(node.attributes)) {
     const key = reactName(name);
     const value = key === "fill" || key === "stroke" ? paint(kind, raw) : raw;
-    if (value === contrastValue) style.push(`${key}: ${JSON.stringify(value)}`);
-    else attributes.push(`${key}=${JSON.stringify(value)}`);
+    if (value === contrastValue) style.push({ property: key, value });
+    else {
+      const quoted = JSON.stringify(value);
+      jsxAttributes.push(`${key}=${quoted}`);
+      htmlAttributes.push(`${htmlName(key)}=${quoted}`);
+    }
   }
 
   const stroke = node.attributes.stroke;
   const hasStroke = stroke === undefined ? inheritedStroke : stroke !== "none";
   if (kind === "pictogram" && hasStroke && shapeElements.has(node.name)) {
-    attributes.push('vectorEffect="non-scaling-stroke"');
+    jsxAttributes.push('vectorEffect="non-scaling-stroke"');
+    htmlAttributes.push('vector-effect="non-scaling-stroke"');
   }
-  if (style.length > 0) attributes.push(`style={{ ${style.join(", ")} }}`);
+  if (style.length > 0) {
+    jsxAttributes.push(
+      `style={{ ${style.map(({ property, value }) => `${property}: ${JSON.stringify(value)}`).join(", ")} }}`,
+    );
+    htmlAttributes.push(`style="${style.map(({ property, value }) => `${htmlName(property)}: ${value}`).join("; ")}"`);
+  }
 
-  const open = [node.name, ...attributes].join(" ");
   const children = node.children.map((child) => {
     if (!isElement(child)) throw new Error(`Unsupported ${child.type} node in <${node.name}>`);
     return renderElement(kind, child, hasStroke);
   });
-  return children.length > 0 ? `<${open}>${children.join("")}</${node.name}>` : `<${open} />`;
+  const jsxOpen = [node.name, ...jsxAttributes].join(" ");
+  const htmlOpen = [node.name, ...htmlAttributes].join(" ");
+  if (children.length === 0) return { jsx: `<${jsxOpen} />`, html: `<${htmlOpen} />` };
+  return {
+    jsx: `<${jsxOpen}>${children.map((child) => child.jsx).join("")}</${node.name}>`,
+    html: `<${htmlOpen}>${children.map((child) => child.html).join("")}</${node.name}>`,
+  };
 };
 
 const pascalCase = (name: string): string =>
@@ -199,7 +224,9 @@ export const transform = (asset: Asset, svg: string): Component => {
 
   const children = elementsOf(root);
   if (children.length === 0) throw new Error("The asset has no shapes");
-  const body = children.map((child) => renderElement(asset.kind, child, false)).join("");
+  const rendered = children.map((child) => renderElement(asset.kind, child, false));
+  const body = rendered.map((child) => child.jsx).join("");
+  const markup = `<svg viewBox="${viewBox}" fill="none">${rendered.map((child) => child.html).join("")}</svg>`;
 
   const exportName = `${config.prefix}${alias}`;
   const displayName = `${config.prefix}.${alias}`;
@@ -217,5 +244,5 @@ export const ${exportName} = createSVGComponent()({
 ${exportName}.displayName = "${displayName}";
 `;
 
-  return { exportName, alias, displayName, fileName: `${asset.kind}.${asset.name}`, source };
+  return { exportName, alias, displayName, fileName: `${asset.kind}.${asset.name}`, source, markup };
 };

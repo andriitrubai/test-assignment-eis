@@ -100,12 +100,24 @@ export default [
         { selector: "default", format: ["camelCase"], leadingUnderscore: "allow" },
         { selector: "variable", format: ["camelCase", "PascalCase"] },
         { selector: "function", format: ["camelCase", "PascalCase"] },
-        { selector: "parameter", format: ["camelCase"], leadingUnderscore: "allow" },
+        { selector: "parameter", format: ["camelCase", "PascalCase"], leadingUnderscore: "allow" },
         { selector: "import", format: ["camelCase", "PascalCase"] },
         { selector: "typeLike", format: ["PascalCase"] },
         { selector: "enumMember", format: ["PascalCase"] },
-        { selector: ["objectLiteralProperty", "typeProperty"], format: null },
+        { selector: ["objectLiteralProperty", "objectLiteralMethod", "typeProperty"], format: null },
       ],
+    },
+  },
+  {
+    files: ["packages/dds-ui/src/foundations/**/*.{ts,tsx}"],
+    rules: {
+      "no-restricted-imports": ["error", { patterns: ["**/primitives", "**/primitives/**"] }],
+    },
+  },
+  {
+    files: ["**/index.namespace.ts"],
+    rules: {
+      "@typescript-eslint/no-namespace": "off",
     },
   },
   {

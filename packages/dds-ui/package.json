@@ -18,6 +18,7 @@
   },
   "dependencies": {
     "@eis/dds-core": "workspace:*",
+    "@eis/dds-utils": "workspace:*",
     "react-aria-components": "catalog:"
   },
   "devDependencies": {

@@ -8,6 +8,7 @@
   },
   "dependencies": {
     "@eis/dds-core": "workspace:*",
+    "@eis/dds-fonts": "workspace:*",
     "@eis/dds-ui": "workspace:*",
     "next": "catalog:",
     "react": "catalog:",

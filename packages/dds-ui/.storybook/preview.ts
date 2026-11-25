@@ -1,4 +1,5 @@
 import type { Preview } from "@storybook/react-vite";
+import "@eis/dds-fonts/fonts.css";
 import "./preview.css";
 
 const preview: Preview = {

@@ -1,4 +1,58 @@
 data:
+  0bb96fac-0997-43e1-b9ce-7aadddec6091:
+    id: 0bb96fac-0997-43e1-b9ce-7aadddec6091
+    storage: local
+    filename_disk: 0bb96fac-0997-43e1-b9ce-7aadddec6091.svg
+    filename_download: favicon (1).svg
+    title: Favicon
+    type: image/svg+xml
+    folder: null
+    uploaded_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    created_on: "2026-11-24T23:29:23.438Z"
+    modified_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    modified_on: "2026-11-24T23:29:34.824Z"
+    charset: null
+    filesize: "112"
+    width: null
+    height: null
+    duration: null
+    embed: null
+    description: null
+    location: null
+    tags: null
+    metadata: null
+    focal_point_x: null
+    focal_point_y: null
+    tus_id: null
+    tus_data: null
+    uploaded_on: "2026-11-24T23:29:23.449Z"
+  3ef5a5f4-492c-4c71-9668-9e551924525b:
+    id: 3ef5a5f4-492c-4c71-9668-9e551924525b
+    storage: local
+    filename_disk: 3ef5a5f4-492c-4c71-9668-9e551924525b.svg
+    filename_download: eis-logo-ettevotlus.svg
+    title: Eis Logo Ettevotlus
+    type: image/svg+xml
+    folder: null
+    uploaded_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    created_on: "2026-11-24T23:27:26.222Z"
+    modified_by: null
+    modified_on: "2026-11-24T23:27:26.237Z"
+    charset: null
+    filesize: "14439"
+    width: null
+    height: null
+    duration: null
+    embed: null
+    description: null
+    location: null
+    tags: null
+    metadata: null
+    focal_point_x: null
+    focal_point_y: null
+    tus_id: null
+    tus_data: null
+    uploaded_on: "2026-11-24T23:27:26.237Z"
   7791f320-ae11-4523-a56a-23be7b415cc7:
     id: 7791f320-ae11-4523-a56a-23be7b415cc7
     storage: local

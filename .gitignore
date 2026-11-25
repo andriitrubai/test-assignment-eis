@@ -6,8 +6,12 @@ apps/cms/generated/*
 
 apps/cms/extensions/*
 !apps/cms/extensions/.gitkeep
+!apps/cms/extensions/.registry/
+!apps/cms/extensions/.registry/**
 
 dist/
+!apps/cms/extensions/.registry/**/dist/
+!apps/cms/extensions/.registry/**/dist/**
 out-tsc/
 .next/
 storybook-static/

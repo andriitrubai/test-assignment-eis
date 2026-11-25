@@ -15,6 +15,27 @@ export type Json =
       [key: string]: Json;
     };
 
+export interface AbstractLinkEntity {
+  id: number;
+  page: number | PagesEntity | null;
+  raw_url: string | null;
+  type: string | null;
+}
+
+export interface BlockFaqEntity {
+  id: number;
+  items: number[] | BlockFaqItemEntity[];
+  title: string | null;
+}
+
+export interface BlockFaqItemEntity {
+  answer: string | null;
+  block_faq_id: number | BlockFaqEntity | null;
+  id: number;
+  question: string | null;
+  sort: number | null;
+}
+
 export interface DirectusAccessEntity {
   id: string;
   policy: string | DirectusPoliciesEntity;
@@ -430,7 +451,78 @@ export interface DirectusWebhooksEntity {
   was_active_before_deprecation: boolean;
 }
 
+export interface LanguagesEntity {
+  code: string;
+  direction: string | null;
+  name: string | null;
+}
+
+export interface PagesEntity {
+  date_created: string | null;
+  date_updated: string | null;
+  id: number;
+  parent: number | PagesEntity | null;
+  status: string;
+  translations: number[] | PagesTranslationsEntity[];
+  use_as_homepage: boolean | null;
+  user_created: string | DirectusUsersEntity | null;
+  user_updated: string | DirectusUsersEntity | null;
+}
+
+export interface PagesTranslationsEntity {
+  blocks: number[] | PagesTranslationsBlocksEntity[];
+  id: number;
+  languages_code: string | LanguagesEntity | null;
+  pages_id: number | PagesEntity | null;
+  seo: Json | null;
+  slug: string | null;
+  title: string | null;
+}
+
+export interface PagesTranslationsBlocksEntity {
+  collection: string | null;
+  id: number;
+  item: string | BlockFaqEntity | null;
+  pages_translations_id: number | PagesTranslationsEntity | null;
+  sort: number | null;
+}
+
+export interface SettingsEntity {
+  date_updated: string | null;
+  favicon: string | DirectusFilesEntity | null;
+  footer_translations: number[] | SettingsFooterTranslationsEntity[];
+  header_translations: number[] | SettingsHeaderTranslationsEntity[];
+  id: number;
+  logo: string | DirectusFilesEntity | null;
+  seo_translations: number[] | SettingsSeoTranslationsEntity[];
+  user_updated: string | DirectusUsersEntity | null;
+}
+
+export interface SettingsFooterTranslationsEntity {
+  id: number;
+  languages_code: string | LanguagesEntity | null;
+  settings_id: number | SettingsEntity | null;
+}
+
+export interface SettingsHeaderTranslationsEntity {
+  id: number;
+  languages_code: string | LanguagesEntity | null;
+  settings_id: number | SettingsEntity | null;
+}
+
+export interface SettingsSeoTranslationsEntity {
+  id: number;
+  languages_code: string | LanguagesEntity | null;
+  llms_txt: string | null;
+  robots_txt: string | null;
+  seo: Json | null;
+  settings_id: number | SettingsEntity | null;
+}
+
 export type Schema = {
+  abstract_link: AbstractLinkEntity;
+  block_faq: BlockFaqEntity;
+  block_faq_item: BlockFaqItemEntity;
   directus_access: DirectusAccessEntity;
   directus_activity: DirectusActivityEntity;
   directus_collections: DirectusCollectionsEntity;
@@ -458,4 +550,12 @@ export type Schema = {
   directus_users: DirectusUsersEntity;
   directus_versions: DirectusVersionsEntity;
   directus_webhooks: DirectusWebhooksEntity;
+  languages: LanguagesEntity;
+  pages: PagesEntity;
+  pages_translations: PagesTranslationsEntity;
+  pages_translations_blocks: PagesTranslationsBlocksEntity;
+  settings: SettingsEntity;
+  settings_footer_translations: SettingsFooterTranslationsEntity;
+  settings_header_translations: SettingsHeaderTranslationsEntity;
+  settings_seo_translations: SettingsSeoTranslationsEntity;
 };

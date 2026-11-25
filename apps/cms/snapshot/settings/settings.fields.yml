@@ -1,0 +1,374 @@
+fields:
+  - collection: settings
+    field: id
+    type: integer
+    meta:
+      collection: settings
+      conditions: null
+      display: null
+      display_options: null
+      field: id
+      group: null
+      hidden: true
+      interface: input
+      note: null
+      options: null
+      readonly: true
+      required: false
+      searchable: true
+      sort: 1
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: id
+      table: settings
+      data_type: integer
+      default_value: nextval('settings_id_seq'::regclass)
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: false
+      is_unique: true
+      is_indexed: false
+      is_primary_key: true
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: true
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: settings
+    field: user_updated
+    type: uuid
+    meta:
+      collection: settings
+      conditions: null
+      display: user
+      display_options: null
+      field: user_updated
+      group: null
+      hidden: true
+      interface: select-dropdown-m2o
+      note: null
+      options:
+        template: "{{avatar}} {{first_name}} {{last_name}}"
+      readonly: true
+      required: false
+      searchable: true
+      sort: 2
+      special:
+        - user-updated
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: user_updated
+      table: settings
+      data_type: uuid
+      default_value: null
+      max_length: null
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: directus_users
+      foreign_key_column: id
+  - collection: settings
+    field: date_updated
+    type: timestamp
+    meta:
+      collection: settings
+      conditions: null
+      display: datetime
+      display_options:
+        relative: true
+      field: date_updated
+      group: null
+      hidden: true
+      interface: datetime
+      note: null
+      options: null
+      readonly: true
+      required: false
+      searchable: true
+      sort: 3
+      special:
+        - date-updated
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: date_updated
+      table: settings
+      data_type: timestamp with time zone
+      default_value: null
+      max_length: null
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: settings
+    field: header_translations
+    type: alias
+    meta:
+      collection: settings
+      conditions: null
+      display: translations
+      display_options:
+        languageField: name
+        userLanguage: true
+      field: header_translations
+      group: null
+      hidden: false
+      interface: translations
+      note: null
+      options:
+        languageField: name
+        userLanguage: true
+      readonly: false
+      required: false
+      searchable: true
+      sort: 7
+      special:
+        - translations
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+  - collection: settings
+    field: logo
+    type: uuid
+    meta:
+      collection: settings
+      conditions: null
+      display: image
+      display_options: null
+      field: logo
+      group: null
+      hidden: false
+      interface: file-image
+      note: null
+      options:
+        crop: false
+      readonly: false
+      required: false
+      searchable: true
+      sort: 4
+      special:
+        - file
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: logo
+      table: settings
+      data_type: uuid
+      default_value: null
+      max_length: null
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: directus_files
+      foreign_key_column: id
+  - collection: settings
+    field: favicon
+    type: uuid
+    meta:
+      collection: settings
+      conditions: null
+      display: image
+      display_options: null
+      field: favicon
+      group: null
+      hidden: false
+      interface: file-image
+      note: null
+      options:
+        crop: false
+      readonly: false
+      required: false
+      searchable: true
+      sort: 5
+      special:
+        - file
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: favicon
+      table: settings
+      data_type: uuid
+      default_value: null
+      max_length: null
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: directus_files
+      foreign_key_column: id
+  - collection: settings
+    field: divider_seo
+    type: alias
+    meta:
+      collection: settings
+      conditions: null
+      display: null
+      display_options: null
+      field: divider_seo
+      group: null
+      hidden: false
+      interface: presentation-divider
+      note: null
+      options:
+        color: var(--project-color)
+        title: SEO
+      readonly: false
+      required: false
+      searchable: true
+      sort: 10
+      special:
+        - alias
+        - no-data
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+  - collection: settings
+    field: seo_translations
+    type: alias
+    meta:
+      collection: settings
+      conditions: null
+      display: translations
+      display_options:
+        languageField: name
+        userLanguage: true
+      field: seo_translations
+      group: null
+      hidden: false
+      interface: translations
+      note: null
+      options:
+        languageField: name
+        userLanguage: true
+      readonly: false
+      required: false
+      searchable: true
+      sort: 11
+      special:
+        - translations
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+  - collection: settings
+    field: divider_header
+    type: alias
+    meta:
+      collection: settings
+      conditions: null
+      display: null
+      display_options: null
+      field: divider_header
+      group: null
+      hidden: false
+      interface: presentation-divider
+      note: null
+      options:
+        color: var(--project-color)
+        title: Header
+      readonly: false
+      required: false
+      searchable: true
+      sort: 6
+      special:
+        - alias
+        - no-data
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+  - collection: settings
+    field: divider_footer
+    type: alias
+    meta:
+      collection: settings
+      conditions: null
+      display: null
+      display_options: null
+      field: divider_footer
+      group: null
+      hidden: false
+      interface: presentation-divider
+      note: null
+      options:
+        color: var(--project-color)
+        title: Footer
+      readonly: false
+      required: false
+      searchable: true
+      sort: 8
+      special:
+        - alias
+        - no-data
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+  - collection: settings
+    field: footer_translations
+    type: alias
+    meta:
+      collection: settings
+      conditions: null
+      display: translations
+      display_options:
+        languageField: name
+        userLanguage: true
+      field: footer_translations
+      group: null
+      hidden: false
+      interface: translations
+      note: null
+      options:
+        languageField: name
+        userLanguage: true
+      readonly: false
+      required: false
+      searchable: true
+      sort: 9
+      special:
+        - translations
+      translations: null
+      validation: null
+      validation_message: null
+      width: full

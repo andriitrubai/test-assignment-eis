@@ -11,9 +11,39 @@ data:
     folder: bundle-migrator
     source: local
     bundle: null
+  2d64a791-0274-441b-88d3-70675fb29335:
+    enabled: true
+    id: 2d64a791-0274-441b-88d3-70675fb29335
+    folder: 0d7cb634-82f9-42e7-88c6-da74e1456db0
+    source: registry
+    bundle: null
+  40c76de9-d21e-4e17-bcf4-cc28b975a88a:
+    enabled: true
+    id: 40c76de9-d21e-4e17-bcf4-cc28b975a88a
+    folder: seo-interface
+    source: registry
+    bundle: 6d5e25af-4c3e-4c81-8a42-d7b6f66c9703
+  45b0cdf1-6765-4658-9fb6-19e8d729159f:
+    enabled: true
+    id: 45b0cdf1-6765-4658-9fb6-19e8d729159f
+    folder: seo-display
+    source: registry
+    bundle: 6d5e25af-4c3e-4c81-8a42-d7b6f66c9703
   5876736b-325c-4c21-b4de-871f249f6575:
     enabled: true
     id: 5876736b-325c-4c21-b4de-871f249f6575
     folder: migrator-api
     source: local
     bundle: 122fc6f1-a129-4422-acf0-d9d82a228f3b
+  5e87ec48-44dd-4f49-a38d-f6cb08e200f2:
+    enabled: true
+    id: 5e87ec48-44dd-4f49-a38d-f6cb08e200f2
+    folder: 02f4758f-a40d-417f-84c9-ef5e58a75510
+    source: registry
+    bundle: null
+  6d5e25af-4c3e-4c81-8a42-d7b6f66c9703:
+    enabled: true
+    id: 6d5e25af-4c3e-4c81-8a42-d7b6f66c9703
+    folder: 6b1be8b1-1452-4309-92d6-8de3c7226f06
+    source: registry
+    bundle: null

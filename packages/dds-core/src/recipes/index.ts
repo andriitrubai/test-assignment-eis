@@ -8,7 +8,6 @@ import { typographyHeading } from "./typography-heading";
 import { typographyText } from "./typography-text";
 
 export const recipes = {
-  button,
   container,
   grid,
   icon,
@@ -16,4 +15,8 @@ export const recipes = {
   typographyDisplay,
   typographyHeading,
   typographyText,
+};
+
+export const slotRecipes = {
+  button,
 };

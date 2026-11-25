@@ -1,0 +1,440 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "34:6",
+    "name": "✅ Button"
+  },
+  "component": {
+    "id": "31031:11734",
+    "name": "Button - destructive",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-25T13:39:46.055Z",
+  "scale": 2,
+  "properties": {
+    "state": {
+      "figma": "State",
+      "options": {
+        "Default": "default",
+        "Hover": "hover",
+        "Pressed": "pressed",
+        "Loading": "loading",
+        "Focus (keyboard)": "focus-keyboard",
+        "Disabled": "disabled"
+      }
+    },
+    "size": {
+      "figma": "Size",
+      "options": {
+        "md (default)": "md",
+        "sm": "sm",
+        "xs": "xs"
+      }
+    },
+    "iconOnly": {
+      "figma": "Icon only",
+      "options": {
+        "false": "false"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "31031:12347",
+      "name": "State=Default, Size=md (default), Icon only=false",
+      "props": {
+        "state": "default",
+        "size": "md",
+        "iconOnly": "false"
+      },
+      "file": "31031-12347.png",
+      "width": 99,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 99,
+        "height": 44
+      },
+      "image": {
+        "width": 198,
+        "height": 88
+      }
+    },
+    {
+      "id": "31031:12354",
+      "name": "State=Hover, Size=md (default), Icon only=false",
+      "props": {
+        "state": "hover",
+        "size": "md",
+        "iconOnly": "false"
+      },
+      "file": "31031-12354.png",
+      "width": 99,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 99,
+        "height": 44
+      },
+      "image": {
+        "width": 198,
+        "height": 88
+      }
+    },
+    {
+      "id": "31031:12361",
+      "name": "State=Pressed, Size=md (default), Icon only=false",
+      "props": {
+        "state": "pressed",
+        "size": "md",
+        "iconOnly": "false"
+      },
+      "file": "31031-12361.png",
+      "width": 99,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 99,
+        "height": 44
+      },
+      "image": {
+        "width": 198,
+        "height": 88
+      }
+    },
+    {
+      "id": "31031:12368",
+      "name": "State=Loading, Size=md (default), Icon only=false",
+      "props": {
+        "state": "loading",
+        "size": "md",
+        "iconOnly": "false"
+      },
+      "file": "31031-12368.png",
+      "width": 119,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 119,
+        "height": 44
+      },
+      "image": {
+        "width": 238,
+        "height": 88
+      }
+    },
+    {
+      "id": "31031:12375",
+      "name": "State=Focus (keyboard), Size=md (default), Icon only=false",
+      "props": {
+        "state": "focus-keyboard",
+        "size": "md",
+        "iconOnly": "false"
+      },
+      "file": "31031-12375.png",
+      "width": 99,
+      "height": 44,
+      "render": {
+        "x": -4,
+        "y": -4,
+        "width": 107,
+        "height": 52
+      },
+      "image": {
+        "width": 214,
+        "height": 104
+      }
+    },
+    {
+      "id": "31031:12382",
+      "name": "State=Disabled, Size=md (default), Icon only=false",
+      "props": {
+        "state": "disabled",
+        "size": "md",
+        "iconOnly": "false"
+      },
+      "file": "31031-12382.png",
+      "width": 99,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 99,
+        "height": 44
+      },
+      "image": {
+        "width": 198,
+        "height": 88
+      }
+    },
+    {
+      "id": "31031:12389",
+      "name": "State=Default, Size=sm, Icon only=false",
+      "props": {
+        "state": "default",
+        "size": "sm",
+        "iconOnly": "false"
+      },
+      "file": "31031-12389.png",
+      "width": 88,
+      "height": 36,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 88,
+        "height": 36
+      },
+      "image": {
+        "width": 176,
+        "height": 72
+      }
+    },
+    {
+      "id": "31031:12396",
+      "name": "State=Hover, Size=sm, Icon only=false",
+      "props": {
+        "state": "hover",
+        "size": "sm",
+        "iconOnly": "false"
+      },
+      "file": "31031-12396.png",
+      "width": 88,
+      "height": 36,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 88,
+        "height": 36
+      },
+      "image": {
+        "width": 176,
+        "height": 72
+      }
+    },
+    {
+      "id": "31031:12403",
+      "name": "State=Pressed, Size=sm, Icon only=false",
+      "props": {
+        "state": "pressed",
+        "size": "sm",
+        "iconOnly": "false"
+      },
+      "file": "31031-12403.png",
+      "width": 88,
+      "height": 36,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 88,
+        "height": 36
+      },
+      "image": {
+        "width": 176,
+        "height": 72
+      }
+    },
+    {
+      "id": "31031:12410",
+      "name": "State=Loading, Size=sm, Icon only=false",
+      "props": {
+        "state": "loading",
+        "size": "sm",
+        "iconOnly": "false"
+      },
+      "file": "31031-12410.png",
+      "width": 104,
+      "height": 36,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 104,
+        "height": 36
+      },
+      "image": {
+        "width": 208,
+        "height": 72
+      }
+    },
+    {
+      "id": "31031:12417",
+      "name": "State=Focus (keyboard), Size=sm, Icon only=false",
+      "props": {
+        "state": "focus-keyboard",
+        "size": "sm",
+        "iconOnly": "false"
+      },
+      "file": "31031-12417.png",
+      "width": 88,
+      "height": 36,
+      "render": {
+        "x": -4,
+        "y": -4,
+        "width": 96,
+        "height": 44
+      },
+      "image": {
+        "width": 192,
+        "height": 88
+      }
+    },
+    {
+      "id": "31031:12424",
+      "name": "State=Disabled, Size=sm, Icon only=false",
+      "props": {
+        "state": "disabled",
+        "size": "sm",
+        "iconOnly": "false"
+      },
+      "file": "31031-12424.png",
+      "width": 88,
+      "height": 36,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 88,
+        "height": 36
+      },
+      "image": {
+        "width": 176,
+        "height": 72
+      }
+    },
+    {
+      "id": "31031:12431",
+      "name": "State=Default, Size=xs, Icon only=false",
+      "props": {
+        "state": "default",
+        "size": "xs",
+        "iconOnly": "false"
+      },
+      "file": "31031-12431.png",
+      "width": 68,
+      "height": 28,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 68,
+        "height": 28
+      },
+      "image": {
+        "width": 136,
+        "height": 56
+      }
+    },
+    {
+      "id": "31031:12438",
+      "name": "State=Hover, Size=xs, Icon only=false",
+      "props": {
+        "state": "hover",
+        "size": "xs",
+        "iconOnly": "false"
+      },
+      "file": "31031-12438.png",
+      "width": 68,
+      "height": 28,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 68,
+        "height": 28
+      },
+      "image": {
+        "width": 136,
+        "height": 56
+      }
+    },
+    {
+      "id": "31031:12445",
+      "name": "State=Pressed, Size=xs, Icon only=false",
+      "props": {
+        "state": "pressed",
+        "size": "xs",
+        "iconOnly": "false"
+      },
+      "file": "31031-12445.png",
+      "width": 68,
+      "height": 28,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 68,
+        "height": 28
+      },
+      "image": {
+        "width": 136,
+        "height": 56
+      }
+    },
+    {
+      "id": "31031:12452",
+      "name": "State=Loading, Size=xs, Icon only=false",
+      "props": {
+        "state": "loading",
+        "size": "xs",
+        "iconOnly": "false"
+      },
+      "file": "31031-12452.png",
+      "width": 84,
+      "height": 28,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 84,
+        "height": 28
+      },
+      "image": {
+        "width": 168,
+        "height": 56
+      }
+    },
+    {
+      "id": "31031:12459",
+      "name": "State=Focus (keyboard), Size=xs, Icon only=false",
+      "props": {
+        "state": "focus-keyboard",
+        "size": "xs",
+        "iconOnly": "false"
+      },
+      "file": "31031-12459.png",
+      "width": 68,
+      "height": 28,
+      "render": {
+        "x": -4,
+        "y": -4,
+        "width": 76,
+        "height": 36
+      },
+      "image": {
+        "width": 152,
+        "height": 72
+      }
+    },
+    {
+      "id": "31031:12466",
+      "name": "State=Disabled, Size=xs, Icon only=false",
+      "props": {
+        "state": "disabled",
+        "size": "xs",
+        "iconOnly": "false"
+      },
+      "file": "31031-12466.png",
+      "width": 68,
+      "height": 28,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 68,
+        "height": 28
+      },
+      "image": {
+        "width": 136,
+        "height": 56
+      }
+    }
+  ]
+}

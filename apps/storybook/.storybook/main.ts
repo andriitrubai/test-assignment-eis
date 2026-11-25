@@ -9,7 +9,7 @@ const composed = {
 
 const config: StorybookConfig = {
   stories: ["../src/**/*.mdx"],
-  addons: ["@storybook/addon-docs"],
+  addons: ["@storybook/addon-docs", "@storybook/addon-designs"],
   framework: "@storybook/react-vite",
   core: { disableTelemetry: true },
   refs: (_config, { configType }) =>

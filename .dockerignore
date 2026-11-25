@@ -17,3 +17,4 @@ apps/cms/uploads
 .env
 .env.*
 !.env.example
+**/__figma__/**/*.png

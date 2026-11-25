@@ -3,7 +3,7 @@ export const reactAria = {
   focus: "&:is(:focus, [data-focus], [data-focused])",
   focusWithin: "&:is(:focus-within, [data-focus-within])",
   focusVisibleWithin: "&[data-focus-visible-within]",
-  active: "&:is(:active, [data-active], [data-pressed])",
+  active: "&:is([data-active], [data-pressed], :active:where(:not([data-rac])))",
   readOnly: "&:is(:read-only, [data-read-only], [data-readonly], [aria-readonly=true])",
   pending: "&[data-pending]",
   entering: "&[data-entering]",

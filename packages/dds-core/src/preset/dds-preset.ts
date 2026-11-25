@@ -1,7 +1,7 @@
 import { definePreset } from "@pandacss/dev";
 import { conditions } from "../conditions";
 import { plugins } from "../plugins";
-import { recipes } from "../recipes";
+import { recipes, slotRecipes } from "../recipes";
 import { layerStyles, textStyles } from "../styles";
 import { themes } from "../themes";
 import { breakpoints, semanticTokens, tokens } from "../tokens";
@@ -13,6 +13,8 @@ export const ddsPreset = definePreset({
   globalCss: {
     html: {
       "--global-font-body": "fonts.sans",
+      WebkitFontSmoothing: "antialiased",
+      MozOsxFontSmoothing: "grayscale",
     },
   },
   theme: {
@@ -22,6 +24,7 @@ export const ddsPreset = definePreset({
     textStyles,
     layerStyles,
     recipes,
+    slotRecipes,
   },
   themes,
   staticCss: {

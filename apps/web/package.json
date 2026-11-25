@@ -10,6 +10,7 @@
     "@eis/dds-core": "workspace:*",
     "@eis/dds-ui": "workspace:*",
     "next": "catalog:",
+    "next-intl": "catalog:",
     "react": "catalog:",
     "react-dom": "catalog:",
     "server-only": "catalog:"

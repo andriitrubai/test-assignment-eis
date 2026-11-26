@@ -1,0 +1,52 @@
+import { toBlockCardsGridData } from "../blocks/block-cards-grid/directus-block-cards-grid.mapper";
+import { toBlockHeroData } from "../blocks/block-hero/directus-block-hero.mapper";
+import { toBlockKey } from "../lib/block-key";
+
+import type { Block } from "../models/block.model";
+import type { DirectusContentMapperContext } from "@/infra/directus";
+import type {
+  DirectusBlockCollection,
+  DirectusBlockItem,
+  DirectusBlockMapper,
+  DirectusPageBlocksResponse,
+} from "../types/directus-page-blocks.types";
+
+type DirectusBlockMappers = {
+  [TCollection in DirectusBlockCollection]?: DirectusBlockMapper<
+    Extract<DirectusBlockItem, { __typename: TCollection }>
+  >;
+};
+
+const directusBlockMappers = {
+  block_hero: toBlockHeroData,
+  block_cards_grid: toBlockCardsGridData,
+} satisfies DirectusBlockMappers;
+
+export const directusBlockCollections = Object.keys(directusBlockMappers);
+
+const findMapper = (collection: string): DirectusBlockMapper<DirectusBlockItem> | null => {
+  if (!Object.hasOwn(directusBlockMappers, collection)) {
+    return null;
+  }
+
+  return directusBlockMappers[
+    collection as keyof typeof directusBlockMappers
+  ] as DirectusBlockMapper<DirectusBlockItem>;
+};
+
+export const toBlocks = (response: DirectusPageBlocksResponse, context: DirectusContentMapperContext): Block[] => {
+  const blocks: Block[] = [];
+
+  for (const junction of response.pages_translations[0]?.blocks ?? []) {
+    const item = junction?.item;
+    const mapper = item ? findMapper(item.__typename) : null;
+
+    if (!junction || !item || mapper === null) {
+      continue;
+    }
+
+    blocks.push({ id: junction.id, key: toBlockKey(item.__typename), data: mapper(item, context) });
+  }
+
+  return blocks;
+};

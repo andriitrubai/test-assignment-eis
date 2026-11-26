@@ -1,0 +1,23 @@
+query PageBlocks($pageId: GraphQLStringOrFloat!, $language: String!, $collections: [String!]!) {
+  pages_translations(
+    filter: {
+      pages_id: { id: { _eq: $pageId }, status: { _eq: "published" } }
+      languages_code: { code: { _eq: $language } }
+    }
+    limit: 1
+  ) {
+    blocks(filter: { collection: { _in: $collections } }, sort: ["sort"]) {
+      id
+      collection
+      item {
+        __typename
+        ... on block_hero {
+          ...BlockHero
+        }
+        ... on block_cards_grid {
+          ...BlockCardsGrid
+        }
+      }
+    }
+  }
+}

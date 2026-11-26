@@ -195,10 +195,10 @@ pnpm nx dev @eis/cms
 ```
 
 The dev file mounts the built extensions in `apps/cms/extensions/`, plus `apps/cms/snapshot/`,
-`apps/cms/snapshot.config.json`, `apps/cms/generated/` and `apps/cms/uploads/`, and turns on
-`EXTENSIONS_AUTO_RELOAD`. Plain `docker compose up` does not load that file, and keeps uploads in
-the `cms-uploads` volume. The image build compiles the extensions and copies `apps/cms/extensions/`
-into `/directus/extensions`.
+`apps/cms/snapshot.config.json` and `apps/cms/generated/`, and turns on `EXTENSIONS_AUTO_RELOAD`.
+Both compose files bind-mount `apps/cms/uploads/` to `/directus/uploads`, so a clean checkout
+already has the committed files in the container. The image build compiles the extensions and
+copies `apps/cms/extensions/` into `/directus/extensions`.
 
 #### Extensions
 

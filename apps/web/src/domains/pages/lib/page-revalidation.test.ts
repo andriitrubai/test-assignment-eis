@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { toPageRevalidationTarget } from "./page-revalidation";
+import { isSiteRevalidationRequest, toPageRevalidationTarget } from "./page-revalidation";
 
 import type { Locale } from "next-intl";
 
@@ -57,5 +57,15 @@ describe("toPageRevalidationTarget", () => {
     expect(toPageRevalidationTarget({ locale: "en" }, locales)).toBeNull();
     expect(toPageRevalidationTarget(null, locales)).toBeNull();
     expect(toPageRevalidationTarget("/en", locales)).toBeNull();
+  });
+});
+
+describe("isSiteRevalidationRequest", () => {
+  it("is true for a body with the scope site only", () => {
+    expect(isSiteRevalidationRequest({ scope: "site" })).toBe(true);
+    expect(isSiteRevalidationRequest({ scope: "page" })).toBe(false);
+    expect(isSiteRevalidationRequest({ locale: "et", path: "/" })).toBe(false);
+    expect(isSiteRevalidationRequest(null)).toBe(false);
+    expect(isSiteRevalidationRequest("site")).toBe(false);
   });
 });

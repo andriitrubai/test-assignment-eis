@@ -102,3 +102,50 @@ describe("createPageRevalidationHandler", () => {
     expect(check).not.toHaveBeenCalled();
   });
 });
+
+describe("site revalidation", () => {
+  const body = { scope: "site" };
+
+  it("revalidates the root layout when the site check finds no problem", async () => {
+    const check = vi.fn(() => Promise.resolve(null));
+    const checkSite = vi.fn(() => Promise.resolve(null));
+
+    const response = await createPageRevalidationHandler(check, checkSite)(toRequest(body, "s3cret"));
+
+    expect(response.status).toBe(200);
+    expect(await response.json()).toEqual({ revalidated: true, scope: "site" });
+    expect(checkSite).toHaveBeenCalledOnce();
+    expect(check).not.toHaveBeenCalled();
+    expect(revalidatePath).toHaveBeenCalledExactlyOnceWith("/", "layout");
+  });
+
+  it("answers 422 with the problem and leaves the cache when the site check finds one", async () => {
+    const checkSite = vi.fn(() => Promise.resolve('The scaffold of the locale "et" has invalid data.'));
+
+    const response = await createPageRevalidationHandler(undefined, checkSite)(toRequest(body, "s3cret"));
+
+    expect(response.status).toBe(422);
+    expect(await response.json()).toEqual({
+      revalidated: false,
+      message: 'The scaffold of the locale "et" has invalid data.',
+    });
+    expect(revalidatePath).not.toHaveBeenCalled();
+  });
+
+  it("answers 502 and leaves the cache when the site check throws", async () => {
+    const checkSite = vi.fn(() => Promise.reject(new Error("fetch failed")));
+
+    const response = await createPageRevalidationHandler(undefined, checkSite)(toRequest(body, "s3cret"));
+
+    expect(response.status).toBe(502);
+    expect(revalidatePath).not.toHaveBeenCalled();
+  });
+
+  it("needs the secret", async () => {
+    const checkSite = vi.fn(() => Promise.resolve(null));
+
+    expect((await createPageRevalidationHandler(undefined, checkSite)(toRequest(body, "wrong"))).status).toBe(401);
+    expect(checkSite).not.toHaveBeenCalled();
+    expect(revalidatePath).not.toHaveBeenCalled();
+  });
+});

@@ -7,3 +7,5 @@ export type PageRevalidationTarget = {
 };
 
 export type PageRevalidationCheck = (target: PageRevalidationTarget) => Promise<string | null>;
+
+export type SiteRevalidationCheck = () => Promise<string | null>;

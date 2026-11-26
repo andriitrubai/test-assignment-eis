@@ -39,3 +39,7 @@ export const toPageRevalidationTarget = (input: unknown, locales: readonly Local
     routePath: normalized === "/" ? `/${locale}` : `/${locale}${normalized}`,
   };
 };
+
+export const isSiteRevalidationRequest = (input: unknown): boolean => {
+  return typeof input === "object" && input !== null && "scope" in input && input.scope === "site";
+};

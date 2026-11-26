@@ -1,0 +1,23 @@
+fragment ContentImage on directus_files {
+  id
+  width
+  height
+}
+
+fragment ContentLink on abstract_link {
+  type
+  raw_url
+  page {
+    id
+  }
+}
+
+fragment ContentButton on button {
+  label
+  appearance
+  icon_left
+  icon_right
+  link {
+    ...ContentLink
+  }
+}

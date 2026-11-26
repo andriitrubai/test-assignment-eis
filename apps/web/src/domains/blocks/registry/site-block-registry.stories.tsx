@@ -1,0 +1,43 @@
+import type { Meta, StoryObj } from "@storybook/nextjs-vite";
+import { expect, within } from "storybook/test";
+
+import { blockCardsGridMocks } from "../blocks/block-cards-grid/block-cards-grid.mock";
+import { blockHeroMocks } from "../blocks/block-hero/block-hero.mock";
+import { BlocksRenderer } from "../ui/blocks-renderer";
+
+import { siteBlockRegistry } from "./site-block-registry";
+
+import type { Block } from "../models/block.model";
+
+const homeBlocks: Block[] = [
+  { id: "1", key: "block-hero", data: blockHeroMocks.full },
+  { id: "1", key: "block-cards-grid", data: blockCardsGridMocks.full },
+];
+
+const meta = {
+  title: "Domains/Blocks/SitePage",
+  component: BlocksRenderer,
+  args: { blocks: homeBlocks, registry: siteBlockRegistry },
+  argTypes: { registry: { control: false } },
+  parameters: {
+    layout: "fullscreen",
+    docs: {
+      description: {
+        component:
+          "A page assembled from the mocks of the site blocks through the site registry, with no CMS. Add the mock of a new block here to see it on a page.",
+      },
+    },
+  },
+} satisfies Meta<typeof BlocksRenderer>;
+
+export default meta;
+type Story = StoryObj<typeof meta>;
+
+export const Home: Story = {
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+
+    await expect(canvas.getByRole("heading", { level: 1 })).toHaveTextContent(blockHeroMocks.full.title);
+    await expect(canvas.getByRole("heading", { level: 2 })).toHaveTextContent("Viime ühiselt sinu eesmärgid ellu");
+  },
+};

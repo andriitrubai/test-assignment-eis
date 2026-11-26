@@ -1,0 +1,259 @@
+import { describe, expect, it } from "vitest";
+
+import { parseBlock } from "../lib/parse-block";
+import { siteBlockRegistry } from "../registry/site-block-registry";
+
+import { directusBlockCollections, toBlocks } from "./directus-page-blocks.mapper";
+
+import { toBlockKey } from "../lib/block-key";
+
+import type { DirectusContentMapperContext } from "@/infra/directus";
+import type { DirectusPageBlock, DirectusPageBlocksResponse } from "../types/directus-page-blocks.types";
+
+const context: DirectusContentMapperContext = {
+  locale: "et",
+  resolvePagePath: (pageId, locale) => (pageId === "6" ? `/${locale}-path-of-6` : null),
+};
+
+const heroImage = { id: "f755613b-9954-4e3a-8580-aadad25713a7", width: 1122, height: 1402 };
+
+const recordedHero: DirectusPageBlock = {
+  id: "1",
+  collection: "block_hero",
+  item: {
+    __typename: "block_hero",
+    sup_title: "Ettevõtluse ja Innovatsiooni Sihtasutus",
+    title: "Anname hoogu Eesti majandusele.",
+    content:
+      "<p>Aitame ettev&otilde;tetel areneda, laieneda v&auml;listurgudele ja kujundada paremat elukeskkonda.</p>",
+    show_search_bar: true,
+    image: heroImage,
+    buttons: [],
+  },
+};
+
+const recordedCardsGrid: DirectusPageBlock = {
+  id: "2",
+  collection: "block_cards_grid",
+  item: {
+    __typename: "block_cards_grid",
+    title: "Viime ühiselt sinu eesmärgid ellu",
+    items: [
+      {
+        title: "Kasvada\u2028ettevõttena",
+        description: "Leia rahastust, eksperdinõu ja praktilist tuge oma ettevõtte kasvatamiseks.",
+        image: { id: "0ef75a68-a3d7-4b92-bfc5-cc859eaabe00", width: 1122, height: 1402 },
+        link: null,
+      },
+      {
+        title: "Laieneda\u2028uutele turgudele",
+        description: "Avasta ekspordivõimalusi ja loo kontakte rahvusvahelistel turgudel.\u2028",
+        image: { id: "9ae5e392-8c7d-4644-a243-6522cffcb8f9", width: 1122, height: 1402 },
+        link: null,
+      },
+    ],
+  },
+};
+
+const toResponse = (...blocks: DirectusPageBlock[]): DirectusPageBlocksResponse => {
+  return { pages_translations: [{ blocks }] };
+};
+
+describe("toBlocks", () => {
+  it("maps the recorded homepage answer in the order of the page", () => {
+    const blocks = toBlocks(toResponse(recordedHero, recordedCardsGrid), context);
+
+    expect(blocks).toEqual([
+      {
+        id: "1",
+        key: "block-hero",
+        data: {
+          supTitle: "Ettevõtluse ja Innovatsiooni Sihtasutus",
+          title: "Anname hoogu Eesti majandusele.",
+          content:
+            "<p>Aitame ettev&otilde;tetel areneda, laieneda v&auml;listurgudele ja kujundada paremat elukeskkonda.</p>",
+          image: { src: "/api/assets/f755613b-9954-4e3a-8580-aadad25713a7", width: 1122, height: 1402 },
+          showSearchBar: true,
+          buttons: [],
+        },
+      },
+      {
+        id: "2",
+        key: "block-cards-grid",
+        data: {
+          title: "Viime ühiselt sinu eesmärgid ellu",
+          items: [
+            {
+              title: "Kasvada\u2028ettevõttena",
+              description: "Leia rahastust, eksperdinõu ja praktilist tuge oma ettevõtte kasvatamiseks.",
+              image: { src: "/api/assets/0ef75a68-a3d7-4b92-bfc5-cc859eaabe00", width: 1122, height: 1402 },
+              link: null,
+            },
+            {
+              title: "Laieneda\u2028uutele turgudele",
+              description: "Avasta ekspordivõimalusi ja loo kontakte rahvusvahelistel turgudel.",
+              image: { src: "/api/assets/9ae5e392-8c7d-4644-a243-6522cffcb8f9", width: 1122, height: 1402 },
+              link: null,
+            },
+          ],
+        },
+      },
+    ]);
+  });
+
+  it("gives data that the site registry accepts", () => {
+    const blocks = toBlocks(toResponse(recordedHero, recordedCardsGrid), context);
+
+    expect(blocks.map((block) => parseBlock(siteBlockRegistry, block).key)).toEqual(["block-hero", "block-cards-grid"]);
+  });
+
+  it("maps buttons, links of each type and missing values", () => {
+    const [hero] = toBlocks(
+      toResponse({
+        id: "9",
+        collection: "block_hero",
+        item: {
+          __typename: "block_hero",
+          sup_title: "  ",
+          title: "Title",
+          content: null,
+          show_search_bar: null,
+          image: null,
+          buttons: [
+            {
+              button_id: {
+                label: " Kasva ",
+                appearance: "primary",
+                icon_left: "",
+                icon_right: "Icon.ArrowRight",
+                link: { type: "page", raw_url: null, page: { id: "6" } },
+              },
+            },
+            {
+              button_id: {
+                label: "Väline",
+                appearance: "secondary",
+                icon_left: null,
+                icon_right: null,
+                link: { type: "raw_url", raw_url: "https://eis.ee", page: null },
+              },
+            },
+            {
+              button_id: {
+                label: "Kontakt",
+                appearance: "secondary",
+                icon_left: null,
+                icon_right: null,
+                link: { type: "contact_us_popup", raw_url: null, page: null },
+              },
+            },
+            { button_id: null },
+            null,
+          ],
+        },
+      }),
+      context,
+    );
+
+    expect(hero?.data).toEqual({
+      supTitle: null,
+      title: "Title",
+      content: null,
+      image: null,
+      showSearchBar: false,
+      buttons: [
+        {
+          label: "Kasva",
+          appearance: "primary",
+          iconLeft: null,
+          iconRight: "Icon.ArrowRight",
+          link: { type: "page", href: "/et-path-of-6" },
+        },
+        {
+          label: "Väline",
+          appearance: "secondary",
+          iconLeft: null,
+          iconRight: null,
+          link: { type: "url", href: "https://eis.ee" },
+        },
+        {
+          label: "Kontakt",
+          appearance: "secondary",
+          iconLeft: null,
+          iconRight: null,
+          link: { type: "action", action: "contact-popup" },
+        },
+      ],
+    });
+  });
+
+  it("maps a link with no target to no link", () => {
+    const [cards] = toBlocks(
+      toResponse({
+        id: "3",
+        collection: "block_cards_grid",
+        item: {
+          __typename: "block_cards_grid",
+          title: null,
+          items: [
+            { title: "A", description: "a", image: null, link: { type: "page", raw_url: null, page: { id: "404" } } },
+            { title: "B", description: "b", image: null, link: { type: "page", raw_url: null, page: null } },
+            { title: "C", description: "c", image: null, link: { type: "raw_url", raw_url: " ", page: null } },
+            { title: "D", description: "d", image: null, link: { type: "service", raw_url: null, page: null } },
+            { title: "E", description: "e", image: { id: "not-a-uuid", width: 1, height: 1 }, link: null },
+            null,
+          ],
+        },
+      }),
+      context,
+    );
+
+    expect(cards?.data).toEqual({
+      title: null,
+      items: ["A", "B", "C", "D", "E"].map((title) => ({
+        title,
+        description: title.toLowerCase(),
+        image: null,
+        link: null,
+      })),
+    });
+  });
+
+  it("passes invalid values on, so that the schema reports them", () => {
+    const blocks = toBlocks(
+      toResponse({ ...recordedHero, item: { ...recordedHero.item, __typename: "block_hero", title: null } as never }),
+      context,
+    );
+    const [hero] = blocks;
+
+    expect(hero).toBeDefined();
+    expect(hero?.data).toMatchObject({ title: null });
+    expect(() => blocks.map((block) => parseBlock(siteBlockRegistry, block))).toThrow(
+      'The block "block-hero" (id 1) has invalid data. title: ',
+    );
+  });
+
+  it("skips a block without a mapper, a junction without an item and an empty junction", () => {
+    const blocks = toBlocks(
+      toResponse(
+        { id: "4", collection: "block_faq", item: { __typename: "block_faq" } },
+        { id: "5", collection: "block_hero", item: null },
+        null as never,
+        recordedHero,
+      ),
+      context,
+    );
+
+    expect(blocks.map((block) => block.id)).toEqual(["1"]);
+  });
+
+  it("gives no block when the page has no translation in the answer", () => {
+    expect(toBlocks({ pages_translations: [] }, context)).toEqual([]);
+  });
+});
+
+describe("directusBlockCollections", () => {
+  it("names the same blocks as the site registry", () => {
+    expect(directusBlockCollections.map(toBlockKey).sort()).toEqual([...siteBlockRegistry.keys].sort());
+  });
+});

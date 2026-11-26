@@ -1,6 +1,10 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
-import { handlePageRevalidation, pageRevalidationSecretHeader } from "./page-revalidation.handler.server";
+import {
+  createPageRevalidationHandler,
+  handlePageRevalidation,
+  pageRevalidationSecretHeader,
+} from "./page-revalidation.handler.server";
 
 const revalidatePath = vi.hoisted(() => vi.fn());
 
@@ -51,5 +55,50 @@ describe("handlePageRevalidation", () => {
     const response = await handlePageRevalidation(toRequest("not json", "wrong"));
 
     expect(response.status).toBe(401);
+  });
+});
+
+describe("createPageRevalidationHandler", () => {
+  const body = { locale: "et", path: "/teenused/" };
+
+  it("runs the check with the target and revalidates when it finds no problem", async () => {
+    const check = vi.fn(() => Promise.resolve(null));
+
+    const response = await createPageRevalidationHandler(check)(toRequest(body, "s3cret"));
+
+    expect(check).toHaveBeenCalledExactlyOnceWith({ locale: "et", path: "/teenused", routePath: "/et/teenused" });
+    expect(response.status).toBe(200);
+    expect(revalidatePath).toHaveBeenCalledExactlyOnceWith("/et/teenused");
+  });
+
+  it("answers 422 with the problem and leaves the cache when the check finds one", async () => {
+    const check = vi.fn(() => Promise.resolve('The block "block-hero" (id 1) has invalid data. title: Required'));
+
+    const response = await createPageRevalidationHandler(check)(toRequest(body, "s3cret"));
+
+    expect(response.status).toBe(422);
+    expect(await response.json()).toEqual({
+      revalidated: false,
+      message: 'The block "block-hero" (id 1) has invalid data. title: Required',
+    });
+    expect(revalidatePath).not.toHaveBeenCalled();
+  });
+
+  it("answers 502 and leaves the cache when the check throws", async () => {
+    const check = vi.fn(() => Promise.reject(new Error("fetch failed")));
+
+    const response = await createPageRevalidationHandler(check)(toRequest(body, "s3cret"));
+
+    expect(response.status).toBe(502);
+    expect(revalidatePath).not.toHaveBeenCalled();
+  });
+
+  it("does not run the check for a wrong secret or a malformed body", async () => {
+    const check = vi.fn(() => Promise.resolve(null));
+    const handler = createPageRevalidationHandler(check);
+
+    expect((await handler(toRequest(body, "wrong"))).status).toBe(401);
+    expect((await handler(toRequest({ locale: "ru", path: "/" }, "s3cret"))).status).toBe(400);
+    expect(check).not.toHaveBeenCalled();
   });
 });

@@ -123,6 +123,17 @@ Install the dependencies. The command also installs the git hooks.
 pnpm install
 ```
 
+Create the environment file:
+
+```bash
+cp .env.example .env
+```
+
+The web app requires `WEB_PUBLIC_URL`, `DIRECTUS_URL` and `REVALIDATE_SECRET` and has no defaults
+for them. Nx loads `.env` from the repository root for `pnpm nx dev @eis/web` and
+`pnpm nx build @eis/web`. Without the file both commands fail with the name of the missing
+variable. `docker compose up` does not need the file: `compose.yaml` holds the defaults.
+
 The dev servers use the same ports as the Docker stack. Stop the matching containers first, for
 example `docker compose stop web storybook`.
 

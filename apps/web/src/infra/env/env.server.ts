@@ -1,0 +1,19 @@
+import "server-only";
+
+import { envReader } from "@/shared/lib/env";
+
+import { ssrEnv } from "./env";
+
+export const serverEnv = {
+  get webPublicUrl(): URL {
+    return envReader.url(process.env.WEB_PUBLIC_URL, "WEB_PUBLIC_URL");
+  },
+
+  get directusUrl(): URL {
+    return ssrEnv.directusUrl;
+  },
+
+  get revalidateSecret(): string {
+    return envReader.required(process.env.REVALIDATE_SECRET, "REVALIDATE_SECRET");
+  },
+};

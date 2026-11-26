@@ -334,3 +334,75 @@ data:
     presets: null
     fields: "*"
     policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "38":
+    id: 38
+    collection: block_cards_grid2
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "39":
+    id: 39
+    collection: block_cards_grid2_item
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "40":
+    id: 40
+    collection: block_cta
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "41":
+    id: 41
+    collection: block_cta_button
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "42":
+    id: 42
+    collection: block_hero_with_numbers
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "43":
+    id: 43
+    collection: block_hero_with_numbers_button
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "44":
+    id: 44
+    collection: block_hero_with_numbers_item
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "45":
+    id: 45
+    collection: block_services_catalog
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17

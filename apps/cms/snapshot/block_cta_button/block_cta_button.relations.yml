@@ -1,0 +1,43 @@
+relations:
+  - collection: block_cta_button
+    field: button_id
+    related_collection: button
+    meta:
+      junction_field: block_cta_id
+      many_collection: block_cta_button
+      many_field: button_id
+      one_allowed_collections: null
+      one_collection: button
+      one_collection_field: null
+      one_deselect_action: nullify
+      one_field: null
+      sort_field: null
+    schema:
+      table: block_cta_button
+      column: button_id
+      foreign_key_table: button
+      foreign_key_column: id
+      constraint_name: block_cta_button_button_id_foreign
+      on_update: NO ACTION
+      on_delete: CASCADE
+  - collection: block_cta_button
+    field: block_cta_id
+    related_collection: block_cta
+    meta:
+      junction_field: button_id
+      many_collection: block_cta_button
+      many_field: block_cta_id
+      one_allowed_collections: null
+      one_collection: block_cta
+      one_collection_field: null
+      one_deselect_action: delete
+      one_field: buttons
+      sort_field: sort
+    schema:
+      table: block_cta_button
+      column: block_cta_id
+      foreign_key_table: block_cta
+      foreign_key_column: id
+      constraint_name: block_cta_button_block_cta_id_foreign
+      on_update: NO ACTION
+      on_delete: CASCADE

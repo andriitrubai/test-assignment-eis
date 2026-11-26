@@ -8,3 +8,12 @@ data:
     date_updated: "2026-11-25T15:14:20.811Z"
     use_as_homepage: true
     parent: null
+  "2":
+    id: 2
+    status: published
+    user_created: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    date_created: "2026-11-26T10:36:51.956Z"
+    user_updated: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    date_updated: "2026-11-26T10:55:36.507Z"
+    use_as_homepage: false
+    parent: null

@@ -69,3 +69,24 @@ data:
     appearance: primary
     icon_left: null
     icon_right: Icon.ArrowRight
+  "11":
+    id: 11
+    label: Leia sobiv teenus
+    link: null
+    appearance: primary
+    icon_left: null
+    icon_right: Icon.ArrowDown
+  "12":
+    id: 12
+    label: Võta ühendust
+    link: 26
+    appearance: secondary
+    icon_left: null
+    icon_right: null
+  "13":
+    id: 13
+    label: 627 9700
+    link: 27
+    appearance: primary
+    icon_left: Icon.Phone
+    icon_right: null

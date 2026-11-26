@@ -1,0 +1,19 @@
+data:
+  "1":
+    id: 1
+    title: "215"
+    description: Uut toodet meie arendusprogrammi abil turule toodud.
+    block_hero_with_numbers_id: 1
+    sort: 1
+  "2":
+    id: 2
+    title: "37"
+    description: Ettevõtet kasvatas meie abiga oma võimekust.
+    block_hero_with_numbers_id: 1
+    sort: 2
+  "3":
+    id: 3
+    title: 52 mln €
+    description: Kokku välja antud toetuste summa.
+    block_hero_with_numbers_id: 1
+    sort: 3

@@ -33,3 +33,22 @@ data:
       no_index: false
       no_follow: false
       additional_fields: {}
+  "3":
+    id: 3
+    pages_id: 2
+    languages_code: et-EE
+    slug: teenused
+    title: Kasva ettevõttena
+    seo:
+      title: Kasva ettevõttena
+      meta_description: >-
+        Sea ambitsioonikaid eesmärke, õpi uusi oskusi ja vii oma projektid
+        edukalt ellu.
+      focus_keyphrase: ""
+      og_image: ""
+      sitemap:
+        priority: "0.5"
+        change_frequency: weekly
+      no_index: false
+      no_follow: false
+      additional_fields: {}

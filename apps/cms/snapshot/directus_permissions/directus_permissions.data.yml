@@ -26,15 +26,6 @@ data:
     presets: null
     fields: "*"
     policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
-  "5":
-    id: 5
-    collection: block_faq_item
-    action: read
-    permissions: null
-    validation: null
-    presets: null
-    fields: "*"
-    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
   "6":
     id: 6
     collection: block_hero
@@ -553,6 +544,15 @@ data:
   "63":
     id: 63
     collection: block_content_sidebar_items
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "64":
+    id: 64
+    collection: block_split_content
     action: read
     permissions: null
     validation: null

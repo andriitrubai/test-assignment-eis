@@ -168,13 +168,6 @@ export interface BlockCtaButtonEntity {
   sort: number | null;
 }
 
-export interface BlockFaqItemEntity {
-  answer: string | null;
-  id: number;
-  question: string | null;
-  sort: number | null;
-}
-
 export interface BlockHeroEntity {
   buttons: number[] | BlockHeroButtonEntity[];
   content: string | null;
@@ -269,6 +262,12 @@ export interface BlockSplitBannerButtonEntity {
   button_id: number | ButtonEntity | null;
   id: number;
   sort: number | null;
+}
+
+export interface BlockSplitContentEntity {
+  content: string | null;
+  id: number;
+  title: string;
 }
 
 export interface BlockTextCardsEntity {
@@ -797,7 +796,7 @@ export interface PagesTranslationsEntity {
 export interface PagesTranslationsBlocksEntity {
   collection: string | null;
   id: number;
-  item: string | BlockHeroEntity | BlockCardsGridEntity | BlockTextCardsEntity | BlockListImageEntity | BlockSplitBannerEntity | BlockHeroWithNumbersEntity | BlockCtaEntity | BlockCardsGrid2Entity | BlockServicesCatalogEntity | BlockContentEntity | BlockHeroServiceEntity | BlockContactFormEntity | BlockAttachmentsEntity | null;
+  item: string | BlockHeroEntity | BlockCardsGridEntity | BlockTextCardsEntity | BlockListImageEntity | BlockSplitBannerEntity | BlockSplitContentEntity | BlockHeroWithNumbersEntity | BlockCtaEntity | BlockCardsGrid2Entity | BlockServicesCatalogEntity | BlockContentEntity | BlockHeroServiceEntity | BlockContactFormEntity | BlockAttachmentsEntity | null;
   pages_translations_id: number | PagesTranslationsEntity | null;
   sort: number | null;
 }
@@ -934,7 +933,6 @@ export type Schema = {
   block_content_sidebar_items: BlockContentSidebarItemsEntity;
   block_cta: BlockCtaEntity;
   block_cta_button: BlockCtaButtonEntity;
-  block_faq_item: BlockFaqItemEntity;
   block_hero: BlockHeroEntity;
   block_hero_button: BlockHeroButtonEntity;
   block_hero_service: BlockHeroServiceEntity;
@@ -947,6 +945,7 @@ export type Schema = {
   block_services_catalog: BlockServicesCatalogEntity;
   block_split_banner: BlockSplitBannerEntity;
   block_split_banner_button: BlockSplitBannerButtonEntity;
+  block_split_content: BlockSplitContentEntity;
   block_text_cards: BlockTextCardsEntity;
   block_text_cards_button: BlockTextCardsButtonEntity;
   block_text_cards_item: BlockTextCardsItemEntity;

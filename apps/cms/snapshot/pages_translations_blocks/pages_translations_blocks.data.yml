@@ -129,7 +129,7 @@ data:
     id: 22
     pages_translations_id: 4
     item: "1"
-    sort: 9
+    sort: 10
     collection: block_contact_form
   "23":
     id: 23
@@ -159,13 +159,13 @@ data:
     id: 27
     pages_translations_id: 4
     item: "4"
-    sort: 5
+    sort: 6
     collection: block_cards_grid2
   "28":
     id: 28
     pages_translations_id: 4
     item: "5"
-    sort: 8
+    sort: 9
     collection: block_cards_grid2
   "29":
     id: 29
@@ -177,13 +177,13 @@ data:
     id: 30
     pages_translations_id: 4
     item: "6"
-    sort: 6
+    sort: 7
     collection: block_content
   "31":
     id: 31
     pages_translations_id: 4
     item: "1"
-    sort: 7
+    sort: 8
     collection: block_attachments
   "32":
     id: 32
@@ -299,3 +299,9 @@ data:
     item: "17"
     sort: 6
     collection: block_content
+  "51":
+    id: 51
+    pages_translations_id: 4
+    item: "1"
+    sort: 5
+    collection: block_split_content

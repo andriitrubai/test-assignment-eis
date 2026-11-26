@@ -13,6 +13,7 @@ export type FigmaComparisonOptions<TStory extends string> = {
   args: (props: Record<string, string>) => Record<string, unknown> | null;
   interaction?: (props: Record<string, string>) => FigmaInteraction | undefined;
   target?: string;
+  viewport?: (props: Record<string, string>) => number | undefined;
   thresholds?: (props: Record<string, string>) => Partial<FigmaThresholds> | undefined;
 };
 

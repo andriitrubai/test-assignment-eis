@@ -19,7 +19,7 @@ export default defineConfig({
       provider: playwright({ contextOptions: { deviceScaleFactor: 2 } }),
       headless: true,
       screenshotFailures: false,
-      instances: [{ browser: "chromium" }],
+      instances: [{ browser: "chromium", viewport: { width: 1440, height: 900 } }],
       commands: { resetFigmaOutput, compareWithFigma, writeFigmaReport },
     },
   },

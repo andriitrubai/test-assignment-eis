@@ -1,0 +1,52 @@
+{
+  "name": "@eis/dds-branding",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0"
+  },
+  "dependencies": {
+    "@eis/dds-utils": "workspace:*",
+    "@react-factory/create-component": "catalog:"
+  },
+  "devDependencies": {
+    "@eis/dds-core": "workspace:*",
+    "@eis/storybook-utils": "workspace:*",
+    "@pandacss/dev": "catalog:",
+    "@pandacss/vite": "catalog:",
+    "@storybook/addon-a11y": "catalog:",
+    "@storybook/addon-docs": "catalog:",
+    "@storybook/addon-mcp": "catalog:",
+    "@storybook/addon-vitest": "catalog:",
+    "@storybook/react-vite": "catalog:",
+    "@types/node": "catalog:",
+    "@types/react": "catalog:",
+    "@vitest/browser-playwright": "catalog:",
+    "playwright": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "storybook": "catalog:",
+    "vite": "catalog:",
+    "vitest": "catalog:"
+  },
+  "nx": {
+    "tags": [
+      "type:assets"
+    ],
+    "targets": {
+      "storybook": {
+        "options": {
+          "port": 6011,
+          "args": [
+            "--no-open"
+          ]
+        }
+      }
+    }
+  }
+}

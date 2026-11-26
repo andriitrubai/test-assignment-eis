@@ -10,6 +10,8 @@
   "dependencies": {
     "@apollo/client": "catalog:",
     "@apollo/client-integration-nextjs": "catalog:",
+    "@eis/dds-assets": "workspace:*",
+    "@eis/dds-branding": "workspace:*",
     "@eis/dds-core": "workspace:*",
     "@eis/dds-fonts": "workspace:*",
     "@eis/dds-ui": "workspace:*",

@@ -4,6 +4,7 @@ const composed = {
   "dds-core": { title: "DDS Core", port: 6010, path: "core" },
   "dds-ui": { title: "DDS UI", port: 6007, path: "ui" },
   "dds-assets": { title: "DDS Assets", port: 6008, path: "assets" },
+  "dds-branding": { title: "DDS Branding", port: 6011, path: "branding" },
   web: { title: "Web app", port: 6009, path: "web" },
 } as const;
 

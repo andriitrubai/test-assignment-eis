@@ -4,19 +4,29 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "codegen": "next typegen"
+    "codegen": "next typegen && graphql-codegen --config codegen.ts",
+    "codegen:schema": "node scripts/pull-graphql-schema.mjs"
   },
   "dependencies": {
+    "@apollo/client": "catalog:",
+    "@apollo/client-integration-nextjs": "catalog:",
     "@eis/dds-core": "workspace:*",
     "@eis/dds-fonts": "workspace:*",
     "@eis/dds-ui": "workspace:*",
+    "@graphql-typed-document-node/core": "catalog:",
+    "client-only": "catalog:",
+    "graphql": "catalog:",
     "next": "catalog:",
     "next-intl": "catalog:",
     "react": "catalog:",
     "react-dom": "catalog:",
+    "rxjs": "catalog:",
     "server-only": "catalog:"
   },
   "devDependencies": {
+    "@graphql-codegen/cli": "catalog:",
+    "@graphql-codegen/typed-document-node": "catalog:",
+    "@graphql-codegen/typescript-operations": "catalog:",
     "@pandacss/dev": "catalog:",
     "@pandacss/postcss": "catalog:",
     "@pandacss/vite": "catalog:",
@@ -44,11 +54,18 @@
         "cache": true,
         "inputs": [
           "{projectRoot}/src/app/**/*",
-          "{projectRoot}/next.config.ts"
+          "{projectRoot}/next.config.ts",
+          "{projectRoot}/codegen.ts",
+          "{projectRoot}/src/infra/directus/schema.graphql",
+          "{projectRoot}/src/**/directus-*.graphql"
         ],
         "outputs": [
-          "{projectRoot}/.next/types"
+          "{projectRoot}/.next/types",
+          "{projectRoot}/src/infra/directus/generated"
         ]
+      },
+      "codegen:schema": {
+        "cache": false
       },
       "typecheck": {
         "command": "tsc -p tsconfig.json --noEmit",
@@ -67,6 +84,7 @@
       },
       "build": {
         "dependsOn": [
+          "codegen",
           "^lib",
           "^typecheck"
         ],
@@ -89,6 +107,7 @@
       },
       "dev": {
         "dependsOn": [
+          "codegen",
           "^lib"
         ]
       },
@@ -99,6 +118,12 @@
             "--no-open"
           ]
         }
+      },
+      "test": {
+        "dependsOn": [
+          "codegen",
+          "^lib"
+        ]
       }
     }
   }

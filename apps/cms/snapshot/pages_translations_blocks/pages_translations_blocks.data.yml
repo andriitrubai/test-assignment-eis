@@ -317,3 +317,51 @@ data:
     item: "2"
     sort: 8
     collection: block_tabs
+  "54":
+    id: 54
+    pages_translations_id: 13
+    item: "19"
+    sort: 1
+    collection: block_content
+  "55":
+    id: 55
+    pages_translations_id: 13
+    item: "3"
+    sort: 2
+    collection: block_tabs
+  "56":
+    id: 56
+    pages_translations_id: 13
+    item: "21"
+    sort: 3
+    collection: block_content
+  "57":
+    id: 57
+    pages_translations_id: 14
+    item: "20"
+    sort: 1
+    collection: block_content
+  "58":
+    id: 58
+    pages_translations_id: 14
+    item: "4"
+    sort: 2
+    collection: block_tabs
+  "59":
+    id: 59
+    pages_translations_id: 14
+    item: "22"
+    sort: 3
+    collection: block_content
+  "60":
+    id: 60
+    pages_translations_id: 15
+    item: "23"
+    sort: 1
+    collection: block_content
+  "61":
+    id: 61
+    pages_translations_id: 16
+    item: "24"
+    sort: 1
+    collection: block_content

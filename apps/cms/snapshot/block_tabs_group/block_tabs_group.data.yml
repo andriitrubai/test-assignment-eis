@@ -44,3 +44,43 @@ data:
     label: null
     block_tabs_id: 2
     sort: 1
+  "10":
+    id: 10
+    label: Tallinn
+    block_tabs_id: 3
+    sort: 1
+  "11":
+    id: 11
+    label: e-Estonia
+    block_tabs_id: 3
+    sort: 2
+  "12":
+    id: 12
+    label: Tartu
+    block_tabs_id: 3
+    sort: 3
+  "13":
+    id: 13
+    label: Pärnu
+    block_tabs_id: 3
+    sort: 4
+  "14":
+    id: 14
+    label: Tallinn
+    block_tabs_id: 4
+    sort: 1
+  "15":
+    id: 15
+    label: e-Estonia
+    block_tabs_id: 4
+    sort: 2
+  "16":
+    id: 16
+    label: Tartu
+    block_tabs_id: 4
+    sort: 3
+  "17":
+    id: 17
+    label: Pärnu
+    block_tabs_id: 4
+    sort: 4

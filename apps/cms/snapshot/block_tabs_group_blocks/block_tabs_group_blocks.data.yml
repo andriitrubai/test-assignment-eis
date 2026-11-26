@@ -149,3 +149,51 @@ data:
     item: "12"
     sort: 2
     collection: block_tabs_card
+  "26":
+    id: 26
+    block_tabs_group_id: 10
+    item: "8"
+    sort: 1
+    collection: block_tabs_text
+  "27":
+    id: 27
+    block_tabs_group_id: 11
+    item: "9"
+    sort: 1
+    collection: block_tabs_text
+  "28":
+    id: 28
+    block_tabs_group_id: 12
+    item: "10"
+    sort: 1
+    collection: block_tabs_text
+  "29":
+    id: 29
+    block_tabs_group_id: 13
+    item: "11"
+    sort: 1
+    collection: block_tabs_text
+  "30":
+    id: 30
+    block_tabs_group_id: 14
+    item: "12"
+    sort: 1
+    collection: block_tabs_text
+  "31":
+    id: 31
+    block_tabs_group_id: 15
+    item: "13"
+    sort: 1
+    collection: block_tabs_text
+  "32":
+    id: 32
+    block_tabs_group_id: 16
+    item: "14"
+    sort: 1
+    collection: block_tabs_text
+  "33":
+    id: 33
+    block_tabs_group_id: 17
+    item: "15"
+    sort: 1
+    collection: block_tabs_text

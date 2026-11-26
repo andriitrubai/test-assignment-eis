@@ -53,3 +53,21 @@ data:
   "18":
     id: 18
     title: "EIS kaubamärgi alt:"
+  "19":
+    id: 19
+    title: Contacts
+  "20":
+    id: 20
+    title: Kontaktid
+  "21":
+    id: 21
+    title: Subsidiaries and affiliates
+  "22":
+    id: 22
+    title: Tütar- ja sidusettevõtted
+  "23":
+    id: 23
+    title: Ligipääsetavus
+  "24":
+    id: 24
+    title: Accessibility

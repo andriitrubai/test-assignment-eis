@@ -166,3 +166,76 @@ data:
       no_index: false
       no_follow: false
       additional_fields: {}
+  "13":
+    id: 13
+    pages_id: 9
+    languages_code: en-US
+    slug: contact
+    title: Contacts
+    seo:
+      title: Contacts - EIS
+      meta_description: ""
+      focus_keyphrase: ""
+      og_image: ""
+      sitemap:
+        priority: "0.5"
+        change_frequency: weekly
+      no_index: false
+      no_follow: false
+      additional_fields: {}
+  "14":
+    id: 14
+    pages_id: 9
+    languages_code: et-EE
+    slug: kontaktid
+    title: Kontaktid
+    seo:
+      title: Kontaktid - EIS
+      meta_description: ""
+      focus_keyphrase: ""
+      og_image: ""
+      sitemap:
+        priority: "0.5"
+        change_frequency: weekly
+      no_index: false
+      no_follow: false
+      additional_fields: {}
+  "15":
+    id: 15
+    pages_id: 10
+    languages_code: et-EE
+    slug: ligipaasetavus
+    title: Ligipääsetavus
+    seo:
+      title: Ligipääsetavus - EIS
+      meta_description: >-
+        Teie ees olev koduleht on ehitatud ja koostatud nii, et see vastaks WCAG
+        2.0 AA juurdepääsetavuse suunistele. See tähendab, et on kasutatud
+        teatud tehnilisi
+      focus_keyphrase: ""
+      og_image: ""
+      sitemap:
+        priority: "0.5"
+        change_frequency: weekly
+      no_index: false
+      no_follow: false
+      additional_fields: {}
+  "16":
+    id: 16
+    pages_id: 10
+    languages_code: en-US
+    slug: accessibility
+    title: Accessibility
+    seo:
+      title: Accessibility - EIS
+      meta_description: >-
+        This website has been built and written to meet the WCAG 2.0 AA
+        accessibility guidelines.
+      focus_keyphrase: ""
+      og_image: ""
+      sitemap:
+        priority: "0.5"
+        change_frequency: weekly
+      no_index: false
+      no_follow: false
+      additional_fields: {}

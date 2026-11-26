@@ -1,1 +1,5 @@
-data: {}
+data:
+  e5404503-785f-4898-910c-190e7a285bda:
+    id: e5404503-785f-4898-910c-190e7a285bda
+    name: Attachments
+    parent: null

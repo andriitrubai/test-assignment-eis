@@ -1,4 +1,9 @@
 data:
+  02f2b717-9fab-4055-aa51-98649ef5aa7a:
+    id: 02f2b717-9fab-4055-aa51-98649ef5aa7a
+    language: en-US
+    key: alert_type__warning
+    value: Warning
   0e2cbd1f-b357-48f8-b0be-615f69720190:
     id: 0e2cbd1f-b357-48f8-b0be-615f69720190
     language: en-US
@@ -14,6 +19,11 @@ data:
     language: en-US
     key: status__closed
     value: Closed
+  298dad05-23ab-4960-b770-a088ec5abeb5:
+    id: 298dad05-23ab-4960-b770-a088ec5abeb5
+    language: en-US
+    key: alert_type__info
+    value: Info
   3485eaa3-db53-4b42-a569-9f0ce825b989:
     id: 3485eaa3-db53-4b42-a569-9f0ce825b989
     language: en-US
@@ -34,11 +44,6 @@ data:
     language: en-US
     key: target_group__sme
     value: SME
-  52d6724d-d706-4dfd-bd2d-d2bcf5030ac7:
-    id: 52d6724d-d706-4dfd-bd2d-d2bcf5030ac7
-    language: en-US
-    key: page_type_home
-    value: Home page
   535a6371-7d21-4469-8fdf-b0c2906dfccf:
     id: 535a6371-7d21-4469-8fdf-b0c2906dfccf
     language: en-US
@@ -76,6 +81,11 @@ data:
     language: en-US
     key: service_type__finding_financing
     value: Finding financing
+  a79a34bb-b28b-46ed-b374-50e795dd5e1e:
+    id: a79a34bb-b28b-46ed-b374-50e795dd5e1e
+    language: en-US
+    key: alert_type_success
+    value: Success
   ad1b3708-7bbb-4de3-8d86-61ae210d47ae:
     id: ad1b3708-7bbb-4de3-8d86-61ae210d47ae
     language: en-US
@@ -91,6 +101,11 @@ data:
     language: en-US
     key: page_type__service_page
     value: Service page
+  d0b85298-3d12-43da-a3ae-c4fa3f094a4d:
+    id: d0b85298-3d12-43da-a3ae-c4fa3f094a4d
+    language: en-US
+    key: alert_type__error
+    value: Error
   d357264d-4e70-42bf-8da5-155f914c58f1:
     id: d357264d-4e70-42bf-8da5-155f914c58f1
     language: en-US

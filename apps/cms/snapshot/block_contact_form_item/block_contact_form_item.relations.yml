@@ -1,0 +1,22 @@
+relations:
+  - collection: block_contact_form_item
+    field: block_contact_form_id
+    related_collection: block_contact_form
+    meta:
+      junction_field: null
+      many_collection: block_contact_form_item
+      many_field: block_contact_form_id
+      one_allowed_collections: null
+      one_collection: block_contact_form
+      one_collection_field: null
+      one_deselect_action: delete
+      one_field: items
+      sort_field: sort
+    schema:
+      table: block_contact_form_item
+      column: block_contact_form_id
+      foreign_key_table: block_contact_form
+      foreign_key_column: id
+      constraint_name: block_contact_form_item_block_contact_form_id_foreign
+      on_update: NO ACTION
+      on_delete: CASCADE

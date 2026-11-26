@@ -3,7 +3,7 @@ data:
     id: 1
     title: Juhtimise ja strateegia arendamine
     description: Arenda ettevõtte juhtimist ja strateegiat.
-    icon: null
+    icon: Icon.LinkExternal
     link: null
     block_cards_grid2_id: 1
     sort: 1
@@ -11,7 +11,7 @@ data:
     id: 2
     title: Digitaliseerimine
     description: Muuda oma ettevõte digitaalsemaks.
-    icon: null
+    icon: Icon.LinkExternal
     link: null
     block_cards_grid2_id: 1
     sort: 2
@@ -19,7 +19,7 @@ data:
     id: 3
     title: Välistalendi kaasamine
     description: Kaasa rahvusvahelisi spetsialiste.
-    icon: null
+    icon: Icon.LinkExternal
     link: null
     block_cards_grid2_id: 1
     sort: 3
@@ -27,7 +27,153 @@ data:
     id: 4
     title: Finantseerimine
     description: Leia ettevõttele sobiv rahastus.
-    icon: null
+    icon: Icon.LinkExternal
     link: null
     block_cards_grid2_id: 1
     sort: 4
+  "5":
+    id: 5
+    title: Nõustamisteenus
+    description: >-
+      Digitaliseerimise, automatiseerimise ja küberturvalisuse teemaline
+      nõustamine.
+    icon: null
+    link: null
+    block_cards_grid2_id: 2
+    sort: 1
+  "6":
+    id: 6
+    title: Arendustegevus
+    description: Teekaardis kavandatud lahenduste väljatöötamine ja kasutusele võtmine.
+    icon: null
+    link: null
+    block_cards_grid2_id: 2
+    sort: 2
+  "7":
+    id: 7
+    title: 50%
+    description: Harjumaa ja Tartu linn, vähese tähtsusega abi
+    icon: null
+    link: null
+    block_cards_grid2_id: 3
+    sort: 1
+  "8":
+    id: 8
+    title: 70%
+    description: Väljaspool Harjumaad ja Tartu linna, vähese tähtsusega abi
+    icon: null
+    link: null
+    block_cards_grid2_id: 3
+    sort: 2
+  "9":
+    id: 9
+    title: 50%
+    description: VKE nõustamisele grupierandi art 18 või arendusele art 29 alusel
+    icon: null
+    link: null
+    block_cards_grid2_id: 3
+    sort: 3
+  "10":
+    id: 10
+    title: Teadlikkus
+    description: Teadlikkus digitaliseerituse hetkeolukorrast.
+    icon: null
+    link: null
+    block_cards_grid2_id: 4
+    sort: 1
+  "11":
+    id: 11
+    title: Uued lahendused
+    description: Lahendused innovaatiliseks ärimudeliks.
+    icon: null
+    link: null
+    block_cards_grid2_id: 4
+    sort: 2
+  "12":
+    id: 12
+    title: Lisandväärtus
+    description: Tõhusamad protsessid ning suurem toodete ja teenuste väärtus.
+    icon: null
+    link: null
+    block_cards_grid2_id: 4
+    sort: 3
+  "13":
+    id: 13
+    title: Nõustamisteenus
+    description: >-
+      Digitaliseerimise, automatiseerimise ja küberturvalisuse teemaline
+      nõustamine.
+    icon: null
+    link: null
+    block_cards_grid2_id: 5
+    sort: 1
+  "14":
+    id: 14
+    title: Arendustegevus
+    description: Teekaardis kavandatud lahenduste väljatöötamine ja kasutusele võtmine.
+    icon: null
+    link: null
+    block_cards_grid2_id: 5
+    sort: 2
+  "15":
+    id: 15
+    title: Täiendav tagatis
+    description: Aitab katta panga või liisinguandja jaoks puudu jääva tagatise.
+    icon: null
+    link: null
+    block_cards_grid2_id: 6
+    sort: 1
+  "16":
+    id: 16
+    title: Ligipääs rahastusele
+    description: >-
+      Võimaldab ettevõttel taotleda rahastust ka siis, kui tagatisi või
+      tegutsemisajalugu napib.
+    icon: null
+    link: null
+    block_cards_grid2_id: 6
+    sort: 2
+  "17":
+    id: 17
+    title: Täiendav tagatis
+    description: Aitab katta panga või liisinguandja jaoks puudu jääva tagatise.
+    icon: null
+    link: null
+    block_cards_grid2_id: 7
+    sort: 1
+  "18":
+    id: 18
+    title: Ligipääs rahastusele
+    description: >-
+      Võimaldab ettevõttel taotleda rahastust ka siis, kui tagatisi või
+      tegutsemisajalugu napib.
+    icon: null
+    link: null
+    block_cards_grid2_id: 7
+    sort: 2
+  "19":
+    id: 19
+    title: Strateegia ja teostatavus
+    description: >-
+      Seab selged eesmärgid ja nõuded, tunneb turgu ning hindab tehnilisi
+      võimalusi.
+    icon: null
+    link: null
+    block_cards_grid2_id: 8
+    sort: 1
+  "20":
+    id: 20
+    title: Inimesed ja ajastus
+    description: Kaasab õiged inimesed õigel ajal.
+    icon: null
+    link: null
+    block_cards_grid2_id: 8
+    sort: 2
+  "21":
+    id: 21
+    title: Majandus ja riskijuhtimine
+    description: Arvestab kogukulude ja ROI-ga, kaardistab riskid ning ennetab neid.
+    icon: null
+    link: null
+    block_cards_grid2_id: 8
+    sort: 3

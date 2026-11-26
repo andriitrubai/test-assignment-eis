@@ -167,3 +167,7 @@ data:
     id: 42
     label: Tule meile tööle
     link: null
+  "43":
+    id: 43
+    label: Laenukäenduse taotlusvorm
+    link: 44

@@ -1,0 +1,175 @@
+data:
+  "1":
+    id: 1
+    block_content_id: 5
+    item: "1"
+    sort: 1
+    collection: block_content_item_rich
+  "2":
+    id: 2
+    block_content_id: 5
+    item: "1"
+    sort: 2
+    collection: block_content_item_rich_collapsible
+  "3":
+    id: 3
+    block_content_id: 6
+    item: "1"
+    sort: 1
+    collection: block_content_item_alert
+  "4":
+    id: 4
+    block_content_id: 6
+    item: "2"
+    sort: 2
+    collection: block_content_item_rich_collapsible
+  "5":
+    id: 5
+    block_content_id: 6
+    item: "3"
+    sort: 3
+    collection: block_content_item_rich_collapsible
+  "6":
+    id: 6
+    block_content_id: 6
+    item: "4"
+    sort: 4
+    collection: block_content_item_rich_collapsible
+  "7":
+    id: 7
+    block_content_id: 6
+    item: "5"
+    sort: 5
+    collection: block_content_item_rich_collapsible
+  "8":
+    id: 8
+    block_content_id: 6
+    item: "6"
+    sort: 6
+    collection: block_content_item_rich_collapsible
+  "9":
+    id: 9
+    block_content_id: 6
+    item: "7"
+    sort: 7
+    collection: block_content_item_rich_collapsible
+  "10":
+    id: 10
+    block_content_id: 6
+    item: "8"
+    sort: 8
+    collection: block_content_item_rich_collapsible
+  "11":
+    id: 11
+    block_content_id: 6
+    item: "9"
+    sort: 9
+    collection: block_content_item_rich_collapsible
+  "12":
+    id: 12
+    block_content_id: 7
+    item: "2"
+    sort: 1
+    collection: block_content_item_rich
+  "13":
+    id: 13
+    block_content_id: 7
+    item: "10"
+    sort: 2
+    collection: block_content_item_rich_collapsible
+  "14":
+    id: 14
+    block_content_id: 1
+    item: "3"
+    sort: 1
+    collection: block_content_item_rich
+  "15":
+    id: 15
+    block_content_id: 2
+    item: "4"
+    sort: 1
+    collection: block_content_item_rich
+  "16":
+    id: 16
+    block_content_id: 4
+    item: "5"
+    sort: 1
+    collection: block_content_item_rich
+  "17":
+    id: 17
+    block_content_id: 3
+    item: "6"
+    sort: 1
+    collection: block_content_item_rich
+  "18":
+    id: 18
+    block_content_id: 8
+    item: "7"
+    sort: 1
+    collection: block_content_item_rich
+  "19":
+    id: 19
+    block_content_id: 8
+    item: "11"
+    sort: 2
+    collection: block_content_item_rich_collapsible
+  "20":
+    id: 20
+    block_content_id: 8
+    item: "12"
+    sort: 3
+    collection: block_content_item_rich_collapsible
+  "21":
+    id: 21
+    block_content_id: 8
+    item: "13"
+    sort: 4
+    collection: block_content_item_rich_collapsible
+  "22":
+    id: 22
+    block_content_id: 8
+    item: "14"
+    sort: 5
+    collection: block_content_item_rich_collapsible
+  "23":
+    id: 23
+    block_content_id: 8
+    item: "15"
+    sort: 6
+    collection: block_content_item_rich_collapsible
+  "24":
+    id: 24
+    block_content_id: 8
+    item: "16"
+    sort: 7
+    collection: block_content_item_rich_collapsible
+  "25":
+    id: 25
+    block_content_id: 8
+    item: "8"
+    sort: 8
+    collection: block_content_item_rich
+  "26":
+    id: 26
+    block_content_id: 8
+    item: "17"
+    sort: 9
+    collection: block_content_item_rich_collapsible
+  "27":
+    id: 27
+    block_content_id: 9
+    item: "9"
+    sort: 1
+    collection: block_content_item_rich
+  "28":
+    id: 28
+    block_content_id: 9
+    item: "10"
+    sort: 2
+    collection: block_content_item_rich
+  "29":
+    id: 29
+    block_content_id: 10
+    item: "11"
+    sort: 1
+    collection: block_content_item_rich

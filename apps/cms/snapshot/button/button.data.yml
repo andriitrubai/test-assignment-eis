@@ -90,3 +90,59 @@ data:
     appearance: primary
     icon_left: Icon.Phone
     icon_right: null
+  "14":
+    id: 14
+    label: Esita taotlus
+    link: null
+    appearance: primary
+    icon_left: null
+    icon_right: Icon.LinkExternal
+  "15":
+    id: 15
+    label: Esita taotlus
+    link: null
+    appearance: primary
+    icon_left: null
+    icon_right: Icon.ArrowDown
+  "16":
+    id: 16
+    label: Tutvu teenuse lühiülevaatega (PDF)
+    link: null
+    appearance: secondary
+    icon_left: null
+    icon_right: Icon.ArrowDown
+  "17":
+    id: 17
+    label: Alusta esimesest teemast
+    link: null
+    appearance: primary
+    icon_left: null
+    icon_right: Icon.ArrowDown
+  "18":
+    id: 18
+    label: Vaata õppematerjale
+    link: null
+    appearance: secondary
+    icon_left: null
+    icon_right: Icon.ArrowDown
+  "19":
+    id: 19
+    label: Esita taotlus
+    link: null
+    appearance: primary
+    icon_left: null
+    icon_right: Icon.LinkExternal
+  "20":
+    id: 20
+    label: Esita taotlus
+    link: null
+    appearance: primary
+    icon_left: null
+    icon_right: Icon.LinkExternal
+  "21":
+    id: 21
+    label: Alusta esimesest teemast
+    link: null
+    appearance: primary
+    icon_left: null
+    icon_right: Icon.LinkExternal

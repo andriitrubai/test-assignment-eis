@@ -107,3 +107,135 @@ data:
     item: "4"
     sort: 1
     collection: block_content
+  "19":
+    id: 19
+    pages_translations_id: 4
+    item: "1"
+    sort: 1
+    collection: block_hero_service
+  "20":
+    id: 20
+    pages_translations_id: 5
+    item: "2"
+    sort: 1
+    collection: block_hero_service
+  "21":
+    id: 21
+    pages_translations_id: 6
+    item: "3"
+    sort: 1
+    collection: block_hero_service
+  "22":
+    id: 22
+    pages_translations_id: 4
+    item: "1"
+    sort: 9
+    collection: block_contact_form
+  "23":
+    id: 23
+    pages_translations_id: 5
+    item: "2"
+    sort: 8
+    collection: block_contact_form
+  "24":
+    id: 24
+    pages_translations_id: 6
+    item: "3"
+    sort: 5
+    collection: block_contact_form
+  "25":
+    id: 25
+    pages_translations_id: 4
+    item: "2"
+    sort: 3
+    collection: block_cards_grid2
+  "26":
+    id: 26
+    pages_translations_id: 4
+    item: "3"
+    sort: 4
+    collection: block_cards_grid2
+  "27":
+    id: 27
+    pages_translations_id: 4
+    item: "4"
+    sort: 5
+    collection: block_cards_grid2
+  "28":
+    id: 28
+    pages_translations_id: 4
+    item: "5"
+    sort: 8
+    collection: block_cards_grid2
+  "29":
+    id: 29
+    pages_translations_id: 4
+    item: "5"
+    sort: 2
+    collection: block_content
+  "30":
+    id: 30
+    pages_translations_id: 4
+    item: "6"
+    sort: 6
+    collection: block_content
+  "31":
+    id: 31
+    pages_translations_id: 4
+    item: "1"
+    sort: 7
+    collection: block_attachments
+  "32":
+    id: 32
+    pages_translations_id: 5
+    item: "7"
+    sort: 2
+    collection: block_content
+  "33":
+    id: 33
+    pages_translations_id: 5
+    item: "6"
+    sort: 3
+    collection: block_cards_grid2
+  "34":
+    id: 34
+    pages_translations_id: 5
+    item: "8"
+    sort: 4
+    collection: block_content
+  "35":
+    id: 35
+    pages_translations_id: 5
+    item: "9"
+    sort: 5
+    collection: block_content
+  "36":
+    id: 36
+    pages_translations_id: 5
+    item: "2"
+    sort: 6
+    collection: block_attachments
+  "37":
+    id: 37
+    pages_translations_id: 5
+    item: "7"
+    sort: 7
+    collection: block_cards_grid2
+  "38":
+    id: 38
+    pages_translations_id: 6
+    item: "10"
+    sort: 2
+    collection: block_content
+  "39":
+    id: 39
+    pages_translations_id: 6
+    item: "8"
+    sort: 3
+    collection: block_cards_grid2
+  "40":
+    id: 40
+    pages_translations_id: 6
+    item: "3"
+    sort: 4
+    collection: block_attachments

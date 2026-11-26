@@ -1,1 +1,26 @@
-data: {}
+data:
+  "1":
+    id: 1
+    block_hero_service_id: 1
+    button_id: 14
+    sort: 1
+  "2":
+    id: 2
+    block_hero_service_id: 2
+    button_id: 15
+    sort: 1
+  "3":
+    id: 3
+    block_hero_service_id: 2
+    button_id: 16
+    sort: 2
+  "4":
+    id: 4
+    block_hero_service_id: 3
+    button_id: 17
+    sort: 1
+  "5":
+    id: 5
+    block_hero_service_id: 3
+    button_id: 18
+    sort: 2

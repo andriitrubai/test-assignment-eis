@@ -1,0 +1,15 @@
+data:
+  "1":
+    id: 1
+    title: Dokumendid ja materjalid
+    content: >-
+      <p>Enne taotluse esitamist vaata &uuml;le abik&otilde;lblikud tegevused,
+      teekaardi n&otilde;uded, vajalikud lisad ja aruandluse kord.</p>
+  "2":
+    id: 2
+    title: Dokumendid ja materjalid
+    content: <p>Enne taotluse esitamist tutvuge dokumentidega.</p>
+  "3":
+    id: 3
+    title: Dokumendid ja materjalid
+    content: <p>Enne taotluse esitamist tutvuge dokumentidega.</p>

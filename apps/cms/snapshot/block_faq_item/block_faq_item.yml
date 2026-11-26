@@ -9,7 +9,7 @@ collection:
     collection: block_faq_item
     color: null
     display_template: "{{question}}"
-    group: block_faq
+    group: null
     hidden: true
     icon: null
     item_duplication_fields: null

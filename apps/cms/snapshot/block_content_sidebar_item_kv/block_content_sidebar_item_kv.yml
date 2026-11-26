@@ -1,0 +1,25 @@
+collection:
+  collection: block_content_sidebar_item_kv
+  meta:
+    accountability: all
+    archive_app_filter: true
+    archive_field: null
+    archive_value: null
+    collapse: open
+    collection: block_content_sidebar_item_kv
+    color: null
+    display_template: "{{title}} - {{value}}"
+    group: block_content_sidebar_items
+    hidden: true
+    icon: null
+    item_duplication_fields: null
+    note: null
+    preview_url: null
+    singleton: false
+    sort: 1
+    sort_field: null
+    translations: null
+    unarchive_value: null
+    versioning: false
+  schema:
+    name: block_content_sidebar_item_kv

@@ -1,1 +1,31 @@
-data: {}
+data:
+  "1":
+    id: 1
+    title: Digitaliseerimise teekaardi nõustamis- ja arendustegevuste toetus
+    content: >-
+      <p>Toetame ettev&otilde;tete digitaliseerimise ja automatiseerimise
+      arenduste elluviimist. Toetus on m&otilde;eldud ettev&otilde;ttele, kellel
+      on olemas digitaliseerimise teekaart ning kes soovib selles kavandatud
+      tegevused ellu viia.</p>
+  "2":
+    id: 2
+    title: Laenukäendus
+    content: >-
+      <p>Laenuk&auml;endus on abiks siis, kui ettev&otilde;te soovib kasutada
+      pangalaenu, liisingut v&otilde;i pangagarantiid, kuid selle saamiseks
+      puuduvad tal piisavad tagatised v&otilde;i tegutsemisajalugu.</p>
+
+      <p><strong>NB!</strong> EISi laenuk&auml;endus saab olla a<strong>inult
+      uue kohustuse</strong> (pangalaenu, liisingutehingu v&otilde;i
+      pangagarantii) lisatagatis.</p>
+  "3":
+    id: 3
+    title: Tark tellija
+    content: >-
+      <p>Tark tellija on praktilistest &otilde;ppevideotest ja materjalidest
+      kokkupandud t&ouml;&ouml;riistakast, mis aitab ettev&otilde;tetel ja
+      organisatsioonidel teha teadlikke IT-lahenduste tellimise otsuseid.
+      T&ouml;&ouml;riistakast sisaldab parimaid praktikaid sh lepingute
+      p&otilde;hjasid, mis aitavad valida sobivaid teenusepakkujaid, tellida
+      IT-lahendusi targalt ja efektiivselt ning maandada finants- ja juriidilisi
+      riske.</p>

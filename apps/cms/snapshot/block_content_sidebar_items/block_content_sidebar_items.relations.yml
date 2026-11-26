@@ -1,0 +1,37 @@
+relations:
+  - collection: block_content_sidebar_items
+    field: item
+    related_collection: null
+    meta:
+      junction_field: block_content_id
+      many_collection: block_content_sidebar_items
+      many_field: item
+      one_allowed_collections:
+        - block_content_sidebar_item_kv
+        - block_content_sidebar_item_btn
+      one_collection: null
+      one_collection_field: collection
+      one_deselect_action: nullify
+      one_field: null
+      sort_field: null
+  - collection: block_content_sidebar_items
+    field: block_content_id
+    related_collection: block_content
+    meta:
+      junction_field: item
+      many_collection: block_content_sidebar_items
+      many_field: block_content_id
+      one_allowed_collections: null
+      one_collection: block_content
+      one_collection_field: null
+      one_deselect_action: delete
+      one_field: sidebar_items
+      sort_field: sort
+    schema:
+      table: block_content_sidebar_items
+      column: block_content_id
+      foreign_key_table: block_content
+      foreign_key_column: id
+      constraint_name: block_content_sidebar_items_block_content_id_foreign
+      on_update: NO ACTION
+      on_delete: CASCADE

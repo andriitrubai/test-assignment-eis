@@ -1,0 +1,20 @@
+data:
+  "1":
+    id: 1
+    title: Võta ühendust
+    content: >-
+      <p>Kirjuta ettev&otilde;tte nimi, plaanitavad tegevused, investeeringu
+      vajadus ning l&uuml;hike &uuml;levaade ideest.</p>
+    form_title: >-
+      Kirjelda oma vajadust või eesmärki ning täpsusta, milliste tingimuste
+      kohta soovid infot. Nii saame sind paremini aidata.
+  "2":
+    id: 2
+    title: Kui teil on küsimusi, võtke meiega ühendust
+    content: null
+    form_title: Vorm on mõeldud ainult küsimuste esitamiseks.
+  "3":
+    id: 3
+    title: Kui teil on küsimusi, võtke meiega ühendust
+    content: null
+    form_title: Vorm on mõeldud ainult küsimuste esitamiseks.

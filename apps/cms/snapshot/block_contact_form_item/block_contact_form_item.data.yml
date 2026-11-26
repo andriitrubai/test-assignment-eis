@@ -1,0 +1,41 @@
+data:
+  "1":
+    id: 1
+    title: Klienditeenindus
+    description: >-
+      Digitaliseerimise, automatiseerimise ja küberturvalisuse teemaline
+      nõustamine.
+    block_contact_form_id: 1
+    sort: 1
+  "2":
+    id: 2
+    title: Tiina Kalme
+    description: Ärikonsultant
+    block_contact_form_id: 2
+    sort: 1
+  "3":
+    id: 3
+    title: Marek Tiivel
+    description: Ärikonsultant
+    block_contact_form_id: 2
+    sort: 2
+  "4":
+    id: 4
+    title: Argo Suurkask
+    description: Ärikonsultant
+    block_contact_form_id: 2
+    sort: 3
+  "5":
+    id: 5
+    title: Jaak Tikko
+    description: Ärikonsultant
+    block_contact_form_id: 2
+    sort: 4
+  "6":
+    id: 6
+    title: Klienditeenindus
+    description: >-
+      Digitaliseerimise, automatiseerimise ja küberturvalisuse teemaline
+      nõustamine.
+    block_contact_form_id: 3
+    sort: 1

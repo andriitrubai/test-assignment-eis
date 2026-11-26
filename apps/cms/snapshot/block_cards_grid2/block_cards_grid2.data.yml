@@ -6,3 +6,61 @@ data:
       <p>Aitame sul seada strateegilisi eesm&auml;rke, arendada oskusi ning
       leida sobivaid spetsialiste ja rahastusv&otilde;imalusi. Vali valdkond
       v&otilde;i leia teenus allolevast nimekirjast.</p>
+    columns_count: 4
+  "2":
+    id: 2
+    title: Mille jaoks toetust saab?
+    content: >-
+      <p>Toetust saab kasutada digitaliseerimise teekaardis v&auml;lja toodud
+      probleemide lahendamiseks ja arenguv&otilde;imaluste elluviimiseks.
+      Abik&otilde;lblikud on teekaardiga seotud n&otilde;ustamis- ning
+      arendustegevused.</p>
+    columns_count: 2
+  "3":
+    id: 3
+    title: Toetuse osakaal
+    content: >-
+      <p>Toetuse m&auml;&auml;r s&otilde;ltub ettev&otilde;tte asukohast,
+      tegevuse liigist ja kasutatavast riigiabi alusest. Need m&auml;&auml;rad
+      kirjeldavad avaldatud toetuse aluseid; konkreetne m&auml;&auml;r tuleb
+      kontrollida taotleja olukorra j&auml;rgi.</p>
+    columns_count: 3
+  "4":
+    id: 4
+    title: Mis ettevõttes muutub?
+    content: >-
+      <p>Toetust saab kasutada digitaliseerimise teekaardis v&auml;lja toodud
+      probleemide lahendamiseks ja arenguv&otilde;imaluste elluviimiseks.
+      Abik&otilde;lblikud on teekaardiga seotud n&otilde;ustamis- ning
+      arendustegevused.</p>
+    columns_count: 3
+  "5":
+    id: 5
+    title: Võta ühendust
+    content: "<p>Meile kirjutades lisa palun ettev&otilde;tte nimi, planeeritavad tegevused, investeeringu vajadus ning l&uuml;hike &uuml;levaade ideest. Nii saame sind paremini aidata.\LEnne meie poole p&ouml;&ouml;rdumist tutvu palun toetuse tingimustega.\LJuturoboti kiireks suhtluseks leiad lehe paremas allosas</p>"
+    columns_count: 2
+  "6":
+    id: 6
+    title: Milleks laenukäendus aitab?
+    content: >-
+      <p>EISi laenuk&auml;endus on lisatagatis uuele pangalaenule, liisingule
+      v&otilde;i pangagarantiile. See ei ole eraldiseisev laen ega asenda panga
+      finantseerimisotsust.</p>
+    columns_count: 2
+  "7":
+    id: 7
+    title: Milleks laenukäendus aitab?
+    content: >-
+      <p>EISi laenuk&auml;endus on lisatagatis uuele pangalaenule, liisingule
+      v&otilde;i pangagarantiile. See ei ole eraldiseisev laen ega asenda panga
+      finantseerimisotsust.</p>
+    columns_count: 2
+  "8":
+    id: 8
+    title: Targa tellija põhimõtted
+    content: >-
+      <p>Toetust saab kasutada digitaliseerimise teekaardis v&auml;lja toodud
+      probleemide lahendamiseks ja arenguv&otilde;imaluste elluviimiseks.
+      Abik&otilde;lblikud on teekaardiga seotud n&otilde;ustamis- ning
+      arendustegevused.</p>
+    columns_count: 3

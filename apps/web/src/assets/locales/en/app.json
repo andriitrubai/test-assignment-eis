@@ -4,5 +4,19 @@
     "title": "Page not found",
     "description": "The page you are looking for does not exist or has been moved.",
     "homeLink": "Go to the home page"
+  },
+  "navbar": {
+    "main": "Main menu",
+    "directions": "Directions",
+    "home": "Home page",
+    "language": "Language",
+    "search": "Search",
+    "searchLabel": "Search the site",
+    "searchPlaceholder": "Enter keyword",
+    "searchSubmit": "Search",
+    "searchClear": "Clear",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "mobileMenu": "Mobile menu"
   }
 }

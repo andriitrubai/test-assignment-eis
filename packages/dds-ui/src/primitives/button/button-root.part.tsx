@@ -45,7 +45,7 @@ export const ButtonRoot = createComponent<ButtonRootProps>()({
                 component="span"
                 size={labelSizes[scale]}
                 weight="bold"
-                lineClamp={1}
+                lineClamp="1"
                 className={styles.label}
               >
                 {children}

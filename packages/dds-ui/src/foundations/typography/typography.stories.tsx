@@ -18,7 +18,7 @@ const textSizes = ["2xl", "xl", "lg", "base", "sm", "xs", "xxs"] as const;
 
 const uppercaseSizes = ["sm", "xs", "xxs"] as const;
 
-const lineClamps = [1, 2, 3, 4] as const;
+const lineClamps = ["1", "2", "3", "4"] as const;
 
 const meta = {
   title: "Foundations/Typography",
@@ -164,6 +164,23 @@ export const LineClamp: Story = {
 
     await expect(canvas.getByTestId("clamp-1").clientHeight).toBe(24);
     await expect(canvas.getByTestId("clamp-3").clientHeight).toBe(72);
+  },
+};
+
+export const ResponsiveLineClamp: Story = {
+  render: () => (
+    <div className={stack} style={{ width: 240 }}>
+      <Typography.Heading size="sm" lineClamp={{ base: "1", lg: "3" }} data-testid="heading">
+        {paragraph}
+      </Typography.Heading>
+    </div>
+  ),
+  play: async ({ canvasElement }) => {
+    const heading = within(canvasElement).getByTestId("heading");
+    const lineHeight = parseFloat(getComputedStyle(heading).lineHeight);
+    const lines = window.matchMedia("(min-width: 80rem)").matches ? 3 : 1;
+
+    await expect(Math.round(heading.clientHeight / lineHeight)).toBe(lines);
   },
 };
 

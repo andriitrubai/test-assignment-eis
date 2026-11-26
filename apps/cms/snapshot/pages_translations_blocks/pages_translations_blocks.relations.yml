@@ -7,7 +7,6 @@ relations:
       many_collection: pages_translations_blocks
       many_field: item
       one_allowed_collections:
-        - block_faq
         - block_hero
         - block_cards_grid
         - block_text_cards
@@ -19,6 +18,8 @@ relations:
         - block_services_catalog
         - block_content
         - block_hero_service
+        - block_contact_form
+        - block_attachments
       one_collection: null
       one_collection_field: collection
       one_deselect_action: nullify

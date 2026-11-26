@@ -1,4 +1,112 @@
 data:
+  00dce87d-814c-4bca-b58a-24165096dbdd:
+    id: 00dce87d-814c-4bca-b58a-24165096dbdd
+    storage: local
+    filename_disk: 00dce87d-814c-4bca-b58a-24165096dbdd.docs
+    filename_download: Hanke korraldamine.docs
+    title: Hanke Korraldamine
+    type: application/octet-stream
+    folder: e5404503-785f-4898-910c-190e7a285bda
+    uploaded_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    created_on: "2026-11-26T17:48:08.760Z"
+    modified_by: null
+    modified_on: "2026-11-26T17:48:08.816Z"
+    charset: null
+    filesize: "36583"
+    width: null
+    height: null
+    duration: null
+    embed: null
+    description: null
+    location: null
+    tags: null
+    metadata: null
+    focal_point_x: null
+    focal_point_y: null
+    tus_id: null
+    tus_data: null
+    uploaded_on: "2026-11-26T17:48:08.801Z"
+  0470453d-bf2b-4530-8612-2ec2755049aa:
+    id: 0470453d-bf2b-4530-8612-2ec2755049aa
+    storage: local
+    filename_disk: 0470453d-bf2b-4530-8612-2ec2755049aa.xlsx
+    filename_download: Kontserniskeemi vorm.xlsx
+    title: Kontserniskeemi Vorm
+    type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+    folder: e5404503-785f-4898-910c-190e7a285bda
+    uploaded_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    created_on: "2026-11-26T17:02:47.011Z"
+    modified_by: null
+    modified_on: "2026-11-26T17:02:47.037Z"
+    charset: null
+    filesize: "4825"
+    width: null
+    height: null
+    duration: null
+    embed: null
+    description: null
+    location: null
+    tags: null
+    metadata: null
+    focal_point_x: null
+    focal_point_y: null
+    tus_id: null
+    tus_data: null
+    uploaded_on: "2026-11-26T17:02:47.031Z"
+  08771c2a-ec46-4620-8110-30f8091426e7:
+    id: 08771c2a-ec46-4620-8110-30f8091426e7
+    storage: local
+    filename_disk: 08771c2a-ec46-4620-8110-30f8091426e7.xlsx
+    filename_download: Kommunikatsiooniplaani näidis.xlsx
+    title: Kommunikatsiooniplaani Näidis
+    type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+    folder: e5404503-785f-4898-910c-190e7a285bda
+    uploaded_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    created_on: "2026-11-26T17:48:08.762Z"
+    modified_by: null
+    modified_on: "2026-11-26T17:48:08.793Z"
+    charset: null
+    filesize: "4825"
+    width: null
+    height: null
+    duration: null
+    embed: null
+    description: null
+    location: null
+    tags: null
+    metadata: null
+    focal_point_x: null
+    focal_point_y: null
+    tus_id: null
+    tus_data: null
+    uploaded_on: "2026-11-26T17:48:08.788Z"
+  08df3839-5337-4d75-836c-7b51bee4d22c:
+    id: 08df3839-5337-4d75-836c-7b51bee4d22c
+    storage: local
+    filename_disk: 08df3839-5337-4d75-836c-7b51bee4d22c.xlsx
+    filename_download: Nõuete register.xlsx
+    title: Nõuete Register
+    type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+    folder: e5404503-785f-4898-910c-190e7a285bda
+    uploaded_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    created_on: "2026-11-26T17:48:08.843Z"
+    modified_by: null
+    modified_on: "2026-11-26T17:48:08.893Z"
+    charset: null
+    filesize: "4825"
+    width: null
+    height: null
+    duration: null
+    embed: null
+    description: null
+    location: null
+    tags: null
+    metadata: null
+    focal_point_x: null
+    focal_point_y: null
+    tus_id: null
+    tus_data: null
+    uploaded_on: "2026-11-26T17:48:08.877Z"
   0bb96fac-0997-43e1-b9ce-7aadddec6091:
     id: 0bb96fac-0997-43e1-b9ce-7aadddec6091
     storage: local
@@ -26,6 +134,33 @@ data:
     tus_id: null
     tus_data: null
     uploaded_on: "2026-11-24T23:29:23.449Z"
+  0c7d1ace-e02c-442b-9c64-9397fda28dcd:
+    id: 0c7d1ace-e02c-442b-9c64-9397fda28dcd
+    storage: local
+    filename_disk: 0c7d1ace-e02c-442b-9c64-9397fda28dcd.pdf
+    filename_download: Digiinvesteeringute muudatuste juhtimine.pdf
+    title: Digiinvesteeringute Muudatuste Juhtimine
+    type: application/pdf
+    folder: e5404503-785f-4898-910c-190e7a285bda
+    uploaded_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    created_on: "2026-11-26T17:48:08.751Z"
+    modified_by: null
+    modified_on: "2026-11-26T17:48:08.790Z"
+    charset: null
+    filesize: "1406"
+    width: null
+    height: null
+    duration: null
+    embed: null
+    description: null
+    location: null
+    tags: null
+    metadata: null
+    focal_point_x: null
+    focal_point_y: null
+    tus_id: null
+    tus_data: null
+    uploaded_on: "2026-11-26T17:48:08.786Z"
   0ef75a68-a3d7-4b92-bfc5-cc859eaabe00:
     id: 0ef75a68-a3d7-4b92-bfc5-cc859eaabe00
     storage: local
@@ -80,6 +215,114 @@ data:
     tus_id: null
     tus_data: null
     uploaded_on: "2026-11-25T11:15:14.441Z"
+  1c6193fe-7cea-4817-8d50-8a541eb6df46:
+    id: 1c6193fe-7cea-4817-8d50-8a541eb6df46
+    storage: local
+    filename_disk: 1c6193fe-7cea-4817-8d50-8a541eb6df46.docs
+    filename_download: Finantsriskid.docs
+    title: Finantsriskid
+    type: application/octet-stream
+    folder: e5404503-785f-4898-910c-190e7a285bda
+    uploaded_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    created_on: "2026-11-26T17:48:08.814Z"
+    modified_by: null
+    modified_on: "2026-11-26T17:48:08.860Z"
+    charset: null
+    filesize: "36583"
+    width: null
+    height: null
+    duration: null
+    embed: null
+    description: null
+    location: null
+    tags: null
+    metadata: null
+    focal_point_x: null
+    focal_point_y: null
+    tus_id: null
+    tus_data: null
+    uploaded_on: "2026-11-26T17:48:08.857Z"
+  1d68cc62-ab89-4486-a745-f639d7ddc1f7:
+    id: 1d68cc62-ab89-4486-a745-f639d7ddc1f7
+    storage: local
+    filename_disk: 1d68cc62-ab89-4486-a745-f639d7ddc1f7.pdf
+    filename_download: Infotunni slaidid.pdf
+    title: Infotunni Slaidid
+    type: application/pdf
+    folder: e5404503-785f-4898-910c-190e7a285bda
+    uploaded_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    created_on: "2026-11-26T17:02:46.979Z"
+    modified_by: null
+    modified_on: "2026-11-26T17:02:47.021Z"
+    charset: null
+    filesize: "1406"
+    width: null
+    height: null
+    duration: null
+    embed: null
+    description: null
+    location: null
+    tags: null
+    metadata: null
+    focal_point_x: null
+    focal_point_y: null
+    tus_id: null
+    tus_data: null
+    uploaded_on: "2026-11-26T17:02:47.019Z"
+  35e7539c-e841-491d-8971-48707855cd0a:
+    id: 35e7539c-e841-491d-8971-48707855cd0a
+    storage: local
+    filename_disk: 35e7539c-e841-491d-8971-48707855cd0a.xlsx
+    filename_download: Digimuudatuste riskide tabeli näidis.xlsx
+    title: Digimuudatuste Riskide Tabeli Näidis
+    type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+    folder: e5404503-785f-4898-910c-190e7a285bda
+    uploaded_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    created_on: "2026-11-26T17:48:08.722Z"
+    modified_by: null
+    modified_on: "2026-11-26T17:48:08.771Z"
+    charset: null
+    filesize: "4825"
+    width: null
+    height: null
+    duration: null
+    embed: null
+    description: null
+    location: null
+    tags: null
+    metadata: null
+    focal_point_x: null
+    focal_point_y: null
+    tus_id: null
+    tus_data: null
+    uploaded_on: "2026-11-26T17:48:08.769Z"
+  3b10ba21-e5e2-451d-958d-43bfca02d202:
+    id: 3b10ba21-e5e2-451d-958d-43bfca02d202
+    storage: local
+    filename_disk: 3b10ba21-e5e2-451d-958d-43bfca02d202.docs
+    filename_download: Pakkumiskutse näidis.docs
+    title: Pakkumiskutse Näidis
+    type: application/octet-stream
+    folder: e5404503-785f-4898-910c-190e7a285bda
+    uploaded_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    created_on: "2026-11-26T17:48:08.842Z"
+    modified_by: null
+    modified_on: "2026-11-26T17:48:08.867Z"
+    charset: null
+    filesize: "36583"
+    width: null
+    height: null
+    duration: null
+    embed: null
+    description: null
+    location: null
+    tags: null
+    metadata: null
+    focal_point_x: null
+    focal_point_y: null
+    tus_id: null
+    tus_data: null
+    uploaded_on: "2026-11-26T17:48:08.866Z"
   3ef5a5f4-492c-4c71-9668-9e551924525b:
     id: 3ef5a5f4-492c-4c71-9668-9e551924525b
     storage: local
@@ -107,6 +350,87 @@ data:
     tus_id: null
     tus_data: null
     uploaded_on: "2026-11-24T23:27:26.237Z"
+  466ec15d-5064-43ef-8f72-cd5538e47f19:
+    id: 466ec15d-5064-43ef-8f72-cd5538e47f19
+    storage: local
+    filename_disk: 466ec15d-5064-43ef-8f72-cd5538e47f19.xlsx
+    filename_download: Tegevuskava ja eelarve vorm.xlsx
+    title: Tegevuskava Ja Eelarve Vorm
+    type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+    folder: e5404503-785f-4898-910c-190e7a285bda
+    uploaded_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    created_on: "2026-11-26T17:02:47.069Z"
+    modified_by: null
+    modified_on: "2026-11-26T17:02:47.093Z"
+    charset: null
+    filesize: "4825"
+    width: null
+    height: null
+    duration: null
+    embed: null
+    description: null
+    location: null
+    tags: null
+    metadata: null
+    focal_point_x: null
+    focal_point_y: null
+    tus_id: null
+    tus_data: null
+    uploaded_on: "2026-11-26T17:02:47.092Z"
+  4fa64155-9dcf-451d-b958-b7bcdb442166:
+    id: 4fa64155-9dcf-451d-b958-b7bcdb442166
+    storage: local
+    filename_disk: 4fa64155-9dcf-451d-b958-b7bcdb442166.docs
+    filename_download: Muutmistaotluse vorm.docs
+    title: Muutmistaotluse Vorm
+    type: application/octet-stream
+    folder: e5404503-785f-4898-910c-190e7a285bda
+    uploaded_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    created_on: "2026-11-26T17:02:47.050Z"
+    modified_by: null
+    modified_on: "2026-11-26T17:02:47.082Z"
+    charset: null
+    filesize: "36583"
+    width: null
+    height: null
+    duration: null
+    embed: null
+    description: null
+    location: null
+    tags: null
+    metadata: null
+    focal_point_x: null
+    focal_point_y: null
+    tus_id: null
+    tus_data: null
+    uploaded_on: "2026-11-26T17:02:47.081Z"
+  5df11f2b-f0aa-41e1-90f3-f9aaad2e280e:
+    id: 5df11f2b-f0aa-41e1-90f3-f9aaad2e280e
+    storage: local
+    filename_disk: 5df11f2b-f0aa-41e1-90f3-f9aaad2e280e.pdf
+    filename_download: Digiinvesteeringute muudatuste juhtimine.pdf
+    title: Digiinvesteeringute Muudatuste Juhtimine
+    type: application/pdf
+    folder: e5404503-785f-4898-910c-190e7a285bda
+    uploaded_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    created_on: "2026-11-26T17:48:17.457Z"
+    modified_by: null
+    modified_on: "2026-11-26T17:48:17.485Z"
+    charset: null
+    filesize: "1406"
+    width: null
+    height: null
+    duration: null
+    embed: null
+    description: null
+    location: null
+    tags: null
+    metadata: null
+    focal_point_x: null
+    focal_point_y: null
+    tus_id: null
+    tus_data: null
+    uploaded_on: "2026-11-26T17:48:17.485Z"
   659f7154-41e5-4641-9e65-305e9157733c:
     id: 659f7154-41e5-4641-9e65-305e9157733c
     storage: local
@@ -161,6 +485,114 @@ data:
     tus_id: null
     tus_data: null
     uploaded_on: "2026-11-24T22:21:53.509Z"
+  7a54b40e-6c36-4e2a-982a-4aead8b96ef5:
+    id: 7a54b40e-6c36-4e2a-982a-4aead8b96ef5
+    storage: local
+    filename_disk: 7a54b40e-6c36-4e2a-982a-4aead8b96ef5.docs
+    filename_download: Volikirja näidis.docs
+    title: Volikirja Näidis
+    type: application/octet-stream
+    folder: e5404503-785f-4898-910c-190e7a285bda
+    uploaded_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    created_on: "2026-11-26T17:02:47.067Z"
+    modified_by: null
+    modified_on: "2026-11-26T17:02:47.081Z"
+    charset: null
+    filesize: "36583"
+    width: null
+    height: null
+    duration: null
+    embed: null
+    description: null
+    location: null
+    tags: null
+    metadata: null
+    focal_point_x: null
+    focal_point_y: null
+    tus_id: null
+    tus_data: null
+    uploaded_on: "2026-11-26T17:02:47.081Z"
+  8c915548-bf21-4794-854f-345df24312bb:
+    id: 8c915548-bf21-4794-854f-345df24312bb
+    storage: local
+    filename_disk: 8c915548-bf21-4794-854f-345df24312bb.pdf
+    filename_download: Laenukäenduse tingimused.pdf
+    title: Laenukäenduse Tingimused
+    type: application/pdf
+    folder: e5404503-785f-4898-910c-190e7a285bda
+    uploaded_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    created_on: "2026-11-26T17:28:32.670Z"
+    modified_by: null
+    modified_on: "2026-11-26T17:28:32.690Z"
+    charset: null
+    filesize: "1406"
+    width: null
+    height: null
+    duration: null
+    embed: null
+    description: null
+    location: null
+    tags: null
+    metadata: null
+    focal_point_x: null
+    focal_point_y: null
+    tus_id: null
+    tus_data: null
+    uploaded_on: "2026-11-26T17:28:32.689Z"
+  8e8f44e3-4b5e-40cd-b62f-d52f65ad835e:
+    id: 8e8f44e3-4b5e-40cd-b62f-d52f65ad835e
+    storage: local
+    filename_disk: 8e8f44e3-4b5e-40cd-b62f-d52f65ad835e.pdf
+    filename_download: Taotlusvormi näidis.pdf
+    title: Taotlusvormi Näidis
+    type: application/pdf
+    folder: e5404503-785f-4898-910c-190e7a285bda
+    uploaded_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    created_on: "2026-11-26T17:02:47.015Z"
+    modified_by: null
+    modified_on: "2026-11-26T17:02:47.067Z"
+    charset: null
+    filesize: "1406"
+    width: null
+    height: null
+    duration: null
+    embed: null
+    description: null
+    location: null
+    tags: null
+    metadata: null
+    focal_point_x: null
+    focal_point_y: null
+    tus_id: null
+    tus_data: null
+    uploaded_on: "2026-11-26T17:02:47.050Z"
+  94b35a55-e233-4a1c-b8e3-514fe836fb19:
+    id: 94b35a55-e233-4a1c-b8e3-514fe836fb19
+    storage: local
+    filename_disk: 94b35a55-e233-4a1c-b8e3-514fe836fb19.xlsx
+    filename_download: Kommunikatsiooniplaani näidis.xlsx
+    title: Kommunikatsiooniplaani Näidis
+    type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+    folder: e5404503-785f-4898-910c-190e7a285bda
+    uploaded_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    created_on: "2026-11-26T17:48:17.459Z"
+    modified_by: null
+    modified_on: "2026-11-26T17:48:17.486Z"
+    charset: null
+    filesize: "4825"
+    width: null
+    height: null
+    duration: null
+    embed: null
+    description: null
+    location: null
+    tags: null
+    metadata: null
+    focal_point_x: null
+    focal_point_y: null
+    tus_id: null
+    tus_data: null
+    uploaded_on: "2026-11-26T17:48:17.485Z"
   9a701297-442f-4121-b150-f0a6f43357ae:
     id: 9a701297-442f-4121-b150-f0a6f43357ae
     storage: local
@@ -215,6 +647,33 @@ data:
     tus_id: null
     tus_data: null
     uploaded_on: "2026-11-25T11:14:48.535Z"
+  a01f6f30-1dd4-408d-aab6-7ecd28ebd3ee:
+    id: a01f6f30-1dd4-408d-aab6-7ecd28ebd3ee
+    storage: local
+    filename_disk: a01f6f30-1dd4-408d-aab6-7ecd28ebd3ee.docs
+    filename_download: Projektilepingu näidisstruktuur.docs
+    title: Projektilepingu Näidisstruktuur
+    type: application/octet-stream
+    folder: e5404503-785f-4898-910c-190e7a285bda
+    uploaded_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    created_on: "2026-11-26T17:48:08.856Z"
+    modified_by: null
+    modified_on: "2026-11-26T17:48:08.901Z"
+    charset: null
+    filesize: "36583"
+    width: null
+    height: null
+    duration: null
+    embed: null
+    description: null
+    location: null
+    tags: null
+    metadata: null
+    focal_point_x: null
+    focal_point_y: null
+    tus_id: null
+    tus_data: null
+    uploaded_on: "2026-11-26T17:48:08.896Z"
   cb70190a-417b-4594-8dcf-a4f10246fc74:
     id: cb70190a-417b-4594-8dcf-a4f10246fc74
     storage: local
@@ -242,6 +701,222 @@ data:
     tus_id: null
     tus_data: null
     uploaded_on: "2026-11-26T10:36:48.079Z"
+  cbaa54f3-44cd-4e15-a138-8dbcb123d4ee:
+    id: cbaa54f3-44cd-4e15-a138-8dbcb123d4ee
+    storage: local
+    filename_disk: cbaa54f3-44cd-4e15-a138-8dbcb123d4ee.pdf
+    filename_download: Esita aruanne.pdf
+    title: Esita Aruanne
+    type: application/pdf
+    folder: e5404503-785f-4898-910c-190e7a285bda
+    uploaded_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    created_on: "2026-11-26T17:02:46.965Z"
+    modified_by: null
+    modified_on: "2026-11-26T17:02:47.022Z"
+    charset: null
+    filesize: "1406"
+    width: null
+    height: null
+    duration: null
+    embed: null
+    description: null
+    location: null
+    tags: null
+    metadata: null
+    focal_point_x: null
+    focal_point_y: null
+    tus_id: null
+    tus_data: null
+    uploaded_on: "2026-11-26T17:02:47.019Z"
+  dacf3c01-94a3-4e79-8879-97122a712c48:
+    id: dacf3c01-94a3-4e79-8879-97122a712c48
+    storage: local
+    filename_disk: dacf3c01-94a3-4e79-8879-97122a712c48.xlsx
+    filename_download: Digitaliseerimise projektijuhtimise check-list.xlsx
+    title: Digitaliseerimise Projektijuhtimise Check List
+    type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+    folder: e5404503-785f-4898-910c-190e7a285bda
+    uploaded_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    created_on: "2026-11-26T17:48:08.763Z"
+    modified_by: null
+    modified_on: "2026-11-26T17:48:08.815Z"
+    charset: null
+    filesize: "4825"
+    width: null
+    height: null
+    duration: null
+    embed: null
+    description: null
+    location: null
+    tags: null
+    metadata: null
+    focal_point_x: null
+    focal_point_y: null
+    tus_id: null
+    tus_data: null
+    uploaded_on: "2026-11-26T17:48:08.801Z"
+  dbdcba6a-9f7d-4748-877c-d6e177835235:
+    id: dbdcba6a-9f7d-4748-877c-d6e177835235
+    storage: local
+    filename_disk: dbdcba6a-9f7d-4748-877c-d6e177835235.xlsx
+    filename_download: Tegevuskava ja eelarve vorm.xlsx
+    title: Tegevuskava Ja Eelarve Vorm
+    type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+    folder: e5404503-785f-4898-910c-190e7a285bda
+    uploaded_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    created_on: "2026-11-26T17:03:05.120Z"
+    modified_by: null
+    modified_on: "2026-11-26T17:03:05.132Z"
+    charset: null
+    filesize: "4825"
+    width: null
+    height: null
+    duration: null
+    embed: null
+    description: null
+    location: null
+    tags: null
+    metadata: null
+    focal_point_x: null
+    focal_point_y: null
+    tus_id: null
+    tus_data: null
+    uploaded_on: "2026-11-26T17:03:05.131Z"
+  dfcf8695-846b-4fdc-a306-98809a312fb3:
+    id: dfcf8695-846b-4fdc-a306-98809a312fb3
+    storage: local
+    filename_disk: dfcf8695-846b-4fdc-a306-98809a312fb3.pdf
+    filename_download: Juhend kindlasummalise makse sisestamiseks.pdf
+    title: Juhend Kindlasummalise Makse Sisestamiseks
+    type: application/pdf
+    folder: e5404503-785f-4898-910c-190e7a285bda
+    uploaded_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    created_on: "2026-11-26T17:02:47.000Z"
+    modified_by: null
+    modified_on: "2026-11-26T17:02:47.026Z"
+    charset: null
+    filesize: "1406"
+    width: null
+    height: null
+    duration: null
+    embed: null
+    description: null
+    location: null
+    tags: null
+    metadata: null
+    focal_point_x: null
+    focal_point_y: null
+    tus_id: null
+    tus_data: null
+    uploaded_on: "2026-11-26T17:02:47.025Z"
+  e2b28c20-edb9-48f7-b0c7-23b34efec762:
+    id: e2b28c20-edb9-48f7-b0c7-23b34efec762
+    storage: local
+    filename_disk: e2b28c20-edb9-48f7-b0c7-23b34efec762.pdf
+    filename_download: Laenukäenduse tingimused.pdf
+    title: Laenukäenduse Tingimused
+    type: application/pdf
+    folder: e5404503-785f-4898-910c-190e7a285bda
+    uploaded_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    created_on: "2026-11-26T17:28:56.314Z"
+    modified_by: null
+    modified_on: "2026-11-26T17:28:56.326Z"
+    charset: null
+    filesize: "1406"
+    width: null
+    height: null
+    duration: null
+    embed: null
+    description: null
+    location: null
+    tags: null
+    metadata: null
+    focal_point_x: null
+    focal_point_y: null
+    tus_id: null
+    tus_data: null
+    uploaded_on: "2026-11-26T17:28:56.325Z"
+  e3782594-ccb3-4a22-8864-b34a03350168:
+    id: e3782594-ccb3-4a22-8864-b34a03350168
+    storage: local
+    filename_disk: e3782594-ccb3-4a22-8864-b34a03350168.pdf
+    filename_download: Digitaliseerimise teekaardi hea tava.pdf
+    title: Digitaliseerimise Teekaardi Hea Tava
+    type: application/pdf
+    folder: e5404503-785f-4898-910c-190e7a285bda
+    uploaded_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    created_on: "2026-11-26T17:02:46.944Z"
+    modified_by: null
+    modified_on: "2026-11-26T17:02:47.014Z"
+    charset: null
+    filesize: "1406"
+    width: null
+    height: null
+    duration: null
+    embed: null
+    description: null
+    location: null
+    tags: null
+    metadata: null
+    focal_point_x: null
+    focal_point_y: null
+    tus_id: null
+    tus_data: null
+    uploaded_on: "2026-11-26T17:02:46.999Z"
+  e6a89b82-640d-43a8-a091-74e204248a72:
+    id: e6a89b82-640d-43a8-a091-74e204248a72
+    storage: local
+    filename_disk: e6a89b82-640d-43a8-a091-74e204248a72.xlsx
+    filename_download: Äritarkvarade ülevaade.xlsx
+    title: Äritarkvarade Ülevaade
+    type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+    folder: e5404503-785f-4898-910c-190e7a285bda
+    uploaded_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    created_on: "2026-11-26T17:48:08.718Z"
+    modified_by: null
+    modified_on: "2026-11-26T17:48:08.770Z"
+    charset: null
+    filesize: "4825"
+    width: null
+    height: null
+    duration: null
+    embed: null
+    description: null
+    location: null
+    tags: null
+    metadata: null
+    focal_point_x: null
+    focal_point_y: null
+    tus_id: null
+    tus_data: null
+    uploaded_on: "2026-11-26T17:48:08.768Z"
+  e81f99f4-0a26-44e5-98d4-000e253bffce:
+    id: e81f99f4-0a26-44e5-98d4-000e253bffce
+    storage: local
+    filename_disk: e81f99f4-0a26-44e5-98d4-000e253bffce.docs
+    filename_download: Nõuete kirjeldamine.docs
+    title: Nõuete Kirjeldamine
+    type: application/octet-stream
+    folder: e5404503-785f-4898-910c-190e7a285bda
+    uploaded_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    created_on: "2026-11-26T17:48:08.820Z"
+    modified_by: null
+    modified_on: "2026-11-26T17:48:08.864Z"
+    charset: null
+    filesize: "36583"
+    width: null
+    height: null
+    duration: null
+    embed: null
+    description: null
+    location: null
+    tags: null
+    metadata: null
+    focal_point_x: null
+    focal_point_y: null
+    tus_id: null
+    tus_data: null
+    uploaded_on: "2026-11-26T17:48:08.860Z"
   eb3fb358-99a4-478d-8cba-9b84d1313942:
     id: eb3fb358-99a4-478d-8cba-9b84d1313942
     storage: local
@@ -296,3 +971,30 @@ data:
     tus_id: null
     tus_data: null
     uploaded_on: "2026-11-25T11:13:13.988Z"
+  fe3fef1a-299b-456c-87f5-bf7c1716e6a3:
+    id: fe3fef1a-299b-456c-87f5-bf7c1716e6a3
+    storage: local
+    filename_disk: fe3fef1a-299b-456c-87f5-bf7c1716e6a3.xlsx
+    filename_download: Digimuudatuste riskide tabeli näidis.xlsx
+    title: Digimuudatuste Riskide Tabeli Näidis
+    type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+    folder: e5404503-785f-4898-910c-190e7a285bda
+    uploaded_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    created_on: "2026-11-26T17:48:17.471Z"
+    modified_by: null
+    modified_on: "2026-11-26T17:48:17.491Z"
+    charset: null
+    filesize: "4825"
+    width: null
+    height: null
+    duration: null
+    embed: null
+    description: null
+    location: null
+    tags: null
+    metadata: null
+    focal_point_x: null
+    focal_point_y: null
+    tus_id: null
+    tus_data: null
+    uploaded_on: "2026-11-26T17:48:17.487Z"

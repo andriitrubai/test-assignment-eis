@@ -1,0 +1,15 @@
+data:
+  "1":
+    id: 1
+    button: 19
+    description: null
+  "2":
+    id: 2
+    button: 20
+    description: >-
+      VKE ülempiir 25 mln €; suurettevõtjale kuni 2,25 mln €. Täpne ulatus ja
+      tasu sõltuvad tehingu tingimustest.
+  "3":
+    id: 3
+    button: 21
+    description: null

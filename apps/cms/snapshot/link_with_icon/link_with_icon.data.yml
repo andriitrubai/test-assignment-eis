@@ -215,3 +215,75 @@ data:
     link: null
     icon_left: null
     icon_right: null
+  "37":
+    id: 37
+    label: 627 9700
+    link: 32
+    icon_left: Icon.Phone
+    icon_right: null
+  "38":
+    id: 38
+    label: klienditeenindus@​eis.​ee
+    link: 33
+    icon_left: null
+    icon_right: Icon.ArrowRight
+  "39":
+    id: 39
+    label: +372 667 4119
+    link: 34
+    icon_left: Icon.Phone
+    icon_right: null
+  "40":
+    id: 40
+    label: tiina.kalme@eis.ee
+    link: 35
+    icon_left: null
+    icon_right: Icon.ArrowRight
+  "41":
+    id: 41
+    label: +372 667 4103
+    link: 36
+    icon_left: Icon.Phone
+    icon_right: null
+  "42":
+    id: 42
+    label: marek.tiivel@eis.ee
+    link: 37
+    icon_left: null
+    icon_right: Icon.ArrowRight
+  "43":
+    id: 43
+    label: +372 667 4148
+    link: 38
+    icon_left: Icon.Phone
+    icon_right: null
+  "44":
+    id: 44
+    label: argo.suurkask@eis.ee
+    link: 39
+    icon_left: null
+    icon_right: Icon.ArrowRight
+  "45":
+    id: 45
+    label: +372 667 4107
+    link: 40
+    icon_left: Icon.Phone
+    icon_right: null
+  "46":
+    id: 46
+    label: tiina.kalme@eis.ee
+    link: 41
+    icon_left: null
+    icon_right: Icon.ArrowRight
+  "47":
+    id: 47
+    label: 627 9700
+    link: 42
+    icon_left: Icon.Phone
+    icon_right: null
+  "48":
+    id: 48
+    label: klienditeenindus@​eis.​ee
+    link: 43
+    icon_left: null
+    icon_right: Icon.ArrowRight

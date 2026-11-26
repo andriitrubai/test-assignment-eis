@@ -14,7 +14,7 @@ collection:
     icon: null
     item_duplication_fields: null
     note: null
-    preview_url: null
+    preview_url: http://127.0.0.1:3000/preview/pages/{{id}}
     singleton: false
     sort: 2
     sort_field: null

@@ -80,62 +80,52 @@ fields:
       foreign_key_table: null
       foreign_key_column: null
   - collection: block_content
-    field: content
-    type: text
+    field: sidebar_items
+    type: alias
     meta:
       collection: block_content
       conditions: null
-      display: null
+      display: related-values
       display_options: null
-      field: content
+      field: sidebar_items
       group: null
       hidden: false
-      interface: input-rich-text-html
+      interface: list-m2a
       note: null
       options:
-        toolbar:
-          - undo
-          - redo
-          - bold
-          - italic
-          - underline
-          - strikethrough
-          - h2
-          - h3
-          - h4
-          - numlist
-          - bullist
-          - removeformat
-          - blockquote
-          - customLink
-          - unlink
-          - customImage
-          - customMedia
-          - fullscreen
-          - code
+        enableSelect: false
       readonly: false
-      required: true
+      required: false
       searchable: true
-      sort: 3
-      special: null
+      sort: 5
+      special:
+        - m2a
       translations: null
       validation: null
       validation_message: null
       width: full
-    schema:
-      name: content
-      table: block_content
-      data_type: text
-      default_value: null
-      max_length: null
-      numeric_precision: null
-      numeric_scale: null
-      is_nullable: false
-      is_unique: false
-      is_indexed: false
-      is_primary_key: false
-      is_generated: false
-      generation_expression: null
-      has_auto_increment: false
-      foreign_key_table: null
-      foreign_key_column: null
+  - collection: block_content
+    field: items
+    type: alias
+    meta:
+      collection: block_content
+      conditions: null
+      display: related-values
+      display_options: null
+      field: items
+      group: null
+      hidden: false
+      interface: list-m2a
+      note: null
+      options:
+        enableSelect: false
+      readonly: false
+      required: false
+      searchable: true
+      sort: 4
+      special:
+        - m2a
+      translations: null
+      validation: null
+      validation_message: null
+      width: full

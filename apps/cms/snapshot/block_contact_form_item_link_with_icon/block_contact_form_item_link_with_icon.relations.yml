@@ -1,0 +1,43 @@
+relations:
+  - collection: block_contact_form_item_link_with_icon
+    field: link_with_icon_id
+    related_collection: link_with_icon
+    meta:
+      junction_field: block_contact_form_item_id
+      many_collection: block_contact_form_item_link_with_icon
+      many_field: link_with_icon_id
+      one_allowed_collections: null
+      one_collection: link_with_icon
+      one_collection_field: null
+      one_deselect_action: nullify
+      one_field: null
+      sort_field: null
+    schema:
+      table: block_contact_form_item_link_with_icon
+      column: link_with_icon_id
+      foreign_key_table: link_with_icon
+      foreign_key_column: id
+      constraint_name: block_contact_form_item_link_with_icon_lin__52833c52_foreign
+      on_update: NO ACTION
+      on_delete: CASCADE
+  - collection: block_contact_form_item_link_with_icon
+    field: block_contact_form_item_id
+    related_collection: block_contact_form_item
+    meta:
+      junction_field: link_with_icon_id
+      many_collection: block_contact_form_item_link_with_icon
+      many_field: block_contact_form_item_id
+      one_allowed_collections: null
+      one_collection: block_contact_form_item
+      one_collection_field: null
+      one_deselect_action: delete
+      one_field: links
+      sort_field: sort
+    schema:
+      table: block_contact_form_item_link_with_icon
+      column: block_contact_form_item_id
+      foreign_key_table: block_contact_form_item
+      foreign_key_column: id
+      constraint_name: block_contact_form_item_link_with_icon_blo__594332a2_foreign
+      on_update: NO ACTION
+      on_delete: CASCADE

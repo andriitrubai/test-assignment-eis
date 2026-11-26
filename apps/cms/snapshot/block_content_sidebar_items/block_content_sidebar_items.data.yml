@@ -1,0 +1,109 @@
+data:
+  "1":
+    id: 1
+    block_content_id: 5
+    item: "1"
+    sort: 1
+    collection: block_content_sidebar_item_kv
+  "2":
+    id: 2
+    block_content_id: 5
+    item: "2"
+    sort: 2
+    collection: block_content_sidebar_item_kv
+  "3":
+    id: 3
+    block_content_id: 5
+    item: "3"
+    sort: 3
+    collection: block_content_sidebar_item_kv
+  "4":
+    id: 4
+    block_content_id: 5
+    item: "4"
+    sort: 4
+    collection: block_content_sidebar_item_kv
+  "5":
+    id: 5
+    block_content_id: 5
+    item: "1"
+    sort: 5
+    collection: block_content_sidebar_item_btn
+  "6":
+    id: 6
+    block_content_id: 7
+    item: "5"
+    sort: 1
+    collection: block_content_sidebar_item_kv
+  "7":
+    id: 7
+    block_content_id: 7
+    item: "6"
+    sort: 2
+    collection: block_content_sidebar_item_kv
+  "8":
+    id: 8
+    block_content_id: 7
+    item: "7"
+    sort: 3
+    collection: block_content_sidebar_item_kv
+  "9":
+    id: 9
+    block_content_id: 7
+    item: "8"
+    sort: 4
+    collection: block_content_sidebar_item_kv
+  "10":
+    id: 10
+    block_content_id: 7
+    item: "9"
+    sort: 5
+    collection: block_content_sidebar_item_kv
+  "11":
+    id: 11
+    block_content_id: 7
+    item: "10"
+    sort: 6
+    collection: block_content_sidebar_item_kv
+  "12":
+    id: 12
+    block_content_id: 7
+    item: "2"
+    sort: 7
+    collection: block_content_sidebar_item_btn
+  "13":
+    id: 13
+    block_content_id: 10
+    item: "11"
+    sort: 1
+    collection: block_content_sidebar_item_kv
+  "14":
+    id: 14
+    block_content_id: 10
+    item: "12"
+    sort: 2
+    collection: block_content_sidebar_item_kv
+  "15":
+    id: 15
+    block_content_id: 10
+    item: "13"
+    sort: 3
+    collection: block_content_sidebar_item_kv
+  "16":
+    id: 16
+    block_content_id: 10
+    item: "14"
+    sort: 4
+    collection: block_content_sidebar_item_kv
+  "17":
+    id: 17
+    block_content_id: 10
+    item: "15"
+    sort: 5
+    collection: block_content_sidebar_item_kv
+  "18":
+    id: 18
+    block_content_id: 10
+    item: "3"
+    sort: 6
+    collection: block_content_sidebar_item_btn

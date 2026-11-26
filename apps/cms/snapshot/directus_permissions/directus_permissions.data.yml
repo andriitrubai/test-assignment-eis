@@ -26,15 +26,6 @@ data:
     presets: null
     fields: "*"
     policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
-  "4":
-    id: 4
-    collection: block_faq
-    action: read
-    permissions: null
-    validation: null
-    presets: null
-    fields: "*"
-    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
   "5":
     id: 5
     collection: block_faq_item
@@ -278,7 +269,7 @@ data:
     permissions: null
     validation: null
     presets: null
-    fields: id,filesize,type,width,height,duration
+    fields: id,filesize,type,width,height,duration,title,created_on
     policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
   "32":
     id: 32
@@ -445,6 +436,123 @@ data:
   "50":
     id: 50
     collection: service_details_translations
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "51":
+    id: 51
+    collection: block_attachments
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "52":
+    id: 52
+    collection: block_attachments_files
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "53":
+    id: 53
+    collection: block_attachments_labeled_link
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "54":
+    id: 54
+    collection: block_contact_form
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "55":
+    id: 55
+    collection: block_contact_form_item
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "56":
+    id: 56
+    collection: block_contact_form_item_link_with_icon
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "57":
+    id: 57
+    collection: block_content_item_alert
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "58":
+    id: 58
+    collection: block_content_item_rich
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "59":
+    id: 59
+    collection: block_content_item_rich_collapsible
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "60":
+    id: 60
+    collection: block_content_items
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "61":
+    id: 61
+    collection: block_content_sidebar_item_btn
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "62":
+    id: 62
+    collection: block_content_sidebar_item_kv
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "63":
+    id: 63
+    collection: block_content_sidebar_items
     action: read
     permissions: null
     validation: null

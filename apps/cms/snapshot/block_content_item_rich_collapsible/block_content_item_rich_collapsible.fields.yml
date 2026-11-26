@@ -1,9 +1,9 @@
 fields:
-  - collection: block_faq
+  - collection: block_content_item_rich_collapsible
     field: id
     type: integer
     meta:
-      collection: block_faq
+      collection: block_content_item_rich_collapsible
       conditions: null
       display: null
       display_options: null
@@ -24,9 +24,9 @@ fields:
       width: full
     schema:
       name: id
-      table: block_faq
+      table: block_content_item_rich_collapsible
       data_type: integer
-      default_value: nextval('block_faq_id_seq'::regclass)
+      default_value: nextval('block_content_item_rich_collapsible_id_seq'::regclass)
       max_length: null
       numeric_precision: 32
       numeric_scale: 0
@@ -39,11 +39,11 @@ fields:
       has_auto_increment: true
       foreign_key_table: null
       foreign_key_column: null
-  - collection: block_faq
+  - collection: block_content_item_rich_collapsible
     field: title
     type: string
     meta:
-      collection: block_faq
+      collection: block_content_item_rich_collapsible
       conditions: null
       display: null
       display_options: null
@@ -64,10 +64,65 @@ fields:
       width: full
     schema:
       name: title
-      table: block_faq
+      table: block_content_item_rich_collapsible
       data_type: character varying
       default_value: null
       max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: block_content_item_rich_collapsible
+    field: content
+    type: text
+    meta:
+      collection: block_content_item_rich_collapsible
+      conditions: null
+      display: formatted-value
+      display_options:
+        format: true
+      field: content
+      group: null
+      hidden: false
+      interface: input-rich-text-html
+      note: null
+      options:
+        toolbar:
+          - bold
+          - italic
+          - underline
+          - h2
+          - h3
+          - h4
+          - numlist
+          - bullist
+          - removeformat
+          - blockquote
+          - customLink
+          - unlink
+          - code
+      readonly: false
+      required: true
+      searchable: true
+      sort: 3
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: content
+      table: block_content_item_rich_collapsible
+      data_type: text
+      default_value: null
+      max_length: null
       numeric_precision: null
       numeric_scale: null
       is_nullable: true
@@ -79,28 +134,3 @@ fields:
       has_auto_increment: false
       foreign_key_table: null
       foreign_key_column: null
-  - collection: block_faq
-    field: items
-    type: alias
-    meta:
-      collection: block_faq
-      conditions: null
-      display: related-values
-      display_options: null
-      field: items
-      group: null
-      hidden: false
-      interface: list-o2m
-      note: null
-      options:
-        enableSelect: false
-      readonly: false
-      required: false
-      searchable: true
-      sort: 3
-      special:
-        - o2m
-      translations: null
-      validation: null
-      validation_message: null
-      width: full

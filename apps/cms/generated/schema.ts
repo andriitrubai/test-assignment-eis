@@ -22,10 +22,32 @@ export interface AbstractLinkEntity {
   type: string | null;
 }
 
+export interface BlockAttachmentsEntity {
+  content: string | null;
+  files: number[] | BlockAttachmentsFilesEntity[];
+  id: number;
+  links: number[] | BlockAttachmentsLabeledLinkEntity[];
+  title: string;
+}
+
+export interface BlockAttachmentsFilesEntity {
+  block_attachments_id: number | BlockAttachmentsEntity | null;
+  directus_files_id: string | DirectusFilesEntity | null;
+  id: number;
+  sort: number | null;
+}
+
+export interface BlockAttachmentsLabeledLinkEntity {
+  block_attachments_id: number | BlockAttachmentsEntity | null;
+  id: number;
+  labeled_link_id: number | LabeledLinkEntity | null;
+  sort: number | null;
+}
+
 export interface BlockCardsGridEntity {
   id: number;
   items: number[] | BlockCardsGridItemEntity[];
-  title: string | null;
+  title: string;
 }
 
 export interface BlockCardsGridItemEntity {
@@ -39,6 +61,7 @@ export interface BlockCardsGridItemEntity {
 }
 
 export interface BlockCardsGrid2Entity {
+  columns_count: number | null;
   content: string | null;
   id: number;
   items: number[] | BlockCardsGrid2ItemEntity[];
@@ -55,10 +78,80 @@ export interface BlockCardsGrid2ItemEntity {
   title: string;
 }
 
+export interface BlockContactFormEntity {
+  content: string | null;
+  form_title: string | null;
+  id: number;
+  items: number[] | BlockContactFormItemEntity[];
+  title: string;
+}
+
+export interface BlockContactFormItemEntity {
+  block_contact_form_id: number | BlockContactFormEntity | null;
+  description: string;
+  id: number;
+  links: number[] | BlockContactFormItemLinkWithIconEntity[];
+  sort: number | null;
+  title: string;
+}
+
+export interface BlockContactFormItemLinkWithIconEntity {
+  block_contact_form_item_id: number | BlockContactFormItemEntity | null;
+  id: number;
+  link_with_icon_id: number | LinkWithIconEntity | null;
+  sort: number | null;
+}
+
 export interface BlockContentEntity {
-  content: string;
+  id: number;
+  items: number[] | BlockContentItemsEntity[];
+  sidebar_items: number[] | BlockContentSidebarItemsEntity[];
+  title: string;
+}
+
+export interface BlockContentItemAlertEntity {
+  content: string | null;
+  id: number;
+  type: string | null;
+}
+
+export interface BlockContentItemRichEntity {
+  content: string | null;
+  id: number;
+}
+
+export interface BlockContentItemRichCollapsibleEntity {
+  content: string | null;
   id: number;
   title: string;
+}
+
+export interface BlockContentItemsEntity {
+  block_content_id: number | BlockContentEntity | null;
+  collection: string | null;
+  id: number;
+  item: string | BlockContentItemRichEntity | BlockContentItemRichCollapsibleEntity | BlockContentItemAlertEntity | null;
+  sort: number | null;
+}
+
+export interface BlockContentSidebarItemBtnEntity {
+  button: number | ButtonEntity | null;
+  description: string | null;
+  id: number;
+}
+
+export interface BlockContentSidebarItemKvEntity {
+  id: number;
+  title: string;
+  value: string;
+}
+
+export interface BlockContentSidebarItemsEntity {
+  block_content_id: number | BlockContentEntity | null;
+  collection: string | null;
+  id: number;
+  item: string | BlockContentSidebarItemKvEntity | BlockContentSidebarItemBtnEntity | null;
+  sort: number | null;
 }
 
 export interface BlockCtaEntity {
@@ -75,15 +168,8 @@ export interface BlockCtaButtonEntity {
   sort: number | null;
 }
 
-export interface BlockFaqEntity {
-  id: number;
-  items: number[] | BlockFaqItemEntity[];
-  title: string | null;
-}
-
 export interface BlockFaqItemEntity {
   answer: string | null;
-  block_faq_id: number | BlockFaqEntity | null;
   id: number;
   question: string | null;
   sort: number | null;
@@ -96,7 +182,7 @@ export interface BlockHeroEntity {
   image: string | DirectusFilesEntity | null;
   show_search_bar: boolean | null;
   sup_title: string | null;
-  title: string | null;
+  title: string;
 }
 
 export interface BlockHeroButtonEntity {
@@ -126,7 +212,7 @@ export interface BlockHeroWithNumbersEntity {
   id: number;
   image: string | DirectusFilesEntity | null;
   items: number[] | BlockHeroWithNumbersItemEntity[];
-  title: string | null;
+  title: string;
 }
 
 export interface BlockHeroWithNumbersButtonEntity {
@@ -711,7 +797,7 @@ export interface PagesTranslationsEntity {
 export interface PagesTranslationsBlocksEntity {
   collection: string | null;
   id: number;
-  item: string | BlockFaqEntity | BlockHeroEntity | BlockCardsGridEntity | BlockTextCardsEntity | BlockListImageEntity | BlockSplitBannerEntity | BlockHeroWithNumbersEntity | BlockCtaEntity | BlockCardsGrid2Entity | BlockServicesCatalogEntity | BlockContentEntity | BlockHeroServiceEntity | null;
+  item: string | BlockHeroEntity | BlockCardsGridEntity | BlockTextCardsEntity | BlockListImageEntity | BlockSplitBannerEntity | BlockHeroWithNumbersEntity | BlockCtaEntity | BlockCardsGrid2Entity | BlockServicesCatalogEntity | BlockContentEntity | BlockHeroServiceEntity | BlockContactFormEntity | BlockAttachmentsEntity | null;
   pages_translations_id: number | PagesTranslationsEntity | null;
   sort: number | null;
 }
@@ -827,14 +913,26 @@ export interface SocialLinkEntity {
 
 export type Schema = {
   abstract_link: AbstractLinkEntity;
+  block_attachments: BlockAttachmentsEntity;
+  block_attachments_files: BlockAttachmentsFilesEntity;
+  block_attachments_labeled_link: BlockAttachmentsLabeledLinkEntity;
   block_cards_grid: BlockCardsGridEntity;
   block_cards_grid_item: BlockCardsGridItemEntity;
   block_cards_grid2: BlockCardsGrid2Entity;
   block_cards_grid2_item: BlockCardsGrid2ItemEntity;
+  block_contact_form: BlockContactFormEntity;
+  block_contact_form_item: BlockContactFormItemEntity;
+  block_contact_form_item_link_with_icon: BlockContactFormItemLinkWithIconEntity;
   block_content: BlockContentEntity;
+  block_content_item_alert: BlockContentItemAlertEntity;
+  block_content_item_rich: BlockContentItemRichEntity;
+  block_content_item_rich_collapsible: BlockContentItemRichCollapsibleEntity;
+  block_content_items: BlockContentItemsEntity;
+  block_content_sidebar_item_btn: BlockContentSidebarItemBtnEntity;
+  block_content_sidebar_item_kv: BlockContentSidebarItemKvEntity;
+  block_content_sidebar_items: BlockContentSidebarItemsEntity;
   block_cta: BlockCtaEntity;
   block_cta_button: BlockCtaButtonEntity;
-  block_faq: BlockFaqEntity;
   block_faq_item: BlockFaqItemEntity;
   block_hero: BlockHeroEntity;
   block_hero_button: BlockHeroButtonEntity;

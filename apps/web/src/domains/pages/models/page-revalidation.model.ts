@@ -5,3 +5,5 @@ export type PageRevalidationTarget = {
   path: string;
   routePath: string;
 };
+
+export type PageRevalidationCheck = (target: PageRevalidationTarget) => Promise<string | null>;

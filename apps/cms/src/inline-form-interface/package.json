@@ -1,0 +1,53 @@
+{
+  "name": "@eis/inline-form-interface",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Directus interface for editing a related item inside the current form.",
+  "author": {
+    "name": "Andrii Trubai",
+    "email": "andrii.trubai@zagroza.agency"
+  },
+  "license": "ISC",
+  "directus:extension": {
+    "type": "interface",
+    "path": "../../extensions/inline-form-interface/index.js",
+    "source": "src/index.ts",
+    "host": "^11.13.0"
+  },
+  "scripts": {
+    "build": "mkdir -p ../../extensions/inline-form-interface && directus-extension build && cp package.json ../../extensions/inline-form-interface/",
+    "dev": "mkdir -p ../../extensions/inline-form-interface && cp package.json ../../extensions/inline-form-interface/ && directus-extension build -w --no-minify"
+  },
+  "nx": {
+    "tags": [
+      "type:cms"
+    ],
+    "targets": {
+      "build": {
+        "command": "mkdir -p ../../extensions/inline-form-interface && directus-extension build && cp package.json ../../extensions/inline-form-interface/",
+        "options": {
+          "cwd": "{projectRoot}"
+        },
+        "cache": true,
+        "outputs": [
+          "{workspaceRoot}/apps/cms/extensions/inline-form-interface"
+        ]
+      },
+      "dev": {
+        "command": "mkdir -p ../../extensions/inline-form-interface && cp package.json ../../extensions/inline-form-interface/ && directus-extension build -w --no-minify",
+        "options": {
+          "cwd": "{projectRoot}"
+        },
+        "continuous": true
+      }
+    }
+  },
+  "devDependencies": {
+    "@directus/extensions": "3.0.12",
+    "@directus/extensions-sdk": "17.0.0",
+    "@types/node": "catalog:",
+    "vue": "3.5.22",
+    "vue-i18n": "11.1.12"
+  }
+}

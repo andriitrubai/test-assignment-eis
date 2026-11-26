@@ -37,6 +37,9 @@
       "path": "./apps/cms/src/bundle-dds-icons"
     },
     {
+      "path": "./apps/cms/src/hook-constraints"
+    },
+    {
       "path": "./apps/cms/src/inline-form-interface"
     },
     {

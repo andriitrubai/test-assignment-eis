@@ -71,3 +71,9 @@ data:
     folder: inline-form-interface
     source: local
     bundle: null
+  f3a91c72-6e04-4b8d-a157-9c2d8e0b4f61:
+    enabled: true
+    id: f3a91c72-6e04-4b8d-a157-9c2d8e0b4f61
+    folder: hook-constraints
+    source: local
+    bundle: null

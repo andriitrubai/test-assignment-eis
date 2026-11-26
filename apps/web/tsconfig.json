@@ -45,6 +45,12 @@
     },
     {
       "path": "../../packages/dds-fonts"
+    },
+    {
+      "path": "../../packages/dds-assets"
+    },
+    {
+      "path": "../../packages/dds-branding"
     }
   ]
 }

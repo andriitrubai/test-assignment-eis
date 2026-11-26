@@ -10,7 +10,14 @@ const withNextIntl = createNextIntlPlugin("./src/infra/localization/localization
 const nextConfig: NextConfig = {
   output: "standalone",
   outputFileTracingRoot: workspaceRoot,
-  transpilePackages: ["@eis/dds-core", "@eis/dds-fonts", "@eis/dds-ui", "@eis/dds-utils"],
+  transpilePackages: [
+    "@eis/dds-assets",
+    "@eis/dds-branding",
+    "@eis/dds-core",
+    "@eis/dds-fonts",
+    "@eis/dds-ui",
+    "@eis/dds-utils",
+  ],
   agentRules: false,
 };
 

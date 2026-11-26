@@ -1,7 +1,7 @@
 import { type FigmaComparisonDefinition, figmaReportSlug, figmaUrl, type FigmaReference } from "@eis/storybook-utils";
 import { composeStories } from "@storybook/react-vite";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import { commands } from "vitest/browser";
+import { commands, page } from "vitest/browser";
 import type { FigmaComparison } from "./types";
 
 type Box = { x: number; y: number; width: number; height: number };
@@ -24,6 +24,7 @@ type ComposedStory = {
 };
 
 const SCALE = 2;
+const VIEWPORT = { width: 1440, height: 900 };
 const TARGET = "data-figma-target";
 const FOCUSABLE = "button, a[href], input, select, textarea, [tabindex]";
 const defaults: FigmaComparison = { maxSizeDiff: 1, maxDiffRatio: 0.02, pixelThreshold: 0.1 };
@@ -44,6 +45,11 @@ const referenceDirOf = (reference: FigmaReference): string => {
   return path.slice(0, path.lastIndexOf("/"));
 };
 
+const canvas = document.createElement("div");
+canvas.setAttribute(TARGET, "");
+canvas.style.display = "inline-flex";
+canvas.style.margin = "16px";
+
 const mount = (variant: Variant): HTMLElement => {
   const render = variant.render ?? { x: 0, y: 0, width: variant.width, height: variant.height };
   const padding = [
@@ -52,12 +58,9 @@ const mount = (variant: Variant): HTMLElement => {
     render.y + render.height - variant.height,
     -render.x,
   ].map((value) => `${Math.max(0, value)}px`);
-  const element = document.createElement("div");
-  element.setAttribute(TARGET, "");
-  element.style.display = "inline-flex";
-  element.style.padding = padding.join(" ");
-  document.body.replaceChildren(element);
-  return element;
+  canvas.style.padding = padding.join(" ");
+  if (!canvas.isConnected) document.body.replaceChildren(canvas);
+  return canvas;
 };
 
 beforeAll(() => commands.resetFigmaOutput());
@@ -70,8 +73,15 @@ for (const { reference: base, stories, options } of Object.values(definitions)) 
   const reference = base as Reference;
   const referenceDir = referenceDirOf(base);
   const comparison = { ...defaults, ...reference.comparison };
-  const story = (composeStories(stories) as Record<string, ComposedStory | undefined>)[options.story];
-  const mapped = reference.variants.filter((variant) => options.args(variant.props) !== null);
+  const composed = composeStories(stories) as Record<string, ComposedStory | undefined>;
+  const storyNameOf = (variant: Variant): string =>
+    typeof options.story === "function" ? options.story(variant.props) : options.story;
+  const excluded = reference.variants.flatMap((variant) => {
+    const reason = options.exclude?.(variant.props);
+    return reason === undefined ? [] : [{ name: variant.name, reason }];
+  });
+  const compared = reference.variants.filter((variant) => options.exclude?.(variant.props) === undefined);
+  const mapped = compared.filter((variant) => options.args(variant.props) !== null);
 
   describe(reference.component.name, () => {
     it("exports references at the comparison scale", () => {
@@ -79,12 +89,17 @@ for (const { reference: base, stories, options } of Object.values(definitions)) 
     });
 
     it("maps every Figma variant to component props", () => {
-      const unmapped = reference.variants.filter((variant) => !mapped.includes(variant)).map((variant) => variant.name);
-      expect(unmapped, `${unmapped.length} of ${reference.variants.length} variants have no mapping`).toEqual([]);
+      const unmapped = compared.filter((variant) => !mapped.includes(variant)).map((variant) => variant.name);
+      expect(unmapped, `${unmapped.length} of ${compared.length} variants have no mapping`).toEqual([]);
     });
 
+    it.skip.for(excluded)("$name (excluded: $reason)", () => undefined);
+
     it.for(mapped)("$name", async (variant) => {
-      if (story === undefined) throw new Error(`No story "${options.story}" for ${reference.component.name}`);
+      const storyName = storyNameOf(variant);
+      const story = composed[storyName];
+      if (story === undefined) throw new Error(`No story "${storyName}" for ${reference.component.name}`);
+      await page.viewport(options.viewport?.(variant.props) ?? VIEWPORT.width, VIEWPORT.height);
       await story.run({ args: { ...story.args, ...options.args(variant.props) }, canvasElement: mount(variant) });
       await document.fonts.ready;
 
@@ -98,7 +113,7 @@ for (const { reference: base, stories, options } of Object.values(definitions)) 
         component: reference.component.name,
         slug: figmaReportSlug(reference),
         variant: variant.name,
-        story: options.story,
+        story: storyName,
         url: figmaUrl(reference.fileKey, variant.id),
         scale: SCALE,
         comparison: limits,

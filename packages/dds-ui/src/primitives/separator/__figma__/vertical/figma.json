@@ -1,0 +1,66 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "118:2682",
+    "name": "✅ Separator"
+  },
+  "component": {
+    "id": "26816:38228",
+    "name": "Separator - vertical",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-26T08:44:24.629Z",
+  "scale": 2,
+  "properties": {
+    "style": {
+      "figma": "Style",
+      "options": {
+        "Dashed": "dashed",
+        "Solid": "solid"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "26816:38239",
+      "name": "Style=Dashed",
+      "props": {
+        "style": "dashed"
+      },
+      "file": "26816-38239.png",
+      "width": 1,
+      "height": 95,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 1,
+        "height": 95
+      },
+      "image": {
+        "width": 2,
+        "height": 190
+      }
+    },
+    {
+      "id": "26816:38233",
+      "name": "Style=Solid",
+      "props": {
+        "style": "solid"
+      },
+      "file": "26816-38233.png",
+      "width": 1,
+      "height": 95,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 1,
+        "height": 95
+      },
+      "image": {
+        "width": 2,
+        "height": 190
+      }
+    }
+  ]
+}

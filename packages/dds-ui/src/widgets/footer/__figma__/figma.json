@@ -1,0 +1,87 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "29236:8632",
+    "name": "✅ Footer"
+  },
+  "component": {
+    "id": "29603:6755",
+    "name": "Footer",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-26T08:44:01.942Z",
+  "scale": 2,
+  "properties": {
+    "breakpoint": {
+      "figma": "Breakpoint",
+      "options": {
+        "Default": "default",
+        "Tablet": "tablet",
+        "Mobile": "mobile"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "29603:6756",
+      "name": "Breakpoint=Default",
+      "props": {
+        "breakpoint": "default"
+      },
+      "file": "29603-6756.png",
+      "width": 1440,
+      "height": 687,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 687
+      },
+      "image": {
+        "width": 2880,
+        "height": 1374
+      }
+    },
+    {
+      "id": "29603:6789",
+      "name": "Breakpoint=Tablet",
+      "props": {
+        "breakpoint": "tablet"
+      },
+      "file": "29603-6789.png",
+      "width": 834,
+      "height": 985,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 834,
+        "height": 985
+      },
+      "image": {
+        "width": 1668,
+        "height": 1970
+      }
+    },
+    {
+      "id": "29603:6822",
+      "name": "Breakpoint=Mobile",
+      "props": {
+        "breakpoint": "mobile"
+      },
+      "file": "29603-6822.png",
+      "width": 393,
+      "height": 1365,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 393,
+        "height": 1365
+      },
+      "image": {
+        "width": 786,
+        "height": 2730
+      }
+    }
+  ]
+}

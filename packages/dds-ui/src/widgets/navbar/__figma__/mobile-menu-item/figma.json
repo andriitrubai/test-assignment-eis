@@ -1,0 +1,87 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "36270:212635",
+    "name": "✅ Layout, navigation & page shells"
+  },
+  "component": {
+    "id": "35026:37013",
+    "name": "Mobile menu item",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-26T13:26:23.743Z",
+  "scale": 2,
+  "properties": {
+    "type": {
+      "figma": "Type",
+      "options": {
+        "Level1": "level1",
+        "Level2": "level2",
+        "Back": "back"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "35026:37014",
+      "name": "Type=Level1",
+      "props": {
+        "type": "level1"
+      },
+      "file": "35026-37014.png",
+      "width": 311,
+      "height": 64,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 311,
+        "height": 64
+      },
+      "image": {
+        "width": 622,
+        "height": 128
+      }
+    },
+    {
+      "id": "35026:37021",
+      "name": "Type=Back",
+      "props": {
+        "type": "back"
+      },
+      "file": "35026-37021.png",
+      "width": 311,
+      "height": 64,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 311,
+        "height": 64
+      },
+      "image": {
+        "width": 622,
+        "height": 128
+      }
+    },
+    {
+      "id": "35026:37029",
+      "name": "Type=Level2",
+      "props": {
+        "type": "level2"
+      },
+      "file": "35026-37029.png",
+      "width": 311,
+      "height": 64,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 311,
+        "height": 64
+      },
+      "image": {
+        "width": 622,
+        "height": 128
+      }
+    }
+  ]
+}

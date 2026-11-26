@@ -1,0 +1,399 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "27180:1480768",
+    "name": "✅ Menus and overlays"
+  },
+  "component": {
+    "id": "29674:22876",
+    "name": "Menu item",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-26T13:35:07.567Z",
+  "scale": 2,
+  "properties": {
+    "variant": {
+      "figma": "Variant",
+      "options": {
+        "Option": "option",
+        "Country option": "country-option",
+        "Label": "label",
+        "Multiselect item": "multiselect-item",
+        "Action item": "action-item",
+        "Button": "button",
+        "Empty": "empty",
+        "Loading": "loading",
+        "Separator": "separator"
+      }
+    },
+    "state": {
+      "figma": "State",
+      "options": {
+        "Default": "default",
+        "Hover": "hover"
+      }
+    },
+    "selected": {
+      "figma": "Selected",
+      "options": {
+        "False": "false",
+        "True": "true"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "29674:22877",
+      "name": "Variant=Option, State=Default, Selected=False",
+      "props": {
+        "variant": "option",
+        "state": "default",
+        "selected": "false"
+      },
+      "file": "29674-22877.png",
+      "width": 312,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 312,
+        "height": 44
+      },
+      "image": {
+        "width": 624,
+        "height": 88
+      }
+    },
+    {
+      "id": "35225:118118",
+      "name": "Variant=Empty, State=Default, Selected=False",
+      "props": {
+        "variant": "empty",
+        "state": "default",
+        "selected": "false"
+      },
+      "file": "35225-118118.png",
+      "width": 312,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 312,
+        "height": 44
+      },
+      "image": {
+        "width": 624,
+        "height": 88
+      }
+    },
+    {
+      "id": "36389:156467",
+      "name": "Variant=Separator, State=Default, Selected=False",
+      "props": {
+        "variant": "separator",
+        "state": "default",
+        "selected": "false"
+      },
+      "file": "36389-156467.png",
+      "width": 312,
+      "height": 5,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 312,
+        "height": 5
+      },
+      "image": {
+        "width": 624,
+        "height": 10
+      }
+    },
+    {
+      "id": "35201:112669",
+      "name": "Variant=Action item, State=Default, Selected=False",
+      "props": {
+        "variant": "action-item",
+        "state": "default",
+        "selected": "false"
+      },
+      "file": "35201-112669.png",
+      "width": 312,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 312,
+        "height": 44
+      },
+      "image": {
+        "width": 624,
+        "height": 88
+      }
+    },
+    {
+      "id": "35225:118624",
+      "name": "Variant=Loading, State=Default, Selected=False",
+      "props": {
+        "variant": "loading",
+        "state": "default",
+        "selected": "false"
+      },
+      "file": "35225-118624.png",
+      "width": 312,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 312,
+        "height": 44
+      },
+      "image": {
+        "width": 624,
+        "height": 88
+      }
+    },
+    {
+      "id": "29674:22884",
+      "name": "Variant=Country option, State=Default, Selected=False",
+      "props": {
+        "variant": "country-option",
+        "state": "default",
+        "selected": "false"
+      },
+      "file": "29674-22884.png",
+      "width": 312,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 312,
+        "height": 44
+      },
+      "image": {
+        "width": 624,
+        "height": 88
+      }
+    },
+    {
+      "id": "29674:22888",
+      "name": "Variant=Multiselect item, State=Default, Selected=False",
+      "props": {
+        "variant": "multiselect-item",
+        "state": "default",
+        "selected": "false"
+      },
+      "file": "29674-22888.png",
+      "width": 312,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 312,
+        "height": 44
+      },
+      "image": {
+        "width": 624,
+        "height": 88
+      }
+    },
+    {
+      "id": "35210:117825",
+      "name": "Variant=Button, State=Default, Selected=False",
+      "props": {
+        "variant": "button",
+        "state": "default",
+        "selected": "false"
+      },
+      "file": "35210-117825.png",
+      "width": 312,
+      "height": 52,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 312,
+        "height": 52
+      },
+      "image": {
+        "width": 624,
+        "height": 104
+      }
+    },
+    {
+      "id": "29674:22880",
+      "name": "Variant=Option, State=Default, Selected=True",
+      "props": {
+        "variant": "option",
+        "state": "default",
+        "selected": "true"
+      },
+      "file": "29674-22880.png",
+      "width": 312,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 312,
+        "height": 44
+      },
+      "image": {
+        "width": 624,
+        "height": 88
+      }
+    },
+    {
+      "id": "29674:22892",
+      "name": "Variant=Country option, State=Default, Selected=True",
+      "props": {
+        "variant": "country-option",
+        "state": "default",
+        "selected": "true"
+      },
+      "file": "29674-22892.png",
+      "width": 312,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 312,
+        "height": 44
+      },
+      "image": {
+        "width": 624,
+        "height": 88
+      }
+    },
+    {
+      "id": "29674:22901",
+      "name": "Variant=Option, State=Hover, Selected=False",
+      "props": {
+        "variant": "option",
+        "state": "hover",
+        "selected": "false"
+      },
+      "file": "29674-22901.png",
+      "width": 312,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 312,
+        "height": 44
+      },
+      "image": {
+        "width": 624,
+        "height": 88
+      }
+    },
+    {
+      "id": "35201:112676",
+      "name": "Variant=Action item, State=Hover, Selected=False",
+      "props": {
+        "variant": "action-item",
+        "state": "hover",
+        "selected": "false"
+      },
+      "file": "35201-112676.png",
+      "width": 312,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 312,
+        "height": 44
+      },
+      "image": {
+        "width": 624,
+        "height": 88
+      }
+    },
+    {
+      "id": "29674:22897",
+      "name": "Variant=Country option, State=Hover, Selected=False",
+      "props": {
+        "variant": "country-option",
+        "state": "hover",
+        "selected": "false"
+      },
+      "file": "29674-22897.png",
+      "width": 312,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 312,
+        "height": 44
+      },
+      "image": {
+        "width": 624,
+        "height": 88
+      }
+    },
+    {
+      "id": "29674:22904",
+      "name": "Variant=Multiselect item, State=Default, Selected=True",
+      "props": {
+        "variant": "multiselect-item",
+        "state": "default",
+        "selected": "true"
+      },
+      "file": "29674-22904.png",
+      "width": 312,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 312,
+        "height": 44
+      },
+      "image": {
+        "width": 624,
+        "height": 88
+      }
+    },
+    {
+      "id": "29674:22908",
+      "name": "Variant=Multiselect item, State=Hover, Selected=False",
+      "props": {
+        "variant": "multiselect-item",
+        "state": "hover",
+        "selected": "false"
+      },
+      "file": "29674-22908.png",
+      "width": 312,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 312,
+        "height": 44
+      },
+      "image": {
+        "width": 624,
+        "height": 88
+      }
+    },
+    {
+      "id": "29674:22912",
+      "name": "Variant=Label, State=Default, Selected=False",
+      "props": {
+        "variant": "label",
+        "state": "default",
+        "selected": "false"
+      },
+      "file": "29674-22912.png",
+      "width": 312,
+      "height": 36,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 312,
+        "height": 36
+      },
+      "image": {
+        "width": 624,
+        "height": 72
+      }
+    }
+  ]
+}

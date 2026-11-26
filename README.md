@@ -108,6 +108,7 @@ The tree shows the key parts of the system only.
     ├── dds-core/            DDS 2.0 design system on Panda CSS
     ├── dds-ui/              React components on React Aria, styled with dds-core recipes
     ├── dds-assets/          SVG asset components: icons, pictograms, flags
+    ├── dds-branding/        Brand assets
     ├── dds-fonts/           Aino and Inter font files, loaded via next/font or plain @font-face
     ├── dds-utils/           Shared design system utilities
     └── storybook-utils/     Storybook docs blocks, token reader and theme toolbar
@@ -122,6 +123,17 @@ Install the dependencies. The command also installs the git hooks.
 ```bash
 pnpm install
 ```
+
+Create the environment file:
+
+```bash
+cp .env.example .env
+```
+
+The web app requires `WEB_PUBLIC_URL`, `DIRECTUS_URL` and `REVALIDATE_SECRET` and has no defaults
+for them. Nx loads `.env` from the repository root for `pnpm nx dev @eis/web` and
+`pnpm nx build @eis/web`. Without the file both commands fail with the name of the missing
+variable. `docker compose up` does not need the file: `compose.yaml` holds the defaults.
 
 The dev servers use the same ports as the Docker stack. Stop the matching containers first, for
 example `docker compose stop web storybook`.
@@ -150,12 +162,13 @@ All Storybooks composed in the host on http://localhost:6006:
 pnpm storybook
 ```
 
-| Project           | Command                             | URL                   |
-| ----------------- | ----------------------------------- | --------------------- |
-| `@eis/dds-ui`     | `pnpm nx storybook @eis/dds-ui`     | http://localhost:6007 |
-| `@eis/dds-assets` | `pnpm nx storybook @eis/dds-assets` | http://localhost:6008 |
-| `@eis/web`        | `pnpm nx storybook @eis/web`        | http://localhost:6009 |
-| `@eis/dds-core`   | `pnpm nx storybook @eis/dds-core`   | http://localhost:6010 |
+| Project             | Command                               | URL                   |
+| ------------------- | ------------------------------------- | --------------------- |
+| `@eis/dds-ui`       | `pnpm nx storybook @eis/dds-ui`       | http://localhost:6007 |
+| `@eis/dds-assets`   | `pnpm nx storybook @eis/dds-assets`   | http://localhost:6008 |
+| `@eis/web`          | `pnpm nx storybook @eis/web`          | http://localhost:6009 |
+| `@eis/dds-core`     | `pnpm nx storybook @eis/dds-core`     | http://localhost:6010 |
+| `@eis/dds-branding` | `pnpm nx storybook @eis/dds-branding` | http://localhost:6011 |
 
 Static build of the composed Storybook into `apps/storybook/dist`:
 

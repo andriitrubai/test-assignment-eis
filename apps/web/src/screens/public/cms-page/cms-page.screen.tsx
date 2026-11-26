@@ -1,4 +1,4 @@
-import type { ResolvedPage } from "@/infra/routing";
+import type { ResolvedPage } from "@/domains/pages";
 
 export type CmsPageScreenProps = { page: ResolvedPage };
 

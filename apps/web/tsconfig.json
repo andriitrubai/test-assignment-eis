@@ -29,6 +29,7 @@
     ".next/dev/types/**/*.ts",
     "next-env.d.ts",
     "next.config.ts",
+    "codegen.ts",
     "panda.config.ts",
     "eslint.config.ts",
     ".storybook/**/*.ts",
@@ -45,6 +46,15 @@
     },
     {
       "path": "../../packages/dds-fonts"
+    },
+    {
+      "path": "../../packages/dds-assets"
+    },
+    {
+      "path": "../../packages/dds-branding"
+    },
+    {
+      "path": "../../packages/storybook-utils"
     }
   ]
 }

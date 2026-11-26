@@ -1,30 +1,11 @@
-import { documentAttributes } from "@eis/storybook-utils";
+import { ddsThemeToolbar } from "@eis/storybook-utils";
 import type { Preview, ReactRenderer } from "@storybook/react-vite";
 import { ddsPreset } from "../src";
 import "@eis/dds-fonts/fonts.css";
 import "@eis/storybook-utils/styles.css";
 import "./preview.css";
 
-const brandThemes = ["bay", ...Object.keys(ddsPreset.themes ?? {})];
-
-const toolbar = documentAttributes<ReactRenderer>([
-  {
-    name: "brandTheme",
-    attribute: "data-panda-theme",
-    title: "Brand theme",
-    icon: "paintbrush",
-    items: brandThemes.map((theme) => ({ value: theme, title: theme })),
-    defaultValue: "bay",
-  },
-  {
-    name: "colorMode",
-    attribute: "data-color-mode",
-    title: "Color mode",
-    icon: "contrast",
-    items: ["light", "bold", "dark"].map((mode) => ({ value: mode, title: mode })),
-    defaultValue: "light",
-  },
-]);
+const toolbar = ddsThemeToolbar<ReactRenderer>(Object.keys(ddsPreset.themes ?? {}));
 
 const preview: Preview = {
   globalTypes: toolbar.globalTypes,

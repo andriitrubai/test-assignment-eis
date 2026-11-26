@@ -1,4 +1,4 @@
-import { routingProxy } from "@/infra/routing/routing.proxy";
+import { routingProxy } from "@/infra/routing/routing-proxy";
 
 export default routingProxy;
 

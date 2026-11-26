@@ -1,10 +1,20 @@
 import { button } from "./button";
 import { container } from "./container";
+import { footer } from "./footer";
 import { grid } from "./grid";
 import { gridItem } from "./grid-item";
 import { icon } from "./icon";
+import { navbar } from "./navbar";
+import { navbarLanguageSelector } from "./navbar-language-selector";
+import { navbarMegamenu } from "./navbar-megamenu";
+import { navbarMenuItem } from "./navbar-menu-item";
+import { navbarMobileMenu } from "./navbar-mobile-menu";
+import { navbarMobileMenuItem } from "./navbar-mobile-menu-item";
+import { navbarSearch } from "./navbar-search";
+import { navbarSubmenuItem } from "./navbar-submenu-item";
 import { pageGrid } from "./page-grid";
 import { section } from "./section";
+import { separator } from "./separator";
 import { stack } from "./stack";
 import { typographyDisplay } from "./typography-display";
 import { typographyHeading } from "./typography-heading";
@@ -25,4 +35,14 @@ export const recipes = {
 
 export const slotRecipes = {
   button,
+  footer,
+  navbar,
+  navbarLanguageSelector,
+  navbarMegamenu,
+  navbarMenuItem,
+  navbarMobileMenu,
+  navbarMobileMenuItem,
+  navbarSearch,
+  navbarSubmenuItem,
+  separator,
 };

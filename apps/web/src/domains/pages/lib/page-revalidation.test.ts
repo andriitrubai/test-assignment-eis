@@ -1,0 +1,61 @@
+import { describe, expect, it } from "vitest";
+
+import { toPageRevalidationTarget } from "./page-revalidation";
+
+import type { Locale } from "next-intl";
+
+const locales: readonly Locale[] = ["et", "en"];
+
+describe("toPageRevalidationTarget", () => {
+  it("builds the route path with the locale prefix", () => {
+    expect(toPageRevalidationTarget({ locale: "en", path: "/services/grants" }, locales)).toEqual({
+      locale: "en",
+      path: "/services/grants",
+      routePath: "/en/services/grants",
+    });
+  });
+
+  it("prefixes the default locale too", () => {
+    expect(toPageRevalidationTarget({ locale: "et", path: "/teenused" }, locales)?.routePath).toBe("/et/teenused");
+  });
+
+  it("maps the homepage to the locale root", () => {
+    expect(toPageRevalidationTarget({ locale: "en", path: "/" }, locales)?.routePath).toBe("/en");
+  });
+
+  it("drops a trailing slash", () => {
+    expect(toPageRevalidationTarget({ locale: "en", path: "/services/" }, locales)?.routePath).toBe("/en/services");
+  });
+
+  it("keeps non-ASCII characters of a slug", () => {
+    expect(toPageRevalidationTarget({ locale: "et", path: "/õigusabi" }, locales)?.routePath).toBe("/et/õigusabi");
+  });
+
+  it("rejects an unknown or missing locale", () => {
+    expect(toPageRevalidationTarget({ locale: "ru", path: "/" }, locales)).toBeNull();
+    expect(toPageRevalidationTarget({ path: "/" }, locales)).toBeNull();
+    expect(toPageRevalidationTarget({ locale: 1, path: "/" }, locales)).toBeNull();
+  });
+
+  it.each([
+    ["no leading slash", "services"],
+    ["an empty path", ""],
+    ["a double slash", "//evil.example"],
+    ["a parent segment", "/a/../b"],
+    ["a dot segment", "/a/./b"],
+    ["a query", "/a?b=1"],
+    ["a hash", "/a#b"],
+    ["a backslash", "/a\\b"],
+    ["whitespace", "/a b"],
+    ["a path over the length limit", `/${"a".repeat(1001)}`],
+  ])("rejects %s", (_, path) => {
+    expect(toPageRevalidationTarget({ locale: "en", path }, locales)).toBeNull();
+  });
+
+  it("rejects a path that is not a string and a body that is not an object", () => {
+    expect(toPageRevalidationTarget({ locale: "en", path: 1 }, locales)).toBeNull();
+    expect(toPageRevalidationTarget({ locale: "en" }, locales)).toBeNull();
+    expect(toPageRevalidationTarget(null, locales)).toBeNull();
+    expect(toPageRevalidationTarget("/en", locales)).toBeNull();
+  });
+});

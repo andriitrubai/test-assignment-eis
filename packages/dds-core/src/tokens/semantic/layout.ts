@@ -61,6 +61,12 @@ export const spacing = defineSemanticTokens.spacing({
       "padding-x-sm": { value: "{spacing.4}" },
     },
   },
+  custom: {
+    "inline-separator-y": {
+      description: "Temporary deviation from DDS: block padding of the inline separator line, 3px in Figma",
+      value: "0.1875rem",
+    },
+  },
   "application-layout": {
     "page-padding-with-sidebar": { value: { base: "{spacing.4}", lg: "{spacing.6}" } },
     "page-padding-without-sidebar": { value: { base: "{spacing.4}", lg: "{spacing.12}" } },

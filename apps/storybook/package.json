@@ -36,6 +36,7 @@
               "@eis/dds-core",
               "@eis/dds-ui",
               "@eis/dds-assets",
+              "@eis/dds-branding",
               "@eis/web"
             ],
             "target": "build-storybook"
@@ -63,6 +64,7 @@
               "@eis/dds-core",
               "@eis/dds-ui",
               "@eis/dds-assets",
+              "@eis/dds-branding",
               "@eis/web"
             ],
             "target": "storybook"

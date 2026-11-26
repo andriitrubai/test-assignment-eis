@@ -1,0 +1,18 @@
+query PagesTree {
+  pages(filter: { status: { _eq: "published" } }, sort: ["id"], limit: -1) {
+    id
+    type
+    date_created
+    date_updated
+    parent {
+      id
+    }
+    translations {
+      slug
+      title
+      languages_code {
+        code
+      }
+    }
+  }
+}

@@ -5,12 +5,19 @@ import type { NextConfig } from "next";
 
 const workspaceRoot = join(dirname(fileURLToPath(import.meta.url)), "../..");
 
-const withNextIntl = createNextIntlPlugin("./src/infra/localization/localization.request.ts");
+const withNextIntl = createNextIntlPlugin("./src/infra/localization/localization-request.server.ts");
 
 const nextConfig: NextConfig = {
   output: "standalone",
   outputFileTracingRoot: workspaceRoot,
-  transpilePackages: ["@eis/dds-core", "@eis/dds-fonts", "@eis/dds-ui", "@eis/dds-utils"],
+  transpilePackages: [
+    "@eis/dds-assets",
+    "@eis/dds-branding",
+    "@eis/dds-core",
+    "@eis/dds-fonts",
+    "@eis/dds-ui",
+    "@eis/dds-utils",
+  ],
   agentRules: false,
 };
 

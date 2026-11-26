@@ -16,7 +16,8 @@
   },
   "dependencies": {
     "@eis/dds-core": "workspace:*",
-    "@eis/dds-utils": "workspace:*"
+    "@eis/dds-utils": "workspace:*",
+    "@react-factory/create-component": "catalog:"
   },
   "devDependencies": {
     "@eis/storybook-utils": "workspace:*",

@@ -91,6 +91,7 @@ export const Layout: Story = {
 
     if (atLeast("80rem")) {
       await expect(main.top).toBe(aside.top);
+      await expect(aside.left).toBeGreaterThan(main.right);
       await expect(Math.round(main.width)).toBeGreaterThan(Math.round(aside.width * 2));
     } else {
       await expect(aside.top).toBeGreaterThan(main.top);
@@ -102,12 +103,7 @@ export const Layout: Story = {
 export const Offset: Story = {
   render: () => (
     <PageGrid.Root>
-      <PageGrid.Item
-        span={{ base: "full", lg: "8" }}
-        start={{ base: "auto", lg: "3" }}
-        className={cell}
-        data-testid="item"
-      >
+      <PageGrid.Item span={{ base: "full", lg: "8" }} start={{ lg: "3" }} className={cell} data-testid="item">
         <Typography.Text>Centred reading column</Typography.Text>
       </PageGrid.Item>
     </PageGrid.Root>

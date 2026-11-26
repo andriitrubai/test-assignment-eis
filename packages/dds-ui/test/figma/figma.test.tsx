@@ -1,7 +1,7 @@
 import { type FigmaComparisonDefinition, figmaReportSlug, figmaUrl, type FigmaReference } from "@eis/storybook-utils";
 import { composeStories } from "@storybook/react-vite";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import { commands } from "vitest/browser";
+import { commands, page } from "vitest/browser";
 import type { FigmaComparison } from "./types";
 
 type Box = { x: number; y: number; width: number; height: number };
@@ -24,6 +24,7 @@ type ComposedStory = {
 };
 
 const SCALE = 2;
+const VIEWPORT = { width: 1440, height: 900 };
 const TARGET = "data-figma-target";
 const FOCUSABLE = "button, a[href], input, select, textarea, [tabindex]";
 const defaults: FigmaComparison = { maxSizeDiff: 1, maxDiffRatio: 0.02, pixelThreshold: 0.1 };
@@ -85,6 +86,7 @@ for (const { reference: base, stories, options } of Object.values(definitions)) 
 
     it.for(mapped)("$name", async (variant) => {
       if (story === undefined) throw new Error(`No story "${options.story}" for ${reference.component.name}`);
+      await page.viewport(options.viewport?.(variant.props) ?? VIEWPORT.width, VIEWPORT.height);
       await story.run({ args: { ...story.args, ...options.args(variant.props) }, canvasElement: mount(variant) });
       await document.fonts.ready;
 

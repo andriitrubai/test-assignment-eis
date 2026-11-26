@@ -7,17 +7,23 @@ import { button } from "@eis/dds-core/recipes";
 import { createComponent } from "@eis/dds-utils";
 import { Typography } from "../../foundations";
 import { ButtonSpinner } from "./button-spinner.part";
-import type { ButtonRootOwnProps, ButtonSize } from "./button.types";
+import type { ButtonRootProps } from "./button.types";
 
-const iconSizes = { xs: 16, sm: 20, md: 20, lg: 24 } as const satisfies Record<ButtonSize, number>;
-const labelSizes = { xs: "sm", sm: "sm", md: "base", lg: "xl" } as const satisfies Record<ButtonSize, string>;
+const iconSizes = { xs: 16, sm: 20, md: 20, lg: 24 } as const satisfies Record<
+  NonNullable<ButtonRootProps["size"]>,
+  number
+>;
+const labelSizes = { xs: "sm", sm: "sm", md: "base", lg: "xl" } as const satisfies Record<
+  NonNullable<ButtonRootProps["size"]>,
+  string
+>;
 
-const sized = (icon: ReactNode, size: ButtonSize): ReactNode => {
+const sized = (icon: ReactNode, size: NonNullable<ButtonRootProps["size"]>): ReactNode => {
   if (!isValidElement(icon)) return icon;
   return cloneElement(icon as ReactElement<{ size?: number }>, { size: iconSizes[size] });
 };
 
-export const ButtonRoot = createComponent<ButtonRootOwnProps>()({
+export const ButtonRoot = createComponent<ButtonRootProps>()({
   element: AriaButton,
   polymorphic: false,
   Render: (Component, { tone, variant, size, iconOnly, iconLeft, iconRight, className, children, ...props }) => {

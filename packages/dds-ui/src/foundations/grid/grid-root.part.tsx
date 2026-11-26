@@ -1,9 +1,9 @@
 import { cx } from "@eis/dds-core/css";
 import { grid } from "@eis/dds-core/recipes";
 import { createComponent } from "@eis/dds-utils";
-import type { GridRootOwnProps } from "./grid.types";
+import type { GridRootProps } from "./grid.types";
 
-export const GridRoot = createComponent<GridRootOwnProps>()({
+export const GridRoot = createComponent<GridRootProps>()({
   element: "div",
   Render: (Component, { columns, gap, className, ...props }) => (
     <Component className={cx(grid({ columns, gap }), className)} {...props} />

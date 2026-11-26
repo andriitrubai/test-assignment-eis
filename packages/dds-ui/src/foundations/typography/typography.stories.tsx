@@ -131,11 +131,62 @@ export const TextUppercase: Story = {
     </div>
   ),
   play: async ({ canvasElement }) => {
-    const style = getComputedStyle(within(canvasElement).getByText("sm"));
+    const canvas = within(canvasElement);
+    const style = getComputedStyle(canvas.getByText("sm"));
+    const tracking = (size: string, em: number) => {
+      const current = getComputedStyle(canvas.getByText(size));
+
+      return { actual: current.letterSpacing, expected: `${parseFloat(current.fontSize) * em}px` };
+    };
 
     await expect(style.textTransform).toBe("uppercase");
     await expect(style.fontWeight).toBe("700");
     await expect(style.letterSpacing).toBe("0.2px");
+    await expect(tracking("xs", 0.005).actual).toBe(tracking("xs", 0.005).expected);
+    await expect(tracking("xxs", 0.01).actual).toBe(tracking("xxs", 0.01).expected);
+  },
+};
+
+export const ResponsiveText: Story = {
+  render: () => (
+    <div className={stack}>
+      <Typography.Text size={{ base: "sm", lg: "2xl" }} weight={{ base: "normal", lg: "bold" }} data-testid="text">
+        {sample}
+      </Typography.Text>
+      <Typography.Text size={{ base: "xxs", lg: "sm" }} uppercase data-testid="uppercase">
+        {sample}
+      </Typography.Text>
+      <Typography.Text size="sm" uppercase={{ base: false, lg: true }} data-testid="toggle">
+        {sample}
+      </Typography.Text>
+      <Typography.Text
+        size={{ base: "xs", lg: "sm" }}
+        weight={{ base: "bold", lg: "normal" }}
+        uppercase
+        data-testid="weight"
+      >
+        {sample}
+      </Typography.Text>
+      <div style={{ letterSpacing: "9px" }}>
+        <Typography.Text size="base" data-testid="nested">
+          {sample}
+        </Typography.Text>
+      </div>
+    </div>
+  ),
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    const style = (id: string) => getComputedStyle(canvas.getByTestId(id));
+    const wide = window.matchMedia("(min-width: 80rem)").matches;
+    const xxsTracking = `${parseFloat(style("uppercase").fontSize) * 0.01}px`;
+
+    await expect(style("text").fontSize).toBe(wide ? "24px" : "14px");
+    await expect(style("text").fontWeight).toBe(wide ? "700" : "400");
+    await expect(style("uppercase").letterSpacing).toBe(wide ? "0.2px" : xxsTracking);
+    await expect(style("toggle").textTransform).toBe(wide ? "uppercase" : "none");
+    await expect(style("toggle").letterSpacing).toBe(wide ? "0.2px" : "normal");
+    await expect(style("weight").fontWeight).toBe("700");
+    await expect(style("nested").letterSpacing).toBe("normal");
   },
 };
 

@@ -17,12 +17,14 @@
     "react-dom": "^19.0.0"
   },
   "dependencies": {
+    "@eis/dds-assets": "workspace:*",
     "@eis/dds-core": "workspace:*",
     "@eis/dds-utils": "workspace:*",
+    "@react-factory/create-component": "catalog:",
     "react-aria-components": "catalog:"
   },
   "devDependencies": {
-    "@eis/dds-assets": "workspace:*",
+    "@eis/dds-branding": "workspace:*",
     "@eis/dds-fonts": "workspace:*",
     "@eis/storybook-utils": "workspace:*",
     "@pandacss/dev": "catalog:",

@@ -1,0 +1,283 @@
+fields:
+  - collection: service_details
+    field: id
+    type: integer
+    meta:
+      collection: service_details
+      conditions: null
+      display: null
+      display_options: null
+      field: id
+      group: null
+      hidden: true
+      interface: input
+      note: null
+      options: null
+      readonly: true
+      required: false
+      searchable: true
+      sort: 1
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: id
+      table: service_details
+      data_type: integer
+      default_value: nextval('service_details_id_seq'::regclass)
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: false
+      is_unique: true
+      is_indexed: false
+      is_primary_key: true
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: true
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: service_details
+    field: service_type
+    type: string
+    meta:
+      collection: service_details
+      conditions: null
+      display: labels
+      display_options:
+        choices:
+          - text: $t:service_type__finding_financing
+            value: finding_financing
+          - text: $t:service_type__knowledge_development
+            value: knowledge_development
+          - text: $t:service_type__skills_enhancement
+            value: skills_enhancement
+      field: service_type
+      group: null
+      hidden: false
+      interface: select-dropdown
+      note: null
+      options:
+        choices:
+          - text: $t:service_type__finding_financing
+            value: finding_financing
+          - text: $t:service_type__knowledge_development
+            value: knowledge_development
+          - text: $t:service_type__skills_enhancement
+            value: skills_enhancement
+      readonly: false
+      required: true
+      searchable: true
+      sort: 4
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: service_type
+      table: service_details
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: service_details
+    field: target_group
+    type: string
+    meta:
+      collection: service_details
+      conditions: null
+      display: labels
+      display_options:
+        choices:
+          - text: $t:target_group__large_company
+            value: large_company
+          - text: $t:target_group__sme
+            value: sme
+          - text: $t:target_group_startup
+            value: startup
+      field: target_group
+      group: null
+      hidden: false
+      interface: select-dropdown
+      note: null
+      options:
+        choices:
+          - text: $t:target_group__large_company
+            value: large_company
+          - text: $t:target_group__sme
+            value: sme
+          - text: $t:target_group_startup
+            value: startup
+      readonly: false
+      required: true
+      searchable: true
+      sort: 5
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: target_group
+      table: service_details
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: service_details
+    field: status
+    type: string
+    meta:
+      collection: service_details
+      conditions: null
+      display: labels
+      display_options:
+        choices:
+          - text: $t:target_group__large_company
+            value: large_company
+          - text: $t:target_group__sme
+            value: sme
+          - text: $t:target_group_startup
+            value: startup
+      field: status
+      group: null
+      hidden: false
+      interface: select-dropdown
+      note: null
+      options:
+        choices:
+          - text: $t:status__open
+            value: open
+          - text: $t:status__closed
+            value: closed
+          - text: $t:status__coming_soon
+            value: coming_soon
+      readonly: false
+      required: true
+      searchable: true
+      sort: 3
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: status
+      table: service_details
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: service_details
+    field: icon
+    type: string
+    meta:
+      collection: service_details
+      conditions: null
+      display: dds-icon
+      display_options: null
+      field: icon
+      group: null
+      hidden: false
+      interface: dds-icon
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 2
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: icon
+      table: service_details
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: service_details
+    field: short_description
+    type: string
+    meta:
+      collection: service_details
+      conditions: null
+      display: null
+      display_options: null
+      field: short_description
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      searchable: true
+      sort: 6
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: short_description
+      table: service_details
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null

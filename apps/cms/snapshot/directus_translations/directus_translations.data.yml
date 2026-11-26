@@ -1,9 +1,54 @@
 data:
+  0e2cbd1f-b357-48f8-b0be-615f69720190:
+    id: 0e2cbd1f-b357-48f8-b0be-615f69720190
+    language: en-US
+    key: service_type__skills_enhancement
+    value: Skills enhancement
+  1eee6fb0-007d-44e6-a157-82250a8585e3:
+    id: 1eee6fb0-007d-44e6-a157-82250a8585e3
+    language: en-US
+    key: page_type__home
+    value: Home page
+  2223489c-d8c8-46a2-9f62-9f5a0ceeab16:
+    id: 2223489c-d8c8-46a2-9f62-9f5a0ceeab16
+    language: en-US
+    key: status__closed
+    value: Closed
+  3485eaa3-db53-4b42-a569-9f0ce825b989:
+    id: 3485eaa3-db53-4b42-a569-9f0ce825b989
+    language: en-US
+    key: bookmark_home_page
+    value: Home
   38d8e6f1-c610-4d50-9354-11c3f5a84531:
     id: 38d8e6f1-c610-4d50-9354-11c3f5a84531
     language: en-US
     key: secondary
     value: Secondary
+  44c7fc74-57dc-4adf-b6aa-6b609c7761e7:
+    id: 44c7fc74-57dc-4adf-b6aa-6b609c7761e7
+    language: en-US
+    key: target_group__large_company
+    value: Large company
+  4aa28cf0-cc46-4c4f-936d-bd865f4191a9:
+    id: 4aa28cf0-cc46-4c4f-936d-bd865f4191a9
+    language: en-US
+    key: target_group__sme
+    value: SME
+  52d6724d-d706-4dfd-bd2d-d2bcf5030ac7:
+    id: 52d6724d-d706-4dfd-bd2d-d2bcf5030ac7
+    language: en-US
+    key: page_type_home
+    value: Home page
+  535a6371-7d21-4469-8fdf-b0c2906dfccf:
+    id: 535a6371-7d21-4469-8fdf-b0c2906dfccf
+    language: en-US
+    key: service_type__knowledge_development
+    value: Knowledge development
+  56e07f94-3689-4918-9f43-56f8f71fb7ec:
+    id: 56e07f94-3689-4918-9f43-56f8f71fb7ec
+    language: en-US
+    key: page_type__regular_page
+    value: Regular page
   5b4c59eb-b422-413d-990b-cb6cfdbf7115:
     id: 5b4c59eb-b422-413d-990b-cb6cfdbf7115
     language: en-US
@@ -14,11 +59,48 @@ data:
     language: en-US
     key: primary
     value: Primary
+  7755df11-e21a-4e7b-8f0e-a097656fea7b:
+    id: 7755df11-e21a-4e7b-8f0e-a097656fea7b
+    language: en-US
+    key: bookmark_service_pages
+    value: Service pages
+  8f7ea83e-bca1-45a2-8166-d95e01ae21eb:
+    id: 8f7ea83e-bca1-45a2-8166-d95e01ae21eb
+    language: en-US
+    key: notice_service_page
+    value: >-
+      Service page represents specific service. It should have additional info
+      specified. The service page will appear under the Services catalog block.
+  a49597b1-403a-4e5f-bee5-9144b6594485:
+    id: a49597b1-403a-4e5f-bee5-9144b6594485
+    language: en-US
+    key: service_type__finding_financing
+    value: Finding financing
   ad1b3708-7bbb-4de3-8d86-61ae210d47ae:
     id: ad1b3708-7bbb-4de3-8d86-61ae210d47ae
     language: en-US
     key: optional
     value: Optional
+  c0ad6c75-3c99-4ecf-b6c5-ef4408969c38:
+    id: c0ad6c75-3c99-4ecf-b6c5-ef4408969c38
+    language: en-US
+    key: status__open
+    value: Open
+  c6109d8c-1db5-4111-8082-7c80532bddea:
+    id: c6109d8c-1db5-4111-8082-7c80532bddea
+    language: en-US
+    key: page_type__service_page
+    value: Service page
+  d357264d-4e70-42bf-8da5-155f914c58f1:
+    id: d357264d-4e70-42bf-8da5-155f914c58f1
+    language: en-US
+    key: target_group_startup
+    value: Startup and growing business
+  d85d9649-ead3-4b0e-928f-b893e18e7b3d:
+    id: d85d9649-ead3-4b0e-928f-b893e18e7b3d
+    language: en-US
+    key: bookmark_regular_page
+    value: Regular pages
   e6940865-7da0-4170-bf7b-a163d34785bc:
     id: e6940865-7da0-4170-bf7b-a163d34785bc
     language: en-US
@@ -31,3 +113,8 @@ data:
     language: en-US
     key: ltr
     value: Left to Right
+  ff4c29da-558a-469b-a1b8-67d6465c6215:
+    id: ff4c29da-558a-469b-a1b8-67d6465c6215
+    language: en-US
+    key: status__coming_soon
+    value: Coming soon

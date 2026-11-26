@@ -159,8 +159,7 @@ data:
     permissions: null
     validation: null
     presets: null
-    fields: >-
-      id,status,use_as_homepage,parent,notice_homepage,date_created,date_updated,translations
+    fields: id,status,parent,notice_homepage,date_created,date_updated,translations
     policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
   "19":
     id: 19

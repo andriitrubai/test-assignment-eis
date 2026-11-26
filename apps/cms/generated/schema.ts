@@ -670,9 +670,10 @@ export interface PagesEntity {
   date_updated: string | null;
   id: number;
   parent: number | PagesEntity | null;
+  service_details: number | ServiceDetailsEntity | null;
   status: string;
   translations: number[] | PagesTranslationsEntity[];
-  use_as_homepage: boolean | null;
+  type: string;
   user_created: string | DirectusUsersEntity | null;
   user_updated: string | DirectusUsersEntity | null;
 }
@@ -693,6 +694,15 @@ export interface PagesTranslationsBlocksEntity {
   item: string | BlockFaqEntity | BlockHeroEntity | BlockCardsGridEntity | BlockTextCardsEntity | BlockListImageEntity | BlockSplitBannerEntity | BlockHeroWithNumbersEntity | BlockCtaEntity | BlockCardsGrid2Entity | BlockServicesCatalogEntity | null;
   pages_translations_id: number | PagesTranslationsEntity | null;
   sort: number | null;
+}
+
+export interface ServiceDetailsEntity {
+  icon: string | null;
+  id: number;
+  service_type: string | null;
+  short_description: string;
+  status: string | null;
+  target_group: string | null;
 }
 
 export interface SettingsEntity {
@@ -849,6 +859,7 @@ export type Schema = {
   pages: PagesEntity;
   pages_translations: PagesTranslationsEntity;
   pages_translations_blocks: PagesTranslationsBlocksEntity;
+  service_details: ServiceDetailsEntity;
   settings: SettingsEntity;
   settings_footer_translations: SettingsFooterTranslationsEntity;
   settings_footer_translations_link_with_icon: SettingsFooterTranslationsLinkWithIconEntity;

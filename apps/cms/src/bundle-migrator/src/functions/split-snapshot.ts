@@ -6,13 +6,15 @@ import yaml from "js-yaml";
 
 import { FullSnapshot } from "../types";
 
+const dump = (value: unknown) => yaml.dump(value, { quotingType: '"' });
+
 const splitSnapshot = async (snapshot: FullSnapshot, outputDir: string) => {
   const { version, directus, vendor, collections, fields, relations, systemFields, data } = snapshot;
 
   await fs.ensureDir(outputDir);
   await fs.writeFile(
     path.join(outputDir, "root.yml"),
-    yaml.dump({ version, directus, vendor, systemFields: systemFields ?? [] }),
+    dump({ version, directus, vendor, systemFields: systemFields ?? [] }),
   );
 
   const fieldsByCollection: Record<string, FullSnapshot["fields"]> = {};
@@ -34,7 +36,7 @@ const splitSnapshot = async (snapshot: FullSnapshot, outputDir: string) => {
     const dir = path.join(outputDir, name);
     await fs.ensureDir(dir);
 
-    await fs.writeFile(path.join(dir, `${name.toLowerCase()}.yml`), yaml.dump({ collection }));
+    await fs.writeFile(path.join(dir, `${name.toLowerCase()}.yml`), dump({ collection }));
   }
 
   // schema/collection-name/collection-name-fields.yml
@@ -45,7 +47,7 @@ const splitSnapshot = async (snapshot: FullSnapshot, outputDir: string) => {
     if (fieldsByCollection[collection]?.length) {
       await fs.writeFile(
         path.join(dir, `${collection.toLowerCase()}.fields.yml`),
-        yaml.dump({ fields: fieldsByCollection[collection] }),
+        dump({ fields: fieldsByCollection[collection] }),
       );
     }
   }
@@ -58,7 +60,7 @@ const splitSnapshot = async (snapshot: FullSnapshot, outputDir: string) => {
     if (relationsByCollection[collection]?.length) {
       await fs.writeFile(
         path.join(dir, `${collection.toLowerCase()}.relations.yml`),
-        yaml.dump({ relations: relationsByCollection[collection] }),
+        dump({ relations: relationsByCollection[collection] }),
       );
     }
   }
@@ -69,7 +71,7 @@ const splitSnapshot = async (snapshot: FullSnapshot, outputDir: string) => {
     await fs.ensureDir(dir);
 
     if (data?.[collection]) {
-      await fs.writeFile(path.join(dir, `${collection.toLowerCase()}.data.yml`), yaml.dump({ data: data[collection] }));
+      await fs.writeFile(path.join(dir, `${collection.toLowerCase()}.data.yml`), dump({ data: data[collection] }));
     }
   }
 };

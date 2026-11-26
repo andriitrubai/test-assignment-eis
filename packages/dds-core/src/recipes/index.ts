@@ -1,10 +1,12 @@
 import { button } from "./button";
 import { container } from "./container";
+import { footer } from "./footer";
 import { grid } from "./grid";
 import { gridItem } from "./grid-item";
 import { icon } from "./icon";
 import { pageGrid } from "./page-grid";
 import { section } from "./section";
+import { separator } from "./separator";
 import { stack } from "./stack";
 import { typographyDisplay } from "./typography-display";
 import { typographyHeading } from "./typography-heading";
@@ -25,4 +27,6 @@ export const recipes = {
 
 export const slotRecipes = {
   button,
+  footer,
+  separator,
 };

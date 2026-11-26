@@ -5,7 +5,6 @@ import type { GridRootOwnProps } from "./grid.types";
 
 export const GridRoot = createComponent<GridRootOwnProps>()({
   element: "div",
-  polymorphic: ["div", "section", "main", "header", "footer", "article", "aside", "nav", "ul", "ol"],
   Render: (Component, { columns, gap, className, ...props }) => (
     <Component className={cx(grid({ columns, gap }), className)} {...props} />
   ),

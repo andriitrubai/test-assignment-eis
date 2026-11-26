@@ -5,7 +5,6 @@ import type { StackRootOwnProps } from "./stack.types";
 
 export const StackRoot = createComponent<StackRootOwnProps>()({
   element: "div",
-  polymorphic: ["div", "section", "main", "header", "footer", "article", "aside", "nav", "ul", "ol"],
   Render: (Component, { direction, gap, align, justify, wrap, className, ...props }) => (
     <Component className={cx(stack({ direction, gap, align, justify, wrap }), className)} {...props} />
   ),

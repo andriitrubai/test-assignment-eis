@@ -7,7 +7,7 @@ import * as rootParams from "next/root-params";
 
 import { routing } from "@/infra/routing";
 
-import { loadMessages } from "./localization.messages";
+import { loadMessages } from "./localization-messages";
 
 export default getRequestConfig(async ({ locale }) => {
   const requested: unknown = locale ?? (await rootParams.locale());

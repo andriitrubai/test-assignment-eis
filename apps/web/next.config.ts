@@ -5,7 +5,7 @@ import type { NextConfig } from "next";
 
 const workspaceRoot = join(dirname(fileURLToPath(import.meta.url)), "../..");
 
-const withNextIntl = createNextIntlPlugin("./src/infra/localization/localization.request.ts");
+const withNextIntl = createNextIntlPlugin("./src/infra/localization/localization-request.server.ts");
 
 const nextConfig: NextConfig = {
   output: "standalone",

@@ -1,0 +1,786 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "36270:212635",
+    "name": "✅ Layout, navigation & page shells"
+  },
+  "component": {
+    "id": "35026:36892",
+    "name": "Menu item",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-26T13:25:48.424Z",
+  "scale": 2,
+  "properties": {
+    "type": {
+      "figma": "Type",
+      "options": {
+        "Default": "default",
+        "Icon only": "icon-only",
+        "Link": "link",
+        "With icon": "with-icon"
+      }
+    },
+    "selected": {
+      "figma": "Selected",
+      "options": {
+        "False": "false",
+        "True": "true"
+      }
+    },
+    "state": {
+      "figma": "State",
+      "options": {
+        "Default": "default",
+        "Hover": "hover",
+        "Pressed": "pressed"
+      }
+    },
+    "placement": {
+      "figma": "Placement",
+      "options": {
+        "Default": "default",
+        "Top menu bar": "top-menu-bar"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "35026:36893",
+      "name": "Type=Default, Selected=False, State=Default, Placement=Default",
+      "props": {
+        "type": "default",
+        "selected": "false",
+        "state": "default",
+        "placement": "default"
+      },
+      "file": "35026-36893.png",
+      "width": 99,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 99,
+        "height": 44
+      },
+      "image": {
+        "width": 198,
+        "height": 88
+      }
+    },
+    {
+      "id": "35026:36897",
+      "name": "Type=Default, Selected=False, State=Hover, Placement=Default",
+      "props": {
+        "type": "default",
+        "selected": "false",
+        "state": "hover",
+        "placement": "default"
+      },
+      "file": "35026-36897.png",
+      "width": 99,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 99,
+        "height": 44
+      },
+      "image": {
+        "width": 198,
+        "height": 88
+      }
+    },
+    {
+      "id": "35026:36901",
+      "name": "Type=Default, Selected=False, State=Pressed, Placement=Default",
+      "props": {
+        "type": "default",
+        "selected": "false",
+        "state": "pressed",
+        "placement": "default"
+      },
+      "file": "35026-36901.png",
+      "width": 99,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 99,
+        "height": 44
+      },
+      "image": {
+        "width": 198,
+        "height": 88
+      }
+    },
+    {
+      "id": "35026:36905",
+      "name": "Type=Default, Selected=True, State=Default, Placement=Default",
+      "props": {
+        "type": "default",
+        "selected": "true",
+        "state": "default",
+        "placement": "default"
+      },
+      "file": "35026-36905.png",
+      "width": 99,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 99,
+        "height": 50
+      },
+      "image": {
+        "width": 198,
+        "height": 100
+      }
+    },
+    {
+      "id": "35026:36910",
+      "name": "Type=Link, Selected=False, State=Default, Placement=Default",
+      "props": {
+        "type": "link",
+        "selected": "false",
+        "state": "default",
+        "placement": "default"
+      },
+      "file": "35026-36910.png",
+      "width": 117,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 117,
+        "height": 44
+      },
+      "image": {
+        "width": 234,
+        "height": 88
+      }
+    },
+    {
+      "id": "35026:36914",
+      "name": "Type=Link, Selected=False, State=Hover, Placement=Default",
+      "props": {
+        "type": "link",
+        "selected": "false",
+        "state": "hover",
+        "placement": "default"
+      },
+      "file": "35026-36914.png",
+      "width": 117,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 117,
+        "height": 44
+      },
+      "image": {
+        "width": 234,
+        "height": 88
+      }
+    },
+    {
+      "id": "35026:36918",
+      "name": "Type=Link, Selected=False, State=Pressed, Placement=Default",
+      "props": {
+        "type": "link",
+        "selected": "false",
+        "state": "pressed",
+        "placement": "default"
+      },
+      "file": "35026-36918.png",
+      "width": 117,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 117,
+        "height": 44
+      },
+      "image": {
+        "width": 234,
+        "height": 88
+      }
+    },
+    {
+      "id": "35026:36922",
+      "name": "Type=Link, Selected=True, State=Default, Placement=Default",
+      "props": {
+        "type": "link",
+        "selected": "true",
+        "state": "default",
+        "placement": "default"
+      },
+      "file": "35026-36922.png",
+      "width": 117,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 117,
+        "height": 50
+      },
+      "image": {
+        "width": 234,
+        "height": 100
+      }
+    },
+    {
+      "id": "35026:36927",
+      "name": "Type=With icon, Selected=False, State=Default, Placement=Default",
+      "props": {
+        "type": "with-icon",
+        "selected": "false",
+        "state": "default",
+        "placement": "default"
+      },
+      "file": "35026-36927.png",
+      "width": 117,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 117,
+        "height": 44
+      },
+      "image": {
+        "width": 234,
+        "height": 88
+      }
+    },
+    {
+      "id": "35026:36931",
+      "name": "Type=With icon, Selected=False, State=Hover, Placement=Default",
+      "props": {
+        "type": "with-icon",
+        "selected": "false",
+        "state": "hover",
+        "placement": "default"
+      },
+      "file": "35026-36931.png",
+      "width": 117,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 117,
+        "height": 44
+      },
+      "image": {
+        "width": 234,
+        "height": 88
+      }
+    },
+    {
+      "id": "35026:36935",
+      "name": "Type=With icon, Selected=False, State=Pressed, Placement=Default",
+      "props": {
+        "type": "with-icon",
+        "selected": "false",
+        "state": "pressed",
+        "placement": "default"
+      },
+      "file": "35026-36935.png",
+      "width": 117,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 117,
+        "height": 44
+      },
+      "image": {
+        "width": 234,
+        "height": 88
+      }
+    },
+    {
+      "id": "35026:36939",
+      "name": "Type=With icon, Selected=True, State=Default, Placement=Default",
+      "props": {
+        "type": "with-icon",
+        "selected": "true",
+        "state": "default",
+        "placement": "default"
+      },
+      "file": "35026-36939.png",
+      "width": 117,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 117,
+        "height": 50
+      },
+      "image": {
+        "width": 234,
+        "height": 100
+      }
+    },
+    {
+      "id": "35026:36944",
+      "name": "Type=Icon only, Selected=False, State=Default, Placement=Default",
+      "props": {
+        "type": "icon-only",
+        "selected": "false",
+        "state": "default",
+        "placement": "default"
+      },
+      "file": "35026-36944.png",
+      "width": 36,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 36,
+        "height": 44
+      },
+      "image": {
+        "width": 72,
+        "height": 88
+      }
+    },
+    {
+      "id": "35026:36946",
+      "name": "Type=Icon only, Selected=False, State=Hover, Placement=Default",
+      "props": {
+        "type": "icon-only",
+        "selected": "false",
+        "state": "hover",
+        "placement": "default"
+      },
+      "file": "35026-36946.png",
+      "width": 36,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 36,
+        "height": 44
+      },
+      "image": {
+        "width": 72,
+        "height": 88
+      }
+    },
+    {
+      "id": "35026:36948",
+      "name": "Type=Icon only, Selected=False, State=Pressed, Placement=Default",
+      "props": {
+        "type": "icon-only",
+        "selected": "false",
+        "state": "pressed",
+        "placement": "default"
+      },
+      "file": "35026-36948.png",
+      "width": 36,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 36,
+        "height": 44
+      },
+      "image": {
+        "width": 72,
+        "height": 88
+      }
+    },
+    {
+      "id": "35026:36950",
+      "name": "Type=Icon only, Selected=True, State=Default, Placement=Default",
+      "props": {
+        "type": "icon-only",
+        "selected": "true",
+        "state": "default",
+        "placement": "default"
+      },
+      "file": "35026-36950.png",
+      "width": 36,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 36,
+        "height": 50
+      },
+      "image": {
+        "width": 72,
+        "height": 100
+      }
+    },
+    {
+      "id": "35026:36953",
+      "name": "Type=Default, Selected=False, State=Default, Placement=Top menu bar",
+      "props": {
+        "type": "default",
+        "selected": "false",
+        "state": "default",
+        "placement": "top-menu-bar"
+      },
+      "file": "35026-36953.png",
+      "width": 95,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 95,
+        "height": 44
+      },
+      "image": {
+        "width": 190,
+        "height": 88
+      }
+    },
+    {
+      "id": "35026:36957",
+      "name": "Type=Default, Selected=False, State=Hover, Placement=Top menu bar",
+      "props": {
+        "type": "default",
+        "selected": "false",
+        "state": "hover",
+        "placement": "top-menu-bar"
+      },
+      "file": "35026-36957.png",
+      "width": 95,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 95,
+        "height": 44
+      },
+      "image": {
+        "width": 190,
+        "height": 88
+      }
+    },
+    {
+      "id": "35026:36961",
+      "name": "Type=Default, Selected=False, State=Pressed, Placement=Top menu bar",
+      "props": {
+        "type": "default",
+        "selected": "false",
+        "state": "pressed",
+        "placement": "top-menu-bar"
+      },
+      "file": "35026-36961.png",
+      "width": 95,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 95,
+        "height": 44
+      },
+      "image": {
+        "width": 190,
+        "height": 88
+      }
+    },
+    {
+      "id": "35026:36965",
+      "name": "Type=Default, Selected=True, State=Default, Placement=Top menu bar",
+      "props": {
+        "type": "default",
+        "selected": "true",
+        "state": "default",
+        "placement": "top-menu-bar"
+      },
+      "file": "35026-36965.png",
+      "width": 95,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 95,
+        "height": 44
+      },
+      "image": {
+        "width": 190,
+        "height": 88
+      }
+    },
+    {
+      "id": "35026:36970",
+      "name": "Type=Link, Selected=False, State=Default, Placement=Top menu bar",
+      "props": {
+        "type": "link",
+        "selected": "false",
+        "state": "default",
+        "placement": "top-menu-bar"
+      },
+      "file": "35026-36970.png",
+      "width": 113,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 113,
+        "height": 44
+      },
+      "image": {
+        "width": 226,
+        "height": 88
+      }
+    },
+    {
+      "id": "35026:36974",
+      "name": "Type=Link, Selected=False, State=Hover, Placement=Top menu bar",
+      "props": {
+        "type": "link",
+        "selected": "false",
+        "state": "hover",
+        "placement": "top-menu-bar"
+      },
+      "file": "35026-36974.png",
+      "width": 113,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 113,
+        "height": 44
+      },
+      "image": {
+        "width": 226,
+        "height": 88
+      }
+    },
+    {
+      "id": "35026:36978",
+      "name": "Type=Link, Selected=False, State=Pressed, Placement=Top menu bar",
+      "props": {
+        "type": "link",
+        "selected": "false",
+        "state": "pressed",
+        "placement": "top-menu-bar"
+      },
+      "file": "35026-36978.png",
+      "width": 113,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 113,
+        "height": 44
+      },
+      "image": {
+        "width": 226,
+        "height": 88
+      }
+    },
+    {
+      "id": "35026:36982",
+      "name": "Type=Link, Selected=True, State=Default, Placement=Top menu bar",
+      "props": {
+        "type": "link",
+        "selected": "true",
+        "state": "default",
+        "placement": "top-menu-bar"
+      },
+      "file": "35026-36982.png",
+      "width": 113,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 113,
+        "height": 44
+      },
+      "image": {
+        "width": 226,
+        "height": 88
+      }
+    },
+    {
+      "id": "35026:36987",
+      "name": "Type=With icon, Selected=False, State=Default, Placement=Top menu bar",
+      "props": {
+        "type": "with-icon",
+        "selected": "false",
+        "state": "default",
+        "placement": "top-menu-bar"
+      },
+      "file": "35026-36987.png",
+      "width": 113,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 113,
+        "height": 44
+      },
+      "image": {
+        "width": 226,
+        "height": 88
+      }
+    },
+    {
+      "id": "35026:36991",
+      "name": "Type=With icon, Selected=False, State=Hover, Placement=Top menu bar",
+      "props": {
+        "type": "with-icon",
+        "selected": "false",
+        "state": "hover",
+        "placement": "top-menu-bar"
+      },
+      "file": "35026-36991.png",
+      "width": 113,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 113,
+        "height": 44
+      },
+      "image": {
+        "width": 226,
+        "height": 88
+      }
+    },
+    {
+      "id": "35026:36995",
+      "name": "Type=With icon, Selected=False, State=Pressed, Placement=Top menu bar",
+      "props": {
+        "type": "with-icon",
+        "selected": "false",
+        "state": "pressed",
+        "placement": "top-menu-bar"
+      },
+      "file": "35026-36995.png",
+      "width": 113,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 113,
+        "height": 44
+      },
+      "image": {
+        "width": 226,
+        "height": 88
+      }
+    },
+    {
+      "id": "35026:36999",
+      "name": "Type=With icon, Selected=True, State=Default, Placement=Top menu bar",
+      "props": {
+        "type": "with-icon",
+        "selected": "true",
+        "state": "default",
+        "placement": "top-menu-bar"
+      },
+      "file": "35026-36999.png",
+      "width": 113,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 113,
+        "height": 44
+      },
+      "image": {
+        "width": 226,
+        "height": 88
+      }
+    },
+    {
+      "id": "35026:37004",
+      "name": "Type=Icon only, Selected=False, State=Default, Placement=Top menu bar",
+      "props": {
+        "type": "icon-only",
+        "selected": "false",
+        "state": "default",
+        "placement": "top-menu-bar"
+      },
+      "file": "35026-37004.png",
+      "width": 36,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 36,
+        "height": 44
+      },
+      "image": {
+        "width": 72,
+        "height": 88
+      }
+    },
+    {
+      "id": "35026:37006",
+      "name": "Type=Icon only, Selected=False, State=Hover, Placement=Top menu bar",
+      "props": {
+        "type": "icon-only",
+        "selected": "false",
+        "state": "hover",
+        "placement": "top-menu-bar"
+      },
+      "file": "35026-37006.png",
+      "width": 36,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 36,
+        "height": 44
+      },
+      "image": {
+        "width": 72,
+        "height": 88
+      }
+    },
+    {
+      "id": "35026:37008",
+      "name": "Type=Icon only, Selected=False, State=Pressed, Placement=Top menu bar",
+      "props": {
+        "type": "icon-only",
+        "selected": "false",
+        "state": "pressed",
+        "placement": "top-menu-bar"
+      },
+      "file": "35026-37008.png",
+      "width": 36,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 36,
+        "height": 44
+      },
+      "image": {
+        "width": 72,
+        "height": 88
+      }
+    },
+    {
+      "id": "35026:37010",
+      "name": "Type=Icon only, Selected=True, State=Default, Placement=Top menu bar",
+      "props": {
+        "type": "icon-only",
+        "selected": "true",
+        "state": "default",
+        "placement": "top-menu-bar"
+      },
+      "file": "35026-37010.png",
+      "width": 36,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 36,
+        "height": 44
+      },
+      "image": {
+        "width": 72,
+        "height": 88
+      }
+    }
+  ]
+}

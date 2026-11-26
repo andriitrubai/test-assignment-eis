@@ -1,0 +1,36 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "36270:212635",
+    "name": "✅ Layout, navigation & page shells"
+  },
+  "component": {
+    "id": "35400:33040",
+    "name": "Language selector",
+    "type": "COMPONENT"
+  },
+  "exportedAt": "2026-11-26T13:26:55.726Z",
+  "scale": 2,
+  "properties": {},
+  "variants": [
+    {
+      "id": "35400:33040",
+      "name": "Language selector",
+      "props": {},
+      "file": "35400-33040.png",
+      "width": 68,
+      "height": 44,
+      "render": {
+        "x": -12,
+        "y": 0,
+        "width": 199,
+        "height": 262
+      },
+      "image": {
+        "width": 398,
+        "height": 524
+      }
+    }
+  ]
+}

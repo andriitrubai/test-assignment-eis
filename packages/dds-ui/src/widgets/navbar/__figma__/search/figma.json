@@ -1,0 +1,117 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "36270:212635",
+    "name": "✅ Layout, navigation & page shells"
+  },
+  "component": {
+    "id": "35045:68687",
+    "name": "Search",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-26T13:27:00.491Z",
+  "scale": 2,
+  "properties": {
+    "state": {
+      "figma": "State",
+      "options": {
+        "Focus": "focus",
+        "Typed": "typed"
+      }
+    },
+    "mobile": {
+      "figma": "Mobile",
+      "options": {
+        "False": "false",
+        "True": "true"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "35045:68688",
+      "name": "State=Focus, Mobile=False",
+      "props": {
+        "state": "focus",
+        "mobile": "false"
+      },
+      "file": "35045-68688.png",
+      "width": 1421,
+      "height": 92,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 1421,
+        "height": 92
+      },
+      "image": {
+        "width": 2842,
+        "height": 184
+      }
+    },
+    {
+      "id": "35045:68697",
+      "name": "State=Typed, Mobile=False",
+      "props": {
+        "state": "typed",
+        "mobile": "false"
+      },
+      "file": "35045-68697.png",
+      "width": 1421,
+      "height": 92,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 1421,
+        "height": 92
+      },
+      "image": {
+        "width": 2842,
+        "height": 184
+      }
+    },
+    {
+      "id": "35045:68705",
+      "name": "State=Focus, Mobile=True",
+      "props": {
+        "state": "focus",
+        "mobile": "true"
+      },
+      "file": "35045-68705.png",
+      "width": 375,
+      "height": 92,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 92
+      },
+      "image": {
+        "width": 750,
+        "height": 184
+      }
+    },
+    {
+      "id": "35045:68713",
+      "name": "State=Typed, Mobile=True",
+      "props": {
+        "state": "typed",
+        "mobile": "true"
+      },
+      "file": "35045-68713.png",
+      "width": 375,
+      "height": 92,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 92
+      },
+      "image": {
+        "width": 750,
+        "height": 184
+      }
+    }
+  ]
+}

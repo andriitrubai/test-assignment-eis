@@ -1,0 +1,486 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "36270:212635",
+    "name": "✅ Layout, navigation & page shells"
+  },
+  "component": {
+    "id": "35026:36766",
+    "name": "Navbar",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-26T13:28:53.046Z",
+  "scale": 2,
+  "properties": {
+    "breakpoint": {
+      "figma": "Breakpoint",
+      "options": {
+        "Desktop": "desktop",
+        "Mobile/Tablet": "mobile-tablet"
+      }
+    },
+    "megamenu": {
+      "figma": "Megamenu",
+      "options": {
+        "False": "false",
+        "True": "true"
+      }
+    },
+    "mobileOpen": {
+      "figma": "Mobile open",
+      "options": {
+        "False": "false",
+        "True": "true"
+      }
+    },
+    "searchOpen": {
+      "figma": "Search open",
+      "options": {
+        "False": "false",
+        "True": "true"
+      }
+    },
+    "topBar": {
+      "figma": "Top bar",
+      "options": {
+        "False": "false",
+        "True": "true"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "35026:36767",
+      "name": "Breakpoint=Desktop, Megamenu=False, Mobile open=False, Search open=False, Top bar=False",
+      "props": {
+        "breakpoint": "desktop",
+        "megamenu": "false",
+        "mobileOpen": "false",
+        "searchOpen": "false",
+        "topBar": "false"
+      },
+      "file": "35026-36767.png",
+      "width": 1440,
+      "height": 72,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 72
+      },
+      "image": {
+        "width": 2880,
+        "height": 144
+      }
+    },
+    {
+      "id": "35026:36783",
+      "name": "Breakpoint=Desktop, Megamenu=True, Mobile open=False, Search open=False, Top bar=False",
+      "props": {
+        "breakpoint": "desktop",
+        "megamenu": "true",
+        "mobileOpen": "false",
+        "searchOpen": "false",
+        "topBar": "false"
+      },
+      "file": "35026-36783.png",
+      "width": 1440,
+      "height": 72,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 411
+      },
+      "image": {
+        "width": 2880,
+        "height": 822
+      }
+    },
+    {
+      "id": "35045:68498",
+      "name": "Breakpoint=Desktop, Megamenu=True, Mobile open=False, Search open=True, Top bar=False",
+      "props": {
+        "breakpoint": "desktop",
+        "megamenu": "true",
+        "mobileOpen": "false",
+        "searchOpen": "true",
+        "topBar": "false"
+      },
+      "file": "35045-68498.png",
+      "width": 1440,
+      "height": 72,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 180
+      },
+      "image": {
+        "width": 2880,
+        "height": 360
+      }
+    },
+    {
+      "id": "35026:36820",
+      "name": "Breakpoint=Mobile/Tablet, Megamenu=False, Mobile open=True, Search open=False, Top bar=False",
+      "props": {
+        "breakpoint": "mobile-tablet",
+        "megamenu": "false",
+        "mobileOpen": "true",
+        "searchOpen": "false",
+        "topBar": "false"
+      },
+      "file": "35026-36820.png",
+      "width": 393,
+      "height": 72,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 393,
+        "height": 617
+      },
+      "image": {
+        "width": 786,
+        "height": 1234
+      }
+    },
+    {
+      "id": "35026:36840",
+      "name": "Breakpoint=Mobile/Tablet, Megamenu=True, Mobile open=True, Search open=False, Top bar=False",
+      "props": {
+        "breakpoint": "mobile-tablet",
+        "megamenu": "true",
+        "mobileOpen": "true",
+        "searchOpen": "false",
+        "topBar": "false"
+      },
+      "file": "35026-36840.png",
+      "width": 393,
+      "height": 72,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 393,
+        "height": 616
+      },
+      "image": {
+        "width": 786,
+        "height": 1232
+      }
+    },
+    {
+      "id": "35026:36851",
+      "name": "Breakpoint=Mobile/Tablet, Megamenu=True, Mobile open=False, Search open=False, Top bar=False",
+      "props": {
+        "breakpoint": "mobile-tablet",
+        "megamenu": "true",
+        "mobileOpen": "false",
+        "searchOpen": "false",
+        "topBar": "false"
+      },
+      "file": "35026-36851.png",
+      "width": 393,
+      "height": 72,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 393,
+        "height": 72
+      },
+      "image": {
+        "width": 786,
+        "height": 144
+      }
+    },
+    {
+      "id": "35026:36831",
+      "name": "Breakpoint=Mobile/Tablet, Megamenu=False, Mobile open=False, Search open=False, Top bar=False",
+      "props": {
+        "breakpoint": "mobile-tablet",
+        "megamenu": "false",
+        "mobileOpen": "false",
+        "searchOpen": "false",
+        "topBar": "false"
+      },
+      "file": "35026-36831.png",
+      "width": 393,
+      "height": 72,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 393,
+        "height": 72
+      },
+      "image": {
+        "width": 786,
+        "height": 144
+      }
+    },
+    {
+      "id": "35045:68535",
+      "name": "Breakpoint=Mobile/Tablet, Megamenu=True, Mobile open=True, Search open=True, Top bar=False",
+      "props": {
+        "breakpoint": "mobile-tablet",
+        "megamenu": "true",
+        "mobileOpen": "true",
+        "searchOpen": "true",
+        "topBar": "false"
+      },
+      "file": "35045-68535.png",
+      "width": 393,
+      "height": 72,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 393,
+        "height": 180
+      },
+      "image": {
+        "width": 786,
+        "height": 360
+      }
+    },
+    {
+      "id": "35045:68546",
+      "name": "Breakpoint=Mobile/Tablet, Megamenu=True, Mobile open=False, Search open=True, Top bar=False",
+      "props": {
+        "breakpoint": "mobile-tablet",
+        "megamenu": "true",
+        "mobileOpen": "false",
+        "searchOpen": "true",
+        "topBar": "false"
+      },
+      "file": "35045-68546.png",
+      "width": 393,
+      "height": 72,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 393,
+        "height": 72
+      },
+      "image": {
+        "width": 786,
+        "height": 144
+      }
+    },
+    {
+      "id": "35026:36873",
+      "name": "Breakpoint=Mobile/Tablet, Megamenu=False, Mobile open=True, Search open=False, Top bar=True",
+      "props": {
+        "breakpoint": "mobile-tablet",
+        "megamenu": "false",
+        "mobileOpen": "true",
+        "searchOpen": "false",
+        "topBar": "true"
+      },
+      "file": "35026-36873.png",
+      "width": 393,
+      "height": 116,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 393,
+        "height": 661
+      },
+      "image": {
+        "width": 786,
+        "height": 1322
+      }
+    },
+    {
+      "id": "36330:126677",
+      "name": "Breakpoint=Desktop, Megamenu=False, Mobile open=False, Search open=False, Top bar=True",
+      "props": {
+        "breakpoint": "desktop",
+        "megamenu": "false",
+        "mobileOpen": "false",
+        "searchOpen": "false",
+        "topBar": "true"
+      },
+      "file": "36330-126677.png",
+      "width": 1440,
+      "height": 116,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 116
+      },
+      "image": {
+        "width": 2880,
+        "height": 232
+      }
+    },
+    {
+      "id": "36330:126701",
+      "name": "Breakpoint=Mobile/Tablet, Megamenu=False, Mobile open=False, Search open=False, Top bar=True",
+      "props": {
+        "breakpoint": "mobile-tablet",
+        "megamenu": "false",
+        "mobileOpen": "false",
+        "searchOpen": "false",
+        "topBar": "true"
+      },
+      "file": "36330-126701.png",
+      "width": 393,
+      "height": 116,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 393,
+        "height": 116
+      },
+      "image": {
+        "width": 786,
+        "height": 232
+      }
+    },
+    {
+      "id": "36333:127506",
+      "name": "Breakpoint=Mobile/Tablet, Megamenu=True, Mobile open=True, Search open=False, Top bar=True",
+      "props": {
+        "breakpoint": "mobile-tablet",
+        "megamenu": "true",
+        "mobileOpen": "true",
+        "searchOpen": "false",
+        "topBar": "true"
+      },
+      "file": "36333-127506.png",
+      "width": 393,
+      "height": 116,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 393,
+        "height": 661
+      },
+      "image": {
+        "width": 786,
+        "height": 1322
+      }
+    },
+    {
+      "id": "36333:127522",
+      "name": "Breakpoint=Desktop, Megamenu=True, Mobile open=False, Search open=False, Top bar=True",
+      "props": {
+        "breakpoint": "desktop",
+        "megamenu": "true",
+        "mobileOpen": "false",
+        "searchOpen": "false",
+        "topBar": "true"
+      },
+      "file": "36333-127522.png",
+      "width": 1440,
+      "height": 116,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 456
+      },
+      "image": {
+        "width": 2880,
+        "height": 912
+      }
+    },
+    {
+      "id": "36333:127546",
+      "name": "Breakpoint=Mobile/Tablet, Megamenu=True, Mobile open=False, Search open=False, Top bar=True",
+      "props": {
+        "breakpoint": "mobile-tablet",
+        "megamenu": "true",
+        "mobileOpen": "false",
+        "searchOpen": "false",
+        "topBar": "true"
+      },
+      "file": "36333-127546.png",
+      "width": 393,
+      "height": 116,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 393,
+        "height": 116
+      },
+      "image": {
+        "width": 786,
+        "height": 232
+      }
+    },
+    {
+      "id": "36333:128130",
+      "name": "Breakpoint=Mobile/Tablet, Megamenu=True, Mobile open=True, Search open=True, Top bar=True",
+      "props": {
+        "breakpoint": "mobile-tablet",
+        "megamenu": "true",
+        "mobileOpen": "true",
+        "searchOpen": "true",
+        "topBar": "true"
+      },
+      "file": "36333-128130.png",
+      "width": 393,
+      "height": 116,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 393,
+        "height": 224
+      },
+      "image": {
+        "width": 786,
+        "height": 448
+      }
+    },
+    {
+      "id": "36333:128146",
+      "name": "Breakpoint=Desktop, Megamenu=True, Mobile open=False, Search open=True, Top bar=True",
+      "props": {
+        "breakpoint": "desktop",
+        "megamenu": "true",
+        "mobileOpen": "false",
+        "searchOpen": "true",
+        "topBar": "true"
+      },
+      "file": "36333-128146.png",
+      "width": 1440,
+      "height": 116,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 224
+      },
+      "image": {
+        "width": 2880,
+        "height": 448
+      }
+    },
+    {
+      "id": "36333:128156",
+      "name": "Breakpoint=Mobile/Tablet, Megamenu=True, Mobile open=False, Search open=True, Top bar=True",
+      "props": {
+        "breakpoint": "mobile-tablet",
+        "megamenu": "true",
+        "mobileOpen": "false",
+        "searchOpen": "true",
+        "topBar": "true"
+      },
+      "file": "36333-128156.png",
+      "width": 393,
+      "height": 116,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 393,
+        "height": 116
+      },
+      "image": {
+        "width": 786,
+        "height": 232
+      }
+    }
+  ]
+}

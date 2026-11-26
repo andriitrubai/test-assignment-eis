@@ -6,8 +6,8 @@ import { cx } from "@eis/dds-core/css";
 import { button } from "@eis/dds-core/recipes";
 import { createComponent } from "@eis/dds-utils";
 import { Typography } from "../../foundations";
-import { ButtonSpinner } from "./button.spinner";
-import type { ButtonBaseProps, ButtonSize } from "./button.types";
+import { ButtonSpinner } from "./button-spinner.part";
+import type { ButtonRootOwnProps, ButtonSize } from "./button.types";
 
 const iconSizes = { xs: 16, sm: 20, md: 20, lg: 24 } as const satisfies Record<ButtonSize, number>;
 const labelSizes = { xs: "sm", sm: "sm", md: "base", lg: "xl" } as const satisfies Record<ButtonSize, string>;
@@ -17,7 +17,7 @@ const sized = (icon: ReactNode, size: ButtonSize): ReactNode => {
   return cloneElement(icon as ReactElement<{ size?: number }>, { size: iconSizes[size] });
 };
 
-export const Button = createComponent<ButtonBaseProps>()({
+export const ButtonRoot = createComponent<ButtonRootOwnProps>()({
   element: AriaButton,
   polymorphic: false,
   Render: (Component, { tone, variant, size, iconOnly, iconLeft, iconRight, className, children, ...props }) => {
@@ -53,4 +53,4 @@ export const Button = createComponent<ButtonBaseProps>()({
   },
 });
 
-Button.displayName = "Button";
+ButtonRoot.displayName = "Button";

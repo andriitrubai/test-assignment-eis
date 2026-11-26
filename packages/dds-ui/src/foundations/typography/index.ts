@@ -1,1 +1,1 @@
-export * as Typography from "./index.namespace";
+export * as Typography from "./namespace";

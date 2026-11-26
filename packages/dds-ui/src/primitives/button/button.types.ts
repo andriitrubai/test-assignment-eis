@@ -1,6 +1,6 @@
 import type { ComponentProps, ReactNode } from "react";
 import type { ButtonVariantProps } from "@eis/dds-core/recipes";
-import type { Button } from "./button";
+import type { ButtonRoot } from "./button-root.part";
 
 type ButtonVariants = Required<{ [Key in keyof ButtonVariantProps]: NonNullable<ButtonVariantProps[Key]> }>;
 
@@ -24,10 +24,10 @@ export type ButtonDestructiveToneProps = {
   iconOnly?: false;
 };
 
-export type ButtonBaseProps = (ButtonDefaultToneProps | ButtonDestructiveToneProps) & {
+export type ButtonRootOwnProps = (ButtonDefaultToneProps | ButtonDestructiveToneProps) & {
   children?: ReactNode;
   iconLeft?: ReactNode;
   iconRight?: ReactNode;
 };
 
-export type ButtonProps = ComponentProps<typeof Button>;
+export type ButtonRootProps = ComponentProps<typeof ButtonRoot>;

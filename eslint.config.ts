@@ -144,7 +144,7 @@ export default [
     },
   },
   {
-    files: ["**/index.namespace.ts"],
+    files: ["**/namespace.ts", "**/index.namespace.ts"],
     rules: {
       "@typescript-eslint/no-namespace": "off",
     },

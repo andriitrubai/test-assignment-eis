@@ -1,9 +1,9 @@
 import { cx } from "@eis/dds-core/css";
 import { typographyText } from "@eis/dds-core/recipes";
 import { createTextComponent } from "@eis/dds-utils";
-import type { TypographyTextProps } from "./typography.types";
+import type { TypographyTextOwnProps } from "./typography.types";
 
-export const TypographyText = createTextComponent<TypographyTextProps>()({
+export const TypographyText = createTextComponent<TypographyTextOwnProps>()({
   Render: (Component, { size, weight, italic, underline, uppercase, color, align, lineClamp, className, ...props }) => (
     <Component
       className={cx(

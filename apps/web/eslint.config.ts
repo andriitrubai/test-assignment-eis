@@ -7,7 +7,8 @@ const figmaImports = {
 
 const directusImports = {
   group: ["@/infra/directus", "@/infra/directus/**", "**/directus", "**/directus/**"],
-  message: "Only directus-* files, src/bootstrap and src/app/api/graphql may import infra/directus.",
+  message:
+    "Only directus-* files, src/bootstrap, src/app/api/graphql and src/app/api/assets may import infra/directus.",
 };
 
 const graphqlClientImports = {
@@ -68,6 +69,7 @@ export default [
       "src/bootstrap/**/*.ts",
       "src/bootstrap/**/*.tsx",
       "src/app/api/graphql/**/*.ts",
+      "src/app/api/assets/**/*.ts",
     ],
     [figmaImports, graphqlClientImports],
   ),

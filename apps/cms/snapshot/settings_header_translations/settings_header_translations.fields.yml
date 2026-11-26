@@ -119,3 +119,53 @@ fields:
       has_auto_increment: false
       foreign_key_table: languages
       foreign_key_column: code
+  - collection: settings_header_translations
+    field: navigation
+    type: alias
+    meta:
+      collection: settings_header_translations
+      conditions: null
+      display: related-values
+      display_options: null
+      field: navigation
+      group: null
+      hidden: false
+      interface: list-o2m
+      note: null
+      options:
+        enableSelect: false
+      readonly: false
+      required: false
+      searchable: true
+      sort: 4
+      special:
+        - o2m
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+  - collection: settings_header_translations
+    field: right_side_links
+    type: alias
+    meta:
+      collection: settings_header_translations
+      conditions: null
+      display: related-values
+      display_options: null
+      field: right_side_links
+      group: null
+      hidden: false
+      interface: list-m2m
+      note: null
+      options:
+        enableSelect: false
+      readonly: false
+      required: false
+      searchable: true
+      sort: 5
+      special:
+        - m2m
+      translations: null
+      validation: null
+      validation_message: null
+      width: full

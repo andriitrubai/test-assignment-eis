@@ -1,0 +1,36 @@
+data:
+  "1":
+    id: 1
+    label: Opportunities
+    navigation_item_level1_id: 1
+    sort: 1
+  "2":
+    id: 2
+    label: About us
+    navigation_item_level1_id: 1
+    sort: 2
+  "3":
+    id: 3
+    label: Opportunities
+    navigation_item_level1_id: 2
+    sort: 1
+  "4":
+    id: 4
+    label: Võimalused
+    navigation_item_level1_id: 3
+    sort: 1
+  "5":
+    id: 5
+    label: Meist
+    navigation_item_level1_id: 3
+    sort: 2
+  "6":
+    id: 6
+    label: Võimalused
+    navigation_item_level1_id: 4
+    sort: 1
+  "7":
+    id: 7
+    label: Meist
+    navigation_item_level1_id: 4
+    sort: 2

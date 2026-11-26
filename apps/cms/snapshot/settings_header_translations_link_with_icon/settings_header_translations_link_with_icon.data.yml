@@ -1,0 +1,11 @@
+data:
+  "1":
+    id: 1
+    settings_header_translations_id: 1
+    link_with_icon_id: 35
+    sort: 1
+  "2":
+    id: 2
+    settings_header_translations_id: 2
+    link_with_icon_id: 36
+    sort: 1

@@ -1,0 +1,43 @@
+relations:
+  - collection: navigation_item_level3_labeled_link
+    field: labeled_link_id
+    related_collection: labeled_link
+    meta:
+      junction_field: navigation_item_level3_id
+      many_collection: navigation_item_level3_labeled_link
+      many_field: labeled_link_id
+      one_allowed_collections: null
+      one_collection: labeled_link
+      one_collection_field: null
+      one_deselect_action: nullify
+      one_field: null
+      sort_field: null
+    schema:
+      table: navigation_item_level3_labeled_link
+      column: labeled_link_id
+      foreign_key_table: labeled_link
+      foreign_key_column: id
+      constraint_name: navigation_item_level3_labeled_link_labeled_link_id_foreign
+      on_update: NO ACTION
+      on_delete: CASCADE
+  - collection: navigation_item_level3_labeled_link
+    field: navigation_item_level3_id
+    related_collection: navigation_item_level3
+    meta:
+      junction_field: labeled_link_id
+      many_collection: navigation_item_level3_labeled_link
+      many_field: navigation_item_level3_id
+      one_allowed_collections: null
+      one_collection: navigation_item_level3
+      one_collection_field: null
+      one_deselect_action: delete
+      one_field: links
+      sort_field: sort
+    schema:
+      table: navigation_item_level3_labeled_link
+      column: navigation_item_level3_id
+      foreign_key_table: navigation_item_level3
+      foreign_key_column: id
+      constraint_name: navigation_item_level3_labeled_link_naviga__22e772cb_foreign
+      on_update: NO ACTION
+      on_delete: CASCADE

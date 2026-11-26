@@ -1,0 +1,43 @@
+relations:
+  - collection: navigation_item_level1
+    field: settings_header_translations_id
+    related_collection: settings_header_translations
+    meta:
+      junction_field: null
+      many_collection: navigation_item_level1
+      many_field: settings_header_translations_id
+      one_allowed_collections: null
+      one_collection: settings_header_translations
+      one_collection_field: null
+      one_deselect_action: delete
+      one_field: navigation
+      sort_field: sort
+    schema:
+      table: navigation_item_level1
+      column: settings_header_translations_id
+      foreign_key_table: settings_header_translations
+      foreign_key_column: id
+      constraint_name: navigation_item_level1_settings_header_tra__696d92fa_foreign
+      on_update: NO ACTION
+      on_delete: CASCADE
+  - collection: navigation_item_level1
+    field: action_button
+    related_collection: button
+    meta:
+      junction_field: null
+      many_collection: navigation_item_level1
+      many_field: action_button
+      one_allowed_collections: null
+      one_collection: button
+      one_collection_field: null
+      one_deselect_action: nullify
+      one_field: null
+      sort_field: null
+    schema:
+      table: navigation_item_level1
+      column: action_button
+      foreign_key_table: button
+      foreign_key_column: id
+      constraint_name: navigation_item_level1_action_button_foreign
+      on_update: NO ACTION
+      on_delete: SET NULL

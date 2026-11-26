@@ -280,3 +280,57 @@ data:
     presets: null
     fields: id,filesize,type,width,height,duration
     policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "32":
+    id: 32
+    collection: settings_header_translations_link_with_icon
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "33":
+    id: 33
+    collection: navigation_item_level3_labeled_link
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "34":
+    id: 34
+    collection: navigation_item_level3
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "35":
+    id: 35
+    collection: navigation_item_level2
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "36":
+    id: 36
+    collection: navigation_item_level1
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "37":
+    id: 37
+    collection: labeled_link
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17

@@ -1,0 +1,25 @@
+data:
+  "1":
+    id: 1
+    label: Company in Estonia
+    settings_header_translations_id: 1
+    sort: 1
+    action_button: 7
+  "2":
+    id: 2
+    label: Housing in Estonia
+    settings_header_translations_id: 1
+    sort: 2
+    action_button: 8
+  "3":
+    id: 3
+    label: Ettevõte Eestis
+    settings_header_translations_id: 2
+    sort: 1
+    action_button: 9
+  "4":
+    id: 4
+    label: Eluase Eestis
+    settings_header_translations_id: 2
+    sort: 2
+    action_button: 10

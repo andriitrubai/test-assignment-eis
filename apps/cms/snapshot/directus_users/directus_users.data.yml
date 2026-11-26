@@ -16,8 +16,8 @@ data:
     status: active
     role: fceb9eba-1bbd-4240-b137-50c7881501a3
     token: null
-    last_access: "2026-11-25T14:51:51.226Z"
-    last_page: /settings/policies/abf8a154-5b1c-4a46-ac9c-7300570f4f17
+    last_access: "2026-11-26T08:49:17.278Z"
+    last_page: /settings/data-model
     provider: default
     external_identifier: null
     auth_data: null

@@ -15,9 +15,10 @@ import { Logo } from "@eis/dds-branding";
 <Logo.Eis />
 <Logo.Eis label="Estonian Business and Innovation Agency" />
 <Logo.Eis height={72} width={undefined} />
+<Logo.EstoniaCompact label="Estonia" />
 ```
 
-- A logo renders at its Figma size. `Logo.Eis` is 102.857×36.
+- A logo renders at its Figma size. `Logo.Eis` is 102.857×36, `Logo.EstoniaCompact` is 94×32.
 - The colour is `currentColor`: set the text colour of the parent.
 - Without `label` the logo is decorative and hidden from assistive technology. With `label` it
   gets `role="img"` and the label as its accessible name.

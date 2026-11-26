@@ -1,0 +1,22 @@
+relations:
+  - collection: block_tabs_group
+    field: block_tabs_id
+    related_collection: block_tabs
+    meta:
+      junction_field: null
+      many_collection: block_tabs_group
+      many_field: block_tabs_id
+      one_allowed_collections: null
+      one_collection: block_tabs
+      one_collection_field: null
+      one_deselect_action: delete
+      one_field: groups
+      sort_field: sort
+    schema:
+      table: block_tabs_group
+      column: block_tabs_id
+      foreign_key_table: block_tabs
+      foreign_key_column: id
+      constraint_name: block_tabs_group_block_tabs_id_foreign
+      on_update: NO ACTION
+      on_delete: CASCADE

@@ -135,13 +135,13 @@ data:
     id: 23
     pages_translations_id: 5
     item: "2"
-    sort: 8
+    sort: 9
     collection: block_contact_form
   "24":
     id: 24
     pages_translations_id: 6
     item: "3"
-    sort: 5
+    sort: 6
     collection: block_contact_form
   "25":
     id: 25
@@ -237,7 +237,7 @@ data:
     id: 40
     pages_translations_id: 6
     item: "3"
-    sort: 4
+    sort: 5
     collection: block_attachments
   "41":
     id: 41
@@ -305,3 +305,15 @@ data:
     item: "1"
     sort: 5
     collection: block_split_content
+  "52":
+    id: 52
+    pages_translations_id: 6
+    item: "1"
+    sort: 4
+    collection: block_tabs
+  "53":
+    id: 53
+    pages_translations_id: 5
+    item: "2"
+    sort: 8
+    collection: block_tabs

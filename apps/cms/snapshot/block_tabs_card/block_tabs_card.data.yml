@@ -1,0 +1,119 @@
+data:
+  "1":
+    id: 1
+    type: youtube
+    url: https://www.youtube.com/watch?v=MJkmt4a4WQ8
+    file: null
+    cover: d73f21f9-616b-4e87-9d8a-67267f0bf90c
+    title: null
+    description: null
+    link: null
+  "2":
+    id: 2
+    type: youtube
+    url: https://www.youtube.com/watch?v=F4Cy3hNUx0o
+    file: null
+    cover: 676942e3-2a8e-4c07-832a-877149347506
+    title: null
+    description: null
+    link: null
+  "3":
+    id: 3
+    type: youtube
+    url: https://www.youtube.com/watch?v=KI1sVMx6Wr4
+    file: null
+    cover: d5b65c70-a888-4ee7-a976-6af7eaa48f5b
+    title: null
+    description: null
+    link: null
+  "4":
+    id: 4
+    type: youtube
+    url: https://www.youtube.com/watch?v=cFL1lYedKqw
+    file: null
+    cover: 1c562d18-7a92-4d25-baa9-8fcf8d072cb9
+    title: null
+    description: null
+    link: null
+  "5":
+    id: 5
+    type: youtube
+    url: https://www.youtube.com/watch?v=3VW3jhqqy3w
+    file: null
+    cover: 9d376dfc-b840-48c7-9bb1-79e43bfdf531
+    title: null
+    description: null
+    link: null
+  "6":
+    id: 6
+    type: youtube
+    url: https://www.youtube.com/watch?v=kHGrqods2vw
+    file: null
+    cover: a3c391ab-4ed3-409a-ba81-c2862efba086
+    title: null
+    description: null
+    link: null
+  "7":
+    id: 7
+    type: youtube
+    url: https://www.youtube.com/watch?v=4FiRs8AaM0c
+    file: null
+    cover: efa1946a-0629-4044-b3c9-171ae2466fa3
+    title: null
+    description: null
+    link: null
+  "8":
+    id: 8
+    type: youtube
+    url: https://www.youtube.com/watch?v=MmfTBVUEfWQ
+    file: null
+    cover: 4c3768b6-9ff0-4b54-8147-78268a721df4
+    title: null
+    description: null
+    link: null
+  "9":
+    id: 9
+    type: youtube
+    url: https://www.youtube.com/watch?v=KVl_HTdS9n8
+    file: null
+    cover: 66245648-0db4-48e8-804e-29fe1cebd617
+    title: null
+    description: null
+    link: null
+  "10":
+    id: 10
+    type: youtube
+    url: https://www.youtube.com/watch?v=AtUMS5zYnTE
+    file: null
+    cover: cf0def09-7b45-4e60-8142-b86ba31d13e8
+    title: null
+    description: null
+    link: null
+  "11":
+    id: 11
+    type: youtube
+    url: https://www.youtube.com/watch?v=2cqir4WMvz0
+    file: null
+    cover: 2485788e-d943-4ce9-81d8-dedcbacec29c
+    title: Coffee People
+    description: >-
+      <p>Coffee People on hea näide täielikust pühendumisest – oma huvile, oma
+      ettevõttele, oma varustajatele ning lõpptarbija võimalikult täiuslikule
+      kohvikogemusele. Ettevõtete tootmise ja tarneahelate jätkusuutlikkuse
+      tagamine ei ole enam erand, vaid saamas normiks ning Coffee People on
+      kahtlemata konkurentidest suure sammu võrra ees.</p>
+    link: null
+  "12":
+    id: 12
+    type: youtube
+    url: https://www.youtube.com/watch?v=7jaqov557Sc
+    file: null
+    cover: 6850b3ce-f59c-462c-9762-0484f368bc2b
+    title: Softrend
+    description: >-
+      <p>Softrend on mööblitootja, kes on selgelt läbi mõelnud oma
+      kliendikogemuse ja positsioneerinud end turul vastavalt. Nad ei müü
+      kliendile lihtsalt diivanit, vaid Softrendi eesmärk on pakkuda head
+      kogemust pikkadeks aastateks ja seda alates hetkest, kui klient esimest
+      korda salongi astub.</p>
+    link: null

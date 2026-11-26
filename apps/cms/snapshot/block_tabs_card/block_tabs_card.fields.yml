@@ -1,0 +1,411 @@
+fields:
+  - collection: block_tabs_card
+    field: id
+    type: integer
+    meta:
+      collection: block_tabs_card
+      conditions: null
+      display: null
+      display_options: null
+      field: id
+      group: null
+      hidden: true
+      interface: input
+      note: null
+      options: null
+      readonly: true
+      required: false
+      searchable: true
+      sort: 1
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: id
+      table: block_tabs_card
+      data_type: integer
+      default_value: nextval('block_tabs_card_id_seq'::regclass)
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: false
+      is_unique: true
+      is_indexed: false
+      is_primary_key: true
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: true
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: block_tabs_card
+    field: type
+    type: string
+    meta:
+      collection: block_tabs_card
+      conditions: null
+      display: labels
+      display_options:
+        choices:
+          - text: File
+            value: file
+          - text: YouTube
+            value: youtube
+        showAsDot: false
+      field: type
+      group: null
+      hidden: false
+      interface: select-dropdown
+      note: null
+      options:
+        choices:
+          - text: File
+            value: file
+          - text: YouTube
+            value: youtube
+      readonly: false
+      required: true
+      searchable: true
+      sort: 2
+      special: null
+      translations: null
+      validation:
+        _and:
+          - type:
+              _in:
+                - file
+                - youtube
+      validation_message: null
+      width: full
+    schema:
+      name: type
+      table: block_tabs_card
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: block_tabs_card
+    field: url
+    type: string
+    meta:
+      collection: block_tabs_card
+      conditions:
+        - hidden: false
+          name: Show if type=youtube
+          required: true
+          rule:
+            _and:
+              - type:
+                  _eq: youtube
+      display: null
+      display_options: null
+      field: url
+      group: null
+      hidden: true
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 3
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: url
+      table: block_tabs_card
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: block_tabs_card
+    field: file
+    type: uuid
+    meta:
+      collection: block_tabs_card
+      conditions:
+        - hidden: false
+          name: Show if type=file
+          required: true
+          rule:
+            _and:
+              - type:
+                  _eq: file
+      display: file
+      display_options: null
+      field: file
+      group: null
+      hidden: true
+      interface: file
+      note: null
+      options:
+        folder: e5404503-785f-4898-910c-190e7a285bda
+      readonly: false
+      required: false
+      searchable: true
+      sort: 4
+      special:
+        - file
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: file
+      table: block_tabs_card
+      data_type: uuid
+      default_value: null
+      max_length: null
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: directus_files
+      foreign_key_column: id
+  - collection: block_tabs_card
+    field: notice_cover
+    type: alias
+    meta:
+      collection: block_tabs_card
+      conditions:
+        - hidden: false
+          name: Show if type=youtube
+          rule:
+            _and:
+              - type:
+                  _eq: youtube
+      display: null
+      display_options: null
+      field: notice_cover
+      group: null
+      hidden: true
+      interface: presentation-notice
+      note: null
+      options:
+        color: info
+        text: >-
+          The cover can be pulled from YouTube automatically on save when this
+          field is empty.
+      readonly: false
+      required: false
+      searchable: true
+      sort: 5
+      special:
+        - alias
+        - no-data
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+  - collection: block_tabs_card
+    field: cover
+    type: uuid
+    meta:
+      collection: block_tabs_card
+      conditions:
+        - hidden: false
+          name: Show if type=file
+          required: true
+          rule:
+            _and:
+              - type:
+                  _eq: file
+      display: image
+      display_options: null
+      field: cover
+      group: null
+      hidden: false
+      interface: file-image
+      note: null
+      options:
+        crop: false
+      readonly: false
+      required: false
+      searchable: true
+      sort: 6
+      special:
+        - file
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: cover
+      table: block_tabs_card
+      data_type: uuid
+      default_value: null
+      max_length: null
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: directus_files
+      foreign_key_column: id
+  - collection: block_tabs_card
+    field: title
+    type: string
+    meta:
+      collection: block_tabs_card
+      conditions: null
+      display: null
+      display_options: null
+      field: title
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 7
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: title
+      table: block_tabs_card
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: block_tabs_card
+    field: description
+    type: text
+    meta:
+      collection: block_tabs_card
+      conditions: null
+      display: null
+      display_options: null
+      field: description
+      group: null
+      hidden: false
+      interface: input-rich-text-html
+      note: null
+      options:
+        toolbar:
+          - bold
+          - italic
+          - underline
+          - numlist
+          - bullist
+          - removeformat
+          - customLink
+          - unlink
+          - code
+      readonly: false
+      required: false
+      searchable: true
+      sort: 8
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: description
+      table: block_tabs_card
+      data_type: text
+      default_value: null
+      max_length: null
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: block_tabs_card
+    field: link
+    type: integer
+    meta:
+      collection: block_tabs_card
+      conditions: null
+      display: related-values
+      display_options:
+        template: "{{label}} {{link.type}} {{link.raw_url}} {{link.page}}"
+      field: link
+      group: null
+      hidden: false
+      interface: inline-form-m2o
+      note: null
+      options:
+        enableSelect: false
+        titleDisplayOptions: show_as_divider
+      readonly: false
+      required: false
+      searchable: true
+      sort: 9
+      special:
+        - m2o
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: link
+      table: block_tabs_card
+      data_type: integer
+      default_value: null
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: labeled_link
+      foreign_key_column: id

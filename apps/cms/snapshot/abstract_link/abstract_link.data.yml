@@ -240,3 +240,13 @@ data:
     type: page
     raw_url: null
     page: 8
+  "49":
+    id: 49
+    type: raw_url
+    raw_url: https://itl.ee/lepingud/
+    page: null
+  "50":
+    id: 50
+    type: raw_url
+    raw_url: https://itl.ee/digitugi/
+    page: null

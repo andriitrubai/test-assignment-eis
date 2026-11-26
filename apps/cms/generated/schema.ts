@@ -270,6 +270,71 @@ export interface BlockSplitContentEntity {
   title: string;
 }
 
+export interface BlockTabsEntity {
+  groups: number[] | BlockTabsGroupEntity[];
+  id: number;
+  title: string;
+}
+
+export interface BlockTabsCardEntity {
+  cover: string | DirectusFilesEntity | null;
+  description: string | null;
+  file: string | DirectusFilesEntity | null;
+  id: number;
+  link: number | LabeledLinkEntity | null;
+  title: string | null;
+  type: string;
+  url: string | null;
+}
+
+export interface BlockTabsFilesEntity {
+  content: string | null;
+  files: number[] | BlockTabsFilesFilesEntity[];
+  id: number;
+  title: string | null;
+}
+
+export interface BlockTabsFilesFilesEntity {
+  block_tabs_files_id: number | BlockTabsFilesEntity | null;
+  directus_files_id: string | DirectusFilesEntity | null;
+  id: number;
+  sort: number | null;
+}
+
+export interface BlockTabsGroupEntity {
+  block_tabs_id: number | BlockTabsEntity | null;
+  blocks: number[] | BlockTabsGroupBlocksEntity[];
+  id: number;
+  label: string | null;
+  sort: number | null;
+}
+
+export interface BlockTabsGroupBlocksEntity {
+  block_tabs_group_id: number | BlockTabsGroupEntity | null;
+  collection: string | null;
+  id: number;
+  item: string | BlockTabsTextEntity | BlockTabsCardEntity | BlockTabsLinksEntity | BlockTabsFilesEntity | null;
+  sort: number | null;
+}
+
+export interface BlockTabsLinksEntity {
+  id: number;
+  links: number[] | BlockTabsLinksLabeledLinkEntity[];
+  title: string | null;
+}
+
+export interface BlockTabsLinksLabeledLinkEntity {
+  block_tabs_links_id: number | BlockTabsLinksEntity | null;
+  id: number;
+  labeled_link_id: number | LabeledLinkEntity | null;
+  sort: number | null;
+}
+
+export interface BlockTabsTextEntity {
+  content: string | null;
+  id: number;
+}
+
 export interface BlockTextCardsEntity {
   buttons: number[] | BlockTextCardsButtonEntity[];
   content: string | null;
@@ -796,7 +861,7 @@ export interface PagesTranslationsEntity {
 export interface PagesTranslationsBlocksEntity {
   collection: string | null;
   id: number;
-  item: string | BlockHeroEntity | BlockCardsGridEntity | BlockTextCardsEntity | BlockListImageEntity | BlockSplitBannerEntity | BlockSplitContentEntity | BlockHeroWithNumbersEntity | BlockCtaEntity | BlockCardsGrid2Entity | BlockServicesCatalogEntity | BlockContentEntity | BlockHeroServiceEntity | BlockContactFormEntity | BlockAttachmentsEntity | null;
+  item: string | BlockHeroEntity | BlockCardsGridEntity | BlockTextCardsEntity | BlockListImageEntity | BlockSplitBannerEntity | BlockSplitContentEntity | BlockHeroWithNumbersEntity | BlockCtaEntity | BlockCardsGrid2Entity | BlockServicesCatalogEntity | BlockContentEntity | BlockHeroServiceEntity | BlockContactFormEntity | BlockAttachmentsEntity | BlockTabsEntity | null;
   pages_translations_id: number | PagesTranslationsEntity | null;
   sort: number | null;
 }
@@ -946,6 +1011,15 @@ export type Schema = {
   block_split_banner: BlockSplitBannerEntity;
   block_split_banner_button: BlockSplitBannerButtonEntity;
   block_split_content: BlockSplitContentEntity;
+  block_tabs: BlockTabsEntity;
+  block_tabs_card: BlockTabsCardEntity;
+  block_tabs_files: BlockTabsFilesEntity;
+  block_tabs_files_files: BlockTabsFilesFilesEntity;
+  block_tabs_group: BlockTabsGroupEntity;
+  block_tabs_group_blocks: BlockTabsGroupBlocksEntity;
+  block_tabs_links: BlockTabsLinksEntity;
+  block_tabs_links_labeled_link: BlockTabsLinksLabeledLinkEntity;
+  block_tabs_text: BlockTabsTextEntity;
   block_text_cards: BlockTextCardsEntity;
   block_text_cards_button: BlockTextCardsButtonEntity;
   block_text_cards_item: BlockTextCardsItemEntity;

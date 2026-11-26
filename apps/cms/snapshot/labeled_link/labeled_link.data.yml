@@ -171,3 +171,11 @@ data:
     id: 43
     label: Laenukäenduse taotlusvorm
     link: 44
+  "44":
+    id: 44
+    label: Riigihangete tugi
+    link: 49
+  "45":
+    id: 45
+    label: Digitugi
+    link: 50

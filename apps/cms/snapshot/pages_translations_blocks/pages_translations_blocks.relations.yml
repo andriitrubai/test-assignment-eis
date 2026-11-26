@@ -21,6 +21,7 @@ relations:
         - block_hero_service
         - block_contact_form
         - block_attachments
+        - block_tabs
       one_collection: null
       one_collection_field: collection
       one_deselect_action: nullify

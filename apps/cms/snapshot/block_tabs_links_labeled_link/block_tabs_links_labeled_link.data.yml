@@ -1,0 +1,11 @@
+data:
+  "1":
+    id: 1
+    block_tabs_links_id: 1
+    labeled_link_id: 44
+    sort: 1
+  "2":
+    id: 2
+    block_tabs_links_id: 1
+    labeled_link_id: 45
+    sort: 2

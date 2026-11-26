@@ -13,6 +13,9 @@
       "path": "./packages/dds-assets"
     },
     {
+      "path": "./packages/dds-branding"
+    },
+    {
       "path": "./packages/dds-fonts"
     },
     {

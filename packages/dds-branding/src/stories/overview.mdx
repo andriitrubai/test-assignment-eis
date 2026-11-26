@@ -1,0 +1,31 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+
+<Meta title="Overview" />
+
+# DDS branding
+
+Brand assets of the EIS websites as React components. The components are written by hand, with
+no generator.
+
+## Logos
+
+```tsx
+import { Logo } from "@eis/dds-branding";
+
+<Logo.Eis />
+<Logo.Eis label="Estonian Business and Innovation Agency" />
+<Logo.Eis height={72} width={undefined} />
+```
+
+- A logo renders at its Figma size. `Logo.Eis` is 102.857×36.
+- The colour is `currentColor`: set the text colour of the parent.
+- Without `label` the logo is decorative and hidden from assistive technology. With `label` it
+  gets `role="img"` and the label as its accessible name.
+- To scale a logo, pass one dimension and reset the other. The `viewBox` keeps the proportions.
+
+## Adding a logo
+
+1. Export the SVG from Figma.
+2. Create `src/logos/logo.<name>.tsx` after `logo.eis.tsx`: the `viewBox` and the size of the
+   Figma frame, the shapes with `fill="currentColor"`.
+3. Export it from `src/logos/index.namespace.ts` with its `Props` namespace.

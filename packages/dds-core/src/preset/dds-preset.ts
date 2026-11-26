@@ -1,5 +1,6 @@
 import { definePreset } from "@pandacss/dev";
 import { conditions } from "../conditions";
+import { keyframes } from "../keyframes";
 import { plugins } from "../plugins";
 import { recipes, slotRecipes } from "../recipes";
 import { layerStyles, textStyles } from "../styles";
@@ -23,6 +24,7 @@ export const ddsPreset = definePreset({
     semanticTokens,
     textStyles,
     layerStyles,
+    keyframes,
     recipes,
     slotRecipes,
   },

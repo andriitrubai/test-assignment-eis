@@ -41,3 +41,15 @@ export const Scaled: Story = {
     await expect(Math.round(box?.width ?? 0)).toBe(206);
   },
 };
+
+export const EstoniaCompact: Story = {
+  render: (args) => <Logo.EstoniaCompact {...args} />,
+  play: async ({ canvasElement }) => {
+    const svg = canvasElement.querySelector("svg");
+    const box = svg?.getBoundingClientRect();
+
+    await expect(svg).toHaveAttribute("aria-hidden", "true");
+    await expect(box?.width).toBe(94);
+    await expect(box?.height).toBe(32);
+  },
+};

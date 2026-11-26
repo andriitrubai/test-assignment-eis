@@ -1,0 +1,66 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "36270:212635",
+    "name": "✅ Layout, navigation & page shells"
+  },
+  "component": {
+    "id": "35026:37042",
+    "name": "Menu panel",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-26T13:26:44.546Z",
+  "scale": 2,
+  "properties": {
+    "level": {
+      "figma": "Level",
+      "options": {
+        "1": "1",
+        "2": "2"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "35026:37043",
+      "name": "Level=1",
+      "props": {
+        "level": "1"
+      },
+      "file": "35026-37043.png",
+      "width": 343,
+      "height": 529,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 343,
+        "height": 529
+      },
+      "image": {
+        "width": 686,
+        "height": 1058
+      }
+    },
+    {
+      "id": "35026:37054",
+      "name": "Level=2",
+      "props": {
+        "level": "2"
+      },
+      "file": "35026-37054.png",
+      "width": 343,
+      "height": 529,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 343,
+        "height": 529
+      },
+      "image": {
+        "width": 686,
+        "height": 1058
+      }
+    }
+  ]
+}

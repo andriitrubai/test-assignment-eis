@@ -26,6 +26,7 @@
     "server-only": "catalog:"
   },
   "devDependencies": {
+    "@eis/storybook-utils": "workspace:*",
     "@graphql-codegen/cli": "catalog:",
     "@graphql-codegen/typed-document-node": "catalog:",
     "@graphql-codegen/typescript-operations": "catalog:",

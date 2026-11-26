@@ -1,1 +1,8 @@
 @layer reset, base, tokens, recipes, utilities;
+
+@layer base {
+  body {
+    background: var(--colors-bg-surface);
+    color: var(--colors-fg-main);
+  }
+}

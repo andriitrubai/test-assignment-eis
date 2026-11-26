@@ -83,3 +83,27 @@ data:
     item: "1"
     sort: 3
     collection: block_services_catalog
+  "15":
+    id: 15
+    pages_translations_id: 7
+    item: "1"
+    sort: 1
+    collection: block_content
+  "16":
+    id: 16
+    pages_translations_id: 8
+    item: "2"
+    sort: 1
+    collection: block_content
+  "17":
+    id: 17
+    pages_translations_id: 9
+    item: "3"
+    sort: 1
+    collection: block_content
+  "18":
+    id: 18
+    pages_translations_id: 10
+    item: "4"
+    sort: 1
+    collection: block_content

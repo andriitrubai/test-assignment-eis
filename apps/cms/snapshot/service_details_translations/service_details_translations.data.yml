@@ -1,0 +1,41 @@
+data:
+  "1":
+    id: 1
+    service_details_id: 1
+    languages_code: et-EE
+    short_description: >-
+      Toetus ettevõtete digitaliseerimise ja automatiseerimise tegevuste
+      elluviimiseks.
+  "2":
+    id: 2
+    service_details_id: 1
+    languages_code: en-US
+    short_description: Support for implementing business digitalisation and automation projects.
+  "3":
+    id: 3
+    service_details_id: 2
+    languages_code: en-US
+    short_description: >-
+      Loan guarantees for businesses lacking sufficient collateral or operating
+      history.
+  "4":
+    id: 4
+    service_details_id: 2
+    languages_code: et-EE
+    short_description: >-
+      Laenukäendus ettevõtetele, kellel puuduvad piisavad tagatised või
+      tegutsemisajalugu.
+  "5":
+    id: 5
+    service_details_id: 3
+    languages_code: et-EE
+    short_description: >-
+      Praktiline tööriistakast IT-lahenduste teadlikuks ja efektiivseks
+      tellimiseks.
+  "6":
+    id: 6
+    service_details_id: 3
+    languages_code: en-US
+    short_description: >-
+      A practical toolkit for informed and efficient procurement of IT
+      solutions.

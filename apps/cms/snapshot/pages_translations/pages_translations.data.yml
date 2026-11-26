@@ -97,3 +97,31 @@ data:
       no_index: false
       no_follow: false
       additional_fields: {}
+  "7":
+    id: 7
+    pages_id: 6
+    languages_code: en-US
+    slug: personal-data-processing
+    title: Personal data processing
+    seo: null
+  "8":
+    id: 8
+    pages_id: 6
+    languages_code: et-EE
+    slug: isikuandmete-tootlemine
+    title: Isikuandmete töötlemine
+    seo: null
+  "9":
+    id: 9
+    pages_id: 7
+    languages_code: et-EE
+    slug: kuepsiste-poliitika
+    title: Küpsiste poliitika
+    seo: null
+  "10":
+    id: 10
+    pages_id: 7
+    languages_code: en-US
+    slug: cookie-policy
+    title: Cookie Policy
+    seo: null

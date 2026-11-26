@@ -17,6 +17,8 @@ relations:
         - block_cta
         - block_cards_grid2
         - block_services_catalog
+        - block_content
+        - block_hero_service
       one_collection: null
       one_collection_field: collection
       one_deselect_action: nullify

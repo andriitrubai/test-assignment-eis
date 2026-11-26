@@ -187,3 +187,19 @@ data:
             _eq: service_page
     icon: bookmark
     color: null
+  "8":
+    id: 8
+    bookmark: null
+    user: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    role: null
+    collection: block_content
+    search: null
+    layout: null
+    layout_query:
+      tabular:
+        page: 1
+    layout_options: null
+    refresh_interval: null
+    filter: null
+    icon: bookmark
+    color: null

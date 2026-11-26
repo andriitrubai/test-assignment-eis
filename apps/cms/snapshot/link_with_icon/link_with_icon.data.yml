@@ -92,13 +92,13 @@ data:
   "16":
     id: 16
     label: Privacy policy
-    link: null
+    link: 28
     icon_left: null
     icon_right: null
   "17":
     id: 17
     label: Cookie policy
-    link: null
+    link: 29
     icon_left: null
     icon_right: null
   "18":
@@ -194,13 +194,13 @@ data:
   "33":
     id: 33
     label: Privaatsuspoliitika
-    link: null
+    link: 30
     icon_left: null
     icon_right: null
   "34":
     id: 34
     label: Küpsiste kasutamise põhimõtted
-    link: null
+    link: 31
     icon_left: null
     icon_right: null
   "35":

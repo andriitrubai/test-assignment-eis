@@ -41,3 +41,52 @@ data:
     appearance: secondary
     icon_left: Icon.Phone
     icon_right: null
+  "7":
+    id: 7
+    label: Contact us
+    link: 22
+    appearance: primary
+    icon_left: null
+    icon_right: Icon.ArrowRight
+  "8":
+    id: 8
+    label: Contact us
+    link: 23
+    appearance: primary
+    icon_left: null
+    icon_right: Icon.ArrowRight
+  "9":
+    id: 9
+    label: Contact us
+    link: 24
+    appearance: primary
+    icon_left: null
+    icon_right: Icon.ArrowRight
+  "10":
+    id: 10
+    label: Contact us
+    link: 25
+    appearance: primary
+    icon_left: null
+    icon_right: Icon.ArrowRight
+  "11":
+    id: 11
+    label: Leia sobiv teenus
+    link: null
+    appearance: primary
+    icon_left: null
+    icon_right: Icon.ArrowDown
+  "12":
+    id: 12
+    label: Võta ühendust
+    link: 26
+    appearance: secondary
+    icon_left: null
+    icon_right: null
+  "13":
+    id: 13
+    label: 627 9700
+    link: 27
+    appearance: primary
+    icon_left: Icon.Phone
+    icon_right: null

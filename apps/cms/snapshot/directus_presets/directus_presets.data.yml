@@ -12,12 +12,18 @@ data:
         fields:
           - status
           - translations
+          - type
+          - parent
+          - service_details
+        page: 1
     layout_options:
       tabular:
         widths:
           status: 160
-          translations: 216.078125
-          translations.title: 180.91796875
+          translations: 314.77734375
+          type: 160
+          parent: 279.14453125
+          service_details: 489.5703125
     refresh_interval: null
     filter: null
     icon: bookmark
@@ -67,5 +73,117 @@ data:
         imageFit: crop
     refresh_interval: null
     filter: null
+    icon: bookmark
+    color: null
+  "4":
+    id: 4
+    bookmark: null
+    user: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    role: null
+    collection: service_details
+    search: null
+    layout: null
+    layout_query:
+      tabular:
+        page: 1
+    layout_options: null
+    refresh_interval: null
+    filter: null
+    icon: bookmark
+    color: null
+  "5":
+    id: 5
+    bookmark: $t:bookmark_home_page
+    user: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    role: null
+    collection: pages
+    search: null
+    layout: null
+    layout_query:
+      tabular:
+        fields:
+          - status
+          - translations
+          - type
+          - parent
+          - service_details
+        page: 1
+    layout_options:
+      tabular:
+        widths:
+          status: 160
+          translations: 314.77734375
+          type: 160
+          parent: 279.14453125
+          service_details: 489.5703125
+    refresh_interval: null
+    filter:
+      _and:
+        - type:
+            _eq: home
+    icon: bookmark
+    color: null
+  "6":
+    id: 6
+    bookmark: $t:bookmark_regular_page
+    user: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    role: null
+    collection: pages
+    search: null
+    layout: null
+    layout_query:
+      tabular:
+        fields:
+          - status
+          - translations
+          - type
+          - parent
+          - service_details
+        page: 1
+    layout_options:
+      tabular:
+        widths:
+          status: 160
+          translations: 314.77734375
+          type: 160
+          parent: 279.14453125
+          service_details: 489.5703125
+    refresh_interval: null
+    filter:
+      _and:
+        - type:
+            _eq: regular_page
+    icon: bookmark
+    color: null
+  "7":
+    id: 7
+    bookmark: $t:bookmark_service_pages
+    user: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    role: null
+    collection: pages
+    search: null
+    layout: null
+    layout_query:
+      tabular:
+        fields:
+          - status
+          - translations
+          - type
+          - parent
+          - service_details
+        page: 1
+    layout_options:
+      tabular:
+        widths:
+          status: 160
+          translations: 314.77734375
+          type: 160
+          parent: 279.14453125
+          service_details: 489.5703125
+    refresh_interval: null
+    filter:
+      _and:
+        - type:
+            _eq: service_page
     icon: bookmark
     color: null

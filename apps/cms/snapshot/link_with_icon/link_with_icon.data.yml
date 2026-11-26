@@ -203,3 +203,15 @@ data:
     link: null
     icon_left: null
     icon_right: null
+  "35":
+    id: 35
+    label: Accessibility
+    link: null
+    icon_left: null
+    icon_right: null
+  "36":
+    id: 36
+    label: Ligipääsetavus
+    link: null
+    icon_left: null
+    icon_right: null

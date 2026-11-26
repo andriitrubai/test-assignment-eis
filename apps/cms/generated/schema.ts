@@ -38,6 +38,37 @@ export interface BlockCardsGridItemEntity {
   title: string;
 }
 
+export interface BlockCardsGrid2Entity {
+  content: string | null;
+  id: number;
+  items: number[] | BlockCardsGrid2ItemEntity[];
+  title: string;
+}
+
+export interface BlockCardsGrid2ItemEntity {
+  block_cards_grid2_id: number | BlockCardsGrid2Entity | null;
+  description: string;
+  icon: string | null;
+  id: number;
+  link: number | AbstractLinkEntity | null;
+  sort: number | null;
+  title: string;
+}
+
+export interface BlockCtaEntity {
+  buttons: number[] | BlockCtaButtonEntity[];
+  content: string | null;
+  id: number;
+  title: string;
+}
+
+export interface BlockCtaButtonEntity {
+  block_cta_id: number | BlockCtaEntity | null;
+  button_id: number | ButtonEntity | null;
+  id: number;
+  sort: number | null;
+}
+
 export interface BlockFaqEntity {
   id: number;
   items: number[] | BlockFaqItemEntity[];
@@ -69,6 +100,30 @@ export interface BlockHeroButtonEntity {
   sort: number | null;
 }
 
+export interface BlockHeroWithNumbersEntity {
+  buttons: number[] | BlockHeroWithNumbersButtonEntity[];
+  content: string | null;
+  id: number;
+  image: string | DirectusFilesEntity | null;
+  items: number[] | BlockHeroWithNumbersItemEntity[];
+  title: string | null;
+}
+
+export interface BlockHeroWithNumbersButtonEntity {
+  block_hero_with_numbers_id: number | BlockHeroWithNumbersEntity | null;
+  button_id: number | ButtonEntity | null;
+  id: number;
+  sort: number | null;
+}
+
+export interface BlockHeroWithNumbersItemEntity {
+  block_hero_with_numbers_id: number | BlockHeroWithNumbersEntity | null;
+  description: string;
+  id: number;
+  sort: number | null;
+  title: string;
+}
+
 export interface BlockListImageEntity {
   content_1: string | null;
   content_2: string | null;
@@ -85,6 +140,12 @@ export interface BlockListImageItemEntity {
   icon: string | null;
   id: number;
   sort: number | null;
+  title: string;
+}
+
+export interface BlockServicesCatalogEntity {
+  content: string | null;
+  id: number;
   title: string;
 }
 
@@ -552,6 +613,12 @@ export interface DirectusWebhooksEntity {
   was_active_before_deprecation: boolean;
 }
 
+export interface LabeledLinkEntity {
+  id: number;
+  label: string;
+  link: number | AbstractLinkEntity | null;
+}
+
 export interface LanguagesEntity {
   code: string;
   direction: string | null;
@@ -566,14 +633,47 @@ export interface LinkWithIconEntity {
   link: number | AbstractLinkEntity | null;
 }
 
+export interface NavigationItemLevel1Entity {
+  action_button: number | ButtonEntity | null;
+  children: number[] | NavigationItemLevel2Entity[];
+  id: number;
+  label: string | null;
+  settings_header_translations_id: number | SettingsHeaderTranslationsEntity | null;
+  sort: number | null;
+}
+
+export interface NavigationItemLevel2Entity {
+  children: number[] | NavigationItemLevel3Entity[];
+  id: number;
+  label: string;
+  navigation_item_level1_id: number | NavigationItemLevel1Entity | null;
+  sort: number | null;
+}
+
+export interface NavigationItemLevel3Entity {
+  group_label: string | null;
+  id: number;
+  links: number[] | NavigationItemLevel3LabeledLinkEntity[];
+  navigation_item_level2_id: number | NavigationItemLevel2Entity | null;
+  sort: number | null;
+}
+
+export interface NavigationItemLevel3LabeledLinkEntity {
+  id: number;
+  labeled_link_id: number | LabeledLinkEntity | null;
+  navigation_item_level3_id: number | NavigationItemLevel3Entity | null;
+  sort: number | null;
+}
+
 export interface PagesEntity {
   date_created: string | null;
   date_updated: string | null;
   id: number;
   parent: number | PagesEntity | null;
+  service_details: number | ServiceDetailsEntity | null;
   status: string;
   translations: number[] | PagesTranslationsEntity[];
-  use_as_homepage: boolean | null;
+  type: string;
   user_created: string | DirectusUsersEntity | null;
   user_updated: string | DirectusUsersEntity | null;
 }
@@ -591,9 +691,18 @@ export interface PagesTranslationsEntity {
 export interface PagesTranslationsBlocksEntity {
   collection: string | null;
   id: number;
-  item: string | BlockFaqEntity | BlockHeroEntity | BlockCardsGridEntity | BlockTextCardsEntity | BlockListImageEntity | BlockSplitBannerEntity | null;
+  item: string | BlockFaqEntity | BlockHeroEntity | BlockCardsGridEntity | BlockTextCardsEntity | BlockListImageEntity | BlockSplitBannerEntity | BlockHeroWithNumbersEntity | BlockCtaEntity | BlockCardsGrid2Entity | BlockServicesCatalogEntity | null;
   pages_translations_id: number | PagesTranslationsEntity | null;
   sort: number | null;
+}
+
+export interface ServiceDetailsEntity {
+  icon: string | null;
+  id: number;
+  service_type: string | null;
+  short_description: string;
+  status: string | null;
+  target_group: string | null;
 }
 
 export interface SettingsEntity {
@@ -656,7 +765,16 @@ export interface SettingsFooterTranslationsLinkWithIcon3Entity {
 export interface SettingsHeaderTranslationsEntity {
   id: number;
   languages_code: string | LanguagesEntity | null;
+  navigation: number[] | NavigationItemLevel1Entity[];
+  right_side_links: number[] | SettingsHeaderTranslationsLinkWithIconEntity[];
   settings_id: number | SettingsEntity | null;
+}
+
+export interface SettingsHeaderTranslationsLinkWithIconEntity {
+  id: number;
+  link_with_icon_id: number | LinkWithIconEntity | null;
+  settings_header_translations_id: number | SettingsHeaderTranslationsEntity | null;
+  sort: number | null;
 }
 
 export interface SettingsSeoTranslationsEntity {
@@ -684,12 +802,20 @@ export type Schema = {
   abstract_link: AbstractLinkEntity;
   block_cards_grid: BlockCardsGridEntity;
   block_cards_grid_item: BlockCardsGridItemEntity;
+  block_cards_grid2: BlockCardsGrid2Entity;
+  block_cards_grid2_item: BlockCardsGrid2ItemEntity;
+  block_cta: BlockCtaEntity;
+  block_cta_button: BlockCtaButtonEntity;
   block_faq: BlockFaqEntity;
   block_faq_item: BlockFaqItemEntity;
   block_hero: BlockHeroEntity;
   block_hero_button: BlockHeroButtonEntity;
+  block_hero_with_numbers: BlockHeroWithNumbersEntity;
+  block_hero_with_numbers_button: BlockHeroWithNumbersButtonEntity;
+  block_hero_with_numbers_item: BlockHeroWithNumbersItemEntity;
   block_list_image: BlockListImageEntity;
   block_list_image_item: BlockListImageItemEntity;
+  block_services_catalog: BlockServicesCatalogEntity;
   block_split_banner: BlockSplitBannerEntity;
   block_split_banner_button: BlockSplitBannerButtonEntity;
   block_text_cards: BlockTextCardsEntity;
@@ -723,11 +849,17 @@ export type Schema = {
   directus_users: DirectusUsersEntity;
   directus_versions: DirectusVersionsEntity;
   directus_webhooks: DirectusWebhooksEntity;
+  labeled_link: LabeledLinkEntity;
   languages: LanguagesEntity;
   link_with_icon: LinkWithIconEntity;
+  navigation_item_level1: NavigationItemLevel1Entity;
+  navigation_item_level2: NavigationItemLevel2Entity;
+  navigation_item_level3: NavigationItemLevel3Entity;
+  navigation_item_level3_labeled_link: NavigationItemLevel3LabeledLinkEntity;
   pages: PagesEntity;
   pages_translations: PagesTranslationsEntity;
   pages_translations_blocks: PagesTranslationsBlocksEntity;
+  service_details: ServiceDetailsEntity;
   settings: SettingsEntity;
   settings_footer_translations: SettingsFooterTranslationsEntity;
   settings_footer_translations_link_with_icon: SettingsFooterTranslationsLinkWithIconEntity;
@@ -735,6 +867,7 @@ export type Schema = {
   settings_footer_translations_link_with_icon_2: SettingsFooterTranslationsLinkWithIcon2Entity;
   settings_footer_translations_link_with_icon_3: SettingsFooterTranslationsLinkWithIcon3Entity;
   settings_header_translations: SettingsHeaderTranslationsEntity;
+  settings_header_translations_link_with_icon: SettingsHeaderTranslationsLinkWithIconEntity;
   settings_seo_translations: SettingsSeoTranslationsEntity;
   settings_social_link: SettingsSocialLinkEntity;
   social_link: SocialLinkEntity;

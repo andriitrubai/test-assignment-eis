@@ -13,6 +13,10 @@ relations:
         - block_text_cards
         - block_list_image
         - block_split_banner
+        - block_hero_with_numbers
+        - block_cta
+        - block_cards_grid2
+        - block_services_catalog
       one_collection: null
       one_collection_field: collection
       one_deselect_action: nullify

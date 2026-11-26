@@ -1,0 +1,33 @@
+data:
+  "1":
+    id: 1
+    title: Juhtimise ja strateegia arendamine
+    description: Arenda ettevõtte juhtimist ja strateegiat.
+    icon: null
+    link: null
+    block_cards_grid2_id: 1
+    sort: 1
+  "2":
+    id: 2
+    title: Digitaliseerimine
+    description: Muuda oma ettevõte digitaalsemaks.
+    icon: null
+    link: null
+    block_cards_grid2_id: 1
+    sort: 2
+  "3":
+    id: 3
+    title: Välistalendi kaasamine
+    description: Kaasa rahvusvahelisi spetsialiste.
+    icon: null
+    link: null
+    block_cards_grid2_id: 1
+    sort: 3
+  "4":
+    id: 4
+    title: Finantseerimine
+    description: Leia ettevõttele sobiv rahastus.
+    icon: null
+    link: null
+    block_cards_grid2_id: 1
+    sort: 4

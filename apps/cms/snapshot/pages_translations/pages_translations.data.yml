@@ -33,3 +33,67 @@ data:
       no_index: false
       no_follow: false
       additional_fields: {}
+  "3":
+    id: 3
+    pages_id: 2
+    languages_code: et-EE
+    slug: teenused
+    title: Kasva ettevõttena
+    seo:
+      title: Kasva ettevõttena
+      meta_description: >-
+        Sea ambitsioonikaid eesmärke, õpi uusi oskusi ja vii oma projektid
+        edukalt ellu.
+      focus_keyphrase: ""
+      og_image: ""
+      sitemap:
+        priority: "0.5"
+        change_frequency: weekly
+      no_index: false
+      no_follow: false
+      additional_fields: {}
+  "4":
+    id: 4
+    pages_id: 3
+    languages_code: et-EE
+    slug: digitaliseerimise-teekaardi-noustamis-ja-arendustegevuste-toetus
+    title: Digitaliseerimise teekaardi nõustamis- ja arendustegevuste toetus
+    seo:
+      title: Digitaliseerimise teekaardi nõustamis- ja arendustegevuste toetus
+      meta_description: >-
+        Toetame ettevõtete digitaliseerimise ja automatiseerimise arenduste
+        elluviimist. Toetus on mõeldud ettevõttele, kellel on olemas
+        digitaliseerimise teekaart ning kes soovib selles kavandatud tegevused
+        ellu viia.
+      focus_keyphrase: ""
+      og_image: ""
+      sitemap:
+        priority: "0.5"
+        change_frequency: weekly
+      no_index: false
+      no_follow: false
+      additional_fields: {}
+  "5":
+    id: 5
+    pages_id: 4
+    languages_code: et-EE
+    slug: laenukaeendus
+    title: Laenukäendus
+    seo: null
+  "6":
+    id: 6
+    pages_id: 5
+    languages_code: et-EE
+    slug: tark-tellija
+    title: Tark tellija
+    seo:
+      title: Tark tellija
+      meta_description: ""
+      focus_keyphrase: ""
+      og_image: ""
+      sitemap:
+        priority: "0.5"
+        change_frequency: weekly
+      no_index: false
+      no_follow: false
+      additional_fields: {}

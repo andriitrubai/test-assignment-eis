@@ -5,6 +5,47 @@ data:
     user_created: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
     date_created: "2026-11-24T23:54:28.807Z"
     user_updated: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
-    date_updated: "2026-11-25T15:14:20.811Z"
-    use_as_homepage: true
+    date_updated: "2026-11-26T12:30:55.641Z"
     parent: null
+    type: home
+    service_details: null
+  "2":
+    id: 2
+    status: published
+    user_created: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    date_created: "2026-11-26T10:36:51.956Z"
+    user_updated: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    date_updated: "2026-11-26T10:55:36.507Z"
+    parent: null
+    type: regular_page
+    service_details: null
+  "3":
+    id: 3
+    status: published
+    user_created: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    date_created: "2026-11-26T12:38:51.771Z"
+    user_updated: null
+    date_updated: null
+    parent: 2
+    type: service_page
+    service_details: 1
+  "4":
+    id: 4
+    status: published
+    user_created: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    date_created: "2026-11-26T12:49:51.112Z"
+    user_updated: null
+    date_updated: null
+    parent: 2
+    type: service_page
+    service_details: 2
+  "5":
+    id: 5
+    status: published
+    user_created: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    date_created: "2026-11-26T12:53:35.594Z"
+    user_updated: null
+    date_updated: null
+    parent: 2
+    type: service_page
+    service_details: 3

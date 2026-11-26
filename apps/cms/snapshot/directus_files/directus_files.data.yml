@@ -215,6 +215,33 @@ data:
     tus_id: null
     tus_data: null
     uploaded_on: "2026-11-25T11:14:48.535Z"
+  cb70190a-417b-4594-8dcf-a4f10246fc74:
+    id: cb70190a-417b-4594-8dcf-a4f10246fc74
+    storage: local
+    filename_disk: cb70190a-417b-4594-8dcf-a4f10246fc74.jpg
+    filename_download: 1df624e5f86d14469567ade4f4975f52e674968d.jpg
+    title: 1df624e5f86d14469567ade4f4975f52e674968d
+    type: image/jpeg
+    folder: null
+    uploaded_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    created_on: "2026-11-26T10:36:48.029Z"
+    modified_by: null
+    modified_on: "2026-11-26T10:36:48.080Z"
+    charset: null
+    filesize: "69104"
+    width: 1280
+    height: 854
+    duration: null
+    embed: null
+    description: null
+    location: null
+    tags: null
+    metadata: {}
+    focal_point_x: null
+    focal_point_y: null
+    tus_id: null
+    tus_data: null
+    uploaded_on: "2026-11-26T10:36:48.079Z"
   eb3fb358-99a4-478d-8cba-9b84d1313942:
     id: eb3fb358-99a4-478d-8cba-9b84d1313942
     storage: local

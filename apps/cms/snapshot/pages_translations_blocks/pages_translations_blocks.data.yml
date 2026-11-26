@@ -59,3 +59,27 @@ data:
     item: "2"
     sort: 5
     collection: block_split_banner
+  "11":
+    id: 11
+    pages_translations_id: 3
+    item: "1"
+    sort: 1
+    collection: block_hero_with_numbers
+  "12":
+    id: 12
+    pages_translations_id: 3
+    item: "1"
+    sort: 4
+    collection: block_cta
+  "13":
+    id: 13
+    pages_translations_id: 3
+    item: "1"
+    sort: 2
+    collection: block_cards_grid2
+  "14":
+    id: 14
+    pages_translations_id: 3
+    item: "1"
+    sort: 3
+    collection: block_services_catalog

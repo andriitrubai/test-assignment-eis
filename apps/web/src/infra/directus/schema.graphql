@@ -1,0 +1,3233 @@
+type Query {
+  pages(filter: pages_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [pages!]!
+  pages_by_id(id: ID!, version: String): pages
+  pages_aggregated(
+    groupBy: [String]
+    filter: pages_filter
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+    sort: [String]
+  ): [pages_aggregated!]!
+  pages_by_version(version: String!, id: ID!): version_pages
+  abstract_link(
+    filter: abstract_link_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [abstract_link!]!
+  abstract_link_by_id(id: ID!, version: String): abstract_link
+  abstract_link_aggregated(
+    groupBy: [String]
+    filter: abstract_link_filter
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+    sort: [String]
+  ): [abstract_link_aggregated!]!
+  abstract_link_by_version(version: String!, id: ID!): version_abstract_link
+  block_cards_grid_item(
+    filter: block_cards_grid_item_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [block_cards_grid_item!]!
+  block_cards_grid_item_by_id(id: ID!, version: String): block_cards_grid_item
+  block_cards_grid_item_aggregated(
+    groupBy: [String]
+    filter: block_cards_grid_item_filter
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+    sort: [String]
+  ): [block_cards_grid_item_aggregated!]!
+  block_cards_grid_item_by_version(version: String!, id: ID!): version_block_cards_grid_item
+  block_cards_grid(
+    filter: block_cards_grid_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [block_cards_grid!]!
+  block_cards_grid_by_id(id: ID!, version: String): block_cards_grid
+  block_cards_grid_aggregated(
+    groupBy: [String]
+    filter: block_cards_grid_filter
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+    sort: [String]
+  ): [block_cards_grid_aggregated!]!
+  block_cards_grid_by_version(version: String!, id: ID!): version_block_cards_grid
+  block_faq(filter: block_faq_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_faq!]!
+  block_faq_by_id(id: ID!, version: String): block_faq
+  block_faq_aggregated(
+    groupBy: [String]
+    filter: block_faq_filter
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+    sort: [String]
+  ): [block_faq_aggregated!]!
+  block_faq_by_version(version: String!, id: ID!): version_block_faq
+  block_faq_item(
+    filter: block_faq_item_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [block_faq_item!]!
+  block_faq_item_by_id(id: ID!, version: String): block_faq_item
+  block_faq_item_aggregated(
+    groupBy: [String]
+    filter: block_faq_item_filter
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+    sort: [String]
+  ): [block_faq_item_aggregated!]!
+  block_faq_item_by_version(version: String!, id: ID!): version_block_faq_item
+  block_hero(
+    filter: block_hero_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [block_hero!]!
+  block_hero_by_id(id: ID!, version: String): block_hero
+  block_hero_aggregated(
+    groupBy: [String]
+    filter: block_hero_filter
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+    sort: [String]
+  ): [block_hero_aggregated!]!
+  block_hero_by_version(version: String!, id: ID!): version_block_hero
+  button(filter: button_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [button!]!
+  button_by_id(id: ID!, version: String): button
+  button_aggregated(
+    groupBy: [String]
+    filter: button_filter
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+    sort: [String]
+  ): [button_aggregated!]!
+  button_by_version(version: String!, id: ID!): version_button
+  block_hero_button(
+    filter: block_hero_button_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [block_hero_button!]!
+  block_hero_button_by_id(id: ID!, version: String): block_hero_button
+  block_hero_button_aggregated(
+    groupBy: [String]
+    filter: block_hero_button_filter
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+    sort: [String]
+  ): [block_hero_button_aggregated!]!
+  block_hero_button_by_version(version: String!, id: ID!): version_block_hero_button
+  block_list_image(
+    filter: block_list_image_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [block_list_image!]!
+  block_list_image_by_id(id: ID!, version: String): block_list_image
+  block_list_image_aggregated(
+    groupBy: [String]
+    filter: block_list_image_filter
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+    sort: [String]
+  ): [block_list_image_aggregated!]!
+  block_list_image_by_version(version: String!, id: ID!): version_block_list_image
+  block_list_image_item(
+    filter: block_list_image_item_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [block_list_image_item!]!
+  block_list_image_item_by_id(id: ID!, version: String): block_list_image_item
+  block_list_image_item_aggregated(
+    groupBy: [String]
+    filter: block_list_image_item_filter
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+    sort: [String]
+  ): [block_list_image_item_aggregated!]!
+  block_list_image_item_by_version(version: String!, id: ID!): version_block_list_image_item
+  block_split_banner(
+    filter: block_split_banner_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [block_split_banner!]!
+  block_split_banner_by_id(id: ID!, version: String): block_split_banner
+  block_split_banner_aggregated(
+    groupBy: [String]
+    filter: block_split_banner_filter
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+    sort: [String]
+  ): [block_split_banner_aggregated!]!
+  block_split_banner_by_version(version: String!, id: ID!): version_block_split_banner
+  block_split_banner_button(
+    filter: block_split_banner_button_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [block_split_banner_button!]!
+  block_split_banner_button_by_id(id: ID!, version: String): block_split_banner_button
+  block_split_banner_button_aggregated(
+    groupBy: [String]
+    filter: block_split_banner_button_filter
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+    sort: [String]
+  ): [block_split_banner_button_aggregated!]!
+  block_split_banner_button_by_version(version: String!, id: ID!): version_block_split_banner_button
+  block_text_cards_button(
+    filter: block_text_cards_button_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [block_text_cards_button!]!
+  block_text_cards_button_by_id(id: ID!, version: String): block_text_cards_button
+  block_text_cards_button_aggregated(
+    groupBy: [String]
+    filter: block_text_cards_button_filter
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+    sort: [String]
+  ): [block_text_cards_button_aggregated!]!
+  block_text_cards_button_by_version(version: String!, id: ID!): version_block_text_cards_button
+  block_text_cards(
+    filter: block_text_cards_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [block_text_cards!]!
+  block_text_cards_by_id(id: ID!, version: String): block_text_cards
+  block_text_cards_aggregated(
+    groupBy: [String]
+    filter: block_text_cards_filter
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+    sort: [String]
+  ): [block_text_cards_aggregated!]!
+  block_text_cards_by_version(version: String!, id: ID!): version_block_text_cards
+  block_text_cards_item(
+    filter: block_text_cards_item_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [block_text_cards_item!]!
+  block_text_cards_item_by_id(id: ID!, version: String): block_text_cards_item
+  block_text_cards_item_aggregated(
+    groupBy: [String]
+    filter: block_text_cards_item_filter
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+    sort: [String]
+  ): [block_text_cards_item_aggregated!]!
+  block_text_cards_item_by_version(version: String!, id: ID!): version_block_text_cards_item
+  link_with_icon(
+    filter: link_with_icon_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [link_with_icon!]!
+  link_with_icon_by_id(id: ID!, version: String): link_with_icon
+  link_with_icon_aggregated(
+    groupBy: [String]
+    filter: link_with_icon_filter
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+    sort: [String]
+  ): [link_with_icon_aggregated!]!
+  link_with_icon_by_version(version: String!, id: ID!): version_link_with_icon
+  languages(filter: languages_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [languages!]!
+  languages_by_id(id: ID!, version: String): languages
+  languages_aggregated(
+    groupBy: [String]
+    filter: languages_filter
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+    sort: [String]
+  ): [languages_aggregated!]!
+  languages_by_version(version: String!, id: ID!): version_languages
+  pages_translations(
+    filter: pages_translations_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [pages_translations!]!
+  pages_translations_by_id(id: ID!, version: String): pages_translations
+  pages_translations_aggregated(
+    groupBy: [String]
+    filter: pages_translations_filter
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+    sort: [String]
+  ): [pages_translations_aggregated!]!
+  pages_translations_by_version(version: String!, id: ID!): version_pages_translations
+  pages_translations_blocks(
+    filter: pages_translations_blocks_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [pages_translations_blocks!]!
+  pages_translations_blocks_by_id(id: ID!, version: String): pages_translations_blocks
+  pages_translations_blocks_aggregated(
+    groupBy: [String]
+    filter: pages_translations_blocks_filter
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+    sort: [String]
+  ): [pages_translations_blocks_aggregated!]!
+  pages_translations_blocks_by_version(version: String!, id: ID!): version_pages_translations_blocks
+  settings(version: String): settings
+  settings_by_version(version: String!): version_settings
+  settings_footer_translations(
+    filter: settings_footer_translations_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [settings_footer_translations!]!
+  settings_footer_translations_by_id(id: ID!, version: String): settings_footer_translations
+  settings_footer_translations_aggregated(
+    groupBy: [String]
+    filter: settings_footer_translations_filter
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+    sort: [String]
+  ): [settings_footer_translations_aggregated!]!
+  settings_footer_translations_by_version(version: String!, id: ID!): version_settings_footer_translations
+  settings_footer_translations_link_with_icon(
+    filter: settings_footer_translations_link_with_icon_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [settings_footer_translations_link_with_icon!]!
+  settings_footer_translations_link_with_icon_by_id(
+    id: ID!
+    version: String
+  ): settings_footer_translations_link_with_icon
+  settings_footer_translations_link_with_icon_aggregated(
+    groupBy: [String]
+    filter: settings_footer_translations_link_with_icon_filter
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+    sort: [String]
+  ): [settings_footer_translations_link_with_icon_aggregated!]!
+  settings_footer_translations_link_with_icon_by_version(
+    version: String!
+    id: ID!
+  ): version_settings_footer_translations_link_with_icon
+  settings_footer_translations_link_with_icon_1(
+    filter: settings_footer_translations_link_with_icon_1_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [settings_footer_translations_link_with_icon_1!]!
+  settings_footer_translations_link_with_icon_1_by_id(
+    id: ID!
+    version: String
+  ): settings_footer_translations_link_with_icon_1
+  settings_footer_translations_link_with_icon_1_aggregated(
+    groupBy: [String]
+    filter: settings_footer_translations_link_with_icon_1_filter
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+    sort: [String]
+  ): [settings_footer_translations_link_with_icon_1_aggregated!]!
+  settings_footer_translations_link_with_icon_1_by_version(
+    version: String!
+    id: ID!
+  ): version_settings_footer_translations_link_with_icon_1
+  settings_footer_translations_link_with_icon_2(
+    filter: settings_footer_translations_link_with_icon_2_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [settings_footer_translations_link_with_icon_2!]!
+  settings_footer_translations_link_with_icon_2_by_id(
+    id: ID!
+    version: String
+  ): settings_footer_translations_link_with_icon_2
+  settings_footer_translations_link_with_icon_2_aggregated(
+    groupBy: [String]
+    filter: settings_footer_translations_link_with_icon_2_filter
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+    sort: [String]
+  ): [settings_footer_translations_link_with_icon_2_aggregated!]!
+  settings_footer_translations_link_with_icon_2_by_version(
+    version: String!
+    id: ID!
+  ): version_settings_footer_translations_link_with_icon_2
+  settings_footer_translations_link_with_icon_3(
+    filter: settings_footer_translations_link_with_icon_3_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [settings_footer_translations_link_with_icon_3!]!
+  settings_footer_translations_link_with_icon_3_by_id(
+    id: ID!
+    version: String
+  ): settings_footer_translations_link_with_icon_3
+  settings_footer_translations_link_with_icon_3_aggregated(
+    groupBy: [String]
+    filter: settings_footer_translations_link_with_icon_3_filter
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+    sort: [String]
+  ): [settings_footer_translations_link_with_icon_3_aggregated!]!
+  settings_footer_translations_link_with_icon_3_by_version(
+    version: String!
+    id: ID!
+  ): version_settings_footer_translations_link_with_icon_3
+  settings_header_translations(
+    filter: settings_header_translations_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [settings_header_translations!]!
+  settings_header_translations_by_id(id: ID!, version: String): settings_header_translations
+  settings_header_translations_aggregated(
+    groupBy: [String]
+    filter: settings_header_translations_filter
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+    sort: [String]
+  ): [settings_header_translations_aggregated!]!
+  settings_header_translations_by_version(version: String!, id: ID!): version_settings_header_translations
+  settings_seo_translations(
+    filter: settings_seo_translations_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [settings_seo_translations!]!
+  settings_seo_translations_by_id(id: ID!, version: String): settings_seo_translations
+  settings_seo_translations_aggregated(
+    groupBy: [String]
+    filter: settings_seo_translations_filter
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+    sort: [String]
+  ): [settings_seo_translations_aggregated!]!
+  settings_seo_translations_by_version(version: String!, id: ID!): version_settings_seo_translations
+  social_link(
+    filter: social_link_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [social_link!]!
+  social_link_by_id(id: ID!, version: String): social_link
+  social_link_aggregated(
+    groupBy: [String]
+    filter: social_link_filter
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+    sort: [String]
+  ): [social_link_aggregated!]!
+  social_link_by_version(version: String!, id: ID!): version_social_link
+  settings_social_link(
+    filter: settings_social_link_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [settings_social_link!]!
+  settings_social_link_by_id(id: ID!, version: String): settings_social_link
+  settings_social_link_aggregated(
+    groupBy: [String]
+    filter: settings_social_link_filter
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+    sort: [String]
+  ): [settings_social_link_aggregated!]!
+  settings_social_link_by_version(version: String!, id: ID!): version_settings_social_link
+}
+
+type Subscription {
+  directus_files_mutated(event: EventEnum): directus_files_mutated
+  pages_mutated(event: EventEnum): pages_mutated
+  abstract_link_mutated(event: EventEnum): abstract_link_mutated
+  block_cards_grid_item_mutated(event: EventEnum): block_cards_grid_item_mutated
+  block_cards_grid_mutated(event: EventEnum): block_cards_grid_mutated
+  block_faq_mutated(event: EventEnum): block_faq_mutated
+  block_faq_item_mutated(event: EventEnum): block_faq_item_mutated
+  block_hero_mutated(event: EventEnum): block_hero_mutated
+  button_mutated(event: EventEnum): button_mutated
+  block_hero_button_mutated(event: EventEnum): block_hero_button_mutated
+  block_list_image_mutated(event: EventEnum): block_list_image_mutated
+  block_list_image_item_mutated(event: EventEnum): block_list_image_item_mutated
+  block_split_banner_mutated(event: EventEnum): block_split_banner_mutated
+  block_split_banner_button_mutated(event: EventEnum): block_split_banner_button_mutated
+  block_text_cards_button_mutated(event: EventEnum): block_text_cards_button_mutated
+  block_text_cards_mutated(event: EventEnum): block_text_cards_mutated
+  block_text_cards_item_mutated(event: EventEnum): block_text_cards_item_mutated
+  link_with_icon_mutated(event: EventEnum): link_with_icon_mutated
+  languages_mutated(event: EventEnum): languages_mutated
+  pages_translations_mutated(event: EventEnum): pages_translations_mutated
+  pages_translations_blocks_mutated(event: EventEnum): pages_translations_blocks_mutated
+  settings_mutated(event: EventEnum): settings_mutated
+  settings_footer_translations_mutated(event: EventEnum): settings_footer_translations_mutated
+  settings_footer_translations_link_with_icon_mutated(
+    event: EventEnum
+  ): settings_footer_translations_link_with_icon_mutated
+  settings_footer_translations_link_with_icon_1_mutated(
+    event: EventEnum
+  ): settings_footer_translations_link_with_icon_1_mutated
+  settings_footer_translations_link_with_icon_2_mutated(
+    event: EventEnum
+  ): settings_footer_translations_link_with_icon_2_mutated
+  settings_footer_translations_link_with_icon_3_mutated(
+    event: EventEnum
+  ): settings_footer_translations_link_with_icon_3_mutated
+  settings_header_translations_mutated(event: EventEnum): settings_header_translations_mutated
+  settings_seo_translations_mutated(event: EventEnum): settings_seo_translations_mutated
+  social_link_mutated(event: EventEnum): social_link_mutated
+  settings_social_link_mutated(event: EventEnum): settings_social_link_mutated
+}
+
+"""
+The `Boolean` scalar type represents `true` or `false`.
+"""
+scalar Boolean
+
+"""
+ISO8601 Date values
+"""
+scalar Date
+
+"""
+The `Float` scalar type represents signed double-precision fractional values as specified by [IEEE 754](https://en.wikipedia.org/wiki/IEEE_floating_point).
+"""
+scalar Float
+
+"""
+BigInt value
+"""
+scalar GraphQLBigInt
+
+"""
+A Float or a String
+"""
+scalar GraphQLStringOrFloat
+
+"""
+The `ID` scalar type represents a unique identifier, often used to refetch an object or as key for a cache. The ID type appears in a JSON response as a String; however, it is not intended to be human-readable. When expected as an input type, any string (such as `"4"`) or integer (such as `4`) input value will be accepted as an ID.
+"""
+scalar ID
+
+"""
+The `Int` scalar type represents non-fractional signed whole numeric values. Int can represent values between -(2^31) and 2^31 - 1.
+"""
+scalar Int
+
+"""
+The `JSON` scalar type represents JSON values as specified by [ECMA-404](http://www.ecma-international.org/publications/files/ECMA-ST/ECMA-404.pdf).
+"""
+scalar JSON
+
+"""
+The `String` scalar type represents textual data, represented as UTF-8 character sequences. The String type is most often used by GraphQL to represent free-form human-readable text.
+"""
+scalar String
+
+enum EventEnum {
+  create
+  update
+  delete
+}
+
+union pages_translations_blocks_item_union =
+  | block_faq
+  | block_hero
+  | block_cards_grid
+  | block_text_cards
+  | block_list_image
+  | block_split_banner
+
+type abstract_link {
+  id: ID!
+  type: String
+  raw_url: String
+  page(filter: pages_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): pages
+}
+
+type abstract_link_aggregated {
+  group: JSON
+  countAll: Int
+  count: abstract_link_aggregated_count
+  countDistinct: abstract_link_aggregated_count
+  avg: abstract_link_aggregated_fields
+  sum: abstract_link_aggregated_fields
+  avgDistinct: abstract_link_aggregated_fields
+  sumDistinct: abstract_link_aggregated_fields
+  min: abstract_link_aggregated_fields
+  max: abstract_link_aggregated_fields
+}
+
+type abstract_link_aggregated_count {
+  id: Int
+  type: Int
+  raw_url: Int
+  page: Int
+}
+
+type abstract_link_aggregated_fields {
+  id: Float
+  page: Float
+}
+
+type abstract_link_mutated {
+  key: ID!
+  event: EventEnum
+  data: abstract_link
+}
+
+type block_cards_grid {
+  id: ID!
+  title: String
+  items(
+    filter: block_cards_grid_item_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [block_cards_grid_item]
+  items_func: count_functions
+}
+
+type block_cards_grid_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_cards_grid_aggregated_count
+  countDistinct: block_cards_grid_aggregated_count
+  avg: block_cards_grid_aggregated_fields
+  sum: block_cards_grid_aggregated_fields
+  avgDistinct: block_cards_grid_aggregated_fields
+  sumDistinct: block_cards_grid_aggregated_fields
+  min: block_cards_grid_aggregated_fields
+  max: block_cards_grid_aggregated_fields
+}
+
+type block_cards_grid_aggregated_count {
+  id: Int
+  title: Int
+  items: Int
+}
+
+type block_cards_grid_aggregated_fields {
+  id: Float
+}
+
+type block_cards_grid_item {
+  id: ID!
+  title: String!
+  description: String!
+  image(
+    filter: directus_files_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): directus_files
+  link(filter: abstract_link_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): abstract_link
+  block_cards_grid_id(
+    filter: block_cards_grid_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): block_cards_grid
+  sort: Int
+}
+
+type block_cards_grid_item_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_cards_grid_item_aggregated_count
+  countDistinct: block_cards_grid_item_aggregated_count
+  avg: block_cards_grid_item_aggregated_fields
+  sum: block_cards_grid_item_aggregated_fields
+  avgDistinct: block_cards_grid_item_aggregated_fields
+  sumDistinct: block_cards_grid_item_aggregated_fields
+  min: block_cards_grid_item_aggregated_fields
+  max: block_cards_grid_item_aggregated_fields
+}
+
+type block_cards_grid_item_aggregated_count {
+  id: Int
+  title: Int
+  description: Int
+  image: Int
+  link: Int
+  block_cards_grid_id: Int
+  sort: Int
+}
+
+type block_cards_grid_item_aggregated_fields {
+  id: Float
+  link: Float
+  block_cards_grid_id: Float
+  sort: Float
+}
+
+type block_cards_grid_item_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_cards_grid_item
+}
+
+type block_cards_grid_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_cards_grid
+}
+
+type block_faq {
+  id: ID!
+  title: String
+  items(
+    filter: block_faq_item_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [block_faq_item]
+  items_func: count_functions
+}
+
+type block_faq_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_faq_aggregated_count
+  countDistinct: block_faq_aggregated_count
+  avg: block_faq_aggregated_fields
+  sum: block_faq_aggregated_fields
+  avgDistinct: block_faq_aggregated_fields
+  sumDistinct: block_faq_aggregated_fields
+  min: block_faq_aggregated_fields
+  max: block_faq_aggregated_fields
+}
+
+type block_faq_aggregated_count {
+  id: Int
+  title: Int
+  items: Int
+}
+
+type block_faq_aggregated_fields {
+  id: Float
+}
+
+type block_faq_item {
+  id: ID!
+  question: String
+  answer: String
+  block_faq_id(filter: block_faq_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): block_faq
+  sort: Int
+}
+
+type block_faq_item_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_faq_item_aggregated_count
+  countDistinct: block_faq_item_aggregated_count
+  avg: block_faq_item_aggregated_fields
+  sum: block_faq_item_aggregated_fields
+  avgDistinct: block_faq_item_aggregated_fields
+  sumDistinct: block_faq_item_aggregated_fields
+  min: block_faq_item_aggregated_fields
+  max: block_faq_item_aggregated_fields
+}
+
+type block_faq_item_aggregated_count {
+  id: Int
+  question: Int
+  answer: Int
+  block_faq_id: Int
+  sort: Int
+}
+
+type block_faq_item_aggregated_fields {
+  id: Float
+  block_faq_id: Float
+  sort: Float
+}
+
+type block_faq_item_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_faq_item
+}
+
+type block_faq_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_faq
+}
+
+type block_hero {
+  id: ID!
+  sup_title: String
+  title: String
+  content: String
+  image(
+    filter: directus_files_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): directus_files
+  show_search_bar: Boolean
+  buttons(
+    filter: block_hero_button_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [block_hero_button]
+  buttons_func: count_functions
+}
+
+type block_hero_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_hero_aggregated_count
+  countDistinct: block_hero_aggregated_count
+  avg: block_hero_aggregated_fields
+  sum: block_hero_aggregated_fields
+  avgDistinct: block_hero_aggregated_fields
+  sumDistinct: block_hero_aggregated_fields
+  min: block_hero_aggregated_fields
+  max: block_hero_aggregated_fields
+}
+
+type block_hero_aggregated_count {
+  id: Int
+  sup_title: Int
+  title: Int
+  content: Int
+  image: Int
+  show_search_bar: Int
+  buttons: Int
+}
+
+type block_hero_aggregated_fields {
+  id: Float
+}
+
+type block_hero_button {
+  id: ID!
+  block_hero_id(
+    filter: block_hero_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): block_hero
+  button_id(filter: button_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): button
+  sort: Int
+}
+
+type block_hero_button_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_hero_button_aggregated_count
+  countDistinct: block_hero_button_aggregated_count
+  avg: block_hero_button_aggregated_fields
+  sum: block_hero_button_aggregated_fields
+  avgDistinct: block_hero_button_aggregated_fields
+  sumDistinct: block_hero_button_aggregated_fields
+  min: block_hero_button_aggregated_fields
+  max: block_hero_button_aggregated_fields
+}
+
+type block_hero_button_aggregated_count {
+  id: Int
+  block_hero_id: Int
+  button_id: Int
+  sort: Int
+}
+
+type block_hero_button_aggregated_fields {
+  id: Float
+  block_hero_id: Float
+  button_id: Float
+  sort: Float
+}
+
+type block_hero_button_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_hero_button
+}
+
+type block_hero_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_hero
+}
+
+type block_list_image {
+  id: ID!
+  title: String!
+  content_1: String
+  content_2: String
+  direction: String
+  image(
+    filter: directus_files_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): directus_files
+  items(
+    filter: block_list_image_item_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [block_list_image_item]
+  items_func: count_functions
+}
+
+type block_list_image_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_list_image_aggregated_count
+  countDistinct: block_list_image_aggregated_count
+  avg: block_list_image_aggregated_fields
+  sum: block_list_image_aggregated_fields
+  avgDistinct: block_list_image_aggregated_fields
+  sumDistinct: block_list_image_aggregated_fields
+  min: block_list_image_aggregated_fields
+  max: block_list_image_aggregated_fields
+}
+
+type block_list_image_aggregated_count {
+  id: Int
+  title: Int
+  content_1: Int
+  content_2: Int
+  direction: Int
+  image: Int
+  items: Int
+}
+
+type block_list_image_aggregated_fields {
+  id: Float
+}
+
+type block_list_image_item {
+  id: ID!
+  title: String!
+  description: String!
+  sort: Int
+  block_list_image_id(
+    filter: block_list_image_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): block_list_image
+  icon: String
+}
+
+type block_list_image_item_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_list_image_item_aggregated_count
+  countDistinct: block_list_image_item_aggregated_count
+  avg: block_list_image_item_aggregated_fields
+  sum: block_list_image_item_aggregated_fields
+  avgDistinct: block_list_image_item_aggregated_fields
+  sumDistinct: block_list_image_item_aggregated_fields
+  min: block_list_image_item_aggregated_fields
+  max: block_list_image_item_aggregated_fields
+}
+
+type block_list_image_item_aggregated_count {
+  id: Int
+  title: Int
+  description: Int
+  sort: Int
+  block_list_image_id: Int
+  icon: Int
+}
+
+type block_list_image_item_aggregated_fields {
+  id: Float
+  sort: Float
+  block_list_image_id: Float
+}
+
+type block_list_image_item_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_list_image_item
+}
+
+type block_list_image_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_list_image
+}
+
+type block_split_banner {
+  id: ID!
+  direction: String
+  title: String!
+  content: String
+  image(
+    filter: directus_files_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): directus_files
+  buttons(
+    filter: block_split_banner_button_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [block_split_banner_button]
+  buttons_func: count_functions
+}
+
+type block_split_banner_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_split_banner_aggregated_count
+  countDistinct: block_split_banner_aggregated_count
+  avg: block_split_banner_aggregated_fields
+  sum: block_split_banner_aggregated_fields
+  avgDistinct: block_split_banner_aggregated_fields
+  sumDistinct: block_split_banner_aggregated_fields
+  min: block_split_banner_aggregated_fields
+  max: block_split_banner_aggregated_fields
+}
+
+type block_split_banner_aggregated_count {
+  id: Int
+  direction: Int
+  title: Int
+  content: Int
+  image: Int
+  buttons: Int
+}
+
+type block_split_banner_aggregated_fields {
+  id: Float
+}
+
+type block_split_banner_button {
+  id: ID!
+  block_split_banner_id(
+    filter: block_split_banner_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): block_split_banner
+  button_id(filter: button_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): button
+  sort: Int
+}
+
+type block_split_banner_button_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_split_banner_button_aggregated_count
+  countDistinct: block_split_banner_button_aggregated_count
+  avg: block_split_banner_button_aggregated_fields
+  sum: block_split_banner_button_aggregated_fields
+  avgDistinct: block_split_banner_button_aggregated_fields
+  sumDistinct: block_split_banner_button_aggregated_fields
+  min: block_split_banner_button_aggregated_fields
+  max: block_split_banner_button_aggregated_fields
+}
+
+type block_split_banner_button_aggregated_count {
+  id: Int
+  block_split_banner_id: Int
+  button_id: Int
+  sort: Int
+}
+
+type block_split_banner_button_aggregated_fields {
+  id: Float
+  block_split_banner_id: Float
+  button_id: Float
+  sort: Float
+}
+
+type block_split_banner_button_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_split_banner_button
+}
+
+type block_split_banner_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_split_banner
+}
+
+type block_text_cards {
+  id: ID!
+  title: String!
+  content: String
+  buttons(
+    filter: block_text_cards_button_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [block_text_cards_button]
+  buttons_func: count_functions
+  items(
+    filter: block_text_cards_item_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [block_text_cards_item]
+  items_func: count_functions
+}
+
+type block_text_cards_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_text_cards_aggregated_count
+  countDistinct: block_text_cards_aggregated_count
+  avg: block_text_cards_aggregated_fields
+  sum: block_text_cards_aggregated_fields
+  avgDistinct: block_text_cards_aggregated_fields
+  sumDistinct: block_text_cards_aggregated_fields
+  min: block_text_cards_aggregated_fields
+  max: block_text_cards_aggregated_fields
+}
+
+type block_text_cards_aggregated_count {
+  id: Int
+  title: Int
+  content: Int
+  buttons: Int
+  items: Int
+}
+
+type block_text_cards_aggregated_fields {
+  id: Float
+}
+
+type block_text_cards_button {
+  id: ID!
+  block_text_cards_id(
+    filter: block_text_cards_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): block_text_cards
+  button_id(filter: button_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): button
+  sort: Int
+}
+
+type block_text_cards_button_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_text_cards_button_aggregated_count
+  countDistinct: block_text_cards_button_aggregated_count
+  avg: block_text_cards_button_aggregated_fields
+  sum: block_text_cards_button_aggregated_fields
+  avgDistinct: block_text_cards_button_aggregated_fields
+  sumDistinct: block_text_cards_button_aggregated_fields
+  min: block_text_cards_button_aggregated_fields
+  max: block_text_cards_button_aggregated_fields
+}
+
+type block_text_cards_button_aggregated_count {
+  id: Int
+  block_text_cards_id: Int
+  button_id: Int
+  sort: Int
+}
+
+type block_text_cards_button_aggregated_fields {
+  id: Float
+  block_text_cards_id: Float
+  button_id: Float
+  sort: Float
+}
+
+type block_text_cards_button_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_text_cards_button
+}
+
+type block_text_cards_item {
+  id: ID!
+  title: String!
+  description: String!
+  link(filter: abstract_link_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): abstract_link
+  block_text_cards_id(
+    filter: block_text_cards_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): block_text_cards
+  sort: Int
+}
+
+type block_text_cards_item_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_text_cards_item_aggregated_count
+  countDistinct: block_text_cards_item_aggregated_count
+  avg: block_text_cards_item_aggregated_fields
+  sum: block_text_cards_item_aggregated_fields
+  avgDistinct: block_text_cards_item_aggregated_fields
+  sumDistinct: block_text_cards_item_aggregated_fields
+  min: block_text_cards_item_aggregated_fields
+  max: block_text_cards_item_aggregated_fields
+}
+
+type block_text_cards_item_aggregated_count {
+  id: Int
+  title: Int
+  description: Int
+  link: Int
+  block_text_cards_id: Int
+  sort: Int
+}
+
+type block_text_cards_item_aggregated_fields {
+  id: Float
+  link: Float
+  block_text_cards_id: Float
+  sort: Float
+}
+
+type block_text_cards_item_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_text_cards_item
+}
+
+type block_text_cards_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_text_cards
+}
+
+type button {
+  id: ID!
+  label: String
+  link(filter: abstract_link_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): abstract_link
+  appearance: String
+  icon_left: String
+  icon_right: String
+}
+
+type button_aggregated {
+  group: JSON
+  countAll: Int
+  count: button_aggregated_count
+  countDistinct: button_aggregated_count
+  avg: button_aggregated_fields
+  sum: button_aggregated_fields
+  avgDistinct: button_aggregated_fields
+  sumDistinct: button_aggregated_fields
+  min: button_aggregated_fields
+  max: button_aggregated_fields
+}
+
+type button_aggregated_count {
+  id: Int
+  label: Int
+  link: Int
+  appearance: Int
+  icon_left: Int
+  icon_right: Int
+}
+
+type button_aggregated_fields {
+  id: Float
+  link: Float
+}
+
+type button_mutated {
+  key: ID!
+  event: EventEnum
+  data: button
+}
+
+type count_functions {
+  count: Int
+}
+
+type datetime_functions {
+  year: Int
+  month: Int
+  week: Int
+  day: Int
+  weekday: Int
+  hour: Int
+  minute: Int
+  second: Int
+}
+
+type directus_files {
+  id: ID!
+  type: String
+  filesize: GraphQLBigInt
+  width: Int
+  height: Int
+  duration: Int
+}
+
+type directus_files_mutated {
+  key: ID!
+  event: EventEnum
+  data: directus_files
+}
+
+type languages {
+  code: ID!
+  name: String
+  direction: String
+}
+
+type languages_aggregated {
+  group: JSON
+  countAll: Int
+  count: languages_aggregated_count
+  countDistinct: languages_aggregated_count
+}
+
+type languages_aggregated_count {
+  code: Int
+  name: Int
+  direction: Int
+}
+
+type languages_mutated {
+  key: ID!
+  event: EventEnum
+  data: languages
+}
+
+type link_with_icon {
+  id: ID!
+  label: String!
+  link(filter: abstract_link_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): abstract_link
+  icon_left: String
+  icon_right: String
+}
+
+type link_with_icon_aggregated {
+  group: JSON
+  countAll: Int
+  count: link_with_icon_aggregated_count
+  countDistinct: link_with_icon_aggregated_count
+  avg: link_with_icon_aggregated_fields
+  sum: link_with_icon_aggregated_fields
+  avgDistinct: link_with_icon_aggregated_fields
+  sumDistinct: link_with_icon_aggregated_fields
+  min: link_with_icon_aggregated_fields
+  max: link_with_icon_aggregated_fields
+}
+
+type link_with_icon_aggregated_count {
+  id: Int
+  label: Int
+  link: Int
+  icon_left: Int
+  icon_right: Int
+}
+
+type link_with_icon_aggregated_fields {
+  id: Float
+  link: Float
+}
+
+type link_with_icon_mutated {
+  key: ID!
+  event: EventEnum
+  data: link_with_icon
+}
+
+type pages {
+  id: ID!
+  status: String
+  date_created: Date
+  date_created_func: datetime_functions
+  date_updated: Date
+  date_updated_func: datetime_functions
+  use_as_homepage: Boolean
+  parent(filter: pages_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): pages
+  translations(
+    filter: pages_translations_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [pages_translations]
+  translations_func: count_functions
+}
+
+type pages_aggregated {
+  group: JSON
+  countAll: Int
+  count: pages_aggregated_count
+  countDistinct: pages_aggregated_count
+  avg: pages_aggregated_fields
+  sum: pages_aggregated_fields
+  avgDistinct: pages_aggregated_fields
+  sumDistinct: pages_aggregated_fields
+  min: pages_aggregated_fields
+  max: pages_aggregated_fields
+}
+
+type pages_aggregated_count {
+  id: Int
+  status: Int
+  date_created: Int
+  date_updated: Int
+  use_as_homepage: Int
+
+  """
+  If parent is specified, the slug of the current page will be built as parent-slug/current-page-slug
+  """
+  parent: Int
+  translations: Int
+}
+
+type pages_aggregated_fields {
+  id: Float
+
+  """
+  If parent is specified, the slug of the current page will be built as parent-slug/current-page-slug
+  """
+  parent: Float
+}
+
+type pages_mutated {
+  key: ID!
+  event: EventEnum
+  data: pages
+}
+
+type pages_translations {
+  id: ID!
+  pages_id(filter: pages_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): pages
+  languages_code(
+    filter: languages_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): languages
+  slug: String
+  title: String
+  seo: JSON
+  seo_func: count_functions
+  blocks(
+    filter: pages_translations_blocks_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [pages_translations_blocks]
+  blocks_func: count_functions
+}
+
+type pages_translations_aggregated {
+  group: JSON
+  countAll: Int
+  count: pages_translations_aggregated_count
+  countDistinct: pages_translations_aggregated_count
+  avg: pages_translations_aggregated_fields
+  sum: pages_translations_aggregated_fields
+  avgDistinct: pages_translations_aggregated_fields
+  sumDistinct: pages_translations_aggregated_fields
+  min: pages_translations_aggregated_fields
+  max: pages_translations_aggregated_fields
+}
+
+type pages_translations_aggregated_count {
+  id: Int
+  pages_id: Int
+  languages_code: Int
+  slug: Int
+  title: Int
+  seo: Int
+  blocks: Int
+}
+
+type pages_translations_aggregated_fields {
+  id: Float
+  pages_id: Float
+}
+
+type pages_translations_blocks {
+  id: ID!
+  pages_translations_id(
+    filter: pages_translations_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): pages_translations
+  item: pages_translations_blocks_item_union
+  sort: Int
+  collection: String
+}
+
+type pages_translations_blocks_aggregated {
+  group: JSON
+  countAll: Int
+  count: pages_translations_blocks_aggregated_count
+  countDistinct: pages_translations_blocks_aggregated_count
+  avg: pages_translations_blocks_aggregated_fields
+  sum: pages_translations_blocks_aggregated_fields
+  avgDistinct: pages_translations_blocks_aggregated_fields
+  sumDistinct: pages_translations_blocks_aggregated_fields
+  min: pages_translations_blocks_aggregated_fields
+  max: pages_translations_blocks_aggregated_fields
+}
+
+type pages_translations_blocks_aggregated_count {
+  id: Int
+  pages_translations_id: Int
+  item: Int
+  sort: Int
+  collection: Int
+}
+
+type pages_translations_blocks_aggregated_fields {
+  id: Float
+  pages_translations_id: Float
+  sort: Float
+}
+
+type pages_translations_blocks_mutated {
+  key: ID!
+  event: EventEnum
+  data: pages_translations_blocks
+}
+
+type pages_translations_mutated {
+  key: ID!
+  event: EventEnum
+  data: pages_translations
+}
+
+type settings {
+  id: ID!
+  logo(
+    filter: directus_files_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): directus_files
+  favicon(
+    filter: directus_files_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): directus_files
+  robots_txt: String
+  llms_txt: String
+  header_translations(
+    filter: settings_header_translations_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [settings_header_translations]
+  header_translations_func: count_functions
+  seo_translations(
+    filter: settings_seo_translations_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [settings_seo_translations]
+  seo_translations_func: count_functions
+  footer_translations(
+    filter: settings_footer_translations_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [settings_footer_translations]
+  footer_translations_func: count_functions
+  social_links(
+    filter: settings_social_link_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [settings_social_link]
+  social_links_func: count_functions
+}
+
+type settings_footer_translations {
+  id: ID!
+  settings_id(filter: settings_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): settings
+  languages_code(
+    filter: languages_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): languages
+  column1_title: String!
+  column1_content: String
+  column2_title: String!
+  column3_title: String!
+  copyright: String
+  column1_links(
+    filter: settings_footer_translations_link_with_icon_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [settings_footer_translations_link_with_icon]
+  column1_links_func: count_functions
+  column2_links(
+    filter: settings_footer_translations_link_with_icon_1_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [settings_footer_translations_link_with_icon_1]
+  column2_links_func: count_functions
+  column3_links(
+    filter: settings_footer_translations_link_with_icon_2_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [settings_footer_translations_link_with_icon_2]
+  column3_links_func: count_functions
+  policies_links(
+    filter: settings_footer_translations_link_with_icon_3_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): [settings_footer_translations_link_with_icon_3]
+  policies_links_func: count_functions
+}
+
+type settings_footer_translations_aggregated {
+  group: JSON
+  countAll: Int
+  count: settings_footer_translations_aggregated_count
+  countDistinct: settings_footer_translations_aggregated_count
+  avg: settings_footer_translations_aggregated_fields
+  sum: settings_footer_translations_aggregated_fields
+  avgDistinct: settings_footer_translations_aggregated_fields
+  sumDistinct: settings_footer_translations_aggregated_fields
+  min: settings_footer_translations_aggregated_fields
+  max: settings_footer_translations_aggregated_fields
+}
+
+type settings_footer_translations_aggregated_count {
+  id: Int
+  settings_id: Int
+  languages_code: Int
+  column1_title: Int
+  column1_content: Int
+  column2_title: Int
+  column3_title: Int
+  copyright: Int
+  column1_links: Int
+  column2_links: Int
+  column3_links: Int
+  policies_links: Int
+}
+
+type settings_footer_translations_aggregated_fields {
+  id: Float
+  settings_id: Float
+}
+
+type settings_footer_translations_link_with_icon {
+  id: ID!
+  settings_footer_translations_id(
+    filter: settings_footer_translations_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): settings_footer_translations
+  link_with_icon_id(
+    filter: link_with_icon_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): link_with_icon
+  sort: Int
+}
+
+type settings_footer_translations_link_with_icon_1 {
+  id: ID!
+  settings_footer_translations_id(
+    filter: settings_footer_translations_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): settings_footer_translations
+  link_with_icon_id(
+    filter: link_with_icon_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): link_with_icon
+  sort: Int
+}
+
+type settings_footer_translations_link_with_icon_1_aggregated {
+  group: JSON
+  countAll: Int
+  count: settings_footer_translations_link_with_icon_1_aggregated_count
+  countDistinct: settings_footer_translations_link_with_icon_1_aggregated_count
+  avg: settings_footer_translations_link_with_icon_1_aggregated_fields
+  sum: settings_footer_translations_link_with_icon_1_aggregated_fields
+  avgDistinct: settings_footer_translations_link_with_icon_1_aggregated_fields
+  sumDistinct: settings_footer_translations_link_with_icon_1_aggregated_fields
+  min: settings_footer_translations_link_with_icon_1_aggregated_fields
+  max: settings_footer_translations_link_with_icon_1_aggregated_fields
+}
+
+type settings_footer_translations_link_with_icon_1_aggregated_count {
+  id: Int
+  settings_footer_translations_id: Int
+  link_with_icon_id: Int
+  sort: Int
+}
+
+type settings_footer_translations_link_with_icon_1_aggregated_fields {
+  id: Float
+  settings_footer_translations_id: Float
+  link_with_icon_id: Float
+  sort: Float
+}
+
+type settings_footer_translations_link_with_icon_1_mutated {
+  key: ID!
+  event: EventEnum
+  data: settings_footer_translations_link_with_icon_1
+}
+
+type settings_footer_translations_link_with_icon_2 {
+  id: ID!
+  settings_footer_translations_id(
+    filter: settings_footer_translations_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): settings_footer_translations
+  link_with_icon_id(
+    filter: link_with_icon_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): link_with_icon
+  sort: Int
+}
+
+type settings_footer_translations_link_with_icon_2_aggregated {
+  group: JSON
+  countAll: Int
+  count: settings_footer_translations_link_with_icon_2_aggregated_count
+  countDistinct: settings_footer_translations_link_with_icon_2_aggregated_count
+  avg: settings_footer_translations_link_with_icon_2_aggregated_fields
+  sum: settings_footer_translations_link_with_icon_2_aggregated_fields
+  avgDistinct: settings_footer_translations_link_with_icon_2_aggregated_fields
+  sumDistinct: settings_footer_translations_link_with_icon_2_aggregated_fields
+  min: settings_footer_translations_link_with_icon_2_aggregated_fields
+  max: settings_footer_translations_link_with_icon_2_aggregated_fields
+}
+
+type settings_footer_translations_link_with_icon_2_aggregated_count {
+  id: Int
+  settings_footer_translations_id: Int
+  link_with_icon_id: Int
+  sort: Int
+}
+
+type settings_footer_translations_link_with_icon_2_aggregated_fields {
+  id: Float
+  settings_footer_translations_id: Float
+  link_with_icon_id: Float
+  sort: Float
+}
+
+type settings_footer_translations_link_with_icon_2_mutated {
+  key: ID!
+  event: EventEnum
+  data: settings_footer_translations_link_with_icon_2
+}
+
+type settings_footer_translations_link_with_icon_3 {
+  id: ID!
+  settings_footer_translations_id(
+    filter: settings_footer_translations_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): settings_footer_translations
+  link_with_icon_id(
+    filter: link_with_icon_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): link_with_icon
+  sort: Int
+}
+
+type settings_footer_translations_link_with_icon_3_aggregated {
+  group: JSON
+  countAll: Int
+  count: settings_footer_translations_link_with_icon_3_aggregated_count
+  countDistinct: settings_footer_translations_link_with_icon_3_aggregated_count
+  avg: settings_footer_translations_link_with_icon_3_aggregated_fields
+  sum: settings_footer_translations_link_with_icon_3_aggregated_fields
+  avgDistinct: settings_footer_translations_link_with_icon_3_aggregated_fields
+  sumDistinct: settings_footer_translations_link_with_icon_3_aggregated_fields
+  min: settings_footer_translations_link_with_icon_3_aggregated_fields
+  max: settings_footer_translations_link_with_icon_3_aggregated_fields
+}
+
+type settings_footer_translations_link_with_icon_3_aggregated_count {
+  id: Int
+  settings_footer_translations_id: Int
+  link_with_icon_id: Int
+  sort: Int
+}
+
+type settings_footer_translations_link_with_icon_3_aggregated_fields {
+  id: Float
+  settings_footer_translations_id: Float
+  link_with_icon_id: Float
+  sort: Float
+}
+
+type settings_footer_translations_link_with_icon_3_mutated {
+  key: ID!
+  event: EventEnum
+  data: settings_footer_translations_link_with_icon_3
+}
+
+type settings_footer_translations_link_with_icon_aggregated {
+  group: JSON
+  countAll: Int
+  count: settings_footer_translations_link_with_icon_aggregated_count
+  countDistinct: settings_footer_translations_link_with_icon_aggregated_count
+  avg: settings_footer_translations_link_with_icon_aggregated_fields
+  sum: settings_footer_translations_link_with_icon_aggregated_fields
+  avgDistinct: settings_footer_translations_link_with_icon_aggregated_fields
+  sumDistinct: settings_footer_translations_link_with_icon_aggregated_fields
+  min: settings_footer_translations_link_with_icon_aggregated_fields
+  max: settings_footer_translations_link_with_icon_aggregated_fields
+}
+
+type settings_footer_translations_link_with_icon_aggregated_count {
+  id: Int
+  settings_footer_translations_id: Int
+  link_with_icon_id: Int
+  sort: Int
+}
+
+type settings_footer_translations_link_with_icon_aggregated_fields {
+  id: Float
+  settings_footer_translations_id: Float
+  link_with_icon_id: Float
+  sort: Float
+}
+
+type settings_footer_translations_link_with_icon_mutated {
+  key: ID!
+  event: EventEnum
+  data: settings_footer_translations_link_with_icon
+}
+
+type settings_footer_translations_mutated {
+  key: ID!
+  event: EventEnum
+  data: settings_footer_translations
+}
+
+type settings_header_translations {
+  id: ID!
+  settings_id(filter: settings_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): settings
+  languages_code(
+    filter: languages_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): languages
+}
+
+type settings_header_translations_aggregated {
+  group: JSON
+  countAll: Int
+  count: settings_header_translations_aggregated_count
+  countDistinct: settings_header_translations_aggregated_count
+  avg: settings_header_translations_aggregated_fields
+  sum: settings_header_translations_aggregated_fields
+  avgDistinct: settings_header_translations_aggregated_fields
+  sumDistinct: settings_header_translations_aggregated_fields
+  min: settings_header_translations_aggregated_fields
+  max: settings_header_translations_aggregated_fields
+}
+
+type settings_header_translations_aggregated_count {
+  id: Int
+  settings_id: Int
+  languages_code: Int
+}
+
+type settings_header_translations_aggregated_fields {
+  id: Float
+  settings_id: Float
+}
+
+type settings_header_translations_mutated {
+  key: ID!
+  event: EventEnum
+  data: settings_header_translations
+}
+
+type settings_mutated {
+  key: ID!
+  event: EventEnum
+  data: settings
+}
+
+type settings_seo_translations {
+  id: ID!
+  settings_id(filter: settings_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): settings
+  languages_code(
+    filter: languages_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): languages
+  seo: JSON
+  seo_func: count_functions
+}
+
+type settings_seo_translations_aggregated {
+  group: JSON
+  countAll: Int
+  count: settings_seo_translations_aggregated_count
+  countDistinct: settings_seo_translations_aggregated_count
+  avg: settings_seo_translations_aggregated_fields
+  sum: settings_seo_translations_aggregated_fields
+  avgDistinct: settings_seo_translations_aggregated_fields
+  sumDistinct: settings_seo_translations_aggregated_fields
+  min: settings_seo_translations_aggregated_fields
+  max: settings_seo_translations_aggregated_fields
+}
+
+type settings_seo_translations_aggregated_count {
+  id: Int
+  settings_id: Int
+  languages_code: Int
+  seo: Int
+}
+
+type settings_seo_translations_aggregated_fields {
+  id: Float
+  settings_id: Float
+}
+
+type settings_seo_translations_mutated {
+  key: ID!
+  event: EventEnum
+  data: settings_seo_translations
+}
+
+type settings_social_link {
+  id: ID!
+  settings_id(filter: settings_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): settings
+  social_link_id(
+    filter: social_link_filter
+    sort: [String]
+    limit: Int
+    offset: Int
+    page: Int
+    search: String
+  ): social_link
+  sort: Int
+}
+
+type settings_social_link_aggregated {
+  group: JSON
+  countAll: Int
+  count: settings_social_link_aggregated_count
+  countDistinct: settings_social_link_aggregated_count
+  avg: settings_social_link_aggregated_fields
+  sum: settings_social_link_aggregated_fields
+  avgDistinct: settings_social_link_aggregated_fields
+  sumDistinct: settings_social_link_aggregated_fields
+  min: settings_social_link_aggregated_fields
+  max: settings_social_link_aggregated_fields
+}
+
+type settings_social_link_aggregated_count {
+  id: Int
+  settings_id: Int
+  social_link_id: Int
+  sort: Int
+}
+
+type settings_social_link_aggregated_fields {
+  id: Float
+  settings_id: Float
+  social_link_id: Float
+  sort: Float
+}
+
+type settings_social_link_mutated {
+  key: ID!
+  event: EventEnum
+  data: settings_social_link
+}
+
+type social_link {
+  id: ID!
+  icon: String!
+  link(filter: abstract_link_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): abstract_link
+  label: String!
+}
+
+type social_link_aggregated {
+  group: JSON
+  countAll: Int
+  count: social_link_aggregated_count
+  countDistinct: social_link_aggregated_count
+  avg: social_link_aggregated_fields
+  sum: social_link_aggregated_fields
+  avgDistinct: social_link_aggregated_fields
+  sumDistinct: social_link_aggregated_fields
+  min: social_link_aggregated_fields
+  max: social_link_aggregated_fields
+}
+
+type social_link_aggregated_count {
+  id: Int
+  icon: Int
+  link: Int
+  label: Int
+}
+
+type social_link_aggregated_fields {
+  id: Float
+  link: Float
+}
+
+type social_link_mutated {
+  key: ID!
+  event: EventEnum
+  data: social_link
+}
+
+"""
+"""
+type version_abstract_link {
+  id: ID!
+  type: String
+  raw_url: String
+  page: JSON
+}
+
+"""
+"""
+type version_block_cards_grid {
+  id: ID!
+  title: String
+  items: JSON
+  items_func: count_functions
+}
+
+"""
+"""
+type version_block_cards_grid_item {
+  id: ID!
+  title: String!
+  description: String!
+  image: JSON
+  link: JSON
+  block_cards_grid_id: JSON
+  sort: Int
+}
+
+"""
+"""
+type version_block_faq {
+  id: ID!
+  title: String
+  items: JSON
+  items_func: count_functions
+}
+
+"""
+"""
+type version_block_faq_item {
+  id: ID!
+  question: String
+  answer: String
+  block_faq_id: JSON
+  sort: Int
+}
+
+"""
+"""
+type version_block_hero {
+  id: ID!
+  sup_title: String
+  title: String
+  content: String
+  image: JSON
+  show_search_bar: Boolean
+  buttons: JSON
+  buttons_func: count_functions
+}
+
+"""
+"""
+type version_block_hero_button {
+  id: ID!
+  block_hero_id: JSON
+  button_id: JSON
+  sort: Int
+}
+
+"""
+"""
+type version_block_list_image {
+  id: ID!
+  title: String!
+  content_1: String
+  content_2: String
+  direction: String
+  image: JSON
+  items: JSON
+  items_func: count_functions
+}
+
+"""
+"""
+type version_block_list_image_item {
+  id: ID!
+  title: String!
+  description: String!
+  sort: Int
+  block_list_image_id: JSON
+  icon: String
+}
+
+"""
+"""
+type version_block_split_banner {
+  id: ID!
+  direction: String
+  title: String!
+  content: String
+  image: JSON
+  buttons: JSON
+  buttons_func: count_functions
+}
+
+"""
+"""
+type version_block_split_banner_button {
+  id: ID!
+  block_split_banner_id: JSON
+  button_id: JSON
+  sort: Int
+}
+
+"""
+"""
+type version_block_text_cards {
+  id: ID!
+  title: String!
+  content: String
+  buttons: JSON
+  buttons_func: count_functions
+  items: JSON
+  items_func: count_functions
+}
+
+"""
+"""
+type version_block_text_cards_button {
+  id: ID!
+  block_text_cards_id: JSON
+  button_id: JSON
+  sort: Int
+}
+
+"""
+"""
+type version_block_text_cards_item {
+  id: ID!
+  title: String!
+  description: String!
+  link: JSON
+  block_text_cards_id: JSON
+  sort: Int
+}
+
+"""
+"""
+type version_button {
+  id: ID!
+  label: String
+  link: JSON
+  appearance: String
+  icon_left: String
+  icon_right: String
+}
+
+"""
+"""
+type version_languages {
+  code: ID!
+  name: String
+  direction: String
+}
+
+"""
+"""
+type version_link_with_icon {
+  id: ID!
+  label: String!
+  link: JSON
+  icon_left: String
+  icon_right: String
+}
+
+"""
+"""
+type version_pages {
+  id: ID!
+  status: String
+  date_created: Date
+  date_created_func: datetime_functions
+  date_updated: Date
+  date_updated_func: datetime_functions
+  use_as_homepage: Boolean
+  parent: JSON
+  translations: JSON
+  translations_func: count_functions
+}
+
+"""
+"""
+type version_pages_translations {
+  id: ID!
+  pages_id: JSON
+  languages_code: JSON
+  slug: String
+  title: String
+  seo: JSON
+  seo_func: count_functions
+  blocks: JSON
+  blocks_func: count_functions
+}
+
+"""
+"""
+type version_pages_translations_blocks {
+  id: ID!
+  pages_translations_id: JSON
+  item: String
+  sort: Int
+  collection: String
+}
+
+"""
+"""
+type version_settings {
+  id: ID!
+  logo: JSON
+  favicon: JSON
+  robots_txt: String
+  llms_txt: String
+  header_translations: JSON
+  header_translations_func: count_functions
+  seo_translations: JSON
+  seo_translations_func: count_functions
+  footer_translations: JSON
+  footer_translations_func: count_functions
+  social_links: JSON
+  social_links_func: count_functions
+}
+
+"""
+"""
+type version_settings_footer_translations {
+  id: ID!
+  settings_id: JSON
+  languages_code: JSON
+  column1_title: String!
+  column1_content: String
+  column2_title: String!
+  column3_title: String!
+  copyright: String
+  column1_links: JSON
+  column1_links_func: count_functions
+  column2_links: JSON
+  column2_links_func: count_functions
+  column3_links: JSON
+  column3_links_func: count_functions
+  policies_links: JSON
+  policies_links_func: count_functions
+}
+
+"""
+"""
+type version_settings_footer_translations_link_with_icon {
+  id: ID!
+  settings_footer_translations_id: JSON
+  link_with_icon_id: JSON
+  sort: Int
+}
+
+"""
+"""
+type version_settings_footer_translations_link_with_icon_1 {
+  id: ID!
+  settings_footer_translations_id: JSON
+  link_with_icon_id: JSON
+  sort: Int
+}
+
+"""
+"""
+type version_settings_footer_translations_link_with_icon_2 {
+  id: ID!
+  settings_footer_translations_id: JSON
+  link_with_icon_id: JSON
+  sort: Int
+}
+
+"""
+"""
+type version_settings_footer_translations_link_with_icon_3 {
+  id: ID!
+  settings_footer_translations_id: JSON
+  link_with_icon_id: JSON
+  sort: Int
+}
+
+"""
+"""
+type version_settings_header_translations {
+  id: ID!
+  settings_id: JSON
+  languages_code: JSON
+}
+
+"""
+"""
+type version_settings_seo_translations {
+  id: ID!
+  settings_id: JSON
+  languages_code: JSON
+  seo: JSON
+  seo_func: count_functions
+}
+
+"""
+"""
+type version_settings_social_link {
+  id: ID!
+  settings_id: JSON
+  social_link_id: JSON
+  sort: Int
+}
+
+"""
+"""
+type version_social_link {
+  id: ID!
+  icon: String!
+  link: JSON
+  label: String!
+}
+
+input abstract_link_filter {
+  id: number_filter_operators
+  type: string_filter_operators
+  raw_url: string_filter_operators
+  page: pages_filter
+  _and: [abstract_link_filter]
+  _or: [abstract_link_filter]
+}
+
+input big_int_filter_operators {
+  _eq: GraphQLBigInt
+  _neq: GraphQLBigInt
+  _in: [GraphQLBigInt]
+  _nin: [GraphQLBigInt]
+  _gt: GraphQLBigInt
+  _gte: GraphQLBigInt
+  _lt: GraphQLBigInt
+  _lte: GraphQLBigInt
+  _null: Boolean
+  _nnull: Boolean
+  _between: [GraphQLBigInt]
+  _nbetween: [GraphQLBigInt]
+}
+
+input block_cards_grid_filter {
+  id: number_filter_operators
+  title: string_filter_operators
+  items: block_cards_grid_item_quantifier_filter
+  items_func: count_function_filter_operators
+  _and: [block_cards_grid_filter]
+  _or: [block_cards_grid_filter]
+}
+
+input block_cards_grid_item_filter {
+  id: number_filter_operators
+  title: string_filter_operators
+  description: string_filter_operators
+  image: directus_files_filter
+  link: abstract_link_filter
+  block_cards_grid_id: block_cards_grid_filter
+  sort: number_filter_operators
+  _and: [block_cards_grid_item_filter]
+  _or: [block_cards_grid_item_filter]
+}
+
+"""
+"""
+input block_cards_grid_item_quantifier_filter {
+  id: number_filter_operators
+  title: string_filter_operators
+  description: string_filter_operators
+  image: directus_files_filter
+  link: abstract_link_filter
+  block_cards_grid_id: block_cards_grid_filter
+  sort: number_filter_operators
+  _and: [block_cards_grid_item_filter]
+  _or: [block_cards_grid_item_filter]
+  _some: block_cards_grid_item_filter
+  _none: block_cards_grid_item_filter
+}
+
+input block_faq_filter {
+  id: number_filter_operators
+  title: string_filter_operators
+  items: block_faq_item_quantifier_filter
+  items_func: count_function_filter_operators
+  _and: [block_faq_filter]
+  _or: [block_faq_filter]
+}
+
+input block_faq_item_filter {
+  id: number_filter_operators
+  question: string_filter_operators
+  answer: string_filter_operators
+  block_faq_id: block_faq_filter
+  sort: number_filter_operators
+  _and: [block_faq_item_filter]
+  _or: [block_faq_item_filter]
+}
+
+"""
+"""
+input block_faq_item_quantifier_filter {
+  id: number_filter_operators
+  question: string_filter_operators
+  answer: string_filter_operators
+  block_faq_id: block_faq_filter
+  sort: number_filter_operators
+  _and: [block_faq_item_filter]
+  _or: [block_faq_item_filter]
+  _some: block_faq_item_filter
+  _none: block_faq_item_filter
+}
+
+input block_hero_button_filter {
+  id: number_filter_operators
+  block_hero_id: block_hero_filter
+  button_id: button_filter
+  sort: number_filter_operators
+  _and: [block_hero_button_filter]
+  _or: [block_hero_button_filter]
+}
+
+"""
+"""
+input block_hero_button_quantifier_filter {
+  id: number_filter_operators
+  block_hero_id: block_hero_filter
+  button_id: button_filter
+  sort: number_filter_operators
+  _and: [block_hero_button_filter]
+  _or: [block_hero_button_filter]
+  _some: block_hero_button_filter
+  _none: block_hero_button_filter
+}
+
+input block_hero_filter {
+  id: number_filter_operators
+  sup_title: string_filter_operators
+  title: string_filter_operators
+  content: string_filter_operators
+  image: directus_files_filter
+  show_search_bar: boolean_filter_operators
+  buttons: block_hero_button_quantifier_filter
+  buttons_func: count_function_filter_operators
+  _and: [block_hero_filter]
+  _or: [block_hero_filter]
+}
+
+input block_list_image_filter {
+  id: number_filter_operators
+  title: string_filter_operators
+  content_1: string_filter_operators
+  content_2: string_filter_operators
+  direction: string_filter_operators
+  image: directus_files_filter
+  items: block_list_image_item_quantifier_filter
+  items_func: count_function_filter_operators
+  _and: [block_list_image_filter]
+  _or: [block_list_image_filter]
+}
+
+input block_list_image_item_filter {
+  id: number_filter_operators
+  title: string_filter_operators
+  description: string_filter_operators
+  sort: number_filter_operators
+  block_list_image_id: block_list_image_filter
+  icon: string_filter_operators
+  _and: [block_list_image_item_filter]
+  _or: [block_list_image_item_filter]
+}
+
+"""
+"""
+input block_list_image_item_quantifier_filter {
+  id: number_filter_operators
+  title: string_filter_operators
+  description: string_filter_operators
+  sort: number_filter_operators
+  block_list_image_id: block_list_image_filter
+  icon: string_filter_operators
+  _and: [block_list_image_item_filter]
+  _or: [block_list_image_item_filter]
+  _some: block_list_image_item_filter
+  _none: block_list_image_item_filter
+}
+
+input block_split_banner_button_filter {
+  id: number_filter_operators
+  block_split_banner_id: block_split_banner_filter
+  button_id: button_filter
+  sort: number_filter_operators
+  _and: [block_split_banner_button_filter]
+  _or: [block_split_banner_button_filter]
+}
+
+"""
+"""
+input block_split_banner_button_quantifier_filter {
+  id: number_filter_operators
+  block_split_banner_id: block_split_banner_filter
+  button_id: button_filter
+  sort: number_filter_operators
+  _and: [block_split_banner_button_filter]
+  _or: [block_split_banner_button_filter]
+  _some: block_split_banner_button_filter
+  _none: block_split_banner_button_filter
+}
+
+input block_split_banner_filter {
+  id: number_filter_operators
+  direction: string_filter_operators
+  title: string_filter_operators
+  content: string_filter_operators
+  image: directus_files_filter
+  buttons: block_split_banner_button_quantifier_filter
+  buttons_func: count_function_filter_operators
+  _and: [block_split_banner_filter]
+  _or: [block_split_banner_filter]
+}
+
+input block_text_cards_button_filter {
+  id: number_filter_operators
+  block_text_cards_id: block_text_cards_filter
+  button_id: button_filter
+  sort: number_filter_operators
+  _and: [block_text_cards_button_filter]
+  _or: [block_text_cards_button_filter]
+}
+
+"""
+"""
+input block_text_cards_button_quantifier_filter {
+  id: number_filter_operators
+  block_text_cards_id: block_text_cards_filter
+  button_id: button_filter
+  sort: number_filter_operators
+  _and: [block_text_cards_button_filter]
+  _or: [block_text_cards_button_filter]
+  _some: block_text_cards_button_filter
+  _none: block_text_cards_button_filter
+}
+
+input block_text_cards_filter {
+  id: number_filter_operators
+  title: string_filter_operators
+  content: string_filter_operators
+  buttons: block_text_cards_button_quantifier_filter
+  buttons_func: count_function_filter_operators
+  items: block_text_cards_item_quantifier_filter
+  items_func: count_function_filter_operators
+  _and: [block_text_cards_filter]
+  _or: [block_text_cards_filter]
+}
+
+input block_text_cards_item_filter {
+  id: number_filter_operators
+  title: string_filter_operators
+  description: string_filter_operators
+  link: abstract_link_filter
+  block_text_cards_id: block_text_cards_filter
+  sort: number_filter_operators
+  _and: [block_text_cards_item_filter]
+  _or: [block_text_cards_item_filter]
+}
+
+"""
+"""
+input block_text_cards_item_quantifier_filter {
+  id: number_filter_operators
+  title: string_filter_operators
+  description: string_filter_operators
+  link: abstract_link_filter
+  block_text_cards_id: block_text_cards_filter
+  sort: number_filter_operators
+  _and: [block_text_cards_item_filter]
+  _or: [block_text_cards_item_filter]
+  _some: block_text_cards_item_filter
+  _none: block_text_cards_item_filter
+}
+
+input boolean_filter_operators {
+  _eq: Boolean
+  _neq: Boolean
+  _null: Boolean
+  _nnull: Boolean
+}
+
+input button_filter {
+  id: number_filter_operators
+  label: string_filter_operators
+  link: abstract_link_filter
+  appearance: string_filter_operators
+  icon_left: string_filter_operators
+  icon_right: string_filter_operators
+  _and: [button_filter]
+  _or: [button_filter]
+}
+
+input count_function_filter_operators {
+  count: number_filter_operators
+}
+
+input date_filter_operators {
+  _eq: String
+  _neq: String
+  _gt: String
+  _gte: String
+  _lt: String
+  _lte: String
+  _null: Boolean
+  _nnull: Boolean
+  _in: [String]
+  _nin: [String]
+  _between: [GraphQLStringOrFloat]
+  _nbetween: [GraphQLStringOrFloat]
+}
+
+input datetime_function_filter_operators {
+  year: number_filter_operators
+  month: number_filter_operators
+  week: number_filter_operators
+  day: number_filter_operators
+  weekday: number_filter_operators
+  hour: number_filter_operators
+  minute: number_filter_operators
+  second: number_filter_operators
+}
+
+input directus_files_filter {
+  id: id_filter_operators
+  type: string_filter_operators
+  filesize: big_int_filter_operators
+  width: number_filter_operators
+  height: number_filter_operators
+  duration: number_filter_operators
+  _and: [directus_files_filter]
+  _or: [directus_files_filter]
+}
+
+input id_filter_operators {
+  _eq: ID
+  _neq: ID
+  _contains: ID
+  _icontains: ID
+  _ncontains: ID
+  _starts_with: ID
+  _nstarts_with: ID
+  _istarts_with: ID
+  _nistarts_with: ID
+  _ends_with: ID
+  _nends_with: ID
+  _iends_with: ID
+  _niends_with: ID
+  _in: [ID]
+  _nin: [ID]
+  _null: Boolean
+  _nnull: Boolean
+  _empty: Boolean
+  _nempty: Boolean
+}
+
+input languages_filter {
+  code: string_filter_operators
+  name: string_filter_operators
+  direction: string_filter_operators
+  _and: [languages_filter]
+  _or: [languages_filter]
+}
+
+input link_with_icon_filter {
+  id: number_filter_operators
+  label: string_filter_operators
+  link: abstract_link_filter
+  icon_left: string_filter_operators
+  icon_right: string_filter_operators
+  _and: [link_with_icon_filter]
+  _or: [link_with_icon_filter]
+}
+
+input number_filter_operators {
+  _eq: GraphQLStringOrFloat
+  _neq: GraphQLStringOrFloat
+  _in: [GraphQLStringOrFloat]
+  _nin: [GraphQLStringOrFloat]
+  _gt: GraphQLStringOrFloat
+  _gte: GraphQLStringOrFloat
+  _lt: GraphQLStringOrFloat
+  _lte: GraphQLStringOrFloat
+  _null: Boolean
+  _nnull: Boolean
+  _between: [GraphQLStringOrFloat]
+  _nbetween: [GraphQLStringOrFloat]
+}
+
+input pages_filter {
+  id: number_filter_operators
+  status: string_filter_operators
+  date_created: date_filter_operators
+  date_created_func: datetime_function_filter_operators
+  date_updated: date_filter_operators
+  date_updated_func: datetime_function_filter_operators
+  use_as_homepage: boolean_filter_operators
+  parent: pages_filter
+  translations: pages_translations_quantifier_filter
+  translations_func: count_function_filter_operators
+  _and: [pages_filter]
+  _or: [pages_filter]
+}
+
+input pages_translations_blocks_filter {
+  id: number_filter_operators
+  pages_translations_id: pages_translations_filter
+  sort: number_filter_operators
+  collection: string_filter_operators
+  _and: [pages_translations_blocks_filter]
+  _or: [pages_translations_blocks_filter]
+  item__block_faq: block_faq_filter
+  item__block_hero: block_hero_filter
+  item__block_cards_grid: block_cards_grid_filter
+  item__block_text_cards: block_text_cards_filter
+  item__block_list_image: block_list_image_filter
+  item__block_split_banner: block_split_banner_filter
+}
+
+"""
+"""
+input pages_translations_blocks_quantifier_filter {
+  id: number_filter_operators
+  pages_translations_id: pages_translations_filter
+  sort: number_filter_operators
+  collection: string_filter_operators
+  _and: [pages_translations_blocks_filter]
+  _or: [pages_translations_blocks_filter]
+  _some: pages_translations_blocks_filter
+  _none: pages_translations_blocks_filter
+  item__block_faq: block_faq_filter
+  item__block_hero: block_hero_filter
+  item__block_cards_grid: block_cards_grid_filter
+  item__block_text_cards: block_text_cards_filter
+  item__block_list_image: block_list_image_filter
+  item__block_split_banner: block_split_banner_filter
+}
+
+input pages_translations_filter {
+  id: number_filter_operators
+  pages_id: pages_filter
+  languages_code: languages_filter
+  slug: string_filter_operators
+  title: string_filter_operators
+  seo: string_filter_operators
+  seo_func: count_function_filter_operators
+  blocks: pages_translations_blocks_quantifier_filter
+  blocks_func: count_function_filter_operators
+  _and: [pages_translations_filter]
+  _or: [pages_translations_filter]
+}
+
+"""
+"""
+input pages_translations_quantifier_filter {
+  id: number_filter_operators
+  pages_id: pages_filter
+  languages_code: languages_filter
+  slug: string_filter_operators
+  title: string_filter_operators
+  seo: string_filter_operators
+  seo_func: count_function_filter_operators
+  blocks: pages_translations_blocks_quantifier_filter
+  blocks_func: count_function_filter_operators
+  _and: [pages_translations_filter]
+  _or: [pages_translations_filter]
+  _some: pages_translations_filter
+  _none: pages_translations_filter
+}
+
+input settings_filter {
+  id: number_filter_operators
+  logo: directus_files_filter
+  favicon: directus_files_filter
+  robots_txt: string_filter_operators
+  llms_txt: string_filter_operators
+  header_translations: settings_header_translations_quantifier_filter
+  header_translations_func: count_function_filter_operators
+  seo_translations: settings_seo_translations_quantifier_filter
+  seo_translations_func: count_function_filter_operators
+  footer_translations: settings_footer_translations_quantifier_filter
+  footer_translations_func: count_function_filter_operators
+  social_links: settings_social_link_quantifier_filter
+  social_links_func: count_function_filter_operators
+  _and: [settings_filter]
+  _or: [settings_filter]
+}
+
+input settings_footer_translations_filter {
+  id: number_filter_operators
+  settings_id: settings_filter
+  languages_code: languages_filter
+  column1_title: string_filter_operators
+  column1_content: string_filter_operators
+  column2_title: string_filter_operators
+  column3_title: string_filter_operators
+  copyright: string_filter_operators
+  column1_links: settings_footer_translations_link_with_icon_quantifier_filter
+  column1_links_func: count_function_filter_operators
+  column2_links: settings_footer_translations_link_with_icon_1_quantifier_filter
+  column2_links_func: count_function_filter_operators
+  column3_links: settings_footer_translations_link_with_icon_2_quantifier_filter
+  column3_links_func: count_function_filter_operators
+  policies_links: settings_footer_translations_link_with_icon_3_quantifier_filter
+  policies_links_func: count_function_filter_operators
+  _and: [settings_footer_translations_filter]
+  _or: [settings_footer_translations_filter]
+}
+
+input settings_footer_translations_link_with_icon_1_filter {
+  id: number_filter_operators
+  settings_footer_translations_id: settings_footer_translations_filter
+  link_with_icon_id: link_with_icon_filter
+  sort: number_filter_operators
+  _and: [settings_footer_translations_link_with_icon_1_filter]
+  _or: [settings_footer_translations_link_with_icon_1_filter]
+}
+
+"""
+"""
+input settings_footer_translations_link_with_icon_1_quantifier_filter {
+  id: number_filter_operators
+  settings_footer_translations_id: settings_footer_translations_filter
+  link_with_icon_id: link_with_icon_filter
+  sort: number_filter_operators
+  _and: [settings_footer_translations_link_with_icon_1_filter]
+  _or: [settings_footer_translations_link_with_icon_1_filter]
+  _some: settings_footer_translations_link_with_icon_1_filter
+  _none: settings_footer_translations_link_with_icon_1_filter
+}
+
+input settings_footer_translations_link_with_icon_2_filter {
+  id: number_filter_operators
+  settings_footer_translations_id: settings_footer_translations_filter
+  link_with_icon_id: link_with_icon_filter
+  sort: number_filter_operators
+  _and: [settings_footer_translations_link_with_icon_2_filter]
+  _or: [settings_footer_translations_link_with_icon_2_filter]
+}
+
+"""
+"""
+input settings_footer_translations_link_with_icon_2_quantifier_filter {
+  id: number_filter_operators
+  settings_footer_translations_id: settings_footer_translations_filter
+  link_with_icon_id: link_with_icon_filter
+  sort: number_filter_operators
+  _and: [settings_footer_translations_link_with_icon_2_filter]
+  _or: [settings_footer_translations_link_with_icon_2_filter]
+  _some: settings_footer_translations_link_with_icon_2_filter
+  _none: settings_footer_translations_link_with_icon_2_filter
+}
+
+input settings_footer_translations_link_with_icon_3_filter {
+  id: number_filter_operators
+  settings_footer_translations_id: settings_footer_translations_filter
+  link_with_icon_id: link_with_icon_filter
+  sort: number_filter_operators
+  _and: [settings_footer_translations_link_with_icon_3_filter]
+  _or: [settings_footer_translations_link_with_icon_3_filter]
+}
+
+"""
+"""
+input settings_footer_translations_link_with_icon_3_quantifier_filter {
+  id: number_filter_operators
+  settings_footer_translations_id: settings_footer_translations_filter
+  link_with_icon_id: link_with_icon_filter
+  sort: number_filter_operators
+  _and: [settings_footer_translations_link_with_icon_3_filter]
+  _or: [settings_footer_translations_link_with_icon_3_filter]
+  _some: settings_footer_translations_link_with_icon_3_filter
+  _none: settings_footer_translations_link_with_icon_3_filter
+}
+
+input settings_footer_translations_link_with_icon_filter {
+  id: number_filter_operators
+  settings_footer_translations_id: settings_footer_translations_filter
+  link_with_icon_id: link_with_icon_filter
+  sort: number_filter_operators
+  _and: [settings_footer_translations_link_with_icon_filter]
+  _or: [settings_footer_translations_link_with_icon_filter]
+}
+
+"""
+"""
+input settings_footer_translations_link_with_icon_quantifier_filter {
+  id: number_filter_operators
+  settings_footer_translations_id: settings_footer_translations_filter
+  link_with_icon_id: link_with_icon_filter
+  sort: number_filter_operators
+  _and: [settings_footer_translations_link_with_icon_filter]
+  _or: [settings_footer_translations_link_with_icon_filter]
+  _some: settings_footer_translations_link_with_icon_filter
+  _none: settings_footer_translations_link_with_icon_filter
+}
+
+"""
+"""
+input settings_footer_translations_quantifier_filter {
+  id: number_filter_operators
+  settings_id: settings_filter
+  languages_code: languages_filter
+  column1_title: string_filter_operators
+  column1_content: string_filter_operators
+  column2_title: string_filter_operators
+  column3_title: string_filter_operators
+  copyright: string_filter_operators
+  column1_links: settings_footer_translations_link_with_icon_quantifier_filter
+  column1_links_func: count_function_filter_operators
+  column2_links: settings_footer_translations_link_with_icon_1_quantifier_filter
+  column2_links_func: count_function_filter_operators
+  column3_links: settings_footer_translations_link_with_icon_2_quantifier_filter
+  column3_links_func: count_function_filter_operators
+  policies_links: settings_footer_translations_link_with_icon_3_quantifier_filter
+  policies_links_func: count_function_filter_operators
+  _and: [settings_footer_translations_filter]
+  _or: [settings_footer_translations_filter]
+  _some: settings_footer_translations_filter
+  _none: settings_footer_translations_filter
+}
+
+input settings_header_translations_filter {
+  id: number_filter_operators
+  settings_id: settings_filter
+  languages_code: languages_filter
+  _and: [settings_header_translations_filter]
+  _or: [settings_header_translations_filter]
+}
+
+"""
+"""
+input settings_header_translations_quantifier_filter {
+  id: number_filter_operators
+  settings_id: settings_filter
+  languages_code: languages_filter
+  _and: [settings_header_translations_filter]
+  _or: [settings_header_translations_filter]
+  _some: settings_header_translations_filter
+  _none: settings_header_translations_filter
+}
+
+input settings_seo_translations_filter {
+  id: number_filter_operators
+  settings_id: settings_filter
+  languages_code: languages_filter
+  seo: string_filter_operators
+  seo_func: count_function_filter_operators
+  _and: [settings_seo_translations_filter]
+  _or: [settings_seo_translations_filter]
+}
+
+"""
+"""
+input settings_seo_translations_quantifier_filter {
+  id: number_filter_operators
+  settings_id: settings_filter
+  languages_code: languages_filter
+  seo: string_filter_operators
+  seo_func: count_function_filter_operators
+  _and: [settings_seo_translations_filter]
+  _or: [settings_seo_translations_filter]
+  _some: settings_seo_translations_filter
+  _none: settings_seo_translations_filter
+}
+
+input settings_social_link_filter {
+  id: number_filter_operators
+  settings_id: settings_filter
+  social_link_id: social_link_filter
+  sort: number_filter_operators
+  _and: [settings_social_link_filter]
+  _or: [settings_social_link_filter]
+}
+
+"""
+"""
+input settings_social_link_quantifier_filter {
+  id: number_filter_operators
+  settings_id: settings_filter
+  social_link_id: social_link_filter
+  sort: number_filter_operators
+  _and: [settings_social_link_filter]
+  _or: [settings_social_link_filter]
+  _some: settings_social_link_filter
+  _none: settings_social_link_filter
+}
+
+input social_link_filter {
+  id: number_filter_operators
+  icon: string_filter_operators
+  link: abstract_link_filter
+  label: string_filter_operators
+  _and: [social_link_filter]
+  _or: [social_link_filter]
+}
+
+input string_filter_operators {
+  _eq: String
+  _neq: String
+  _contains: String
+  _icontains: String
+  _ncontains: String
+  _starts_with: String
+  _nstarts_with: String
+  _istarts_with: String
+  _nistarts_with: String
+  _ends_with: String
+  _nends_with: String
+  _iends_with: String
+  _niends_with: String
+  _in: [String]
+  _nin: [String]
+  _null: Boolean
+  _nnull: Boolean
+  _empty: Boolean
+  _nempty: Boolean
+}

@@ -5,6 +5,8 @@ coverage/
 .next/
 storybook-static/
 styled-system/
+apps/web/src/infra/directus/generated/
+apps/web/src/infra/directus/schema.graphql
 out-tsc/
 
 .nx/cache

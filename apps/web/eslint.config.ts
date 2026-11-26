@@ -1,6 +1,36 @@
 import nextPlugin from "@next/eslint-plugin-next";
 import baseConfig from "../../eslint.config";
 
+const figmaImports = {
+  group: ["**/__figma__", "**/__figma__/**", "**/*.figma"],
+};
+
+const directusImports = {
+  group: ["@/infra/directus", "@/infra/directus/**", "**/directus", "**/directus/**"],
+  message: "Only directus-* files, src/bootstrap and src/app/api/graphql may import infra/directus.",
+};
+
+const graphqlClientImports = {
+  group: ["@apollo/*", "@apollo/*/**", "graphql/**", "@graphql-typed-document-node/*"],
+  message: "Only src/infra/graphql and directus-* files may import Apollo and GraphQL packages.",
+};
+
+const graphqlPackage = {
+  name: "graphql",
+  message: graphqlClientImports.message,
+};
+
+const restrictImports = (files: string[], patterns: object[]) => ({
+  files,
+  ignores: ["**/*.stories.tsx"],
+  rules: {
+    "no-restricted-imports": [
+      "error",
+      { patterns, paths: patterns.includes(graphqlClientImports) ? [graphqlPackage] : [] },
+    ],
+  },
+});
+
 export default [
   ...baseConfig,
   {
@@ -28,5 +58,18 @@ export default [
       "@typescript-eslint/no-namespace": "off",
     },
   },
-  { ignores: [".next/**", "next-env.d.ts"] },
+  restrictImports(["src/**/*.ts", "src/**/*.tsx"], [figmaImports, directusImports, graphqlClientImports]),
+  restrictImports(["src/infra/graphql/**/*.ts", "src/infra/graphql/**/*.tsx"], [figmaImports, directusImports]),
+  restrictImports(["src/**/directus-*.ts", "src/**/directus-*.tsx"], [figmaImports]),
+  restrictImports(
+    [
+      "src/infra/directus/**/*.ts",
+      "src/infra/directus/**/*.tsx",
+      "src/bootstrap/**/*.ts",
+      "src/bootstrap/**/*.tsx",
+      "src/app/api/graphql/**/*.ts",
+    ],
+    [figmaImports, graphqlClientImports],
+  ),
+  { ignores: [".next/**", "next-env.d.ts", "src/infra/directus/generated/**"] },
 ];

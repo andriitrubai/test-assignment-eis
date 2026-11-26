@@ -1,0 +1,41 @@
+import { afterEach, describe, expect, it, vi } from "vitest";
+
+import { serverEnv } from "./env.server";
+
+afterEach(() => {
+  vi.unstubAllEnvs();
+});
+
+describe("serverEnv", () => {
+  it("reads a variable when the property is accessed", () => {
+    vi.stubEnv("DIRECTUS_URL", "http://cms:8055");
+    expect(serverEnv.directusUrl.origin).toBe("http://cms:8055");
+
+    vi.stubEnv("DIRECTUS_URL", "http://other:8055");
+    expect(serverEnv.directusUrl.origin).toBe("http://other:8055");
+  });
+
+  it("requires DIRECTUS_URL", () => {
+    vi.stubEnv("DIRECTUS_URL", "");
+
+    expect(() => serverEnv.directusUrl).toThrow("DIRECTUS_URL is required but not set");
+  });
+
+  it("requires WEB_PUBLIC_URL", () => {
+    vi.stubEnv("WEB_PUBLIC_URL", "");
+
+    expect(() => serverEnv.webPublicUrl).toThrow("WEB_PUBLIC_URL is required but not set");
+  });
+
+  it("rejects a malformed web URL", () => {
+    vi.stubEnv("WEB_PUBLIC_URL", "localhost");
+
+    expect(() => serverEnv.webPublicUrl).toThrow("WEB_PUBLIC_URL must be an absolute URL");
+  });
+
+  it("requires the revalidation secret", () => {
+    vi.stubEnv("REVALIDATE_SECRET", "");
+
+    expect(() => serverEnv.revalidateSecret).toThrow("REVALIDATE_SECRET is required but not set");
+  });
+});

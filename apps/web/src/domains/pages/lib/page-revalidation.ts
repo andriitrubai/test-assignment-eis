@@ -1,0 +1,41 @@
+import { hasLocale } from "next-intl";
+
+import type { PageRevalidationTarget } from "../models/page-revalidation.model";
+import type { Locale } from "next-intl";
+
+const maxPathLength = 1000;
+
+const isValidPath = (path: string): boolean => {
+  return (
+    path.startsWith("/") &&
+    path.length <= maxPathLength &&
+    !path.includes("//") &&
+    !/[?#\\\s]/.test(path) &&
+    !path.split("/").includes("..") &&
+    !path.split("/").includes(".")
+  );
+};
+
+const normalizePath = (path: string): string => {
+  return path.length > 1 && path.endsWith("/") ? path.slice(0, -1) : path;
+};
+
+export const toPageRevalidationTarget = (input: unknown, locales: readonly Locale[]): PageRevalidationTarget | null => {
+  if (typeof input !== "object" || input === null || !("locale" in input) || !("path" in input)) {
+    return null;
+  }
+
+  const { locale, path } = input;
+
+  if (!hasLocale(locales, locale) || typeof path !== "string" || !isValidPath(path)) {
+    return null;
+  }
+
+  const normalized = normalizePath(path);
+
+  return {
+    locale,
+    path: normalized,
+    routePath: normalized === "/" ? `/${locale}` : `/${locale}${normalized}`,
+  };
+};

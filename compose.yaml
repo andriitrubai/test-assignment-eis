@@ -48,7 +48,7 @@ services:
       start_period: 30s
 
   web:
-    build:
+    build: &web-build
       context: .
       dockerfile: apps/web/Dockerfile
       args:
@@ -61,12 +61,23 @@ services:
     environment:
       DIRECTUS_URL: http://cms:8055
       WEB_PUBLIC_URL: ${WEB_PUBLIC_URL:-http://localhost:3000}
+      REVALIDATE_SECRET: ${REVALIDATE_SECRET:-local-development-revalidate-secret}
     healthcheck:
       test: ["CMD-SHELL", "wget --spider -q http://127.0.0.1:3000/ || exit 1"]
       interval: 10s
       timeout: 5s
       retries: 10
       start_period: 10s
+
+  web-warmup:
+    build: *web-build
+    depends_on:
+      web:
+        condition: service_healthy
+    environment:
+      WARMUP_ORIGIN: http://web:3000
+    command: ["node", "apps/web/scripts/warmup.mjs"]
+    restart: "no"
 
   storybook:
     build:

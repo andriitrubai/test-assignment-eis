@@ -4,7 +4,6 @@ type CatalogLoaders<Shape> = { [Namespace in keyof Shape]: () => Promise<{ defau
 
 const defaultCatalog = {
   app: () => import("@/assets/locales/et/app.json"),
-  landing: () => import("@/assets/locales/et/landing.json"),
 };
 
 export type CatalogMessages = {
@@ -17,7 +16,6 @@ const catalogs: Record<Locale, CatalogLoaders<CatalogMessages>> = {
   et: defaultCatalog,
   en: {
     app: () => import("@/assets/locales/en/app.json"),
-    landing: () => import("@/assets/locales/en/landing.json"),
   },
 };
 

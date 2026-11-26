@@ -9,8 +9,9 @@ export type FigmaThresholds = {
 };
 
 export type FigmaComparisonOptions<TStory extends string> = {
-  story: TStory;
+  story: TStory | ((props: Record<string, string>) => TStory);
   args: (props: Record<string, string>) => Record<string, unknown> | null;
+  exclude?: (props: Record<string, string>) => string | undefined;
   interaction?: (props: Record<string, string>) => FigmaInteraction | undefined;
   target?: string;
   viewport?: (props: Record<string, string>) => number | undefined;

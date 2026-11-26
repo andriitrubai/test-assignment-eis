@@ -10,7 +10,7 @@ const locales: readonly Locale[] = ["et", "en"];
 const home: PageNode = {
   id: "1",
   parentId: null,
-  isHomepage: true,
+  type: "home",
   updatedAt: null,
   translations: {
     et: { title: "Avaleht", slug: "ettevote-eestis" },
@@ -21,7 +21,7 @@ const home: PageNode = {
 const services: PageNode = {
   id: "2",
   parentId: null,
-  isHomepage: false,
+  type: "regular_page",
   updatedAt: null,
   translations: {
     et: { title: "Teenused", slug: "teenused" },
@@ -32,7 +32,7 @@ const services: PageNode = {
 const grants: PageNode = {
   id: "3",
   parentId: "2",
-  isHomepage: false,
+  type: "regular_page",
   updatedAt: null,
   translations: {
     et: { title: "Toetused", slug: "toetused" },
@@ -69,6 +69,29 @@ describe("buildPageIndex", () => {
     const child: PageNode = { ...services, parentId: "1" };
 
     expect(buildPageIndex([home, child], locales).find("en", "/services")?.id).toBe("2");
+  });
+
+  it("builds the path of a service page under a regular page", () => {
+    const service: PageNode = { ...grants, type: "service_page" };
+    const index = buildPageIndex([home, services, service], locales);
+
+    expect(index.find("en", "/services/grants")?.id).toBe("3");
+  });
+
+  it("puts only the first homepage at the root and gives the others and their children no path", () => {
+    const secondHome: PageNode = {
+      ...home,
+      id: "7",
+      translations: { en: { title: "Second home", slug: "second-home" } },
+    };
+    const child: PageNode = { ...services, parentId: "7" };
+    const index = buildPageIndex([home, secondHome, child], locales);
+
+    expect(index.find("en", "/")?.id).toBe("1");
+    expect(index.find("en", "/second-home")).toBeNull();
+    expect(index.find("en", "/services")).toBeNull();
+    expect(index.findRedirect("en", "/second-home")).toBeNull();
+    expect(index.pages.map((page) => page.id)).toEqual(["1"]);
   });
 
   it("does not find a path of another locale", () => {

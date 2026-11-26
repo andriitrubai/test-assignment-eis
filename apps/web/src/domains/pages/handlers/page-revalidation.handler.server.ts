@@ -6,9 +6,9 @@ import { serverEnv } from "@/infra/env/index.server";
 import { routing } from "@/infra/routing";
 import { isSecretEqual } from "@/shared/lib/secret/index.server";
 
-import { toPageRevalidationTarget } from "../lib/page-revalidation";
+import { isSiteRevalidationRequest, toPageRevalidationTarget } from "../lib/page-revalidation";
 
-import type { PageRevalidationCheck } from "../models/page-revalidation.model";
+import type { PageRevalidationCheck, SiteRevalidationCheck } from "../models/page-revalidation.model";
 
 export const pageRevalidationSecretHeader = "x-revalidate-secret";
 
@@ -24,31 +24,51 @@ const readJson = async (request: Request): Promise<unknown> => {
   }
 };
 
-const runCheck = async (check: PageRevalidationCheck, target: Parameters<PageRevalidationCheck>[0]) => {
+const runCheck = async (check: () => Promise<string | null>) => {
   try {
-    const problem = await check(target);
+    const problem = await check();
 
     return problem === null ? null : toErrorResponse(422, problem);
   } catch {
-    return toErrorResponse(502, "The page could not be checked, so its cache is left as it is");
+    return toErrorResponse(502, "The content could not be checked, so the cache is left as it is");
   }
 };
 
-const passCheck: PageRevalidationCheck = () => Promise.resolve(null);
+const passCheck = () => Promise.resolve(null);
 
-export const createPageRevalidationHandler = (check: PageRevalidationCheck = passCheck) => {
+export const createPageRevalidationHandler = (
+  check: PageRevalidationCheck = passCheck,
+  checkSite: SiteRevalidationCheck = passCheck,
+) => {
   return async (request: Request): Promise<Response> => {
     if (!isSecretEqual(request.headers.get(pageRevalidationSecretHeader), serverEnv.revalidateSecret)) {
       return toErrorResponse(401, "The revalidation secret is missing or wrong");
     }
 
-    const target = toPageRevalidationTarget(await readJson(request), routing.locales);
+    const body = await readJson(request);
 
-    if (target === null) {
-      return toErrorResponse(400, 'The body must be JSON with a known "locale" and a "path" that starts with "/"');
+    if (isSiteRevalidationRequest(body)) {
+      const siteFailure = await runCheck(checkSite);
+
+      if (siteFailure !== null) {
+        return siteFailure;
+      }
+
+      revalidatePath("/", "layout");
+
+      return Response.json({ revalidated: true, scope: "site" });
     }
 
-    const failure = await runCheck(check, target);
+    const target = toPageRevalidationTarget(body, routing.locales);
+
+    if (target === null) {
+      return toErrorResponse(
+        400,
+        'The body must be JSON with "scope": "site", or with a known "locale" and a "path" that starts with "/"',
+      );
+    }
+
+    const failure = await runCheck(() => check(target));
 
     if (failure !== null) {
       return failure;

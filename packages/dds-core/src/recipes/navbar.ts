@@ -109,6 +109,8 @@ export const navbar = defineSlotRecipe({
       gap: "4",
       paddingTop: "4",
       paddingInline: "layout.page-padding-x.extended",
+      pointerEvents: "none",
+      "& > *": { pointerEvents: "auto" },
       animationName: "panel-in",
       animationDuration: "200ms",
       animationTimingFunction: "ease-out",

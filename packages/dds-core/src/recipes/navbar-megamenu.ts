@@ -8,7 +8,8 @@ export const navbarMegamenu = defineSlotRecipe({
   base: {
     root: {
       display: "grid",
-      gridTemplateColumns: "repeat(3, minmax(0, 1fr))",
+      gridAutoFlow: "column",
+      gridAutoColumns: "minmax(0, 1fr)",
       gap: "layout.stack-gap.md",
       width: "100%",
       maxWidth: "layout.content-max-width.extended",

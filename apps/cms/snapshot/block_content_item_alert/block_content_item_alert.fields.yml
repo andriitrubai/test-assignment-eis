@@ -124,8 +124,6 @@ fields:
           - blockquote
           - customLink
           - unlink
-          - customImage
-          - customMedia
           - code
       readonly: false
       required: false

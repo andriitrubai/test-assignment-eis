@@ -104,8 +104,6 @@ fields:
           - removeformat
           - blockquote
           - customLink
-          - customImage
-          - customMedia
           - code
       readonly: false
       required: true

@@ -102,8 +102,6 @@ fields:
           - removeformat
           - customLink
           - unlink
-          - customImage
-          - customMedia
           - code
       readonly: false
       required: false
@@ -154,8 +152,6 @@ fields:
           - removeformat
           - customLink
           - unlink
-          - customImage
-          - customMedia
           - code
       readonly: false
       required: false

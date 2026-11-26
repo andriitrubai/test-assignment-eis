@@ -27,7 +27,7 @@ export interface BlockAttachmentsEntity {
   files: number[] | BlockAttachmentsFilesEntity[];
   id: number;
   links: number[] | BlockAttachmentsLabeledLinkEntity[];
-  title: string | null;
+  title: string;
 }
 
 export interface BlockAttachmentsFilesEntity {
@@ -47,7 +47,7 @@ export interface BlockAttachmentsLabeledLinkEntity {
 export interface BlockCardsGridEntity {
   id: number;
   items: number[] | BlockCardsGridItemEntity[];
-  title: string | null;
+  title: string;
 }
 
 export interface BlockCardsGridItemEntity {
@@ -182,7 +182,7 @@ export interface BlockHeroEntity {
   image: string | DirectusFilesEntity | null;
   show_search_bar: boolean | null;
   sup_title: string | null;
-  title: string | null;
+  title: string;
 }
 
 export interface BlockHeroButtonEntity {
@@ -212,7 +212,7 @@ export interface BlockHeroWithNumbersEntity {
   id: number;
   image: string | DirectusFilesEntity | null;
   items: number[] | BlockHeroWithNumbersItemEntity[];
-  title: string | null;
+  title: string;
 }
 
 export interface BlockHeroWithNumbersButtonEntity {

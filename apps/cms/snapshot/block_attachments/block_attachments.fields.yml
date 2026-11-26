@@ -47,7 +47,7 @@ fields:
       conditions: null
       display: related-values
       display_options:
-        template: null
+        template: "{{directus_files_id.$thumbnail}} {{directus_files_id.title}}"
       field: files
       group: null
       hidden: false
@@ -124,7 +124,7 @@ fields:
       max_length: 255
       numeric_precision: null
       numeric_scale: null
-      is_nullable: true
+      is_nullable: false
       is_unique: false
       is_indexed: false
       is_primary_key: false
@@ -156,8 +156,6 @@ fields:
           - removeformat
           - customLink
           - unlink
-          - customImage
-          - customMedia
           - code
       readonly: false
       required: false

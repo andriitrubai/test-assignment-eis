@@ -15,7 +15,7 @@ export const TypographyText = createTextComponent<TypographyTextProps>()({
           uppercase,
           color,
           align,
-          lineClamp: lineClamp ? (`${lineClamp}` as const) : undefined,
+          lineClamp,
         }),
         className,
       )}

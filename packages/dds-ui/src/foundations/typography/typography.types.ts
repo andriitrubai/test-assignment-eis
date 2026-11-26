@@ -1,27 +1,20 @@
 import type {
   TypographyDisplayVariantProps,
   TypographyHeadingVariantProps,
+  TypographyTextVariant,
   TypographyTextVariantProps,
 } from "@eis/dds-core/recipes";
+import type { ConditionalValue } from "@eis/dds-core/types";
 
-export type TypographyLineClamp = 1 | 2 | 3 | 4;
+export type TypographyDisplayProps = TypographyDisplayVariantProps;
 
-export type TypographyDisplayProps = Omit<TypographyDisplayVariantProps, "lineClamp"> & {
-  lineClamp?: TypographyLineClamp;
-};
+export type TypographyHeadingProps = TypographyHeadingVariantProps;
 
-export type TypographyHeadingProps = Omit<TypographyHeadingVariantProps, "lineClamp"> & {
-  lineClamp?: TypographyLineClamp;
-};
-
-export type TypographyTextSize = NonNullable<TypographyTextVariantProps["size"]>;
-
-export type TypographyTextUppercaseSize = Extract<TypographyTextSize, "sm" | "xs" | "xxs">;
-
-export type TypographyTextCasingProps =
-  { size?: TypographyTextSize; uppercase?: false } | { size: TypographyTextUppercaseSize; uppercase: true };
-
-export type TypographyTextProps = Omit<TypographyTextVariantProps, "size" | "uppercase" | "lineClamp"> &
-  TypographyTextCasingProps & {
-    lineClamp?: TypographyLineClamp;
-  };
+export type TypographyTextProps = Omit<TypographyTextVariantProps, "size" | "uppercase"> &
+  (
+    | { size?: TypographyTextVariantProps["size"]; uppercase?: false }
+    | {
+        size: ConditionalValue<Extract<NonNullable<TypographyTextVariant["size"]>, "sm" | "xs" | "xxs">>;
+        uppercase: ConditionalValue<boolean>;
+      }
+  );

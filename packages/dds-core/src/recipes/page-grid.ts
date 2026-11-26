@@ -3,6 +3,7 @@ import { defineRecipe } from "@pandacss/dev";
 export const pageGrid = defineRecipe({
   className: "page-grid",
   description: "Page grid from the Figma grid styles: Mobile, Tablet, Desktop, Desktop wide",
+  jsx: ["PageGrid.Root"],
   base: {
     display: "grid",
     gridTemplateColumns: {

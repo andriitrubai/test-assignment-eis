@@ -11,7 +11,8 @@
     "react": "^19.0.0"
   },
   "dependencies": {
-    "@react-factory/create-component": "catalog:"
+    "@react-factory/create-component": "catalog:",
+    "@react-factory/create-context": "catalog:"
   },
   "devDependencies": {
     "@types/react": "catalog:",

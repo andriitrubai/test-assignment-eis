@@ -1,0 +1,36 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "118:2682",
+    "name": "✅ Separator"
+  },
+  "component": {
+    "id": "36277:225220",
+    "name": "Separator - heading",
+    "type": "COMPONENT"
+  },
+  "exportedAt": "2026-11-26T08:47:22.538Z",
+  "scale": 2,
+  "properties": {},
+  "variants": [
+    {
+      "id": "36277:225220",
+      "name": "Separator - heading",
+      "props": {},
+      "file": "36277-225220.png",
+      "width": 1232,
+      "height": 34,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 1232,
+        "height": 34
+      },
+      "image": {
+        "width": 2464,
+        "height": 68
+      }
+    }
+  ]
+}

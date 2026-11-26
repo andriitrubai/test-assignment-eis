@@ -11,6 +11,7 @@ const parts: [source: string, target: string][] = [
   ["packages/dds-core/storybook-static", "core"],
   ["packages/dds-ui/storybook-static", "ui"],
   ["packages/dds-assets/storybook-static", "assets"],
+  ["packages/dds-branding/storybook-static", "branding"],
   ["apps/web/storybook-static", "web"],
 ];
 

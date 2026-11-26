@@ -2,6 +2,7 @@
 
 import { cloneElement, isValidElement, type ReactElement, type ReactNode } from "react";
 import { Button as AriaButton, composeRenderProps } from "react-aria-components";
+import type { Icon } from "@eis/dds-assets";
 import { cx } from "@eis/dds-core/css";
 import { button } from "@eis/dds-core/recipes";
 import { createComponent } from "@eis/dds-utils";
@@ -9,9 +10,9 @@ import { Typography } from "../../foundations";
 import { ButtonSpinner } from "./button-spinner.part";
 import type { ButtonRootProps } from "./button.types";
 
-const iconSizes = { xs: 16, sm: 20, md: 20, lg: 24 } as const satisfies Record<
+const iconSizes = { xs: "16", sm: "20", md: "20", lg: "24" } as const satisfies Record<
   NonNullable<ButtonRootProps["size"]>,
-  number
+  string
 >;
 const labelSizes = { xs: "sm", sm: "sm", md: "base", lg: "xl" } as const satisfies Record<
   NonNullable<ButtonRootProps["size"]>,
@@ -20,7 +21,7 @@ const labelSizes = { xs: "sm", sm: "sm", md: "base", lg: "xl" } as const satisfi
 
 const sized = (icon: ReactNode, size: NonNullable<ButtonRootProps["size"]>): ReactNode => {
   if (!isValidElement(icon)) return icon;
-  return cloneElement(icon as ReactElement<{ size?: number }>, { size: iconSizes[size] });
+  return cloneElement(icon as ReactElement<Pick<Icon.ArrowRight.Props, "size">>, { size: iconSizes[size] });
 };
 
 export const ButtonRoot = createComponent<ButtonRootProps>()({

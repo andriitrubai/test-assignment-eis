@@ -565,7 +565,7 @@ export const Playground: Story = {
         minHeight: "100vh",
         overflow: "hidden",
         background:
-          "linear-gradient(135deg, color-mix(in srgb, var(--colors-ui-brand-main) 12%, white), color-mix(in srgb, var(--colors-ui-brand-main) 4%, white))",
+          "linear-gradient(135deg, color-mix(in srgb, var(--colors-ui-brand-main) 12%, var(--colors-bg-surface)), color-mix(in srgb, var(--colors-ui-brand-main) 4%, var(--colors-bg-surface)))",
       }}
     >
       {blob("6%", 56, 72, "ui-brand-main")}

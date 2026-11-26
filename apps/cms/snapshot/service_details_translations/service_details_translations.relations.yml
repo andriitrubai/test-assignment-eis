@@ -1,0 +1,43 @@
+relations:
+  - collection: service_details_translations
+    field: languages_code
+    related_collection: languages
+    meta:
+      junction_field: service_details_id
+      many_collection: service_details_translations
+      many_field: languages_code
+      one_allowed_collections: null
+      one_collection: languages
+      one_collection_field: null
+      one_deselect_action: nullify
+      one_field: null
+      sort_field: null
+    schema:
+      table: service_details_translations
+      column: languages_code
+      foreign_key_table: languages
+      foreign_key_column: code
+      constraint_name: service_details_translations_languages_code_foreign
+      on_update: NO ACTION
+      on_delete: CASCADE
+  - collection: service_details_translations
+    field: service_details_id
+    related_collection: service_details
+    meta:
+      junction_field: languages_code
+      many_collection: service_details_translations
+      many_field: service_details_id
+      one_allowed_collections: null
+      one_collection: service_details
+      one_collection_field: null
+      one_deselect_action: delete
+      one_field: translations
+      sort_field: null
+    schema:
+      table: service_details_translations
+      column: service_details_id
+      foreign_key_table: service_details
+      foreign_key_column: id
+      constraint_name: service_details_translations_service_details_id_foreign
+      on_update: NO ACTION
+      on_delete: CASCADE

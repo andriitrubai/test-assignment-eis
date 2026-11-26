@@ -5,20 +5,15 @@ data:
     target_group: sme
     status: open
     icon: Icon.Leaf
-    short_description: >-
-      Toetus digitaliseerimise teekaardis kavandatud nõustamis- ja
-      arendustegevuste elluviimiseks.
   "2":
     id: 2
     service_type: finding_financing
     target_group: large_company
     status: closed
     icon: Icon.Ai
-    short_description: Laenukäendus
   "3":
     id: 3
     service_type: skills_enhancement
     target_group: large_company
     status: coming_soon
     icon: Icon.Accessibility
-    short_description: Täiendav tagatis pangalaenu, liisingu või pangagarantii saamiseks.

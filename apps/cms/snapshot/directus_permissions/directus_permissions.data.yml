@@ -159,7 +159,8 @@ data:
     permissions: null
     validation: null
     presets: null
-    fields: id,status,parent,notice_homepage,date_created,date_updated,translations
+    fields: >-
+      id,status,parent,notice_homepage,date_created,date_updated,translations,type,service_details
     policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
   "19":
     id: 19
@@ -399,6 +400,51 @@ data:
   "45":
     id: 45
     collection: block_services_catalog
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "46":
+    id: 46
+    collection: block_content
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "47":
+    id: 47
+    collection: block_hero_service
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "48":
+    id: 48
+    collection: block_hero_service_button
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "49":
+    id: 49
+    collection: service_details
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "50":
+    id: 50
+    collection: service_details_translations
     action: read
     permissions: null
     validation: null

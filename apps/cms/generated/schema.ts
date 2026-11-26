@@ -55,6 +55,12 @@ export interface BlockCardsGrid2ItemEntity {
   title: string;
 }
 
+export interface BlockContentEntity {
+  content: string;
+  id: number;
+  title: string;
+}
+
 export interface BlockCtaEntity {
   buttons: number[] | BlockCtaButtonEntity[];
   content: string | null;
@@ -95,6 +101,20 @@ export interface BlockHeroEntity {
 
 export interface BlockHeroButtonEntity {
   block_hero_id: number | BlockHeroEntity | null;
+  button_id: number | ButtonEntity | null;
+  id: number;
+  sort: number | null;
+}
+
+export interface BlockHeroServiceEntity {
+  buttons: number[] | BlockHeroServiceButtonEntity[];
+  content: string | null;
+  id: number;
+  title: string;
+}
+
+export interface BlockHeroServiceButtonEntity {
+  block_hero_service_id: number | BlockHeroServiceEntity | null;
   button_id: number | ButtonEntity | null;
   id: number;
   sort: number | null;
@@ -691,7 +711,7 @@ export interface PagesTranslationsEntity {
 export interface PagesTranslationsBlocksEntity {
   collection: string | null;
   id: number;
-  item: string | BlockFaqEntity | BlockHeroEntity | BlockCardsGridEntity | BlockTextCardsEntity | BlockListImageEntity | BlockSplitBannerEntity | BlockHeroWithNumbersEntity | BlockCtaEntity | BlockCardsGrid2Entity | BlockServicesCatalogEntity | null;
+  item: string | BlockFaqEntity | BlockHeroEntity | BlockCardsGridEntity | BlockTextCardsEntity | BlockListImageEntity | BlockSplitBannerEntity | BlockHeroWithNumbersEntity | BlockCtaEntity | BlockCardsGrid2Entity | BlockServicesCatalogEntity | BlockContentEntity | BlockHeroServiceEntity | null;
   pages_translations_id: number | PagesTranslationsEntity | null;
   sort: number | null;
 }
@@ -700,9 +720,16 @@ export interface ServiceDetailsEntity {
   icon: string | null;
   id: number;
   service_type: string | null;
-  short_description: string;
   status: string | null;
   target_group: string | null;
+  translations: number[] | ServiceDetailsTranslationsEntity[];
+}
+
+export interface ServiceDetailsTranslationsEntity {
+  id: number;
+  languages_code: string | LanguagesEntity | null;
+  service_details_id: number | ServiceDetailsEntity | null;
+  short_description: string;
 }
 
 export interface SettingsEntity {
@@ -804,12 +831,15 @@ export type Schema = {
   block_cards_grid_item: BlockCardsGridItemEntity;
   block_cards_grid2: BlockCardsGrid2Entity;
   block_cards_grid2_item: BlockCardsGrid2ItemEntity;
+  block_content: BlockContentEntity;
   block_cta: BlockCtaEntity;
   block_cta_button: BlockCtaButtonEntity;
   block_faq: BlockFaqEntity;
   block_faq_item: BlockFaqItemEntity;
   block_hero: BlockHeroEntity;
   block_hero_button: BlockHeroButtonEntity;
+  block_hero_service: BlockHeroServiceEntity;
+  block_hero_service_button: BlockHeroServiceButtonEntity;
   block_hero_with_numbers: BlockHeroWithNumbersEntity;
   block_hero_with_numbers_button: BlockHeroWithNumbersButtonEntity;
   block_hero_with_numbers_item: BlockHeroWithNumbersItemEntity;
@@ -860,6 +890,7 @@ export type Schema = {
   pages_translations: PagesTranslationsEntity;
   pages_translations_blocks: PagesTranslationsBlocksEntity;
   service_details: ServiceDetailsEntity;
+  service_details_translations: ServiceDetailsTranslationsEntity;
   settings: SettingsEntity;
   settings_footer_translations: SettingsFooterTranslationsEntity;
   settings_footer_translations_link_with_icon: SettingsFooterTranslationsLinkWithIconEntity;

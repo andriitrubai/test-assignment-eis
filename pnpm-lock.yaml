@@ -308,6 +308,9 @@ catalogs:
     vitest:
       specifier: 5.1.1
       version: 5.1.1
+    zod:
+      specifier: 4.6.7
+      version: 4.6.7
 
 overrides:
   react: 19.3.0
@@ -597,6 +600,9 @@ importers:
       server-only:
         specifier: 'catalog:'
         version: 0.0.1
+      zod:
+        specifier: 'catalog:'
+        version: 4.6.7
     devDependencies:
       '@eis/storybook-utils':
         specifier: workspace:*

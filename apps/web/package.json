@@ -23,7 +23,8 @@
     "react": "catalog:",
     "react-dom": "catalog:",
     "rxjs": "catalog:",
-    "server-only": "catalog:"
+    "server-only": "catalog:",
+    "zod": "catalog:"
   },
   "devDependencies": {
     "@eis/storybook-utils": "workspace:*",

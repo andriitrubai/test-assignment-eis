@@ -52,8 +52,10 @@ fields:
             value: raw_url
           - text: Page
             value: page
-          - text: Service
-            value: service
+          - text: Phone
+            value: phone
+          - text: Email
+            value: email
       field: type
       group: null
       hidden: false
@@ -65,8 +67,10 @@ fields:
             value: raw_url
           - text: Page
             value: page
-          - text: Service
-            value: service
+          - text: Phone
+            value: phone
+          - text: Email
+            value: email
           - text: Contact popup
             value: contact_us_popup
       readonly: false
@@ -81,7 +85,8 @@ fields:
               _in:
                 - raw_url
                 - page
-                - service
+                - phone
+                - email
                 - contact_us_popup
       validation_message: null
       width: full
@@ -115,6 +120,20 @@ fields:
             _and:
               - type:
                   _eq: raw_url
+        - hidden: false
+          name: Show if type=phone
+          required: true
+          rule:
+            _and:
+              - type:
+                  _eq: phone
+        - hidden: false
+          name: Show if type=email
+          required: true
+          rule:
+            _and:
+              - type:
+                  _eq: email
       display: null
       display_options: null
       field: raw_url
@@ -129,8 +148,19 @@ fields:
       sort: 3
       special: null
       translations: null
-      validation: null
-      validation_message: null
+      validation:
+        _and:
+          - _or:
+              - type:
+                  _neq: raw_url
+              - raw_url:
+                  _regex: '^https?://\S+$'
+          - _or:
+              - type:
+                  _neq: email
+              - raw_url:
+                  _regex: '^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$'
+      validation_message: Use an http(s) URL, or an email address
       width: full
     schema:
       name: raw_url

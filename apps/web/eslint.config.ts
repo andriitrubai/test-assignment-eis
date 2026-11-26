@@ -1,3 +1,5 @@
+import { readdirSync } from "node:fs";
+import { join } from "node:path";
 import nextPlugin from "@next/eslint-plugin-next";
 import baseConfig from "../../eslint.config";
 
@@ -20,6 +22,24 @@ const graphqlPackage = {
   name: "graphql",
   message: graphqlClientImports.message,
 };
+
+const domains = readdirSync(join(import.meta.dirname, "src/domains"), { withFileTypes: true })
+  .filter((entry) => entry.isDirectory())
+  .map((entry) => entry.name);
+
+const otherDomainImports = (domain: string) => ({
+  group: domains
+    .filter((other) => other !== domain)
+    .flatMap((other) => [
+      `@/domains/${other}`,
+      `@/domains/${other}/**`,
+      `**/domains/${other}`,
+      `**/domains/${other}/**`,
+      `**/../${other}`,
+      `**/../${other}/**`,
+    ]),
+  message: "A domain does not import another domain. The caller passes the dependency in.",
+});
 
 const restrictImports = (files: string[], patterns: object[]) => ({
   files,
@@ -73,5 +93,17 @@ export default [
     ],
     [figmaImports, graphqlClientImports],
   ),
+  ...domains
+    .filter(() => domains.length > 1)
+    .flatMap((domain) => [
+      restrictImports(
+        [`src/domains/${domain}/**/*.ts`, `src/domains/${domain}/**/*.tsx`],
+        [figmaImports, directusImports, graphqlClientImports, otherDomainImports(domain)],
+      ),
+      restrictImports(
+        [`src/domains/${domain}/**/directus-*.ts`, `src/domains/${domain}/**/directus-*.tsx`],
+        [figmaImports, otherDomainImports(domain)],
+      ),
+    ]),
   { ignores: [".next/**", "next-env.d.ts", "src/infra/directus/generated/**"] },
 ];

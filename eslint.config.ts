@@ -129,7 +129,26 @@ export default [
     rules: {
       "no-restricted-imports": [
         "error",
-        { patterns: ["**/primitives", "**/primitives/**", "**/__figma__", "**/__figma__/**", "**/*.figma"] },
+        {
+          patterns: [
+            "**/primitives",
+            "**/primitives/**",
+            "**/widgets",
+            "**/widgets/**",
+            "**/__figma__",
+            "**/__figma__/**",
+            "**/*.figma",
+          ],
+        },
+      ],
+    },
+  },
+  {
+    files: ["packages/dds-ui/src/primitives/**/*.{ts,tsx}"],
+    rules: {
+      "no-restricted-imports": [
+        "error",
+        { patterns: ["**/widgets", "**/widgets/**", "**/__figma__", "**/__figma__/**", "**/*.figma"] },
       ],
     },
   },
@@ -143,7 +162,16 @@ export default [
   {
     files: ["packages/dds-ui/src/foundations/**/*.stories.tsx"],
     rules: {
-      "no-restricted-imports": ["error", { patterns: ["**/primitives", "**/primitives/**"] }],
+      "no-restricted-imports": [
+        "error",
+        { patterns: ["**/primitives", "**/primitives/**", "**/widgets", "**/widgets/**"] },
+      ],
+    },
+  },
+  {
+    files: ["packages/dds-ui/src/primitives/**/*.stories.tsx"],
+    rules: {
+      "no-restricted-imports": ["error", { patterns: ["**/widgets", "**/widgets/**"] }],
     },
   },
   {

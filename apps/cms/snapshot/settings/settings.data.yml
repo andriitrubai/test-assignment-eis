@@ -2,8 +2,8 @@ data:
   "1":
     id: 1
     user_updated: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
-    date_updated: "2026-11-26T13:34:28.921Z"
-    logo: 3ef5a5f4-492c-4c71-9668-9e551924525b
+    date_updated: "2026-11-26T20:37:19.261Z"
+    logo: 3cb6b95e-5fcd-4c88-8fb7-c98a14f0b041
     favicon: 0bb96fac-0997-43e1-b9ce-7aadddec6091
     robots_txt: |-
       User-agent: *
@@ -42,3 +42,4 @@ data:
 
 
       Official website: http://127.0.0.1:3000
+    logo_footer: 3ef5a5f4-492c-4c71-9668-9e551924525b

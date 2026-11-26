@@ -154,12 +154,12 @@ fields:
               - type:
                   _neq: raw_url
               - raw_url:
-                  _regex: '^https?://\S+$'
+                  _regex: ^https?://\S+$
           - _or:
               - type:
                   _neq: email
               - raw_url:
-                  _regex: '^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$'
+                  _regex: ^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$
       validation_message: Use an http(s) URL, or an email address
       width: full
     schema:

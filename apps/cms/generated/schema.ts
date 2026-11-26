@@ -826,6 +826,7 @@ export interface SettingsEntity {
   id: number;
   llms_txt: string | null;
   logo: string | DirectusFilesEntity | null;
+  logo_footer: string | DirectusFilesEntity | null;
   robots_txt: string | null;
   seo_translations: number[] | SettingsSeoTranslationsEntity[];
   social_links: number[] | SettingsSocialLinkEntity[];

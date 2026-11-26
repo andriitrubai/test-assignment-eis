@@ -6,10 +6,12 @@ export type PageTranslation = {
   slug: string | null;
 };
 
+export type PageType = "home" | "regular_page" | "service_page";
+
 export type PageNode = {
   id: string;
   parentId: string | null;
-  isHomepage: boolean;
+  type: PageType;
   updatedAt: string | null;
   translations: Partial<Record<Locale, PageTranslation>>;
 };

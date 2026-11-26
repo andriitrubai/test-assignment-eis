@@ -1,7 +1,7 @@
 query PagesTree {
-  pages(filter: { status: { _eq: "published" } }, limit: -1) {
+  pages(filter: { status: { _eq: "published" } }, sort: ["id"], limit: -1) {
     id
-    use_as_homepage
+    type
     date_created
     date_updated
     parent {

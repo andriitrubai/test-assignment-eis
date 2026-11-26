@@ -13,7 +13,7 @@ describe("createDirectusPagesRepository", () => {
         pages: [
           {
             id: "1",
-            use_as_homepage: true,
+            type: "home",
             date_created: null,
             date_updated: "2026-11-25T15:14:20.811Z",
             parent: null,
@@ -31,7 +31,7 @@ describe("createDirectusPagesRepository", () => {
       {
         id: "1",
         parentId: null,
-        isHomepage: true,
+        type: "home",
         updatedAt: "2026-11-25T15:14:20.811Z",
         translations: { en: { title: "Home", slug: "home" } },
       },

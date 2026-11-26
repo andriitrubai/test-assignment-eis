@@ -1,8 +1,14 @@
 import { fromDirectusLocale } from "@/infra/directus";
 
-import type { PageNode, PageTranslation } from "../models/page-tree.model";
+import type { PageNode, PageTranslation, PageType } from "../models/page-tree.model";
 import type { DirectusPage, DirectusPagesResponse } from "../types/directus-pages.types";
 import type { Locale } from "next-intl";
+
+const pageTypes: readonly PageType[] = ["home", "regular_page", "service_page"];
+
+const toPageType = (type: string | null): PageType => {
+  return pageTypes.find((candidate) => candidate === type) ?? "regular_page";
+};
 
 const toSlug = (slug: string | null): string | null => {
   const trimmed = slug?.trim().replace(/^\/+|\/+$/g, "") ?? "";
@@ -38,7 +44,7 @@ export const toPageNodes = (data: DirectusPagesResponse): PageNode[] => {
   return data.pages.map((page) => ({
     id: page.id,
     parentId: page.parent?.id ?? null,
-    isHomepage: page.use_as_homepage === true,
+    type: toPageType(page.type),
     updatedAt: toTimestamp(page.date_updated, page.date_created),
     translations: toTranslations(page),
   }));

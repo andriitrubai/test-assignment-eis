@@ -12,6 +12,7 @@ const resolvePath = (
   node: PageNode,
   locale: Locale,
   nodes: ReadonlyMap<string, PageNode>,
+  homeId: string | null,
   keepHomepageSlug = false,
 ): string | null => {
   const segments: string[] = [];
@@ -24,13 +25,19 @@ const resolvePath = (
 
     visited.add(current.id);
 
+    const isHome = current.id === homeId;
+
+    if (current.type === "home" && !isHome) {
+      return null;
+    }
+
     const translation = current.translations[locale];
 
     if (translation === undefined) {
       return null;
     }
 
-    if (!current.isHomepage || keepHomepageSlug) {
+    if (!isHome || keepHomepageSlug) {
       if (translation.slug === null) {
         return null;
       }
@@ -52,11 +59,16 @@ const resolvePath = (
   return segments.length === 0 ? homePath : toPagePath(segments);
 };
 
-const toPage = (node: PageNode, locales: readonly Locale[], nodes: ReadonlyMap<string, PageNode>): Page => {
+const toPage = (
+  node: PageNode,
+  locales: readonly Locale[],
+  nodes: ReadonlyMap<string, PageNode>,
+  homeId: string | null,
+): Page => {
   const page: Page = { id: node.id, updatedAt: node.updatedAt, titles: {}, paths: {} };
 
   for (const locale of locales) {
-    const path = resolvePath(node, locale, nodes);
+    const path = resolvePath(node, locale, nodes, homeId);
     const translation = node.translations[locale];
 
     if (path !== null && translation !== undefined) {
@@ -70,11 +82,12 @@ const toPage = (node: PageNode, locales: readonly Locale[], nodes: ReadonlyMap<s
 
 export const buildPageIndex = (nodes: readonly PageNode[], locales: readonly Locale[]): PageIndex => {
   const byId = new Map(nodes.map((node) => [node.id, node]));
+  const homeId = nodes.find((node) => node.type === "home")?.id ?? null;
   const byPath = new Map<string, Page>();
   const pages: Page[] = [];
 
   for (const node of nodes) {
-    const page = toPage(node, locales, byId);
+    const page = toPage(node, locales, byId, homeId);
     const entries = Object.entries(page.paths).filter(([locale, path]) => !byPath.has(`${locale}:${path}`));
 
     if (entries.length === 0) {
@@ -97,7 +110,7 @@ export const buildPageIndex = (nodes: readonly PageNode[], locales: readonly Loc
     const node = byId.get(page.id);
 
     for (const [locale, path] of Object.entries(page.paths) as [Locale, string][]) {
-      const slugPath = node ? resolvePath(node, locale, byId, true) : null;
+      const slugPath = node ? resolvePath(node, locale, byId, homeId, true) : null;
       const key = `${locale}:${slugPath}`;
 
       if (slugPath !== null && slugPath !== path && !byPath.has(key) && !redirects.has(key)) {

@@ -11,7 +11,7 @@ const locales: readonly Locale[] = ["et", "en"];
 const home: PageNode = {
   id: "1",
   parentId: null,
-  isHomepage: true,
+  type: "home",
   updatedAt: null,
   translations: { et: { title: "Avaleht", slug: "avaleht" }, en: { title: "Home", slug: "home" } },
 };
@@ -19,7 +19,7 @@ const home: PageNode = {
 const services: PageNode = {
   id: "2",
   parentId: null,
-  isHomepage: false,
+  type: "regular_page",
   updatedAt: null,
   translations: { et: { title: "Teenused", slug: "teenused" }, en: { title: "Services", slug: "services" } },
 };
@@ -27,7 +27,7 @@ const services: PageNode = {
 const etOnly: PageNode = {
   id: "3",
   parentId: null,
-  isHomepage: false,
+  type: "regular_page",
   updatedAt: null,
   translations: { et: { title: "Õigusabi", slug: "õigusabi" } },
 };

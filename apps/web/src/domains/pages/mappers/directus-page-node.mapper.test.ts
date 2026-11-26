@@ -12,7 +12,7 @@ describe("toPageNodes", () => {
       toData([
         {
           id: "2",
-          use_as_homepage: null,
+          type: null,
           date_created: "2026-11-24T23:54:28.807Z",
           date_updated: "2026-11-25T15:14:20.811Z",
           parent: { id: "1" },
@@ -27,7 +27,7 @@ describe("toPageNodes", () => {
     expect(node).toEqual({
       id: "2",
       parentId: "1",
-      isHomepage: false,
+      type: "regular_page",
       updatedAt: "2026-11-25T15:14:20.811Z",
       translations: {
         et: { title: "Teenused", slug: "teenused" },
@@ -38,12 +38,22 @@ describe("toPageNodes", () => {
 
   it("marks the homepage and a page without a parent", () => {
     const [node] = toPageNodes(
+      toData([{ id: "1", type: "home", date_created: null, date_updated: null, parent: null, translations: [] }]),
+    );
+
+    expect(node).toMatchObject({ type: "home", parentId: null, translations: {} });
+  });
+
+  it("maps a service page and treats an unknown type as a regular page", () => {
+    const base = { date_created: null, date_updated: null, parent: null, translations: [] };
+    const nodes = toPageNodes(
       toData([
-        { id: "1", use_as_homepage: true, date_created: null, date_updated: null, parent: null, translations: [] },
+        { ...base, id: "1", type: "service_page" },
+        { ...base, id: "2", type: "landing" },
       ]),
     );
 
-    expect(node).toMatchObject({ isHomepage: true, parentId: null, translations: {} });
+    expect(nodes.map((node) => node.type)).toEqual(["service_page", "regular_page"]);
   });
 
   it("skips empty entries and translations in an unknown language", () => {
@@ -51,7 +61,7 @@ describe("toPageNodes", () => {
       toData([
         {
           id: "1",
-          use_as_homepage: false,
+          type: "regular_page",
           date_created: null,
           date_updated: null,
           parent: null,
@@ -72,7 +82,7 @@ describe("toPageNodes", () => {
       toData([
         {
           id: "1",
-          use_as_homepage: false,
+          type: "regular_page",
           date_created: null,
           date_updated: null,
           parent: null,
@@ -92,7 +102,7 @@ describe("toPageNodes", () => {
       toData([
         {
           id: "1",
-          use_as_homepage: false,
+          type: "regular_page",
           date_created: null,
           date_updated: null,
           parent: null,
@@ -113,7 +123,7 @@ describe("toPageNodes", () => {
       toData([
         {
           id: "1",
-          use_as_homepage: false,
+          type: "regular_page",
           date_created: null,
           date_updated: null,
           parent: null,
@@ -128,7 +138,7 @@ describe("toPageNodes", () => {
   it("returns no nodes when the translations field is null", () => {
     const [node] = toPageNodes(
       toData([
-        { id: "1", use_as_homepage: false, date_created: null, date_updated: null, parent: null, translations: null },
+        { id: "1", type: "regular_page", date_created: null, date_updated: null, parent: null, translations: null },
       ]),
     );
 
@@ -136,7 +146,7 @@ describe("toPageNodes", () => {
   });
 
   it("takes the update date and falls back to the creation date", () => {
-    const base = { use_as_homepage: false, parent: null, translations: [] };
+    const base = { type: "regular_page", parent: null, translations: [] };
     const nodes = toPageNodes(
       toData([
         { ...base, id: "1", date_created: "2026-11-01T10:00:00.000Z", date_updated: "2026-11-02T10:00:00.000Z" },

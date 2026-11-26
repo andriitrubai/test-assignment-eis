@@ -203,6 +203,9 @@ catalogs:
     '@react-factory/create-component':
       specifier: 0.3.0
       version: 0.3.0
+    '@react-factory/create-context':
+      specifier: 0.0.2
+      version: 0.0.2
     '@storybook/addon-a11y':
       specifier: 10.6.8
       version: 10.6.8
@@ -519,6 +522,12 @@ importers:
 
   apps/web:
     dependencies:
+      '@eis/dds-assets':
+        specifier: workspace:*
+        version: link:../../packages/dds-assets
+      '@eis/dds-branding':
+        specifier: workspace:*
+        version: link:../../packages/dds-branding
       '@eis/dds-core':
         specifier: workspace:*
         version: link:../../packages/dds-core
@@ -613,6 +622,9 @@ importers:
       '@eis/dds-utils':
         specifier: workspace:*
         version: link:../dds-utils
+      '@react-factory/create-component':
+        specifier: 'catalog:'
+        version: 0.3.0(react@19.3.0)
     devDependencies:
       '@eis/storybook-utils':
         specifier: workspace:*
@@ -665,6 +677,70 @@ importers:
       svgo:
         specifier: 'catalog:'
         version: 4.1.0
+      vite:
+        specifier: 'catalog:'
+        version: 8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)
+      vitest:
+        specifier: 'catalog:'
+        version: 5.1.1(@types/node@24.19.2)(@vitest/browser-playwright@5.1.1)(@vitest/ui@5.1.1)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
+
+  packages/dds-branding:
+    dependencies:
+      '@eis/dds-utils':
+        specifier: workspace:*
+        version: link:../dds-utils
+      '@react-factory/create-component':
+        specifier: 'catalog:'
+        version: 0.3.0(react@19.3.0)
+    devDependencies:
+      '@eis/dds-core':
+        specifier: workspace:*
+        version: link:../dds-core
+      '@eis/storybook-utils':
+        specifier: workspace:*
+        version: link:../storybook-utils
+      '@pandacss/dev':
+        specifier: 'catalog:'
+        version: 2.6.0(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)(postcss@8.5.33)
+      '@pandacss/vite':
+        specifier: 'catalog:'
+        version: 2.6.0(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)(rollup@4.52.5)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))(webpack@5.113.0(@swc/core@1.15.47(@swc/helpers@0.5.24))(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.33)(sharp@0.35.5(@types/node@24.19.2))(svgo@4.1.0))
+      '@storybook/addon-a11y':
+        specifier: 'catalog:'
+        version: 10.6.8(storybook@10.6.8(@types/react@19.3.0)(prettier@3.10.1)(react@19.3.0))
+      '@storybook/addon-docs':
+        specifier: 'catalog:'
+        version: 10.6.8(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(storybook@10.6.8(@types/react@19.3.0)(prettier@3.10.1)(react@19.3.0))
+      '@storybook/addon-mcp':
+        specifier: 'catalog:'
+        version: 10.6.8(@storybook/addon-vitest@10.6.8(@vitest/browser-playwright@5.1.1)(@vitest/browser@5.1.1(@vitest/browser-playwright@5.1.1)(@vitest/ui@5.1.1)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))(vitest@5.1.1))(@vitest/ui@5.1.1)(react@19.3.0)(storybook@10.6.8(@types/react@19.3.0)(prettier@3.10.1)(react@19.3.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))(vitest@5.1.1))(storybook@10.6.8(@types/react@19.3.0)(prettier@3.10.1)(react@19.3.0))(typescript@6.0.3)
+      '@storybook/addon-vitest':
+        specifier: 'catalog:'
+        version: 10.6.8(@vitest/browser-playwright@5.1.1)(@vitest/browser@5.1.1(@vitest/browser-playwright@5.1.1)(@vitest/ui@5.1.1)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))(vitest@5.1.1))(@vitest/ui@5.1.1)(react@19.3.0)(storybook@10.6.8(@types/react@19.3.0)(prettier@3.10.1)(react@19.3.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))(vitest@5.1.1)
+      '@storybook/react-vite':
+        specifier: 'catalog:'
+        version: 10.6.8(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(rollup@4.52.5)(storybook@10.6.8(@types/react@19.3.0)(prettier@3.10.1)(react@19.3.0))(supports-color@8.1.1)(typescript@6.0.3)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
+      '@types/node':
+        specifier: 'catalog:'
+        version: 24.19.2
+      '@types/react':
+        specifier: 'catalog:'
+        version: 19.3.0
+      '@vitest/browser-playwright':
+        specifier: 'catalog:'
+        version: 5.1.1(@vitest/ui@5.1.1)(playwright@1.65.1)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))(vitest@5.1.1)
+      playwright:
+        specifier: 'catalog:'
+        version: 1.65.1
+      react:
+        specifier: 19.3.0
+        version: 19.3.0
+      react-dom:
+        specifier: 19.3.0
+        version: 19.3.0(react@19.3.0)
+      storybook:
+        specifier: 'catalog:'
+        version: 10.6.8(@types/react@19.3.0)(prettier@3.10.1)(react@19.3.0)
       vite:
         specifier: 'catalog:'
         version: 8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)
@@ -744,19 +820,25 @@ importers:
 
   packages/dds-ui:
     dependencies:
+      '@eis/dds-assets':
+        specifier: workspace:*
+        version: link:../dds-assets
       '@eis/dds-core':
         specifier: workspace:*
         version: link:../dds-core
       '@eis/dds-utils':
         specifier: workspace:*
         version: link:../dds-utils
+      '@react-factory/create-component':
+        specifier: 'catalog:'
+        version: 0.3.0(react@19.3.0)
       react-aria-components:
         specifier: 'catalog:'
         version: 1.22.1(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
     devDependencies:
-      '@eis/dds-assets':
+      '@eis/dds-branding':
         specifier: workspace:*
-        version: link:../dds-assets
+        version: link:../dds-branding
       '@eis/dds-fonts':
         specifier: workspace:*
         version: link:../dds-fonts
@@ -832,6 +914,9 @@ importers:
       '@react-factory/create-component':
         specifier: 'catalog:'
         version: 0.3.0(react@19.3.0)
+      '@react-factory/create-context':
+        specifier: 'catalog:'
+        version: 0.0.2(react@19.3.0)
     devDependencies:
       '@types/react':
         specifier: 'catalog:'
@@ -3357,6 +3442,11 @@ packages:
 
   '@react-factory/create-component@0.3.0':
     resolution: {integrity: sha512-vqt3LWu71fb0D6wtDFesu+mJSFBi7Fwq9+zeMN825eOaNbBkFU5De/xZNW7reYeUkNyx4snDeNW0gpo90bH5hg==}
+    peerDependencies:
+      react: 19.3.0
+
+  '@react-factory/create-context@0.0.2':
+    resolution: {integrity: sha512-khXyke/wc02Nu/s1+unQlUiVaK3GI/L6osNxXnZ+jUjbwRu20jvtyQETN+rAsTzxUJZPFTEHlOCzCvLVio7nGQ==}
     peerDependencies:
       react: 19.3.0
 
@@ -11130,6 +11220,10 @@ snapshots:
   '@polka/url@1.0.0-next.29': {}
 
   '@react-factory/create-component@0.3.0(react@19.3.0)':
+    dependencies:
+      react: 19.3.0
+
+  '@react-factory/create-context@0.0.2(react@19.3.0)':
     dependencies:
       react: 19.3.0
 

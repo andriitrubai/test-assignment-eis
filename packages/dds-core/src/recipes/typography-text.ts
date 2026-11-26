@@ -4,6 +4,7 @@ import { typographyVariants } from "./typography-variants";
 export const typographyText = defineRecipe({
   className: "typography-text",
   description: "Body text from the Figma Text styles, with weight, italic, underline and uppercase overrides",
+  jsx: ["Typography.Text"],
   variants: {
     size: {
       "2xl": { textStyle: "text.2xl" },

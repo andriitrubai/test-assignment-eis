@@ -5,7 +5,7 @@ import { css } from "@eis/dds-core/css";
 import { figmaDesign } from "@eis/storybook-utils";
 import figmaDestructive from "./__figma__/destructive/figma.json";
 import figma from "./__figma__/figma.json";
-import { Button } from "./button";
+import { Button } from ".";
 
 const row = css({ display: "flex", alignItems: "center", flexWrap: "wrap", gap: "4" });
 

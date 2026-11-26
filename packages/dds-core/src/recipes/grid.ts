@@ -3,6 +3,7 @@ import { defineRecipe } from "@pandacss/dev";
 export const grid = defineRecipe({
   className: "grid",
   description: "Content grid from the Figma container grid styles",
+  jsx: ["Grid.Root"],
   base: {
     display: "grid",
   },

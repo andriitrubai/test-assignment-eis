@@ -4,6 +4,7 @@ import { typographyVariants } from "./typography-variants";
 export const typographyDisplay = defineRecipe({
   className: "typography-display",
   description: "Display text from the Figma Display text styles",
+  jsx: ["Typography.Display"],
   variants: {
     size: {
       max: { textStyle: "display.max" },

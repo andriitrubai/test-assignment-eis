@@ -1,1 +1,1 @@
-export { Button } from "./index.namespace";
+export { Button } from "./namespace";

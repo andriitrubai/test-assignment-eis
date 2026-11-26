@@ -5,13 +5,7 @@ import type { TypographyDisplayProps } from "./typography.types";
 
 export const TypographyDisplay = createHeadingComponent<TypographyDisplayProps>()({
   Render: (Component, { size, color, align, lineClamp, className, ...props }) => (
-    <Component
-      className={cx(
-        typographyDisplay({ size, color, align, lineClamp: lineClamp ? (`${lineClamp}` as const) : undefined }),
-        className,
-      )}
-      {...props}
-    />
+    <Component className={cx(typographyDisplay({ size, color, align, lineClamp }), className)} {...props} />
   ),
 });
 

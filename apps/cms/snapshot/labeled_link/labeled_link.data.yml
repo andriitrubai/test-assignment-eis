@@ -42,7 +42,7 @@ data:
   "11":
     id: 11
     label: What we do
-    link: null
+    link: 45
   "12":
     id: 12
     label: For individuals
@@ -106,7 +106,7 @@ data:
   "27":
     id: 27
     label: Millega tegeleme
-    link: null
+    link: 46
   "28":
     id: 28
     label: Toetatud projektid
@@ -158,7 +158,7 @@ data:
   "40":
     id: 40
     label: Millega tegeleme
-    link: null
+    link: 46
   "41":
     id: 41
     label: Toetatud projektid

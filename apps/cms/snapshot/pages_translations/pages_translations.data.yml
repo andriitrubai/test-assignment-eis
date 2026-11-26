@@ -125,3 +125,44 @@ data:
     slug: cookie-policy
     title: Cookie Policy
     seo: null
+  "11":
+    id: 11
+    pages_id: 8
+    languages_code: en-US
+    slug: about-the-organisation
+    title: About the organisation
+    seo:
+      title: About the organisation | EIS
+      meta_description: >-
+        Enterprise Estonia develops entrepreneurship and the living environment,
+        helping to increase the international competitiveness of the Estonian
+        economy.
+      focus_keyphrase: ""
+      og_image: ""
+      sitemap:
+        priority: "0.5"
+        change_frequency: weekly
+      no_index: false
+      no_follow: false
+      additional_fields: {}
+  "12":
+    id: 12
+    pages_id: 8
+    languages_code: et-EE
+    slug: meist
+    title: Meist
+    seo:
+      title: Meist | EIS
+      meta_description: >-
+        EISi eesmärk on edendada ettevõtlust ja Eesti rahvusvahelist
+        konkurentsivõimet, suurendada atraktiivsust äri-, investeerimis-,
+        turismi-, elu- ja töötamispiirkonnana ning investeeringuid elamufondi
+        kaasajastamisse.
+      focus_keyphrase: ""
+      og_image: ""
+      sitemap:
+        priority: "0.5"
+        change_frequency: weekly
+      no_index: false
+      no_follow: false
+      additional_fields: {}

@@ -239,3 +239,63 @@ data:
     item: "3"
     sort: 4
     collection: block_attachments
+  "41":
+    id: 41
+    pages_translations_id: 11
+    item: "2"
+    sort: 1
+    collection: block_hero_with_numbers
+  "42":
+    id: 42
+    pages_translations_id: 11
+    item: "11"
+    sort: 2
+    collection: block_content
+  "43":
+    id: 43
+    pages_translations_id: 11
+    item: "12"
+    sort: 3
+    collection: block_content
+  "44":
+    id: 44
+    pages_translations_id: 12
+    item: "3"
+    sort: 1
+    collection: block_hero_with_numbers
+  "45":
+    id: 45
+    pages_translations_id: 12
+    item: "13"
+    sort: 7
+    collection: block_content
+  "46":
+    id: 46
+    pages_translations_id: 12
+    item: "18"
+    sort: 2
+    collection: block_content
+  "47":
+    id: 47
+    pages_translations_id: 12
+    item: "14"
+    sort: 3
+    collection: block_content
+  "48":
+    id: 48
+    pages_translations_id: 12
+    item: "15"
+    sort: 4
+    collection: block_content
+  "49":
+    id: 49
+    pages_translations_id: 12
+    item: "16"
+    sort: 5
+    collection: block_content
+  "50":
+    id: 50
+    pages_translations_id: 12
+    item: "17"
+    sort: 6
+    collection: block_content

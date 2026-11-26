@@ -17,3 +17,21 @@ data:
     description: Kokku välja antud toetuste summa.
     block_hero_with_numbers_id: 1
     sort: 3
+  "7":
+    id: 7
+    title: 3x
+    description: on tõusnud meie klientide lisandväärtus
+    block_hero_with_numbers_id: 3
+    sort: 1
+  "8":
+    id: 8
+    title: 350+
+    description: töötajat töötab meie ühendasutuses
+    block_hero_with_numbers_id: 3
+    sort: 2
+  "9":
+    id: 9
+    title: "16"
+    description: välisesindust, millega oleme ettevõtete ühenduspunkt maailmaga
+    block_hero_with_numbers_id: 3
+    sort: 3

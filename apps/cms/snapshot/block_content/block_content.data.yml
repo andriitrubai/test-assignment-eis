@@ -29,3 +29,27 @@ data:
   "10":
     id: 10
     title: Kellele teenus sobib?
+  "11":
+    id: 11
+    title: Four pillars for developing economy
+  "12":
+    id: 12
+    title: In-depth
+  "13":
+    id: 13
+    title: Süvahuvi puhuks
+  "14":
+    id: 14
+    title: EISi väärtused
+  "15":
+    id: 15
+    title: Juhtimine
+  "16":
+    id: 16
+    title: Toetust saanud ettevõtted
+  "17":
+    id: 17
+    title: Toetusest teavitamise reeglid
+  "18":
+    id: 18
+    title: "EIS kaubamärgi alt:"

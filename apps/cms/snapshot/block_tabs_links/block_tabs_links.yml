@@ -18,7 +18,11 @@ collection:
     singleton: false
     sort: 5
     sort_field: null
-    translations: null
+    translations:
+      - language: en-US
+        plural: Links
+        singular: Links
+        translation: Links
     unarchive_value: null
     versioning: false
   schema:

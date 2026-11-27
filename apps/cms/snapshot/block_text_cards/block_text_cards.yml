@@ -18,7 +18,11 @@ collection:
     singleton: false
     sort: 3
     sort_field: null
-    translations: null
+    translations:
+      - language: en-US
+        plural: Text cards
+        singular: Text cards
+        translation: Text cards
     unarchive_value: null
     versioning: false
   schema:

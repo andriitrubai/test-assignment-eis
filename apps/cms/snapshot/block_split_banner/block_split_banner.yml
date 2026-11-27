@@ -18,7 +18,11 @@ collection:
     singleton: false
     sort: 5
     sort_field: null
-    translations: null
+    translations:
+      - language: en-US
+        plural: Split banner
+        singular: Split banner
+        translation: Split banner
     unarchive_value: null
     versioning: false
   schema:

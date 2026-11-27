@@ -18,7 +18,11 @@ collection:
     singleton: false
     sort: 12
     sort_field: null
-    translations: null
+    translations:
+      - language: en-US
+        plural: Contact form
+        singular: Contact form
+        translation: Contact form
     unarchive_value: null
     versioning: false
   schema:

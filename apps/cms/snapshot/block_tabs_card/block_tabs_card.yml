@@ -18,7 +18,11 @@ collection:
     singleton: false
     sort: 4
     sort_field: null
-    translations: null
+    translations:
+      - language: en-US
+        plural: Card
+        singular: Card
+        translation: Card
     unarchive_value: null
     versioning: false
   schema:

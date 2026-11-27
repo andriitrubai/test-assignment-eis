@@ -18,7 +18,11 @@ collection:
     singleton: false
     sort: 13
     sort_field: null
-    translations: null
+    translations:
+      - language: en-US
+        plural: Attachments
+        singular: Attachments
+        translation: Attachments
     unarchive_value: null
     versioning: false
   schema:

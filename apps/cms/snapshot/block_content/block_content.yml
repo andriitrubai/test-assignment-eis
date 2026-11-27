@@ -18,7 +18,11 @@ collection:
     singleton: false
     sort: 10
     sort_field: null
-    translations: null
+    translations:
+      - language: en-US
+        plural: Content
+        singular: Content
+        translation: Content
     unarchive_value: null
     versioning: false
   schema:

@@ -9,5 +9,43 @@
       "export": "Export",
       "digitalisation": "Digitalisation"
     }
+  },
+  "blockServicesCatalog": {
+    "searchLabel": "Search services",
+    "searchPlaceholder": "Enter a keyword",
+    "searchSubmit": "Search",
+    "searchClear": "Clear search",
+    "count": "{count, plural, one {# service found} other {# services found}}",
+    "filtersTitle": "Filters",
+    "clearFilters": "Clear",
+    "filterButton": "Filter",
+    "closeFilters": "Close filters",
+    "showResults": "{count, plural, one {Show # service} other {Show # services}}",
+    "groups": {
+      "serviceTypes": "By type",
+      "targetGroups": "By target group",
+      "statuses": "Application status"
+    },
+    "serviceTypes": {
+      "knowledge_development": "Knowledge development",
+      "skills_enhancement": "Skills enhancement",
+      "finding_financing": "Finding financing"
+    },
+    "targetGroups": {
+      "startup": "Startup and growing business",
+      "sme": "SME",
+      "large_company": "Large company"
+    },
+    "statuses": {
+      "open": "Open",
+      "closed": "Closed",
+      "coming_soon": "Coming soon"
+    },
+    "emptyTitle": "No services found",
+    "emptyDescription": "Try another keyword or change the selected filters.",
+    "pagination": "Service pages",
+    "paginationPrevious": "Previous",
+    "paginationNext": "Next",
+    "paginationPage": "Page {page}"
   }
 }

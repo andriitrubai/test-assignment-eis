@@ -2,16 +2,17 @@ import { css } from "@eis/dds-core/css";
 
 export const blockHeroWithNumbersViewStyles = {
   hero: css({
+    marginTop: { lg: "16" },
+    paddingTop: { base: "20", lg: "layout.section-padding-y.sm" },
+    paddingBottom: { base: "20", lg: "layout.section-padding-y.sm" },
+    overflow: "clip",
+  }),
+  row: css({
     display: "flex",
     flexDirection: { base: "column", lg: "row" },
     justifyContent: "center",
     alignItems: { base: "stretch", lg: "flex-start" },
     gap: { base: "4", lg: "0" },
-    paddingTop: { base: "20", lg: "layout.section-padding-y.sm" },
-    paddingBottom: { base: "20", lg: "layout.section-padding-y.sm" },
-    paddingInline: "layout.page-padding-x.extended",
-    bg: "bg.surface",
-    overflow: "clip",
   }),
   card: css({
     position: "relative",
@@ -72,15 +73,12 @@ export const blockHeroWithNumbersViewStyles = {
   numbers: css({
     paddingTop: { base: "layout.section-padding-y.lg", lg: "layout.section-padding-y.md" },
     paddingBottom: "layout.section-padding-y.md",
-    paddingInline: { base: "layout.page-padding-x.extended", lg: "layout.page-padding-x.default" },
   }),
   facts: css({
     display: "flex",
     flexDirection: { base: "column", lg: "row" },
     gap: "8",
-    maxWidth: "layout.content-max-width.default",
-    marginInline: "auto",
-    marginBlock: "0",
+    margin: "0",
     padding: "0",
     listStyle: "none",
   }),

@@ -1,5 +1,5 @@
 import { Fragment } from "react";
-import { Separator, Typography } from "@eis/dds-ui";
+import { Container, Separator, Typography } from "@eis/dds-ui";
 
 import { blockHeroWithNumbersViewStyles as styles } from "./block-hero-with-numbers.view.styles";
 
@@ -14,28 +14,30 @@ export const BlockHeroWithNumbersNumbersView = ({ items }: BlockHeroWithNumbersN
 
   return (
     <section className={styles.numbers}>
-      <ul className={styles.facts}>
-        {items.map((item, index) => (
-          <Fragment key={index}>
-            {index > 0 && (
-              <li aria-hidden="true" className={styles.separatorHorizontal}>
-                <Separator.Line orientation="horizontal" variant="solid" />
+      <Container>
+        <ul className={styles.facts}>
+          {items.map((item, index) => (
+            <Fragment key={index}>
+              {index > 0 && (
+                <li aria-hidden="true" className={styles.separatorHorizontal}>
+                  <Separator.Line orientation="horizontal" variant="solid" />
+                </li>
+              )}
+              {index > 0 && (
+                <li aria-hidden="true" className={styles.separatorVertical}>
+                  <Separator.Line orientation="vertical" variant="solid" />
+                </li>
+              )}
+              <li className={styles.fact}>
+                <p className={styles.value}>{item.title}</p>
+                <Typography.Text size="base" color="main">
+                  {item.description}
+                </Typography.Text>
               </li>
-            )}
-            {index > 0 && (
-              <li aria-hidden="true" className={styles.separatorVertical}>
-                <Separator.Line orientation="vertical" variant="solid" />
-              </li>
-            )}
-            <li className={styles.fact}>
-              <p className={styles.value}>{item.title}</p>
-              <Typography.Text size="base" color="main">
-                {item.description}
-              </Typography.Text>
-            </li>
-          </Fragment>
-        ))}
-      </ul>
+            </Fragment>
+          ))}
+        </ul>
+      </Container>
     </section>
   );
 };

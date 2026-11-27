@@ -18,13 +18,13 @@ export const cardActionCue = defineRecipe({
       default: {
         bg: "ui.neutral-subtle-alpha.main",
         color: "ui.neutral-subtle-alpha.on-neutral-subtle",
-        _hover: { bg: "bg.surface" },
+        "&[data-hovered]": { bg: "bg.surface" },
       },
       glass: {
         layerStyle: "blur-ui.glass",
         bg: "ui.glass.main",
         color: "ui.glass.on-glass",
-        _hover: { bg: "ui.glass.main-active" },
+        "&[data-hovered]": { bg: "ui.glass.main-active" },
       },
     },
     size: {

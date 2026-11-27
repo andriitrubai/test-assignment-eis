@@ -7,15 +7,17 @@ export default defineConfig({
   jsxFramework: "react",
   strictTokens: true,
   staticCss: {
-    recipes: {
-      richText: [
-        {
-          preset: ["*"],
-          color: ["*"],
-          level: ["*"],
-          conditions: ["base", "xs", "sm", "md", "lg", "xl"],
-        },
-      ],
+    extend: {
+      recipes: {
+        richText: [
+          {
+            preset: ["*"],
+            color: ["*"],
+            level: ["*"],
+            conditions: ["base", "xs", "sm", "md", "lg", "xl"],
+          },
+        ],
+      },
     },
   },
 });

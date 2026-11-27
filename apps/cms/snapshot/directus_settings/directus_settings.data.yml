@@ -10,8 +10,23 @@ data:
     public_note: null
     auth_login_attempts: 25
     auth_password_policy: null
-    storage_asset_transform: all
-    storage_asset_presets: null
+    storage_asset_transform: presets
+    storage_asset_presets:
+      - key: og
+        fit: cover
+        width: 1200
+        height: 630
+        quality: 100
+        withoutEnlargement: false
+        format: webp
+        transforms: []
+      - key: optimized
+        fit: inside
+        quality: 100
+        withoutEnlargement: true
+        format: webp
+        transforms: []
+        width: 2548
     custom_css: |
       .field:has(.m2a-builder) {
         min-inline-size: 0;

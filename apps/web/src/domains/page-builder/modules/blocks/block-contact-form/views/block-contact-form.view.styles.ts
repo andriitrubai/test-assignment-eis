@@ -7,12 +7,12 @@ export const blockContactFormViewStyles = {
     display: "grid",
     gridTemplateColumns: { base: "1fr", lg: "2fr 3fr" },
     alignItems: "start",
-    gap: { base: "layout.stack-gap.xs", lg: "8" },
+    gap: "8",
   }),
   items: css({
     display: "flex",
     flexDirection: "column",
-    gap: { base: "layout.stack-gap.xs", lg: "8" },
+    gap: "layout.stack-gap.xs",
     minWidth: "0",
   }),
   card: css({

@@ -9,6 +9,8 @@ import { blockContactFormViewStyles as styles } from "./block-contact-form.view.
 
 import type { BlockContactFormData } from "../block-contact-form.schema";
 
+const linkIconSize = { base: "16", lg: "18" } as const;
+
 export const BlockContactFormView = ({ title, content, formTitle, items }: BlockContactFormData) => {
   return (
     <Section paddingY="md">
@@ -37,8 +39,12 @@ export const BlockContactFormView = ({ title, content, formTitle, items }: Block
                           className={styles.links}
                           links={item.links.map((link) => ({
                             ...link,
-                            iconLeftNode: link.iconLeft ? <ContentAsset name={link.iconLeft} /> : undefined,
-                            iconRightNode: link.iconRight ? <ContentAsset name={link.iconRight} /> : undefined,
+                            iconLeftNode: link.iconLeft ? (
+                              <ContentAsset name={link.iconLeft} size={linkIconSize} />
+                            ) : undefined,
+                            iconRightNode: link.iconRight ? (
+                              <ContentAsset name={link.iconRight} size={linkIconSize} />
+                            ) : undefined,
                           }))}
                         />
                       )}

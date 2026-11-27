@@ -2,13 +2,17 @@ import { expect, fn, within } from "storybook/test";
 
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 
+import { figmaDesign } from "@eis/storybook-utils";
+
+import figma from "./__figma__/figma.json";
+
 import { blockContactFormMocks } from "./block-contact-form.mock";
 import { BlockContactFormView } from "./views/block-contact-form.view";
 
 const meta = {
   title: "Domains/PageBuilder/Blocks/BlockContactForm",
   component: BlockContactFormView,
-  parameters: { layout: "fullscreen" },
+  parameters: { layout: "fullscreen", ...figmaDesign(figma) },
 } satisfies Meta<typeof BlockContactFormView>;
 
 export default meta;

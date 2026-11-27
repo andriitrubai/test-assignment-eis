@@ -52,7 +52,7 @@ export const blockSplitBannerViewStyles = {
     flexBasis: { base: "auto", lg: "1/2" },
     minWidth: "0",
     marginBlockStart: { base: "-8", lg: "0" },
-    aspectRatio: { base: "16 / 9", lg: "auto" },
+    aspectRatio: { base: "16-9", lg: "auto" },
     background: "ui.inverted-alpha.main",
   }),
   image: css({

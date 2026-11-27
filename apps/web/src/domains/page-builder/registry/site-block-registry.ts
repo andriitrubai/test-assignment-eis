@@ -5,4 +5,10 @@ import { blockListImage } from "../modules/blocks/block-list-image/index";
 import { blockSplitBanner } from "../modules/blocks/block-split-banner/index";
 import { blockTextCards } from "../modules/blocks/block-text-cards/index";
 
-export const siteBlockRegistry = createBlockRegistry([blockHero, blockCardsGrid, blockSplitBanner, blockTextCards, blockListImage]);
+export const siteBlockRegistry = createBlockRegistry([
+  blockHero,
+  blockCardsGrid,
+  blockSplitBanner,
+  blockTextCards,
+  blockListImage,
+]);

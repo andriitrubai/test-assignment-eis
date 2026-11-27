@@ -11,7 +11,13 @@ import { siteBlockRegistry } from "./site-block-registry";
 
 describe("siteBlockRegistry", () => {
   it("holds the blocks of the site", () => {
-    expect(siteBlockRegistry.keys).toEqual(["block-hero", "block-cards-grid", "block-split-banner", "block-text-cards", "block-list-image"]);
+    expect(siteBlockRegistry.keys).toEqual([
+      "block-hero",
+      "block-cards-grid",
+      "block-split-banner",
+      "block-text-cards",
+      "block-list-image",
+    ]);
   });
 
   it("parses the mocks of its blocks", () => {

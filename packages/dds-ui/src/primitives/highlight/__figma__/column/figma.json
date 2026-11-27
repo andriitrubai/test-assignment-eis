@@ -1,0 +1,36 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "30658:11251",
+    "name": "✅ Highlight"
+  },
+  "component": {
+    "id": "30706:27028",
+    "name": "Highlight - column",
+    "type": "COMPONENT"
+  },
+  "exportedAt": "2026-11-27T12:32:42.899Z",
+  "scale": 2,
+  "properties": {},
+  "variants": [
+    {
+      "id": "30706:27028",
+      "name": "Highlight - column",
+      "props": {},
+      "file": "30706-27028.png",
+      "width": 1082,
+      "height": 390,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 1082,
+        "height": 390
+      },
+      "image": {
+        "width": 2164,
+        "height": 780
+      }
+    }
+  ]
+}

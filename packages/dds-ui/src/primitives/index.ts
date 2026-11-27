@@ -1,4 +1,5 @@
 export * from "./button";
+export * from "./highlight";
 export * from "./input";
 export * from "./rich-text";
 export * from "./separator";

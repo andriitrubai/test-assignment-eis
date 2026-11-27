@@ -4,6 +4,7 @@ import { button } from "./button";
 import { container } from "./container";
 import { footer } from "./footer";
 import { grid } from "./grid";
+import { highlight } from "./highlight";
 import { gridItem } from "./grid-item";
 import { icon } from "./icon";
 import { input } from "./input";
@@ -45,6 +46,7 @@ export const slotRecipes = {
   backgroundPattern,
   button,
   footer,
+  highlight,
   input,
   navbar,
   navbarLanguageSelector,

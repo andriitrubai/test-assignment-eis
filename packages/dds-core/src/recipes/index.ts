@@ -42,6 +42,7 @@ import { separator } from "./separator";
 import { sheet } from "./sheet";
 import { skipLink } from "./skip-link";
 import { stack } from "./stack";
+import { tabs } from "./tabs";
 import { tag } from "./tag";
 import { textarea } from "./textarea";
 import { typographyDisplay } from "./typography-display";
@@ -99,6 +100,7 @@ export const slotRecipes = {
   richText,
   separator,
   sheet,
+  tabs,
   tag,
   textarea,
 };

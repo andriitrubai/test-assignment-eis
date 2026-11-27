@@ -1,0 +1,19 @@
+fragment BlockContactForm on block_contact_form {
+  title
+  content
+  form_title
+  items(sort: ["sort"]) {
+    title
+    description
+    links(sort: ["sort"]) {
+      link_with_icon_id {
+        label
+        icon_left
+        icon_right
+        link {
+          ...ContentLink
+        }
+      }
+    }
+  }
+}

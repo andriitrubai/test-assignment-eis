@@ -3,6 +3,7 @@ import type { BreadcrumbVariant } from "@eis/dds-core/recipes";
 
 export type BreadcrumbRootProps = BreadcrumbVariant & {
   expandLabel?: string;
+  backLabel?: string;
   children?: ReactNode;
 };
 
@@ -19,6 +20,6 @@ export type BreadcrumbEllipsisProps = {
 };
 
 export type BreadcrumbContextData = {
-  variant: NonNullable<BreadcrumbVariant["variant"]>;
+  variant: Exclude<NonNullable<BreadcrumbVariant["variant"]>, "back-only">;
   isLast: boolean;
 };

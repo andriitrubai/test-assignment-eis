@@ -10,6 +10,7 @@ import { Breadcrumb } from ".";
 const frames: Record<NonNullable<Breadcrumb.Root.Props["variant"]>, CSSProperties> = {
   default: { width: 508, maxWidth: "100%" },
   mobile: { width: 256, maxWidth: "100%" },
+  "back-only": { width: 256, maxWidth: "100%" },
 };
 
 const itemList = css({ display: "inline-flex", margin: "0", padding: "0", listStyle: "none" });
@@ -26,13 +27,13 @@ const meta = {
   component: Breadcrumb.Root,
   args: { variant: "default" },
   argTypes: {
-    variant: { control: "inline-radio", options: ["default", "mobile"] },
+    variant: { control: "inline-radio", options: ["default", "mobile", "back-only"] },
   },
   parameters: { ...figmaDesign(figma) },
   render: ({ variant = "default", ...args }) => (
     <div style={frames[variant]}>
       <Breadcrumb.Root {...args} variant={variant}>
-        {crumbs(variant === "mobile" ? 3 : 6)}
+        {crumbs(variant === "default" ? 6 : 3)}
       </Breadcrumb.Root>
     </div>
   ),
@@ -45,6 +46,23 @@ export const Default: Story = {};
 
 export const Mobile: Story = {
   args: { variant: "mobile" },
+};
+
+export const BackOnly: Story = {
+  args: { variant: "back-only", backLabel: "Tagasi" },
+  render: (args) => (
+    <Breadcrumb.Root {...args}>
+      <Breadcrumb.Item href="/">Ettevõte Eestis</Breadcrumb.Item>
+      <Breadcrumb.Item href="/teenused">Kasva ettevõttena</Breadcrumb.Item>
+      <Breadcrumb.Item href="/teenused/laenukaendus">Laenukäendus</Breadcrumb.Item>
+    </Breadcrumb.Root>
+  ),
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+
+    await expect(canvas.getAllByRole("link")).toHaveLength(1);
+    await expect(canvas.getByRole("link", { name: "Tagasi" })).toHaveAttribute("href", "/teenused");
+  },
 };
 
 export const Short: Story = {

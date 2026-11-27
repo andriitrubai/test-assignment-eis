@@ -104,6 +104,7 @@ export const breadcrumb = defineSlotRecipe({
     variant: {
       default: { list: { gap: "2.5" }, item: { gap: "2.5" } },
       mobile: { list: { gap: "1.5" }, item: { gap: "1.5" } },
+      "back-only": {},
     },
   },
   defaultVariants: { variant: "default" },

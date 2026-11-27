@@ -904,6 +904,7 @@ export interface ServiceDetailsEntity {
 
 export interface ServiceDetailsTranslationsEntity {
   id: number;
+  key_info: string | null;
   languages_code: string | LanguagesEntity | null;
   service_details_id: number | ServiceDetailsEntity | null;
   short_description: string;

@@ -1,0 +1,203 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "30333:41436",
+    "name": "✅ Link"
+  },
+  "component": {
+    "id": "30333:43634",
+    "name": "_Inline link",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-27T10:18:25.193Z",
+  "scale": 2,
+  "properties": {
+    "state": {
+      "figma": "State",
+      "options": {
+        "Default": "default",
+        "Hover": "hover",
+        "Pressed": "pressed",
+        "Focus": "focus"
+      }
+    },
+    "externalLink": {
+      "figma": "External link",
+      "options": {
+        "true": "true",
+        "false": "false"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "30333:43635",
+      "name": "State=Default, External link=true",
+      "props": {
+        "state": "default",
+        "externalLink": "true"
+      },
+      "file": "30333-43635.png",
+      "width": 100,
+      "height": 28,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 100,
+        "height": 28
+      },
+      "image": {
+        "width": 200,
+        "height": 56
+      }
+    },
+    {
+      "id": "30333:43638",
+      "name": "State=Hover, External link=true",
+      "props": {
+        "state": "hover",
+        "externalLink": "true"
+      },
+      "file": "30333-43638.png",
+      "width": 100,
+      "height": 28,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 100,
+        "height": 28
+      },
+      "image": {
+        "width": 200,
+        "height": 56
+      }
+    },
+    {
+      "id": "30333:43641",
+      "name": "State=Pressed, External link=true",
+      "props": {
+        "state": "pressed",
+        "externalLink": "true"
+      },
+      "file": "30333-43641.png",
+      "width": 100,
+      "height": 28,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 100,
+        "height": 28
+      },
+      "image": {
+        "width": 200,
+        "height": 56
+      }
+    },
+    {
+      "id": "30333:43644",
+      "name": "State=Focus, External link=true",
+      "props": {
+        "state": "focus",
+        "externalLink": "true"
+      },
+      "file": "30333-43644.png",
+      "width": 100,
+      "height": 28,
+      "render": {
+        "x": -2,
+        "y": -2,
+        "width": 104,
+        "height": 32
+      },
+      "image": {
+        "width": 208,
+        "height": 64
+      }
+    },
+    {
+      "id": "30333:43647",
+      "name": "State=Default, External link=false",
+      "props": {
+        "state": "default",
+        "externalLink": "false"
+      },
+      "file": "30333-43647.png",
+      "width": 78,
+      "height": 28,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 78,
+        "height": 28
+      },
+      "image": {
+        "width": 156,
+        "height": 56
+      }
+    },
+    {
+      "id": "30333:43649",
+      "name": "State=Hover, External link=false",
+      "props": {
+        "state": "hover",
+        "externalLink": "false"
+      },
+      "file": "30333-43649.png",
+      "width": 78,
+      "height": 28,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 78,
+        "height": 28
+      },
+      "image": {
+        "width": 156,
+        "height": 56
+      }
+    },
+    {
+      "id": "30333:43651",
+      "name": "State=Pressed, External link=false",
+      "props": {
+        "state": "pressed",
+        "externalLink": "false"
+      },
+      "file": "30333-43651.png",
+      "width": 78,
+      "height": 28,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 78,
+        "height": 28
+      },
+      "image": {
+        "width": 156,
+        "height": 56
+      }
+    },
+    {
+      "id": "30333:43653",
+      "name": "State=Focus, External link=false",
+      "props": {
+        "state": "focus",
+        "externalLink": "false"
+      },
+      "file": "30333-43653.png",
+      "width": 78,
+      "height": 28,
+      "render": {
+        "x": -2,
+        "y": -2,
+        "width": 82,
+        "height": 32
+      },
+      "image": {
+        "width": 164,
+        "height": 64
+      }
+    }
+  ]
+}

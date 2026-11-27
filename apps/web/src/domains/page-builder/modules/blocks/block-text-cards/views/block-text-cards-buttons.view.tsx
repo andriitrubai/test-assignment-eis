@@ -2,8 +2,7 @@
 
 import { Button, Stack } from "@eis/dds-ui";
 
-import { toContentLinkHref } from "@/infra/content";
-import { useRouter } from "@/infra/routing";
+import { useContentLinkPress } from "@/infra/content/index.client";
 
 import type { ContentButton } from "@/infra/content";
 
@@ -13,13 +12,12 @@ type BlockTextCardsButtonsViewProps = {
 };
 
 export const BlockTextCardsButtonsView = ({ buttons, className }: BlockTextCardsButtonsViewProps) => {
-  const router = useRouter();
+  const toPress = useContentLinkPress();
 
   return (
     <Stack direction="row" gap="3" align="center" wrap className={className}>
       {buttons.map((button, index) => {
-        const href = toContentLinkHref(button.link);
-        const onPress = href === null ? undefined : () => router.push(href);
+        const onPress = toPress(button.link);
         const key = `${index}-${button.label}`;
 
         return button.appearance === "primary" ? (

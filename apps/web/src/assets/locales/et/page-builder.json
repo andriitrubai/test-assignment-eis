@@ -59,5 +59,20 @@
   "blockAttachments": {
     "showAll": "Kuva kõik dokumendid ({count})",
     "externalLink": "Väline link"
+  },
+  "blockContactForm": {
+    "name": "Nimi",
+    "email": "E-post",
+    "phone": "Mobiiltelefoni nr",
+    "companyName": "Ettevõtte nimi",
+    "message": "Küsimus",
+    "submit": "Saada päring",
+    "success": "Täname! Sinu päring on saadetud.",
+    "failure": "Päringu saatmine ebaõnnestus. Proovi hiljem uuesti.",
+    "errors": {
+      "required": "Täida see väli.",
+      "tooLong": "Tekst on liiga pikk.",
+      "email": "Sisesta korrektne e-posti aadress."
+    }
   }
 }

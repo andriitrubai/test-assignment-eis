@@ -12,6 +12,7 @@ import { blockCtaMocks } from "../modules/blocks/block-cta/index";
 import { blockContentMocks } from "../modules/blocks/block-content/index";
 import { blockSplitContentMocks } from "../modules/blocks/block-split-content/index";
 import { blockAttachmentsMocks } from "../modules/blocks/block-attachments/index";
+import { blockContactFormMocks } from "../modules/blocks/block-contact-form/index";
 import { parseBlock } from "../lib/parse-block";
 
 import { siteBlockRegistry } from "./site-block-registry";
@@ -32,6 +33,7 @@ describe("siteBlockRegistry", () => {
       "block-split-content",
       "block-hero-service",
       "block-attachments",
+      "block-contact-form",
     ]);
   });
 
@@ -86,6 +88,11 @@ describe("siteBlockRegistry", () => {
       key: "block-attachments",
       data: blockAttachmentsMocks.withLinks,
     });
+    const contactForm = parseBlock(siteBlockRegistry, {
+      id: "1",
+      key: "block-contact-form",
+      data: blockContactFormMocks.full,
+    });
 
     expect(hero.data).toEqual(blockHeroMocks.full);
     expect(cards.data).toEqual(blockCardsGridMocks.full);
@@ -99,5 +106,6 @@ describe("siteBlockRegistry", () => {
     expect(content.data).toEqual(blockContentMocks.full);
     expect(splitContent.data).toEqual(blockSplitContentMocks.full);
     expect(attachments.data).toEqual(blockAttachmentsMocks.withLinks);
+    expect(contactForm.data).toEqual(blockContactFormMocks.full);
   });
 });

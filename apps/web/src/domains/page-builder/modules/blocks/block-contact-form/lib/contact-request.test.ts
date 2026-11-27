@@ -1,0 +1,74 @@
+import { afterEach, describe, expect, it, vi } from "vitest";
+
+import { parseContactRequest, sendContactRequest } from "./contact-request";
+
+const valid = {
+  name: " Mari Maasikas ",
+  email: "mari@example.com",
+  phone: "+372 5555 5555",
+  company_name: "Maasikas OÜ",
+  message: "Soovin infot digitaliseerimise toetuse kohta.",
+};
+
+afterEach(() => {
+  vi.unstubAllGlobals();
+});
+
+describe("parseContactRequest", () => {
+  it("gives the trimmed request for valid values", () => {
+    expect(parseContactRequest(valid)).toEqual({
+      request: { ...valid, name: "Mari Maasikas" },
+      errors: null,
+    });
+  });
+
+  it("marks every empty field as required", () => {
+    expect(parseContactRequest({ name: " ", email: "", phone: "", company_name: "", message: "" })).toEqual({
+      request: null,
+      errors: { name: "required", email: "required", phone: "required", company_name: "required", message: "required" },
+    });
+  });
+
+  it("marks a value over the limit as too long and a wrong address as an e-mail error", () => {
+    expect(parseContactRequest({ ...valid, name: "x".repeat(256), email: "mari", message: "x".repeat(5001) })).toEqual({
+      request: null,
+      errors: { name: "tooLong", email: "email", message: "tooLong" },
+    });
+  });
+
+  it("accepts the longest allowed values", () => {
+    expect(
+      parseContactRequest({ ...valid, company_name: "x".repeat(255), message: "x".repeat(5000) }).errors,
+    ).toBeNull();
+  });
+});
+
+describe("sendContactRequest", () => {
+  const request = { ...valid, name: "Mari Maasikas" };
+
+  it("posts the request as JSON to the contact route and reports success", async () => {
+    const fetchMock = vi.fn<typeof fetch>(() => Promise.resolve(new Response(null, { status: 204 })));
+    vi.stubGlobal("fetch", fetchMock);
+
+    await expect(sendContactRequest(request)).resolves.toBe(true);
+    expect(fetchMock).toHaveBeenCalledExactlyOnceWith("/api/contact", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify(request),
+    });
+  });
+
+  it("reports a failure for an error status and for a network error", async () => {
+    vi.stubGlobal(
+      "fetch",
+      vi.fn<typeof fetch>(() => Promise.resolve(new Response("{}", { status: 502 }))),
+    );
+    await expect(sendContactRequest(request)).resolves.toBe(false);
+
+    vi.stubGlobal(
+      "fetch",
+      vi.fn<typeof fetch>(() => Promise.reject(new TypeError("offline"))),
+    );
+    await expect(sendContactRequest(request)).resolves.toBe(false);
+  });
+});

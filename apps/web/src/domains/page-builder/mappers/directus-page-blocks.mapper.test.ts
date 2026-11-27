@@ -168,6 +168,44 @@ const recordedAttachments: DirectusPageBlock = {
   },
 };
 
+const recordedContactForm: DirectusPageBlock = {
+  id: "13",
+  collection: "block_contact_form",
+  item: {
+    __typename: "block_contact_form",
+    title: "Võta ühendust",
+    content: "<p>Kirjuta ettev&otilde;tte nimi.</p>",
+    form_title: "Kirjelda oma vajadust.",
+    items: [
+      {
+        title: "Klienditeenindus",
+        description: "Digitaliseerimise, automatiseerimise ja küberturvalisuse teemaline nõustamine.",
+        links: [
+          {
+            link_with_icon_id: {
+              label: "627 9700",
+              icon_left: "Icon.Phone",
+              icon_right: null,
+              link: { type: "phone", raw_url: "627 9700", page: null },
+            },
+          },
+          {
+            link_with_icon_id: {
+              label: "klienditeenindus@eis.ee",
+              icon_left: null,
+              icon_right: "Icon.ArrowRight",
+              link: { type: "email", raw_url: "klienditeenindus@eis.ee", page: null },
+            },
+          },
+          { link_with_icon_id: null },
+          null,
+        ],
+      },
+      null,
+    ],
+  },
+};
+
 const toResponse = (...blocks: DirectusPageBlock[]): DirectusPageBlocksResponse => {
   return { pages_translations: [{ pages_id: null, blocks }] };
 };
@@ -350,7 +388,41 @@ describe("toBlocks", () => {
             appearance: "primary",
             iconLeft: "Icon.Phone",
             iconRight: null,
-            link: null,
+            link: { type: "phone", href: "tel:6279700" },
+          },
+        ],
+      },
+    });
+  });
+
+  it("maps the recorded contact form", () => {
+    const [contactForm] = toBlocks(toResponse(recordedContactForm), context);
+
+    expect(contactForm).toEqual({
+      id: "13",
+      key: "block-contact-form",
+      data: {
+        title: "Võta ühendust",
+        content: "<p>Kirjuta ettev&otilde;tte nimi.</p>",
+        formTitle: "Kirjelda oma vajadust.",
+        items: [
+          {
+            title: "Klienditeenindus",
+            description: "Digitaliseerimise, automatiseerimise ja küberturvalisuse teemaline nõustamine.",
+            links: [
+              {
+                label: "627 9700",
+                link: { type: "phone", href: "tel:6279700" },
+                iconLeft: "Icon.Phone",
+                iconRight: null,
+              },
+              {
+                label: "klienditeenindus@eis.ee",
+                link: { type: "email", href: "mailto:klienditeenindus@eis.ee" },
+                iconLeft: null,
+                iconRight: "Icon.ArrowRight",
+              },
+            ],
           },
         ],
       },
@@ -420,7 +492,7 @@ describe("toBlocks", () => {
 
   it("gives data that the site registry accepts", () => {
     const blocks = toBlocks(
-      toResponse(recordedHero, recordedCardsGrid, recordedSplitBanner, recordedCta, recordedSplitContent, recordedAttachments),
+      toResponse(recordedHero, recordedCardsGrid, recordedSplitBanner, recordedCta, recordedSplitContent, recordedAttachments, recordedContactForm),
       context,
     );
 
@@ -431,6 +503,7 @@ describe("toBlocks", () => {
       "block-cta",
       "block-split-content",
       "block-attachments",
+      "block-contact-form",
     ]);
   });
 

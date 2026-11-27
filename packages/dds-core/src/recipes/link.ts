@@ -4,6 +4,7 @@ export const link = defineSlotRecipe({
   className: "link",
   description:
     "Standalone link: bold brand text in two sizes with one optional icon at the start or the end. Without an icon it is underlined at rest, with an icon it is underlined on hover and press.",
+  jsx: ["Link"],
   slots: ["root", "label", "icon"],
   base: {
     root: {
@@ -34,6 +35,7 @@ export const link = defineSlotRecipe({
     },
     label: {
       minWidth: "0",
+      lineClamp: 1,
       textDecorationThickness: "[0.1em]",
       textUnderlineOffset: "[{spacing.0.5}]",
     },
@@ -43,6 +45,10 @@ export const link = defineSlotRecipe({
     },
   },
   variants: {
+    size: {
+      md: { label: { textStyle: "text.base.bold" } },
+      sm: { label: { textStyle: "text.sm.bold" } },
+    },
     withIcon: {
       false: {
         label: {
@@ -57,5 +63,5 @@ export const link = defineSlotRecipe({
       },
     },
   },
-  defaultVariants: { withIcon: false },
+  defaultVariants: { size: "md", withIcon: false },
 });

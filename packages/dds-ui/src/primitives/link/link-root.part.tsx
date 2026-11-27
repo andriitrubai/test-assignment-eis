@@ -4,7 +4,6 @@ import { Button as AriaButton, Link as AriaLink, composeRenderProps } from "reac
 import { cx } from "@eis/dds-core/css";
 import { link } from "@eis/dds-core/recipes";
 import { createComponent } from "@eis/dds-utils";
-import { Typography } from "../../foundations";
 import { useDDSUIContext } from "../../providers";
 import type { LinkRootProps } from "./link.types";
 
@@ -13,20 +12,12 @@ export const LinkRoot = createComponent<LinkRootProps>()({
   polymorphic: false,
   Render: (Component, { size = "md", icon, iconPosition = "end", children, className, ...props }) => {
     const { link: Anchor } = useDDSUIContext("Link");
-    const styles = link({ withIcon: icon !== undefined });
+    const styles = link({ size, withIcon: icon !== undefined });
 
     const content = (
       <>
         {icon && iconPosition === "start" && <span className={styles.icon}>{icon}</span>}
-        <Typography.Text
-          component="span"
-          size={size === "sm" ? "sm" : "base"}
-          weight="bold"
-          lineClamp="1"
-          className={styles.label}
-        >
-          {children}
-        </Typography.Text>
+        <span className={styles.label}>{children}</span>
         {icon && iconPosition === "end" && <span className={styles.icon}>{icon}</span>}
       </>
     );

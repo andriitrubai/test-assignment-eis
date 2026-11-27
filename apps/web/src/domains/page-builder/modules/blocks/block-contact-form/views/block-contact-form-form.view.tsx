@@ -1,0 +1,57 @@
+"use client";
+
+import { useTranslations } from "next-intl";
+
+import { Icon } from "@eis/dds-assets";
+import { Button, Input, Textarea, Typography } from "@eis/dds-ui";
+
+import { useContactFormViewModel } from "../view-models/use-contact-form.vm";
+import { blockContactFormFormViewStyles as styles } from "./block-contact-form-form.view.styles";
+
+import type { ContactRequestField } from "../lib/contact-request";
+
+export const BlockContactFormFormView = () => {
+  const t = useTranslations("pageBuilder.blockContactForm");
+  const { errors, status, clearError, submit } = useContactFormViewModel();
+
+  const field = (name: ContactRequestField) => {
+    const error = errors[name];
+
+    return {
+      name,
+      isInvalid: error !== undefined,
+      errorMessage: error === undefined ? undefined : t(`errors.${error}`),
+      onChange: () => clearError(name),
+    };
+  };
+
+  return (
+    <form className={styles.form} noValidate onSubmit={submit}>
+      <div className={styles.fields}>
+        <Input.Root {...field("name")} autoComplete="name" label={t("name")} placeholder={t("name")} />
+        <Input.Root {...field("email")} type="email" autoComplete="email" label={t("email")} placeholder={t("email")} />
+        <Input.Root {...field("phone")} type="tel" autoComplete="tel" label={t("phone")} placeholder={t("phone")} />
+        <Input.Root
+          {...field("company_name")}
+          autoComplete="organization"
+          label={t("companyName")}
+          placeholder={t("companyName")}
+        />
+        <Textarea {...field("message")} label={t("message")} placeholder={t("message")} />
+      </div>
+      <div className={styles.actions}>
+        <Button type="submit" className={styles.submit} iconRight={<Icon.ArrowDown />} isPending={status === "pending"}>
+          {t("submit")}
+        </Button>
+        <div role="status" className={styles.status}>
+          {status === "success" && <Typography.Text size="base">{t("success")}</Typography.Text>}
+          {status === "error" && (
+            <Typography.Text size="base" className={styles.error}>
+              {t("failure")}
+            </Typography.Text>
+          )}
+        </div>
+      </div>
+    </form>
+  );
+};

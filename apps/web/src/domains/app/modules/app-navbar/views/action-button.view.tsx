@@ -1,7 +1,6 @@
 import { Button } from "@eis/dds-ui";
 
-import { toContentLinkHref } from "@/infra/content";
-import { useRouter } from "@/infra/routing";
+import { useContentLinkPress } from "@/infra/content/index.client";
 
 import { toAppNavbarIcon } from "../lib/app-navbar-icon";
 
@@ -15,8 +14,7 @@ type ActionButtonViewProps = {
 };
 
 export const ActionButtonView = ({ action, icons, size }: ActionButtonViewProps) => {
-  const router = useRouter();
-  const href = toContentLinkHref(action.link);
+  const toPress = useContentLinkPress();
 
   return (
     <Button
@@ -24,7 +22,7 @@ export const ActionButtonView = ({ action, icons, size }: ActionButtonViewProps)
       variant={action.appearance}
       iconLeft={toAppNavbarIcon(icons, action.iconLeft)}
       iconRight={toAppNavbarIcon(icons, action.iconRight)}
-      onPress={href === null ? undefined : () => router.push(href)}
+      onPress={toPress(action.link)}
     >
       {action.label}
     </Button>

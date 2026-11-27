@@ -25,6 +25,9 @@
       "path": "./packages/storybook-utils"
     },
     {
+      "path": "./packages/figma-testing"
+    },
+    {
       "path": "./apps/storybook"
     },
     {

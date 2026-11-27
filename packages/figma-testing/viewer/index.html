@@ -31,10 +31,10 @@
     <div id="notice" hidden>
       <h1>No comparison report yet</h1>
       <p>
-        The Figma comparison has not run for <strong id="component"></strong>. Run it from the repository root, then
-        reopen this tab:
+        The Figma comparison has not run for <strong id="component"></strong>. Run the <code>test:figma</code> target of
+        the project this Storybook belongs to from the repository root, then reopen this tab:
       </p>
-      <code>pnpm nx run @eis/dds-ui:test:figma</code>
+      <code>pnpm nx run &lt;project&gt;:test:figma</code>
       <p>The report shows the result of the last run. It does not update when the component changes.</p>
     </div>
     <script>

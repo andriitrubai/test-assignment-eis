@@ -1,4 +1,4 @@
-import type { CompareResult } from "./types";
+import type { CompareResult } from "./types.ts";
 
 const escapeHtml = (value: string): string => {
   return value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");

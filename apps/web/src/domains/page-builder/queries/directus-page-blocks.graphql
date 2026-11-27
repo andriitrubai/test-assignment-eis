@@ -38,6 +38,9 @@ query PageBlocks($pageId: GraphQLStringOrFloat!, $language: String!, $collection
         ... on block_cta {
           ...BlockCta
         }
+        ... on block_content {
+          ...BlockContent
+        }
       }
     }
   }

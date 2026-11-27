@@ -9,7 +9,14 @@ export const RichTextList = createComponent<RichTextListProps>()({
   Render: (Component, { className, ...props }) => {
     const tag: string = Component;
 
-    return <Component data-ordered={tag === "ol" || undefined} className={cx(richText().list, className)} {...props} />;
+    return (
+      <Component
+        data-rich-text-list=""
+        data-ordered={tag === "ol" || undefined}
+        className={cx(richText().list, className)}
+        {...props}
+      />
+    );
   },
 });
 

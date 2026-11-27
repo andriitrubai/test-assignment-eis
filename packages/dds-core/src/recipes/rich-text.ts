@@ -143,14 +143,48 @@ export const richText = defineSlotRecipe({
   },
   variants: {
     preset: {
-      xl: { root: { textStyle: "text.xl" } },
-      lg: { root: { textStyle: "text.lg" } },
-      base: { root: { textStyle: "text.base" } },
-      sm: { root: { textStyle: "text.sm", gap: "4" } },
+      xl: {
+        root: {
+          textStyle: "text.xl",
+          "&[data-rich-text-lists=group] [data-ordered] > * > [data-rich-text-marker]": { minWidth: "8" },
+        },
+      },
+      lg: {
+        root: {
+          textStyle: "text.lg",
+          "&[data-rich-text-lists=group] [data-ordered] > * > [data-rich-text-marker]": { minWidth: "8" },
+        },
+      },
+      base: {
+        root: {
+          textStyle: "text.base",
+          "&[data-rich-text-lists=group] [data-ordered] > * > [data-rich-text-marker]": { minWidth: "7" },
+        },
+      },
+      sm: {
+        root: {
+          textStyle: "text.sm",
+          gap: "4",
+          "&[data-rich-text-lists=group] [data-ordered] > * > [data-rich-text-marker]": { minWidth: "7" },
+        },
+      },
     },
     color: {
       main: { root: { color: "fg.main" } },
       muted: { root: { color: "fg.muted" } },
+    },
+    lists: {
+      default: {},
+      group: {
+        root: {
+          "& [data-rich-text-list]": { gap: "4.5" },
+          "& [data-rich-text-marker]": { color: "fg.main" },
+          "& [data-ordered] > * > [data-rich-text-marker]": {
+            justifyContent: "flex-end",
+            minWidth: "8",
+          },
+        },
+      },
     },
     level: {
       2: {
@@ -176,5 +210,5 @@ export const richText = defineSlotRecipe({
       },
     },
   },
-  defaultVariants: { preset: "base", color: "main", level: 2 },
+  defaultVariants: { preset: "base", color: "main", level: 2, lists: "default" },
 });

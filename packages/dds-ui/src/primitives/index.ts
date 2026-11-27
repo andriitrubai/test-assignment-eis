@@ -1,3 +1,5 @@
+export * from "./accordion";
+export * from "./alert";
 export * from "./breadcrumb";
 export * from "./button";
 export * from "./card-action-cue";
@@ -6,6 +8,7 @@ export * from "./card-minimal";
 export * from "./card-service";
 export * from "./checkbox";
 export * from "./checkbox-group";
+export * from "./detail";
 export * from "./empty-state";
 export * from "./filter-button";
 export * from "./highlight";

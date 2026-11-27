@@ -1,0 +1,26 @@
+fragment AppNavbar on settings_header_translations {
+  navigation(sort: ["sort"]) {
+    id
+    label
+    action_button {
+      ...ContentButton
+    }
+    children(sort: ["sort"]) {
+      id
+      label
+      children(sort: ["sort"]) {
+        group_label
+        links(sort: ["sort"]) {
+          labeled_link_id {
+            ...AppLabeledLink
+          }
+        }
+      }
+    }
+  }
+  right_side_links(sort: ["sort"]) {
+    link_with_icon_id {
+      ...AppIconLink
+    }
+  }
+}

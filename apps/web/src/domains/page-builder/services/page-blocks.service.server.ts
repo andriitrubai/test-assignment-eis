@@ -1,0 +1,24 @@
+import "server-only";
+
+import { findBlockError } from "../lib/find-block-error";
+import { siteBlockRegistry } from "../registry/site-block-registry";
+import { pageBlocksRepository } from "../repositories/directus-page-blocks.repository.server";
+
+import { findPageByPath, getPagePathResolver } from "./pages.service.server";
+
+import type { Block } from "../models/block.model";
+import type { Locale } from "next-intl";
+
+export const getPageBlocks = async (pageId: string, locale: Locale): Promise<Block[]> => {
+  return pageBlocksRepository.findPageBlocks(pageId, locale, await getPagePathResolver());
+};
+
+export const findPageProblem = async (locale: Locale, path: string): Promise<string | null> => {
+  const page = await findPageByPath(locale, path);
+
+  if (page === null) {
+    return null;
+  }
+
+  return findBlockError(siteBlockRegistry, await getPageBlocks(page.id, locale))?.message ?? null;
+};

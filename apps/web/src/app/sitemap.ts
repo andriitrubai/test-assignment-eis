@@ -1,4 +1,4 @@
-import { getPageSitemap } from "@/domains/pages/index.server";
+import { getPageSitemap } from "@/domains/page-builder/index.server";
 
 import type { MetadataRoute } from "next";
 

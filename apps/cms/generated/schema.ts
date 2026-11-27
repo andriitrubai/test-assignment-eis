@@ -838,6 +838,7 @@ export interface NavigationItemLevel3LabeledLinkEntity {
 export interface PagesEntity {
   date_created: string | null;
   date_updated: string | null;
+  env_web_url: string | null;
   id: number;
   parent: number | PagesEntity | null;
   service_details: number | ServiceDetailsEntity | null;

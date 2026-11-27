@@ -38,6 +38,8 @@ services:
       ADMIN_PASSWORD: ${DIRECTUS_ADMIN_PASSWORD:-admin}
       MCP_ENABLED: "true"
       PHASE: ${PHASE:-development}
+      WEB_PUBLIC_URL: ${WEB_PUBLIC_URL:-http://localhost:3000}
+      CONTENT_SECURITY_POLICY_DIRECTIVES__FRAME_SRC: "'self',${WEB_PUBLIC_URL:-http://localhost:3000}"
     volumes:
       - ./apps/cms/uploads:/directus/uploads
     healthcheck:

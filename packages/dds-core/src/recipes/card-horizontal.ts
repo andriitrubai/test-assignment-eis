@@ -58,6 +58,7 @@ export const cardHorizontal = defineSlotRecipe({
     },
     headline: {
       whiteSpace: "pre-line",
+      textWrap: "wrap",
     },
     description: {
       whiteSpace: "pre-line",

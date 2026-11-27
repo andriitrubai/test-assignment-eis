@@ -3,6 +3,7 @@ import { toBlockHeroData } from "../modules/blocks/block-hero/directus/directus-
 import { toBlockSplitBannerData } from "../modules/blocks/block-split-banner/directus/directus-block-split-banner.mapper";
 import { toBlockTextCardsData } from "../modules/blocks/block-text-cards/directus/directus-block-text-cards.mapper";
 import { toBlockListImageData } from "../modules/blocks/block-list-image/directus/directus-block-list-image.mapper";
+import { toBlockCardsGrid2Data } from "../modules/blocks/block-cards-grid2/directus/directus-block-cards-grid2.mapper";
 import { toBlockKey } from "../lib/block-key";
 
 import type { Block } from "../models/block.model";
@@ -26,6 +27,7 @@ const directusBlockMappers = {
   block_split_banner: toBlockSplitBannerData,
   block_text_cards: toBlockTextCardsData,
   block_list_image: toBlockListImageData,
+  block_cards_grid2: toBlockCardsGrid2Data,
 } satisfies DirectusBlockMappers;
 
 export const directusBlockCollections = Object.keys(directusBlockMappers);

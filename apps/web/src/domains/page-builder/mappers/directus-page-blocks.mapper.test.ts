@@ -293,6 +293,63 @@ describe("toBlocks", () => {
     expect(parseBlock(siteBlockRegistry, textCards as NonNullable<typeof textCards>).key).toBe("block-text-cards");
   });
 
+  it("maps the recorded cards grid 2 block with its items", () => {
+    const [cardsGrid2] = toBlocks(
+      toResponse({
+        id: "7",
+        collection: "block_cards_grid2",
+        item: {
+          __typename: "block_cards_grid2",
+          title: "Leia oma ettevõtte arengusuund.",
+          content: "<p>Vali valdkond v&otilde;i leia teenus.</p>",
+          columns_count: 4,
+          items: [
+            { title: "Digitaliseerimine", description: "Muuda oma ettevõte digitaalsemaks.", link: null },
+            {
+              title: "Finantseerimine",
+              description: "Leia ettevõttele sobiv rahastus.",
+              link: { type: "page", raw_url: null, page: { id: "6" } },
+            },
+            null,
+          ],
+        },
+      }),
+      context,
+    );
+
+    expect(cardsGrid2).toEqual({
+      id: "7",
+      key: "block-cards-grid2",
+      data: {
+        title: "Leia oma ettevõtte arengusuund.",
+        content: "<p>Vali valdkond v&otilde;i leia teenus.</p>",
+        columnsCount: 4,
+        items: [
+          { title: "Digitaliseerimine", description: "Muuda oma ettevõte digitaalsemaks.", link: null },
+          {
+            title: "Finantseerimine",
+            description: "Leia ettevõttele sobiv rahastus.",
+            link: { type: "page", href: "/et-path-of-6" },
+          },
+        ],
+      },
+    });
+    expect(parseBlock(siteBlockRegistry, cardsGrid2 as NonNullable<typeof cardsGrid2>).key).toBe("block-cards-grid2");
+  });
+
+  it("maps a cards grid 2 block without a column count to three columns", () => {
+    const [cardsGrid2] = toBlocks(
+      toResponse({
+        id: "8",
+        collection: "block_cards_grid2",
+        item: { __typename: "block_cards_grid2", title: "Goals", content: null, columns_count: null, items: null },
+      }),
+      context,
+    );
+
+    expect(cardsGrid2?.data).toEqual({ title: "Goals", content: null, columnsCount: 3, items: [] });
+  });
+
   it("maps a link with no target to no link", () => {
     const [cards] = toBlocks(
       toResponse({

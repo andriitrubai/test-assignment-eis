@@ -1,7 +1,12 @@
 import { toDirectusLocale } from "@/infra/directus";
-import { PageBlocksDocument } from "@/infra/directus/generated/graphql";
+import { PageBlocksDocument, ServicesCatalogDocument } from "@/infra/directus/generated/graphql";
 
 import { directusBlockCollections, toBlocks } from "../mappers/directus-page-blocks.mapper";
+import {
+  hasServicesCatalog,
+  toServicesCatalogServices,
+  withServicesCatalog,
+} from "../modules/blocks/block-services-catalog/directus/directus-block-services-catalog.mapper";
 
 import type { PageBlocksRepository } from "./page-blocks.repository";
 import type { DirectusServer } from "@/infra/directus/index.server";
@@ -9,13 +14,18 @@ import type { DirectusServer } from "@/infra/directus/index.server";
 export const createDirectusPageBlocksRepository = (query: DirectusServer["query"]): PageBlocksRepository => {
   return {
     findPageBlocks: async (pageId, locale, resolvePagePath) => {
-      const response = await query(PageBlocksDocument, {
-        pageId,
-        language: toDirectusLocale(locale),
-        collections: directusBlockCollections,
-      });
+      const language = toDirectusLocale(locale);
+      const context = { locale, resolvePagePath };
+      const response = await query(PageBlocksDocument, { pageId, language, collections: directusBlockCollections });
+      const blocks = toBlocks(response, context);
 
-      return toBlocks(response, { locale, resolvePagePath });
+      if (!hasServicesCatalog(blocks)) {
+        return blocks;
+      }
+
+      const services = await query(ServicesCatalogDocument, { language });
+
+      return withServicesCatalog(blocks, toServicesCatalogServices(services, context));
     },
   };
 };

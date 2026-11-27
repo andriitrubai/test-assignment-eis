@@ -1,0 +1,117 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "26314:52763",
+    "name": "✅ Cards"
+  },
+  "component": {
+    "id": "44797:163445",
+    "name": "Card / service",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-27T14:07:16.108Z",
+  "scale": 2,
+  "properties": {
+    "horizontal": {
+      "figma": "Horizontal",
+      "options": {
+        "False": "false",
+        "True": "true"
+      }
+    },
+    "state": {
+      "figma": "State",
+      "options": {
+        "Default": "default",
+        "Hover": "hover"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "44797:163446",
+      "name": "Horizontal=False, State=Default",
+      "props": {
+        "horizontal": "false",
+        "state": "default"
+      },
+      "file": "44797-163446.png",
+      "width": 343,
+      "height": 366,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 343,
+        "height": 366
+      },
+      "image": {
+        "width": 686,
+        "height": 732
+      }
+    },
+    {
+      "id": "44797:163471",
+      "name": "Horizontal=True, State=Default",
+      "props": {
+        "horizontal": "true",
+        "state": "default"
+      },
+      "file": "44797-163471.png",
+      "width": 565,
+      "height": 160,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 565,
+        "height": 160
+      },
+      "image": {
+        "width": 1130,
+        "height": 320
+      }
+    },
+    {
+      "id": "44797:163495",
+      "name": "Horizontal=False, State=Hover",
+      "props": {
+        "horizontal": "false",
+        "state": "hover"
+      },
+      "file": "44797-163495.png",
+      "width": 343,
+      "height": 366,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 343,
+        "height": 366
+      },
+      "image": {
+        "width": 686,
+        "height": 732
+      }
+    },
+    {
+      "id": "44797:163520",
+      "name": "Horizontal=True, State=Hover",
+      "props": {
+        "horizontal": "true",
+        "state": "hover"
+      },
+      "file": "44797-163520.png",
+      "width": 565,
+      "height": 160,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 565,
+        "height": 160
+      },
+      "image": {
+        "width": 1130,
+        "height": 320
+      }
+    }
+  ]
+}

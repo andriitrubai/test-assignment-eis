@@ -1,0 +1,696 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "35067:73245",
+    "name": "✅ Filter"
+  },
+  "component": {
+    "id": "35067:73530",
+    "name": "Filter button",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-27T14:56:13.070Z",
+  "scale": 2,
+  "properties": {
+    "size": {
+      "figma": "Size",
+      "options": {
+        "sm": "sm",
+        "md": "md"
+      }
+    },
+    "glass": {
+      "figma": "Glass",
+      "options": {
+        "False": "false",
+        "True": "true"
+      }
+    },
+    "state": {
+      "figma": "State",
+      "options": {
+        "Default": "default",
+        "Hover/active": "hover-active",
+        "Pressed": "pressed",
+        "Focus (keyboard)": "focus-keyboard",
+        "Disabled": "disabled",
+        "Open": "open",
+        "Open: align right": "open-align-right"
+      }
+    },
+    "menuAlignment": {
+      "figma": "Menu alignment",
+      "options": {
+        "Default (left)": "default-left",
+        "Right": "right"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "35067:73531",
+      "name": "Size=md, Glass=False, State=Default, Menu alignment=Default (left)",
+      "props": {
+        "size": "md",
+        "glass": "false",
+        "state": "default",
+        "menuAlignment": "default-left"
+      },
+      "file": "35067-73531.png",
+      "width": 97,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 97,
+        "height": 44
+      },
+      "image": {
+        "width": 194,
+        "height": 88
+      }
+    },
+    {
+      "id": "35067:73537",
+      "name": "Size=md, Glass=True, State=Default, Menu alignment=Default (left)",
+      "props": {
+        "size": "md",
+        "glass": "true",
+        "state": "default",
+        "menuAlignment": "default-left"
+      },
+      "file": "35067-73537.png",
+      "width": 97,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 97,
+        "height": 44
+      },
+      "image": {
+        "width": 194,
+        "height": 88
+      }
+    },
+    {
+      "id": "35067:73543",
+      "name": "Size=sm, Glass=False, State=Default, Menu alignment=Default (left)",
+      "props": {
+        "size": "sm",
+        "glass": "false",
+        "state": "default",
+        "menuAlignment": "default-left"
+      },
+      "file": "35067-73543.png",
+      "width": 88,
+      "height": 36,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 88,
+        "height": 36
+      },
+      "image": {
+        "width": 176,
+        "height": 72
+      }
+    },
+    {
+      "id": "35067:73549",
+      "name": "Size=sm, Glass=True, State=Default, Menu alignment=Default (left)",
+      "props": {
+        "size": "sm",
+        "glass": "true",
+        "state": "default",
+        "menuAlignment": "default-left"
+      },
+      "file": "35067-73549.png",
+      "width": 88,
+      "height": 36,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 88,
+        "height": 36
+      },
+      "image": {
+        "width": 176,
+        "height": 72
+      }
+    },
+    {
+      "id": "35067:73555",
+      "name": "Size=sm, Glass=False, State=Disabled, Menu alignment=Default (left)",
+      "props": {
+        "size": "sm",
+        "glass": "false",
+        "state": "disabled",
+        "menuAlignment": "default-left"
+      },
+      "file": "35067-73555.png",
+      "width": 88,
+      "height": 36,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 88,
+        "height": 36
+      },
+      "image": {
+        "width": 176,
+        "height": 72
+      }
+    },
+    {
+      "id": "35067:73561",
+      "name": "Size=sm, Glass=True, State=Disabled, Menu alignment=Default (left)",
+      "props": {
+        "size": "sm",
+        "glass": "true",
+        "state": "disabled",
+        "menuAlignment": "default-left"
+      },
+      "file": "35067-73561.png",
+      "width": 88,
+      "height": 36,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 88,
+        "height": 36
+      },
+      "image": {
+        "width": 176,
+        "height": 72
+      }
+    },
+    {
+      "id": "35067:73567",
+      "name": "Size=md, Glass=False, State=Disabled, Menu alignment=Default (left)",
+      "props": {
+        "size": "md",
+        "glass": "false",
+        "state": "disabled",
+        "menuAlignment": "default-left"
+      },
+      "file": "35067-73567.png",
+      "width": 97,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 97,
+        "height": 44
+      },
+      "image": {
+        "width": 194,
+        "height": 88
+      }
+    },
+    {
+      "id": "35067:73573",
+      "name": "Size=md, Glass=True, State=Disabled, Menu alignment=Default (left)",
+      "props": {
+        "size": "md",
+        "glass": "true",
+        "state": "disabled",
+        "menuAlignment": "default-left"
+      },
+      "file": "35067-73573.png",
+      "width": 97,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 97,
+        "height": 44
+      },
+      "image": {
+        "width": 194,
+        "height": 88
+      }
+    },
+    {
+      "id": "35067:73579",
+      "name": "Size=sm, Glass=False, State=Pressed, Menu alignment=Default (left)",
+      "props": {
+        "size": "sm",
+        "glass": "false",
+        "state": "pressed",
+        "menuAlignment": "default-left"
+      },
+      "file": "35067-73579.png",
+      "width": 88,
+      "height": 36,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 88,
+        "height": 36
+      },
+      "image": {
+        "width": 176,
+        "height": 72
+      }
+    },
+    {
+      "id": "35067:73585",
+      "name": "Size=sm, Glass=True, State=Pressed, Menu alignment=Default (left)",
+      "props": {
+        "size": "sm",
+        "glass": "true",
+        "state": "pressed",
+        "menuAlignment": "default-left"
+      },
+      "file": "35067-73585.png",
+      "width": 88,
+      "height": 36,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 88,
+        "height": 36
+      },
+      "image": {
+        "width": 176,
+        "height": 72
+      }
+    },
+    {
+      "id": "35067:73591",
+      "name": "Size=md, Glass=False, State=Hover/active, Menu alignment=Default (left)",
+      "props": {
+        "size": "md",
+        "glass": "false",
+        "state": "hover-active",
+        "menuAlignment": "default-left"
+      },
+      "file": "35067-73591.png",
+      "width": 97,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 97,
+        "height": 44
+      },
+      "image": {
+        "width": 194,
+        "height": 88
+      }
+    },
+    {
+      "id": "35067:73597",
+      "name": "Size=md, Glass=False, State=Pressed, Menu alignment=Default (left)",
+      "props": {
+        "size": "md",
+        "glass": "false",
+        "state": "pressed",
+        "menuAlignment": "default-left"
+      },
+      "file": "35067-73597.png",
+      "width": 97,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 97,
+        "height": 44
+      },
+      "image": {
+        "width": 194,
+        "height": 88
+      }
+    },
+    {
+      "id": "35067:73603",
+      "name": "Size=sm, Glass=False, State=Focus (keyboard), Menu alignment=Default (left)",
+      "props": {
+        "size": "sm",
+        "glass": "false",
+        "state": "focus-keyboard",
+        "menuAlignment": "default-left"
+      },
+      "file": "35067-73603.png",
+      "width": 88,
+      "height": 36,
+      "render": {
+        "x": -4,
+        "y": -4,
+        "width": 96,
+        "height": 44
+      },
+      "image": {
+        "width": 192,
+        "height": 88
+      }
+    },
+    {
+      "id": "35067:73609",
+      "name": "Size=sm, Glass=True, State=Focus (keyboard), Menu alignment=Default (left)",
+      "props": {
+        "size": "sm",
+        "glass": "true",
+        "state": "focus-keyboard",
+        "menuAlignment": "default-left"
+      },
+      "file": "35067-73609.png",
+      "width": 88,
+      "height": 36,
+      "render": {
+        "x": -4,
+        "y": -4,
+        "width": 96,
+        "height": 44
+      },
+      "image": {
+        "width": 192,
+        "height": 88
+      }
+    },
+    {
+      "id": "35067:73615",
+      "name": "Size=sm, Glass=False, State=Hover/active, Menu alignment=Default (left)",
+      "props": {
+        "size": "sm",
+        "glass": "false",
+        "state": "hover-active",
+        "menuAlignment": "default-left"
+      },
+      "file": "35067-73615.png",
+      "width": 88,
+      "height": 36,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 88,
+        "height": 36
+      },
+      "image": {
+        "width": 176,
+        "height": 72
+      }
+    },
+    {
+      "id": "35067:73621",
+      "name": "Size=sm, Glass=True, State=Hover/active, Menu alignment=Default (left)",
+      "props": {
+        "size": "sm",
+        "glass": "true",
+        "state": "hover-active",
+        "menuAlignment": "default-left"
+      },
+      "file": "35067-73621.png",
+      "width": 88,
+      "height": 36,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 88,
+        "height": 36
+      },
+      "image": {
+        "width": 176,
+        "height": 72
+      }
+    },
+    {
+      "id": "35067:73627",
+      "name": "Size=md, Glass=True, State=Pressed, Menu alignment=Default (left)",
+      "props": {
+        "size": "md",
+        "glass": "true",
+        "state": "pressed",
+        "menuAlignment": "default-left"
+      },
+      "file": "35067-73627.png",
+      "width": 97,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 97,
+        "height": 44
+      },
+      "image": {
+        "width": 194,
+        "height": 88
+      }
+    },
+    {
+      "id": "35067:73633",
+      "name": "Size=md, Glass=False, State=Focus (keyboard), Menu alignment=Default (left)",
+      "props": {
+        "size": "md",
+        "glass": "false",
+        "state": "focus-keyboard",
+        "menuAlignment": "default-left"
+      },
+      "file": "35067-73633.png",
+      "width": 97,
+      "height": 44,
+      "render": {
+        "x": -4,
+        "y": -4,
+        "width": 105,
+        "height": 52
+      },
+      "image": {
+        "width": 210,
+        "height": 104
+      }
+    },
+    {
+      "id": "35067:73639",
+      "name": "Size=md, Glass=True, State=Focus (keyboard), Menu alignment=Default (left)",
+      "props": {
+        "size": "md",
+        "glass": "true",
+        "state": "focus-keyboard",
+        "menuAlignment": "default-left"
+      },
+      "file": "35067-73639.png",
+      "width": 97,
+      "height": 44,
+      "render": {
+        "x": -4,
+        "y": -4,
+        "width": 105,
+        "height": 52
+      },
+      "image": {
+        "width": 210,
+        "height": 104
+      }
+    },
+    {
+      "id": "35067:73645",
+      "name": "Size=md, Glass=True, State=Hover/active, Menu alignment=Default (left)",
+      "props": {
+        "size": "md",
+        "glass": "true",
+        "state": "hover-active",
+        "menuAlignment": "default-left"
+      },
+      "file": "35067-73645.png",
+      "width": 97,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 97,
+        "height": 44
+      },
+      "image": {
+        "width": 194,
+        "height": 88
+      }
+    },
+    {
+      "id": "35320:143542",
+      "name": "Size=md, Glass=False, State=Open, Menu alignment=Default (left)",
+      "props": {
+        "size": "md",
+        "glass": "false",
+        "state": "open",
+        "menuAlignment": "default-left"
+      },
+      "file": "35320-143542.png",
+      "width": 97,
+      "height": 44,
+      "render": {
+        "x": -10,
+        "y": 0,
+        "width": 340,
+        "height": 544
+      },
+      "image": {
+        "width": 680,
+        "height": 1088
+      }
+    },
+    {
+      "id": "38202:154663",
+      "name": "Size=md, Glass=False, State=Open: align right, Menu alignment=Right",
+      "props": {
+        "size": "md",
+        "glass": "false",
+        "state": "open-align-right",
+        "menuAlignment": "right"
+      },
+      "file": "38202-154663.png",
+      "width": 97,
+      "height": 44,
+      "render": {
+        "x": -191,
+        "y": 0,
+        "width": 340,
+        "height": 544
+      },
+      "image": {
+        "width": 680,
+        "height": 1088
+      }
+    },
+    {
+      "id": "35320:143819",
+      "name": "Size=md, Glass=True, State=Open, Menu alignment=Default (left)",
+      "props": {
+        "size": "md",
+        "glass": "true",
+        "state": "open",
+        "menuAlignment": "default-left"
+      },
+      "file": "35320-143819.png",
+      "width": 97,
+      "height": 44,
+      "render": {
+        "x": -10,
+        "y": 0,
+        "width": 340,
+        "height": 544
+      },
+      "image": {
+        "width": 680,
+        "height": 1088
+      }
+    },
+    {
+      "id": "38202:154672",
+      "name": "Size=md, Glass=True, State=Open: align right, Menu alignment=Right",
+      "props": {
+        "size": "md",
+        "glass": "true",
+        "state": "open-align-right",
+        "menuAlignment": "right"
+      },
+      "file": "38202-154672.png",
+      "width": 97,
+      "height": 44,
+      "render": {
+        "x": -191,
+        "y": 0,
+        "width": 340,
+        "height": 544
+      },
+      "image": {
+        "width": 680,
+        "height": 1088
+      }
+    },
+    {
+      "id": "35320:143997",
+      "name": "Size=sm, Glass=False, State=Open, Menu alignment=Default (left)",
+      "props": {
+        "size": "sm",
+        "glass": "false",
+        "state": "open",
+        "menuAlignment": "default-left"
+      },
+      "file": "35320-143997.png",
+      "width": 88,
+      "height": 36,
+      "render": {
+        "x": -10,
+        "y": 0,
+        "width": 340,
+        "height": 536
+      },
+      "image": {
+        "width": 680,
+        "height": 1072
+      }
+    },
+    {
+      "id": "38202:154681",
+      "name": "Size=sm, Glass=False, State=Open: align right, Menu alignment=Right",
+      "props": {
+        "size": "sm",
+        "glass": "false",
+        "state": "open-align-right",
+        "menuAlignment": "right"
+      },
+      "file": "38202-154681.png",
+      "width": 88,
+      "height": 36,
+      "render": {
+        "x": -191,
+        "y": 0,
+        "width": 340,
+        "height": 536
+      },
+      "image": {
+        "width": 680,
+        "height": 1072
+      }
+    },
+    {
+      "id": "35320:144167",
+      "name": "Size=sm, Glass=True, State=Open, Menu alignment=Default (left)",
+      "props": {
+        "size": "sm",
+        "glass": "true",
+        "state": "open",
+        "menuAlignment": "default-left"
+      },
+      "file": "35320-144167.png",
+      "width": 88,
+      "height": 36,
+      "render": {
+        "x": -10,
+        "y": 0,
+        "width": 336,
+        "height": 536
+      },
+      "image": {
+        "width": 672,
+        "height": 1072
+      }
+    },
+    {
+      "id": "38202:154690",
+      "name": "Size=sm, Glass=True, State=Open: align right, Menu alignment=Right",
+      "props": {
+        "size": "sm",
+        "glass": "true",
+        "state": "open-align-right",
+        "menuAlignment": "right"
+      },
+      "file": "38202-154690.png",
+      "width": 88,
+      "height": 36,
+      "render": {
+        "x": -191,
+        "y": 0,
+        "width": 298,
+        "height": 536
+      },
+      "image": {
+        "width": 596,
+        "height": 1072
+      }
+    }
+  ]
+}

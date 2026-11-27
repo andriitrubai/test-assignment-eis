@@ -1,0 +1,36 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "39463:18088",
+    "name": "✅ Assets"
+  },
+  "component": {
+    "id": "39463:17639",
+    "name": "Empty state / Files",
+    "type": "COMPONENT"
+  },
+  "exportedAt": "2026-11-27T14:08:51.914Z",
+  "scale": 2,
+  "properties": {},
+  "variants": [
+    {
+      "id": "39463:17639",
+      "name": "Empty state / Files",
+      "props": {},
+      "file": "39463-17639.png",
+      "width": 160,
+      "height": 160,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 160,
+        "height": 160
+      },
+      "image": {
+        "width": 320,
+        "height": 320
+      }
+    }
+  ]
+}

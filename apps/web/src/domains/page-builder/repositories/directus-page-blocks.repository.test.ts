@@ -1,10 +1,10 @@
 import { describe, expect, it, vi } from "vitest";
 
-import { PageBlocksDocument } from "@/infra/directus/generated/graphql";
+import { PageBlocksDocument, ServicesCatalogDocument } from "@/infra/directus/generated/graphql";
 
 import { createDirectusPageBlocksRepository } from "./directus-page-blocks.repository";
 
-import type { DirectusPageBlocksResponse } from "../types/directus-page-blocks.types";
+import type { DirectusPageBlocksResponse, DirectusServicesCatalogResponse } from "../types/directus-page-blocks.types";
 import type { DirectusServer } from "@/infra/directus/index.server";
 
 const response: DirectusPageBlocksResponse = {
@@ -48,7 +48,14 @@ describe("createDirectusPageBlocksRepository", () => {
     expect(query).toHaveBeenCalledWith(PageBlocksDocument, {
       pageId: "1",
       language: "en-US",
-      collections: ["block_hero", "block_cards_grid", "block_split_banner", "block_text_cards", "block_list_image"],
+      collections: [
+        "block_hero",
+        "block_cards_grid",
+        "block_split_banner",
+        "block_text_cards",
+        "block_list_image",
+        "block_services_catalog",
+      ],
     });
   });
 
@@ -67,6 +74,73 @@ describe("createDirectusPageBlocksRepository", () => {
           title: "Goals",
           items: [
             { title: "Grow", description: "Find funding.", image: null, link: { type: "page", href: "/services" } },
+          ],
+        },
+      },
+    ]);
+  });
+});
+
+const catalogResponse: DirectusPageBlocksResponse = {
+  pages_translations: [
+    {
+      blocks: [
+        {
+          id: "9",
+          collection: "block_services_catalog",
+          item: { __typename: "block_services_catalog", title: "Leia teenus.", content: null },
+        },
+      ],
+    },
+  ],
+};
+
+const servicesResponse: DirectusServicesCatalogResponse = {
+  pages: [
+    {
+      id: "4",
+      translations: [{ title: "Laenukäendus" }],
+      service_details: {
+        status: "open",
+        service_type: "finding_financing",
+        target_group: "sme",
+        icon: "Icon.Leaf",
+        translations: [{ short_description: "Käendus." }],
+      },
+    },
+  ],
+};
+
+describe("createDirectusPageBlocksRepository with the services catalog", () => {
+  it("asks for the services in the same language only when the page holds the catalog", async () => {
+    const query = vi.fn((document: unknown) =>
+      Promise.resolve(document === ServicesCatalogDocument ? servicesResponse : catalogResponse),
+    );
+    const repository = createDirectusPageBlocksRepository(query as unknown as DirectusServer["query"]);
+
+    const blocks = await repository.findPageBlocks("2", "et", () => "/laenukaeendus");
+
+    expect(query).toHaveBeenCalledTimes(2);
+    expect(query).toHaveBeenLastCalledWith(ServicesCatalogDocument, { language: "et-EE" });
+    expect(blocks).toEqual([
+      {
+        id: "9",
+        key: "block-services-catalog",
+        data: {
+          title: "Leia teenus.",
+          content: null,
+          services: [
+            {
+              id: "4",
+              title: "Laenukäendus",
+              description: "Käendus.",
+              href: "/laenukaeendus",
+              icon: "Icon.Leaf",
+              status: "open",
+              serviceType: "finding_financing",
+              targetGroup: "sme",
+              meta: [],
+            },
           ],
         },
       },

@@ -9,5 +9,43 @@
       "export": "Eksport",
       "digitalisation": "Digitaliseerimine"
     }
+  },
+  "blockServicesCatalog": {
+    "searchLabel": "Otsi teenust",
+    "searchPlaceholder": "Sisesta märksõna",
+    "searchSubmit": "Otsi",
+    "searchClear": "Tühjenda otsing",
+    "count": "{count, plural, one {# teenus leitud} other {# teenust leitud}}",
+    "filtersTitle": "Filtrid",
+    "clearFilters": "Puhasta",
+    "filterButton": "Filter",
+    "closeFilters": "Sulge filtrid",
+    "showResults": "{count, plural, one {Näita # teenust} other {Näita # teenust}}",
+    "groups": {
+      "serviceTypes": "Tüübi järgi",
+      "targetGroups": "Sihtgrupi järgi",
+      "statuses": "Taotlemise staatus"
+    },
+    "serviceTypes": {
+      "knowledge_development": "Teadmiste arendamine",
+      "skills_enhancement": "Oskuste edendamine",
+      "finding_financing": "Finantseerimise leidmine"
+    },
+    "targetGroups": {
+      "startup": "Idu ja kasvuettevõtlus",
+      "sme": "Väike - ja keskmise suurusega ettevõte",
+      "large_company": "Suurettevõte"
+    },
+    "statuses": {
+      "open": "Avatud",
+      "closed": "Suletud",
+      "coming_soon": "Tulekul"
+    },
+    "emptyTitle": "Ühtegi teenust ei leitud",
+    "emptyDescription": "Proovi teist märksõna või muuda valitud filtreid.",
+    "pagination": "Teenuste lehed",
+    "paginationPrevious": "Eelmine",
+    "paginationNext": "Järgmine",
+    "paginationPage": "Leht {page}"
   }
 }

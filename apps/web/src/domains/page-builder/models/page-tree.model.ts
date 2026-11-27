@@ -1,4 +1,4 @@
-import type { Page } from "./page.model";
+import type { Page, PageCrumb } from "./page.model";
 import type { Locale } from "next-intl";
 
 export type PageTranslation = {
@@ -20,4 +20,5 @@ export type PageIndex = {
   pages: readonly Page[];
   find: (locale: Locale, path: string) => Page | null;
   findRedirect: (locale: Locale, path: string) => string | null;
+  findTrail: (locale: Locale, pageId: string) => PageCrumb[];
 };

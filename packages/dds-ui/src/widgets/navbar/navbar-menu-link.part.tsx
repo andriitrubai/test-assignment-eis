@@ -1,6 +1,5 @@
 "use client";
 
-import { cloneElement, isValidElement, type ReactElement, type ReactNode } from "react";
 import { composeRenderProps, Link as AriaLink } from "react-aria-components";
 import { Icon } from "@eis/dds-assets";
 import { cx } from "@eis/dds-core/css";
@@ -9,11 +8,6 @@ import { createComponent } from "@eis/dds-utils";
 import { Typography } from "../../foundations";
 import { useDDSUIContext } from "../../providers";
 import type { NavbarMenuLinkProps } from "./navbar.types";
-
-const sized = (icon: ReactNode, size: Icon.Heart.Props["size"]): ReactNode => {
-  if (!isValidElement(icon)) return icon;
-  return cloneElement(icon as ReactElement<Pick<Icon.Heart.Props, "size">>, { size });
-};
 
 export const NavbarMenuLink = createComponent<NavbarMenuLinkProps>()({
   element: AriaLink,
@@ -32,7 +26,7 @@ export const NavbarMenuLink = createComponent<NavbarMenuLinkProps>()({
       >
         {composeRenderProps(children, (content) => (
           <>
-            {icon !== undefined && <span className={styles.icon}>{sized(icon, iconOnly ? "20" : "18")}</span>}
+            {icon !== undefined && <span className={styles.icon}>{icon}</span>}
             {!iconOnly && (
               <Typography.Text component="span" size="sm" className={styles.label}>
                 {content}
@@ -40,7 +34,7 @@ export const NavbarMenuLink = createComponent<NavbarMenuLinkProps>()({
             )}
             {external && (
               <span className={styles.icon}>
-                <Icon.LinkExternal size="18" />
+                <Icon.LinkExternal />
               </span>
             )}
             <span className={styles.indicator} aria-hidden />

@@ -13,6 +13,7 @@ import { highlight } from "./highlight";
 import { gridItem } from "./grid-item";
 import { icon } from "./icon";
 import { input } from "./input";
+import { link } from "./link";
 import { navbar } from "./navbar";
 import { navbarLanguageSelector } from "./navbar-language-selector";
 import { navbarMegamenu } from "./navbar-megamenu";
@@ -59,6 +60,7 @@ export const slotRecipes = {
   footer,
   highlight,
   input,
+  link,
   navbar,
   navbarLanguageSelector,
   navbarMegamenu,

@@ -1,7 +1,7 @@
 "use client";
 
-import { useCallback, useContext, useEffect, useRef, type Ref } from "react";
-import { TabList, TabListStateContext, composeRenderProps } from "react-aria-components";
+import { useCallback, useEffect, useState, type Ref } from "react";
+import { TabList, composeRenderProps } from "react-aria-components";
 import { cx } from "@eis/dds-core/css";
 import { tabs } from "@eis/dds-core/recipes";
 import { createComponent } from "@eis/dds-utils";
@@ -35,39 +35,61 @@ export const TabsList = createComponent<TabsListProps>()({
   element: TabList,
   polymorphic: false,
   Render: (Component, { layout, className, ref, ...props }) => {
-    const state = useContext(TabListStateContext);
-    const selectedKey = state?.selectedKey;
-    const listRef = useRef<HTMLDivElement | null>(null);
-    const scrolled = useRef(false);
+    const [list, setList] = useState<HTMLDivElement | null>(null);
 
     const setRef = useCallback(
       (node: HTMLDivElement | null) => {
-        listRef.current = node;
+        setList(node);
         assignRef(ref as Ref<HTMLDivElement> | undefined, node);
       },
       [ref],
     );
 
     useEffect(() => {
-      const list = listRef.current;
       if (!list) return;
 
-      const observer = new ResizeObserver(() => {
+      let scrolled = false;
+      let frame = 0;
+
+      const observeTabs = () => {
+        resizeObserver.disconnect();
+        resizeObserver.observe(list);
+        list.querySelectorAll(":scope > [role=tab]").forEach((tab) => resizeObserver.observe(tab));
+      };
+      const update = () => {
         markRows(list);
-        if (!scrolled.current) scrollToSelected(list, "instant");
+        if (!scrolled && list.childElementCount > 0) {
+          scrollToSelected(list, "instant");
+          scrolled = true;
+        }
+      };
+      const resizeObserver = new ResizeObserver(update);
+      const mutationObserver = new MutationObserver((records) => {
+        if (records.some((record) => record.type === "childList")) {
+          observeTabs();
+          update();
+        }
+        if (records.some((record) => record.type === "attributes")) {
+          cancelAnimationFrame(frame);
+          frame = requestAnimationFrame(() => scrollToSelected(list, "smooth"));
+        }
       });
-      observer.observe(list);
-      return () => observer.disconnect();
-    }, []);
 
-    useEffect(() => {
-      const list = listRef.current;
-      if (!list) return;
+      observeTabs();
+      mutationObserver.observe(list, {
+        childList: true,
+        subtree: true,
+        attributes: true,
+        attributeFilter: ["aria-selected"],
+      });
+      update();
 
-      markRows(list);
-      scrollToSelected(list, scrolled.current ? "smooth" : "instant");
-      if (list.scrollWidth > list.clientWidth || list.childElementCount > 0) scrolled.current = true;
-    }, [selectedKey]);
+      return () => {
+        cancelAnimationFrame(frame);
+        resizeObserver.disconnect();
+        mutationObserver.disconnect();
+      };
+    }, [list]);
 
     return (
       <Component

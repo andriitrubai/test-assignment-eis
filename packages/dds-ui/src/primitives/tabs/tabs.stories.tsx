@@ -24,7 +24,7 @@ type Story = StoryObj<ItemArgs>;
 export const Item: Story = {
   render: ({ label, selected }) => (
     <Tabs.Root selectedKey={selected ? "item" : "other"}>
-      <Tabs.List aria-label="Tabs" className={css({ padding: "0", bg: "transparent" })}>
+      <Tabs.List aria-label="Tabs" className={css({ padding: "0", bg: "transparent", _after: { display: "none" } })}>
         <Tabs.Tab id="item">{label}</Tabs.Tab>
         <Tabs.Tab id="other" hidden>
           Other
@@ -109,7 +109,23 @@ export const Scroll: Story = {
     const list = canvas.getByRole("tablist");
     const selected = canvas.getByRole("tab", { name: processTopics[4] });
 
+    const last = canvas.getByRole("tab", { name: processTopics[7] });
+    const isInView = (tab: HTMLElement) => {
+      const listBox = list.getBoundingClientRect();
+      const tabBox = tab.getBoundingClientRect();
+
+      return tabBox.left >= listBox.left && tabBox.right <= listBox.right;
+    };
+
     await expect(selected).toHaveAttribute("aria-selected", "true");
+    await waitFor(() => expect(isInView(selected)).toBe(true));
     await waitFor(() => expect(list.scrollLeft).toBeGreaterThan(0));
+
+    list.scrollLeft = list.scrollWidth;
+    await waitFor(() => expect(last.getBoundingClientRect().right).toBeLessThan(list.getBoundingClientRect().right));
+    await userEvent.click(last);
+    await expect(last).toHaveAttribute("aria-selected", "true");
+    await waitFor(() => expect(isInView(last)).toBe(true));
+    await expect(list.scrollLeft).toBeGreaterThan(0);
   },
 };

@@ -51,5 +51,9 @@
     "paginationPrevious": "Previous",
     "paginationNext": "Next",
     "paginationPage": "Page {page}"
+  },
+  "blockAttachments": {
+    "showAll": "Show all documents ({count})",
+    "externalLink": "External link"
   }
 }

@@ -9,6 +9,7 @@ import { blockListImageMocks } from "../modules/blocks/block-list-image/index";
 import { blockHeroWithNumbersMocks } from "../modules/blocks/block-hero-with-numbers/index";
 import { blockServicesCatalogMocks } from "../modules/blocks/block-services-catalog/index";
 import { blockCtaMocks } from "../modules/blocks/block-cta/index";
+import { blockAttachmentsMocks } from "../modules/blocks/block-attachments/index";
 import { parseBlock } from "../lib/parse-block";
 
 import { siteBlockRegistry } from "./site-block-registry";
@@ -25,6 +26,7 @@ describe("siteBlockRegistry", () => {
       "block-services-catalog",
       "block-cards-grid2",
       "block-cta",
+      "block-attachments",
     ]);
   });
 
@@ -68,6 +70,11 @@ describe("siteBlockRegistry", () => {
       data: blockServicesCatalogMocks.full,
     });
     const cta = parseBlock(siteBlockRegistry, { id: "1", key: "block-cta", data: blockCtaMocks.full });
+    const attachments = parseBlock(siteBlockRegistry, {
+      id: "1",
+      key: "block-attachments",
+      data: blockAttachmentsMocks.withLinks,
+    });
 
     expect(hero.data).toEqual(blockHeroMocks.full);
     expect(cards.data).toEqual(blockCardsGridMocks.full);
@@ -78,5 +85,6 @@ describe("siteBlockRegistry", () => {
     expect(servicesCatalog.data).toEqual(blockServicesCatalogMocks.full);
     expect(cardsGrid2.data).toEqual(blockCardsGrid2Mocks.full);
     expect(cta.data).toEqual(blockCtaMocks.full);
+    expect(attachments.data).toEqual(blockAttachmentsMocks.withLinks);
   });
 });

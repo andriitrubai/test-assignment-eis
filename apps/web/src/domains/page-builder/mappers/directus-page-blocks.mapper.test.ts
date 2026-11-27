@@ -113,6 +113,50 @@ const recordedCta: DirectusPageBlock = {
   },
 };
 
+const recordedAttachments: DirectusPageBlock = {
+  id: "14",
+  collection: "block_attachments",
+  item: {
+    __typename: "block_attachments",
+    title: "Dokumendid ja materjalid",
+    content: "<p>Enne taotluse esitamist tutvuge dokumentidega.</p>",
+    files: [
+      {
+        directus_files_id: {
+          id: "8c915548-bf21-4794-854f-345df24312bb",
+          title: "Laenukäenduse Tingimused",
+          type: "application/pdf",
+          filesize: "1406",
+          created_on: "2026-11-26T17:28:32.670Z",
+        },
+      },
+      {
+        directus_files_id: {
+          id: "7a54b40e-6c36-4e2a-982a-4aead8b96ef5",
+          title: "Volikirja Näidis",
+          type: "application/octet-stream",
+          filesize: null,
+          created_on: null,
+        },
+      },
+      { directus_files_id: { id: "not-an-id", title: "Broken", type: null, filesize: "1", created_on: null } },
+      { directus_files_id: null },
+    ],
+    links: [
+      {
+        labeled_link_id: {
+          label: "Laenukäenduse taotlusvorm",
+          link: { type: "raw_url", raw_url: "https://www.eis.ee", page: null },
+        },
+      },
+      { labeled_link_id: { label: "Teenusleht", link: { type: "page", raw_url: null, page: { id: "6" } } } },
+      { labeled_link_id: { label: "Laenukäenduse taotlusvorm", link: null } },
+      { labeled_link_id: { label: "  ", link: null } },
+      null,
+    ],
+  },
+};
+
 const toResponse = (...blocks: DirectusPageBlock[]): DirectusPageBlocksResponse => {
   return { pages_translations: [{ blocks }] };
 };
@@ -213,14 +257,52 @@ describe("toBlocks", () => {
     });
   });
 
+  it("maps the recorded attachments, files first, then links", () => {
+    const [attachments] = toBlocks(toResponse(recordedAttachments), context);
+
+    expect(attachments).toEqual({
+      id: "14",
+      key: "block-attachments",
+      data: {
+        title: "Dokumendid ja materjalid",
+        content: "<p>Enne taotluse esitamist tutvuge dokumentidega.</p>",
+        items: [
+          {
+            type: "file",
+            name: "Laenukäenduse Tingimused",
+            href: "/api/assets/8c915548-bf21-4794-854f-345df24312bb?download=true",
+            format: "PDF",
+            size: 1406,
+            date: "2026-11-26T17:28:32.670Z",
+          },
+          {
+            type: "file",
+            name: "Volikirja Näidis",
+            href: "/api/assets/7a54b40e-6c36-4e2a-982a-4aead8b96ef5?download=true",
+            format: null,
+            size: null,
+            date: null,
+          },
+          { type: "link", label: "Laenukäenduse taotlusvorm", link: { type: "url", href: "https://www.eis.ee" } },
+          { type: "link", label: "Teenusleht", link: { type: "page", href: "/et-path-of-6" } },
+          { type: "link", label: "Laenukäenduse taotlusvorm", link: null },
+        ],
+      },
+    });
+  });
+
   it("gives data that the site registry accepts", () => {
-    const blocks = toBlocks(toResponse(recordedHero, recordedCardsGrid, recordedSplitBanner, recordedCta), context);
+    const blocks = toBlocks(
+      toResponse(recordedHero, recordedCardsGrid, recordedSplitBanner, recordedCta, recordedAttachments),
+      context,
+    );
 
     expect(blocks.map((block) => parseBlock(siteBlockRegistry, block).key)).toEqual([
       "block-hero",
       "block-cards-grid",
       "block-split-banner",
       "block-cta",
+      "block-attachments",
     ]);
   });
 

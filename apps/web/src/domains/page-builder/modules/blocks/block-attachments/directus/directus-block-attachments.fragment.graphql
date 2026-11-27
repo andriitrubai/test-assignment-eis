@@ -1,0 +1,21 @@
+fragment BlockAttachments on block_attachments {
+  title
+  content
+  files(sort: ["sort"]) {
+    directus_files_id {
+      id
+      title
+      type
+      filesize
+      created_on
+    }
+  }
+  links(sort: ["sort"]) {
+    labeled_link_id {
+      label
+      link {
+        ...ContentLink
+      }
+    }
+  }
+}

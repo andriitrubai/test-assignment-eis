@@ -1,4 +1,5 @@
 import { createBlockRegistry } from "../lib/block-registry";
+import { blockAttachments } from "../modules/blocks/block-attachments/index";
 import { blockCta } from "../modules/blocks/block-cta/index";
 import { blockCardsGrid } from "../modules/blocks/block-cards-grid/index";
 import { blockCardsGrid2 } from "../modules/blocks/block-cards-grid2/index";
@@ -19,4 +20,5 @@ export const siteBlockRegistry = createBlockRegistry([
   blockServicesCatalog,
   blockCardsGrid2,
   blockCta,
+  blockAttachments,
 ]);

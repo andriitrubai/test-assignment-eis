@@ -41,6 +41,9 @@ query PageBlocks($pageId: GraphQLStringOrFloat!, $language: String!, $collection
         ... on block_content {
           ...BlockContent
         }
+        ... on block_split_content {
+          ...BlockSplitContent
+        }
       }
     }
   }

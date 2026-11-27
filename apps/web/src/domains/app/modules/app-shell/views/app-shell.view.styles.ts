@@ -10,4 +10,7 @@ export const appShellViewStyles = {
   navbar: css({
     zIndex: 1,
   }),
+  main: css({
+    outline: "none",
+  }),
 };

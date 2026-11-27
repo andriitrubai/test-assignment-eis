@@ -17,6 +17,7 @@ import { pageGrid } from "./page-grid";
 import { richText } from "./rich-text";
 import { section } from "./section";
 import { separator } from "./separator";
+import { skipLink } from "./skip-link";
 import { stack } from "./stack";
 import { tag } from "./tag";
 import { typographyDisplay } from "./typography-display";
@@ -30,6 +31,7 @@ export const recipes = {
   icon,
   pageGrid,
   section,
+  skipLink,
   stack,
   typographyDisplay,
   typographyHeading,

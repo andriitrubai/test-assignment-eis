@@ -20,10 +20,10 @@ const logoHeight = 40;
 
 export const AppNavbarView = ({ logo, directions, topLinks, icons }: AppNavbarViewProps) => {
   const t = useTranslations("app.navbar");
-  const { directionId, items, action, selectDirection } = useAppNavbarViewModel(directions);
+  const { directionId, items, action, selectDirection, panel, setPanel } = useAppNavbarViewModel(directions);
 
   return (
-    <Navbar.Root>
+    <Navbar.Root value={panel} onValueChange={setPanel}>
       <Navbar.TopBar>
         <Navbar.TopBarGroup aria-label={t("directions")}>
           {directions.map(({ id, label }) => (
@@ -55,6 +55,7 @@ export const AppNavbarView = ({ logo, directions, topLinks, icons }: AppNavbarVi
               width={logo.width ?? logoHeight}
               height={logo.height ?? logoHeight}
               style={{ width: "auto", height: logoHeight }}
+              preload
               unoptimized
             />
           )}

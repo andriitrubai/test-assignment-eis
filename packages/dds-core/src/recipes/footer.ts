@@ -32,6 +32,7 @@ export const footer = defineSlotRecipe({
   ],
   base: {
     root: {
+      bg: "bg.surface",
       paddingBottom: { base: "8", xs: "12" },
     },
     container: {

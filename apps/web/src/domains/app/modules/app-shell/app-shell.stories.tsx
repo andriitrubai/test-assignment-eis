@@ -25,6 +25,19 @@ type Story = StoryObj<typeof meta>;
 
 export const Full: Story = {};
 
+export const SkipLink: Story = {
+  play: async ({ canvasElement, userEvent }) => {
+    const canvas = within(canvasElement);
+    const link = canvas.getByRole("link", { name: "Vaata peasisu" });
+    const main = canvas.getByRole("main");
+
+    await userEvent.tab();
+    await expect(link).toHaveFocus();
+    await expect(link.getAttribute("href")).toBe(`#${main.id}`);
+    await expect(main.tabIndex).toBe(-1);
+  },
+};
+
 export const ShortPage: Story = {
   args: {
     navbar: <AppNavbarView {...appSettingsMocks.minimal.navbar} icons={{}} />,

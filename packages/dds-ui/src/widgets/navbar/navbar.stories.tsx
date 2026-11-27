@@ -673,3 +673,51 @@ export const MegamenuToggle: Story = {
     await expect(canvas.getByRole("button", { name: "Work & Study" })).toHaveAttribute("aria-expanded", "false");
   },
 };
+
+const withoutNavigation: NonNullable<Story["decorators"]> = [
+  (Story) => (
+    <div onClickCapture={(event) => event.preventDefault()}>
+      <Story />
+    </div>
+  ),
+];
+
+export const MegamenuLinkCloses: Story = {
+  ...Megamenu,
+  args: { onValueChange: fn() },
+  decorators: withoutNavigation,
+  play: async ({ canvasElement, args }) => {
+    const canvas = within(canvasElement);
+    const trigger = canvas.queryByRole("button", { name: "Business" });
+    if (trigger === null) return;
+
+    await userEvent.click(trigger);
+    await waitFor(() => expect(canvas.getByRole("link", { name: "Brand strategy" })).toBeVisible());
+
+    await userEvent.click(canvas.getByRole("link", { name: "Brand strategy" }));
+    await expect(args.onValueChange).toHaveBeenLastCalledWith("");
+    await waitFor(() => expect(canvas.queryByRole("link", { name: "Brand strategy" })).toBeNull());
+  },
+};
+
+export const MobileLinkCloses: Story = {
+  ...Mobile,
+  args: { onValueChange: fn() },
+  decorators: withoutNavigation,
+  play: async ({ canvasElement, args }) => {
+    const canvas = within(canvasElement);
+    const toggle = canvas.queryByRole("button", { name: "Open menu" });
+    if (toggle === null) return;
+
+    await userEvent.click(toggle);
+    await expect(args.onValueChange).toHaveBeenLastCalledWith("mobile");
+
+    await userEvent.click(canvas.getByRole("button", { name: "Business" }));
+    await expect(args.onValueChange).toHaveBeenLastCalledWith("mobile");
+    await waitFor(() => expect(canvas.getAllByRole("link", { name: "Menu subitem" })).toHaveLength(3));
+
+    await userEvent.click(canvas.getAllByRole("link", { name: "Menu subitem" })[0] as HTMLElement);
+    await expect(args.onValueChange).toHaveBeenLastCalledWith("");
+    await waitFor(() => expect(canvas.queryByRole("navigation", { name: "Mobile menu" })).toBeNull());
+  },
+};

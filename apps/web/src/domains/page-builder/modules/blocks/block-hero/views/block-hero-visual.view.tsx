@@ -66,7 +66,7 @@ export const BlockHeroVisualView = ({ image }: BlockHeroVisualViewProps) => {
             alt=""
             fill
             sizes="(min-width: 1280px) 1162px, 531px"
-            priority
+            preload
           />
         )}
       </div>

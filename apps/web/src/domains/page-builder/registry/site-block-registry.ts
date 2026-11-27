@@ -12,6 +12,7 @@ import { blockListImage } from "../modules/blocks/block-list-image/index";
 import { blockServicesCatalog } from "../modules/blocks/block-services-catalog/index";
 import { blockSplitBanner } from "../modules/blocks/block-split-banner/index";
 import { blockSplitContent } from "../modules/blocks/block-split-content/index";
+import { blockTabs } from "../modules/blocks/block-tabs/index";
 import { blockTextCards } from "../modules/blocks/block-text-cards/index";
 
 export const siteBlockRegistry = createBlockRegistry([
@@ -29,4 +30,5 @@ export const siteBlockRegistry = createBlockRegistry([
   blockHeroService,
   blockAttachments,
   blockContactForm,
+  blockTabs,
 ]);

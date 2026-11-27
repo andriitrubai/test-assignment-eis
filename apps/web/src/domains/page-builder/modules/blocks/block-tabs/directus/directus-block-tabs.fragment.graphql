@@ -1,0 +1,61 @@
+fragment BlockTabsFile on directus_files {
+  id
+  title
+  type
+  filesize
+  created_on
+}
+
+fragment BlockTabs on block_tabs {
+  title
+  groups(sort: ["sort"]) {
+    id
+    label
+    blocks(sort: ["sort"]) {
+      item {
+        __typename
+        ... on block_tabs_text {
+          content
+        }
+        ... on block_tabs_card {
+          type
+          url
+          title
+          description
+          cover {
+            ...ContentImage
+          }
+          file {
+            ...BlockTabsFile
+          }
+          link {
+            label
+            link {
+              ...ContentLink
+            }
+          }
+        }
+        ... on block_tabs_links {
+          title
+          links(sort: ["sort"]) {
+            labeled_link_id {
+              label
+              link {
+                ...ContentLink
+              }
+            }
+          }
+        }
+        ... on block_tabs_files {
+          title
+          content
+          files(sort: ["sort"]) {
+            directus_files_id {
+              ...BlockTabsFile
+            }
+          }
+        }
+      }
+    }
+  }
+}

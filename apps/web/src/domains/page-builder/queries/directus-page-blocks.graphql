@@ -59,6 +59,9 @@ query PageBlocks($pageId: GraphQLStringOrFloat!, $language: String!, $collection
         ... on block_contact_form {
           ...BlockContactForm
         }
+        ... on block_tabs {
+          ...BlockTabs
+        }
       }
     }
   }

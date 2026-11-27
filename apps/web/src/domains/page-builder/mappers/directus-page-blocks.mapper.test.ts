@@ -168,6 +168,119 @@ const recordedAttachments: DirectusPageBlock = {
   },
 };
 
+const recordedTabsFile = {
+  id: "dacf3c01-94a3-4e79-8879-97122a712c48",
+  title: "Digitaliseerimise Projektijuhtimise Check List",
+  type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+  filesize: "135168",
+  created_on: "2026-11-26T17:28:32.670Z",
+};
+
+const recordedTabs: DirectusPageBlock = {
+  id: "17",
+  collection: "block_tabs",
+  item: {
+    __typename: "block_tabs",
+    title: "Protsess",
+    groups: [
+      {
+        id: "1",
+        label: "Digitaliseerimise projektijuhtimine",
+        blocks: [
+          { item: { __typename: "block_tabs_text", content: "<p>Käesolevas videos käsitletakse projekte.</p>" } },
+          {
+            item: {
+              __typename: "block_tabs_card",
+              type: "youtube",
+              url: "https://www.youtube.com/watch?v=MJkmt4a4WQ8",
+              title: null,
+              description: null,
+              cover: { id: "d73f21f9-616b-4e87-9d8a-67267f0bf90c", width: 1280, height: 720 },
+              file: null,
+              link: null,
+            },
+          },
+          {
+            item: {
+              __typename: "block_tabs_card",
+              type: "youtube",
+              url: "https://www.youtube.com/watch?v=2cqir4WMvz0",
+              title: "Coffee People",
+              description: "<p>Coffee People on hea näide.</p>",
+              cover: null,
+              file: null,
+              link: {
+                label: "Loe lugu",
+                link: { type: "page", raw_url: null, page: { id: "6" } },
+              },
+            },
+          },
+          {
+            item: {
+              __typename: "block_tabs_card",
+              type: "file",
+              url: null,
+              title: "Kontrollnimekiri.xlsx",
+              description: null,
+              cover: null,
+              file: recordedTabsFile,
+              link: null,
+            },
+          },
+          {
+            item: {
+              __typename: "block_tabs_card",
+              type: "youtube",
+              url: "  ",
+              title: null,
+              description: null,
+              cover: null,
+              file: null,
+              link: null,
+            },
+          },
+          {
+            item: {
+              __typename: "block_tabs_files",
+              title: null,
+              content: null,
+              files: [{ directus_files_id: recordedTabsFile }, { directus_files_id: null }],
+            },
+          },
+          { item: { __typename: "block_tabs_files", title: "Õppematerjalid", content: null, files: [] } },
+          { item: { __typename: "block_tabs_text", content: "  " } },
+          { item: null },
+          null,
+        ],
+      },
+      {
+        id: "8",
+        label: "Kasulikud lingid",
+        blocks: [
+          {
+            item: {
+              __typename: "block_tabs_links",
+              title: null,
+              links: [
+                {
+                  labeled_link_id: {
+                    label: "Riigihangete tugi",
+                    link: { type: "raw_url", raw_url: "https://itl.ee/lepingud/", page: null },
+                  },
+                },
+                { labeled_link_id: { label: " ", link: null } },
+                null,
+              ],
+            },
+          },
+        ],
+      },
+      { id: "9", label: "  ", blocks: [] },
+      null,
+    ],
+  },
+};
+
 const recordedContactForm: DirectusPageBlock = {
   id: "13",
   collection: "block_contact_form",
@@ -477,6 +590,69 @@ describe("toBlocks", () => {
     });
   });
 
+  it("maps the recorded tabs, keeping the group and item order", () => {
+    const [tabs] = toBlocks(toResponse(recordedTabs), context);
+    const file = {
+      type: "file",
+      name: "Digitaliseerimise Projektijuhtimise Check List",
+      href: "/api/assets/dacf3c01-94a3-4e79-8879-97122a712c48?download=true",
+      format: "XLSX",
+      size: 135168,
+      date: "2026-11-26T17:28:32.670Z",
+    };
+
+    expect(tabs).toEqual({
+      id: "17",
+      key: "block-tabs",
+      data: {
+        title: "Protsess",
+        description: null,
+        groups: [
+          {
+            id: "1",
+            label: "Digitaliseerimise projektijuhtimine",
+            items: [
+              { type: "text", content: "<p>Käesolevas videos käsitletakse projekte.</p>" },
+              {
+                type: "video",
+                url: "https://www.youtube.com/watch?v=MJkmt4a4WQ8",
+                title: null,
+                description: null,
+                image: { src: "/api/assets/d73f21f9-616b-4e87-9d8a-67267f0bf90c", width: 1280, height: 720 },
+                link: null,
+              },
+              {
+                type: "video",
+                url: "https://www.youtube.com/watch?v=2cqir4WMvz0",
+                title: "Coffee People",
+                description: "<p>Coffee People on hea näide.</p>",
+                image: null,
+                link: { label: "Loe lugu", link: { type: "page", href: "/et-path-of-6" } },
+              },
+              {
+                type: "file",
+                file: { ...file, name: "Kontrollnimekiri.xlsx" },
+              },
+              { type: "files", title: null, content: null, files: [file] },
+            ],
+          },
+          {
+            id: "8",
+            label: "Kasulikud lingid",
+            items: [
+              {
+                type: "links",
+                title: null,
+                links: [{ label: "Riigihangete tugi", link: { type: "url", href: "https://itl.ee/lepingud/" } }],
+              },
+            ],
+          },
+          { id: "9", label: null, items: [] },
+        ],
+      },
+    });
+  });
+
   it("maps an empty split content to null", () => {
     const [splitContent] = toBlocks(
       toResponse({
@@ -500,6 +676,7 @@ describe("toBlocks", () => {
         recordedSplitContent,
         recordedAttachments,
         recordedContactForm,
+        recordedTabs,
       ),
       context,
     );
@@ -512,6 +689,7 @@ describe("toBlocks", () => {
       "block-split-content",
       "block-attachments",
       "block-contact-form",
+      "block-tabs",
     ]);
   });
 
@@ -994,7 +1172,7 @@ describe("toBlocks", () => {
   it("skips a block without a mapper, a junction without an item and an empty junction", () => {
     const blocks = toBlocks(
       toResponse(
-        { id: "4", collection: "block_tabs", item: { __typename: "block_tabs" } },
+        { id: "4", collection: "block_unknown", item: { __typename: "block_unknown" } } as never,
         { id: "5", collection: "block_hero", item: null },
         null as never,
         recordedHero,

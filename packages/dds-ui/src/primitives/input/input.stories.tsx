@@ -169,3 +169,24 @@ export const SearchSubmit: Story = {
     await expect(submitSearch).toHaveBeenLastCalledWith("Eksport");
   },
 };
+
+const submitSearchWithoutButton = fn();
+
+export const SearchWithoutSubmit: Story = {
+  render: () => (
+    <div style={frame}>
+      <Input.Search aria-label="Search" placeholder="Search" hideSubmit onSubmit={submitSearchWithoutButton} />
+    </div>
+  ),
+  play: async ({ canvasElement }) => {
+    submitSearchWithoutButton.mockClear();
+    const canvas = within(canvasElement);
+    const field = canvas.getByRole("searchbox", { name: "Search" });
+
+    await expect(canvas.queryByRole("button", { name: "Search" })).toBeNull();
+    await expect(canvas.getByRole("button", { name: "Clear search" })).toBeVisible();
+
+    await userEvent.type(field, "Eksport{enter}");
+    await expect(submitSearchWithoutButton).toHaveBeenCalledWith("Eksport");
+  },
+};

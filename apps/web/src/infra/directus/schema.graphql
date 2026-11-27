@@ -7,6 +7,10 @@ type Query {
   block_services_catalog_by_id(id: ID!, version: String): block_services_catalog
   block_services_catalog_aggregated(groupBy: [String], filter: block_services_catalog_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_services_catalog_aggregated!]!
   block_services_catalog_by_version(version: String!, id: ID!): version_block_services_catalog
+  block_cards_grid2(filter: block_cards_grid2_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_cards_grid2!]!
+  block_cards_grid2_by_id(id: ID!, version: String): block_cards_grid2
+  block_cards_grid2_aggregated(groupBy: [String], filter: block_cards_grid2_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_cards_grid2_aggregated!]!
+  block_cards_grid2_by_version(version: String!, id: ID!): version_block_cards_grid2
   pages(filter: pages_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [pages!]!
   pages_by_id(id: ID!, version: String): pages
   pages_aggregated(groupBy: [String], filter: pages_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [pages_aggregated!]!
@@ -19,10 +23,6 @@ type Query {
   block_cards_grid2_item_by_id(id: ID!, version: String): block_cards_grid2_item
   block_cards_grid2_item_aggregated(groupBy: [String], filter: block_cards_grid2_item_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_cards_grid2_item_aggregated!]!
   block_cards_grid2_item_by_version(version: String!, id: ID!): version_block_cards_grid2_item
-  block_cards_grid2(filter: block_cards_grid2_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_cards_grid2!]!
-  block_cards_grid2_by_id(id: ID!, version: String): block_cards_grid2
-  block_cards_grid2_aggregated(groupBy: [String], filter: block_cards_grid2_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_cards_grid2_aggregated!]!
-  block_cards_grid2_by_version(version: String!, id: ID!): version_block_cards_grid2
   block_cards_grid_item(filter: block_cards_grid_item_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_cards_grid_item!]!
   block_cards_grid_item_by_id(id: ID!, version: String): block_cards_grid_item
   block_cards_grid_item_aggregated(groupBy: [String], filter: block_cards_grid_item_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_cards_grid_item_aggregated!]!
@@ -43,14 +43,6 @@ type Query {
   block_cta_by_id(id: ID!, version: String): block_cta
   block_cta_aggregated(groupBy: [String], filter: block_cta_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_cta_aggregated!]!
   block_cta_by_version(version: String!, id: ID!): version_block_cta
-  block_faq(filter: block_faq_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_faq!]!
-  block_faq_by_id(id: ID!, version: String): block_faq
-  block_faq_aggregated(groupBy: [String], filter: block_faq_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_faq_aggregated!]!
-  block_faq_by_version(version: String!, id: ID!): version_block_faq
-  block_faq_item(filter: block_faq_item_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_faq_item!]!
-  block_faq_item_by_id(id: ID!, version: String): block_faq_item
-  block_faq_item_aggregated(groupBy: [String], filter: block_faq_item_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_faq_item_aggregated!]!
-  block_faq_item_by_version(version: String!, id: ID!): version_block_faq_item
   block_hero(filter: block_hero_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_hero!]!
   block_hero_by_id(id: ID!, version: String): block_hero
   block_hero_aggregated(groupBy: [String], filter: block_hero_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_hero_aggregated!]!
@@ -155,8 +147,6 @@ type Query {
   service_details_translations_by_id(id: ID!, version: String): service_details_translations
   service_details_translations_aggregated(groupBy: [String], filter: service_details_translations_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [service_details_translations_aggregated!]!
   service_details_translations_by_version(version: String!, id: ID!): version_service_details_translations
-  settings(version: String): settings
-  settings_by_version(version: String!): version_settings
   settings_footer_translations(filter: settings_footer_translations_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [settings_footer_translations!]!
   settings_footer_translations_by_id(id: ID!, version: String): settings_footer_translations
   settings_footer_translations_aggregated(groupBy: [String], filter: settings_footer_translations_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [settings_footer_translations_aggregated!]!
@@ -193,23 +183,115 @@ type Query {
   settings_social_link_by_id(id: ID!, version: String): settings_social_link
   settings_social_link_aggregated(groupBy: [String], filter: settings_social_link_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [settings_social_link_aggregated!]!
   settings_social_link_by_version(version: String!, id: ID!): version_settings_social_link
+  block_content_item_alert(filter: block_content_item_alert_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_content_item_alert!]!
+  block_content_item_alert_by_id(id: ID!, version: String): block_content_item_alert
+  block_content_item_alert_aggregated(groupBy: [String], filter: block_content_item_alert_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_content_item_alert_aggregated!]!
+  block_content_item_alert_by_version(version: String!, id: ID!): version_block_content_item_alert
+  block_content_item_rich(filter: block_content_item_rich_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_content_item_rich!]!
+  block_content_item_rich_by_id(id: ID!, version: String): block_content_item_rich
+  block_content_item_rich_aggregated(groupBy: [String], filter: block_content_item_rich_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_content_item_rich_aggregated!]!
+  block_content_item_rich_by_version(version: String!, id: ID!): version_block_content_item_rich
+  block_content_item_rich_collapsible(filter: block_content_item_rich_collapsible_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_content_item_rich_collapsible!]!
+  block_content_item_rich_collapsible_by_id(id: ID!, version: String): block_content_item_rich_collapsible
+  block_content_item_rich_collapsible_aggregated(groupBy: [String], filter: block_content_item_rich_collapsible_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_content_item_rich_collapsible_aggregated!]!
+  block_content_item_rich_collapsible_by_version(version: String!, id: ID!): version_block_content_item_rich_collapsible
+  block_content_sidebar_item_kv(filter: block_content_sidebar_item_kv_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_content_sidebar_item_kv!]!
+  block_content_sidebar_item_kv_by_id(id: ID!, version: String): block_content_sidebar_item_kv
+  block_content_sidebar_item_kv_aggregated(groupBy: [String], filter: block_content_sidebar_item_kv_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_content_sidebar_item_kv_aggregated!]!
+  block_content_sidebar_item_kv_by_version(version: String!, id: ID!): version_block_content_sidebar_item_kv
+  block_split_content(filter: block_split_content_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_split_content!]!
+  block_split_content_by_id(id: ID!, version: String): block_split_content
+  block_split_content_aggregated(groupBy: [String], filter: block_split_content_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_split_content_aggregated!]!
+  block_split_content_by_version(version: String!, id: ID!): version_block_split_content
+  block_tabs_text(filter: block_tabs_text_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs_text!]!
+  block_tabs_text_by_id(id: ID!, version: String): block_tabs_text
+  block_tabs_text_aggregated(groupBy: [String], filter: block_tabs_text_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_tabs_text_aggregated!]!
+  block_tabs_text_by_version(version: String!, id: ID!): version_block_tabs_text
+  settings(version: String): settings
+  settings_by_version(version: String!): version_settings
+  block_attachments_files(filter: block_attachments_files_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_attachments_files!]!
+  block_attachments_files_by_id(id: ID!, version: String): block_attachments_files
+  block_attachments_files_aggregated(groupBy: [String], filter: block_attachments_files_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_attachments_files_aggregated!]!
+  block_attachments_files_by_version(version: String!, id: ID!): version_block_attachments_files
+  block_attachments(filter: block_attachments_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_attachments!]!
+  block_attachments_by_id(id: ID!, version: String): block_attachments
+  block_attachments_aggregated(groupBy: [String], filter: block_attachments_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_attachments_aggregated!]!
+  block_attachments_by_version(version: String!, id: ID!): version_block_attachments
+  block_attachments_labeled_link(filter: block_attachments_labeled_link_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_attachments_labeled_link!]!
+  block_attachments_labeled_link_by_id(id: ID!, version: String): block_attachments_labeled_link
+  block_attachments_labeled_link_aggregated(groupBy: [String], filter: block_attachments_labeled_link_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_attachments_labeled_link_aggregated!]!
+  block_attachments_labeled_link_by_version(version: String!, id: ID!): version_block_attachments_labeled_link
+  block_contact_form(filter: block_contact_form_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_contact_form!]!
+  block_contact_form_by_id(id: ID!, version: String): block_contact_form
+  block_contact_form_aggregated(groupBy: [String], filter: block_contact_form_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_contact_form_aggregated!]!
+  block_contact_form_by_version(version: String!, id: ID!): version_block_contact_form
+  block_contact_form_item(filter: block_contact_form_item_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_contact_form_item!]!
+  block_contact_form_item_by_id(id: ID!, version: String): block_contact_form_item
+  block_contact_form_item_aggregated(groupBy: [String], filter: block_contact_form_item_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_contact_form_item_aggregated!]!
+  block_contact_form_item_by_version(version: String!, id: ID!): version_block_contact_form_item
+  block_contact_form_item_link_with_icon(filter: block_contact_form_item_link_with_icon_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_contact_form_item_link_with_icon!]!
+  block_contact_form_item_link_with_icon_by_id(id: ID!, version: String): block_contact_form_item_link_with_icon
+  block_contact_form_item_link_with_icon_aggregated(groupBy: [String], filter: block_contact_form_item_link_with_icon_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_contact_form_item_link_with_icon_aggregated!]!
+  block_contact_form_item_link_with_icon_by_version(version: String!, id: ID!): version_block_contact_form_item_link_with_icon
+  block_content_items(filter: block_content_items_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_content_items!]!
+  block_content_items_by_id(id: ID!, version: String): block_content_items
+  block_content_items_aggregated(groupBy: [String], filter: block_content_items_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_content_items_aggregated!]!
+  block_content_items_by_version(version: String!, id: ID!): version_block_content_items
+  block_content_sidebar_item_btn(filter: block_content_sidebar_item_btn_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_content_sidebar_item_btn!]!
+  block_content_sidebar_item_btn_by_id(id: ID!, version: String): block_content_sidebar_item_btn
+  block_content_sidebar_item_btn_aggregated(groupBy: [String], filter: block_content_sidebar_item_btn_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_content_sidebar_item_btn_aggregated!]!
+  block_content_sidebar_item_btn_by_version(version: String!, id: ID!): version_block_content_sidebar_item_btn
+  block_content_sidebar_items(filter: block_content_sidebar_items_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_content_sidebar_items!]!
+  block_content_sidebar_items_by_id(id: ID!, version: String): block_content_sidebar_items
+  block_content_sidebar_items_aggregated(groupBy: [String], filter: block_content_sidebar_items_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_content_sidebar_items_aggregated!]!
+  block_content_sidebar_items_by_version(version: String!, id: ID!): version_block_content_sidebar_items
+  block_tabs_card(filter: block_tabs_card_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs_card!]!
+  block_tabs_card_by_id(id: ID!, version: String): block_tabs_card
+  block_tabs_card_aggregated(groupBy: [String], filter: block_tabs_card_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_tabs_card_aggregated!]!
+  block_tabs_card_by_version(version: String!, id: ID!): version_block_tabs_card
+  block_tabs_files_files(filter: block_tabs_files_files_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs_files_files!]!
+  block_tabs_files_files_by_id(id: ID!, version: String): block_tabs_files_files
+  block_tabs_files_files_aggregated(groupBy: [String], filter: block_tabs_files_files_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_tabs_files_files_aggregated!]!
+  block_tabs_files_files_by_version(version: String!, id: ID!): version_block_tabs_files_files
+  block_tabs_files(filter: block_tabs_files_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs_files!]!
+  block_tabs_files_by_id(id: ID!, version: String): block_tabs_files
+  block_tabs_files_aggregated(groupBy: [String], filter: block_tabs_files_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_tabs_files_aggregated!]!
+  block_tabs_files_by_version(version: String!, id: ID!): version_block_tabs_files
+  block_tabs(filter: block_tabs_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs!]!
+  block_tabs_by_id(id: ID!, version: String): block_tabs
+  block_tabs_aggregated(groupBy: [String], filter: block_tabs_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_tabs_aggregated!]!
+  block_tabs_by_version(version: String!, id: ID!): version_block_tabs
+  block_tabs_group(filter: block_tabs_group_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs_group!]!
+  block_tabs_group_by_id(id: ID!, version: String): block_tabs_group
+  block_tabs_group_aggregated(groupBy: [String], filter: block_tabs_group_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_tabs_group_aggregated!]!
+  block_tabs_group_by_version(version: String!, id: ID!): version_block_tabs_group
+  block_tabs_group_blocks(filter: block_tabs_group_blocks_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs_group_blocks!]!
+  block_tabs_group_blocks_by_id(id: ID!, version: String): block_tabs_group_blocks
+  block_tabs_group_blocks_aggregated(groupBy: [String], filter: block_tabs_group_blocks_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_tabs_group_blocks_aggregated!]!
+  block_tabs_group_blocks_by_version(version: String!, id: ID!): version_block_tabs_group_blocks
+  block_tabs_links_labeled_link(filter: block_tabs_links_labeled_link_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs_links_labeled_link!]!
+  block_tabs_links_labeled_link_by_id(id: ID!, version: String): block_tabs_links_labeled_link
+  block_tabs_links_labeled_link_aggregated(groupBy: [String], filter: block_tabs_links_labeled_link_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_tabs_links_labeled_link_aggregated!]!
+  block_tabs_links_labeled_link_by_version(version: String!, id: ID!): version_block_tabs_links_labeled_link
+  block_tabs_links(filter: block_tabs_links_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs_links!]!
+  block_tabs_links_by_id(id: ID!, version: String): block_tabs_links
+  block_tabs_links_aggregated(groupBy: [String], filter: block_tabs_links_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_tabs_links_aggregated!]!
+  block_tabs_links_by_version(version: String!, id: ID!): version_block_tabs_links
 }
 
 type Subscription {
   directus_files_mutated(event: EventEnum): directus_files_mutated
   block_content_mutated(event: EventEnum): block_content_mutated
   block_services_catalog_mutated(event: EventEnum): block_services_catalog_mutated
+  block_cards_grid2_mutated(event: EventEnum): block_cards_grid2_mutated
   pages_mutated(event: EventEnum): pages_mutated
   abstract_link_mutated(event: EventEnum): abstract_link_mutated
   block_cards_grid2_item_mutated(event: EventEnum): block_cards_grid2_item_mutated
-  block_cards_grid2_mutated(event: EventEnum): block_cards_grid2_mutated
   block_cards_grid_item_mutated(event: EventEnum): block_cards_grid_item_mutated
   block_cards_grid_mutated(event: EventEnum): block_cards_grid_mutated
   button_mutated(event: EventEnum): button_mutated
   block_cta_button_mutated(event: EventEnum): block_cta_button_mutated
   block_cta_mutated(event: EventEnum): block_cta_mutated
-  block_faq_mutated(event: EventEnum): block_faq_mutated
-  block_faq_item_mutated(event: EventEnum): block_faq_item_mutated
   block_hero_mutated(event: EventEnum): block_hero_mutated
   block_hero_button_mutated(event: EventEnum): block_hero_button_mutated
   block_hero_service_button_mutated(event: EventEnum): block_hero_service_button_mutated
@@ -236,7 +318,6 @@ type Subscription {
   pages_translations_mutated(event: EventEnum): pages_translations_mutated
   pages_translations_blocks_mutated(event: EventEnum): pages_translations_blocks_mutated
   service_details_translations_mutated(event: EventEnum): service_details_translations_mutated
-  settings_mutated(event: EventEnum): settings_mutated
   settings_footer_translations_mutated(event: EventEnum): settings_footer_translations_mutated
   settings_footer_translations_link_with_icon_mutated(event: EventEnum): settings_footer_translations_link_with_icon_mutated
   settings_footer_translations_link_with_icon_1_mutated(event: EventEnum): settings_footer_translations_link_with_icon_1_mutated
@@ -246,6 +327,30 @@ type Subscription {
   settings_seo_translations_mutated(event: EventEnum): settings_seo_translations_mutated
   social_link_mutated(event: EventEnum): social_link_mutated
   settings_social_link_mutated(event: EventEnum): settings_social_link_mutated
+  block_content_item_alert_mutated(event: EventEnum): block_content_item_alert_mutated
+  block_content_item_rich_mutated(event: EventEnum): block_content_item_rich_mutated
+  block_content_item_rich_collapsible_mutated(event: EventEnum): block_content_item_rich_collapsible_mutated
+  block_content_sidebar_item_kv_mutated(event: EventEnum): block_content_sidebar_item_kv_mutated
+  block_split_content_mutated(event: EventEnum): block_split_content_mutated
+  block_tabs_text_mutated(event: EventEnum): block_tabs_text_mutated
+  settings_mutated(event: EventEnum): settings_mutated
+  block_attachments_files_mutated(event: EventEnum): block_attachments_files_mutated
+  block_attachments_mutated(event: EventEnum): block_attachments_mutated
+  block_attachments_labeled_link_mutated(event: EventEnum): block_attachments_labeled_link_mutated
+  block_contact_form_mutated(event: EventEnum): block_contact_form_mutated
+  block_contact_form_item_mutated(event: EventEnum): block_contact_form_item_mutated
+  block_contact_form_item_link_with_icon_mutated(event: EventEnum): block_contact_form_item_link_with_icon_mutated
+  block_content_items_mutated(event: EventEnum): block_content_items_mutated
+  block_content_sidebar_item_btn_mutated(event: EventEnum): block_content_sidebar_item_btn_mutated
+  block_content_sidebar_items_mutated(event: EventEnum): block_content_sidebar_items_mutated
+  block_tabs_card_mutated(event: EventEnum): block_tabs_card_mutated
+  block_tabs_files_files_mutated(event: EventEnum): block_tabs_files_files_mutated
+  block_tabs_files_mutated(event: EventEnum): block_tabs_files_mutated
+  block_tabs_mutated(event: EventEnum): block_tabs_mutated
+  block_tabs_group_mutated(event: EventEnum): block_tabs_group_mutated
+  block_tabs_group_blocks_mutated(event: EventEnum): block_tabs_group_blocks_mutated
+  block_tabs_links_labeled_link_mutated(event: EventEnum): block_tabs_links_labeled_link_mutated
+  block_tabs_links_mutated(event: EventEnum): block_tabs_links_mutated
 }
 
 """The `Boolean` scalar type represents `true` or `false`."""
@@ -291,7 +396,13 @@ enum EventEnum {
   delete
 }
 
-union pages_translations_blocks_item_union = block_faq | block_hero | block_cards_grid | block_text_cards | block_list_image | block_split_banner | block_hero_with_numbers | block_cta | block_cards_grid2 | block_services_catalog | block_content | block_hero_service
+union block_content_items_item_union = block_content_item_rich | block_content_item_rich_collapsible | block_content_item_alert
+
+union block_content_sidebar_items_item_union = block_content_sidebar_item_kv | block_content_sidebar_item_btn
+
+union block_tabs_group_blocks_item_union = block_tabs_text | block_tabs_card | block_tabs_links | block_tabs_files
+
+union pages_translations_blocks_item_union = block_hero | block_cards_grid | block_text_cards | block_list_image | block_split_banner | block_split_content | block_hero_with_numbers | block_cta | block_cards_grid2 | block_services_catalog | block_content | block_hero_service | block_contact_form | block_attachments | block_tabs
 
 type abstract_link {
   id: ID!
@@ -331,9 +442,129 @@ type abstract_link_mutated {
   data: abstract_link
 }
 
+type block_attachments {
+  id: ID!
+  title: String!
+  content: String
+  files(filter: block_attachments_files_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_attachments_files]
+  files_func: count_functions
+  links(filter: block_attachments_labeled_link_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_attachments_labeled_link]
+  links_func: count_functions
+}
+
+type block_attachments_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_attachments_aggregated_count
+  countDistinct: block_attachments_aggregated_count
+  avg: block_attachments_aggregated_fields
+  sum: block_attachments_aggregated_fields
+  avgDistinct: block_attachments_aggregated_fields
+  sumDistinct: block_attachments_aggregated_fields
+  min: block_attachments_aggregated_fields
+  max: block_attachments_aggregated_fields
+}
+
+type block_attachments_aggregated_count {
+  id: Int
+  title: Int
+  content: Int
+  files: Int
+  links: Int
+}
+
+type block_attachments_aggregated_fields {
+  id: Float
+}
+
+type block_attachments_files {
+  id: ID!
+  block_attachments_id(filter: block_attachments_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): block_attachments
+  directus_files_id(filter: directus_files_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): directus_files
+  sort: Int
+}
+
+type block_attachments_files_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_attachments_files_aggregated_count
+  countDistinct: block_attachments_files_aggregated_count
+  avg: block_attachments_files_aggregated_fields
+  sum: block_attachments_files_aggregated_fields
+  avgDistinct: block_attachments_files_aggregated_fields
+  sumDistinct: block_attachments_files_aggregated_fields
+  min: block_attachments_files_aggregated_fields
+  max: block_attachments_files_aggregated_fields
+}
+
+type block_attachments_files_aggregated_count {
+  id: Int
+  block_attachments_id: Int
+  directus_files_id: Int
+  sort: Int
+}
+
+type block_attachments_files_aggregated_fields {
+  id: Float
+  block_attachments_id: Float
+  sort: Float
+}
+
+type block_attachments_files_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_attachments_files
+}
+
+type block_attachments_labeled_link {
+  id: ID!
+  block_attachments_id(filter: block_attachments_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): block_attachments
+  labeled_link_id(filter: labeled_link_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): labeled_link
+  sort: Int
+}
+
+type block_attachments_labeled_link_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_attachments_labeled_link_aggregated_count
+  countDistinct: block_attachments_labeled_link_aggregated_count
+  avg: block_attachments_labeled_link_aggregated_fields
+  sum: block_attachments_labeled_link_aggregated_fields
+  avgDistinct: block_attachments_labeled_link_aggregated_fields
+  sumDistinct: block_attachments_labeled_link_aggregated_fields
+  min: block_attachments_labeled_link_aggregated_fields
+  max: block_attachments_labeled_link_aggregated_fields
+}
+
+type block_attachments_labeled_link_aggregated_count {
+  id: Int
+  block_attachments_id: Int
+  labeled_link_id: Int
+  sort: Int
+}
+
+type block_attachments_labeled_link_aggregated_fields {
+  id: Float
+  block_attachments_id: Float
+  labeled_link_id: Float
+  sort: Float
+}
+
+type block_attachments_labeled_link_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_attachments_labeled_link
+}
+
+type block_attachments_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_attachments
+}
+
 type block_cards_grid {
   id: ID!
-  title: String
+  title: String!
   items(filter: block_cards_grid_item_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_cards_grid_item]
   items_func: count_functions
 }
@@ -417,6 +648,7 @@ type block_cards_grid2 {
   id: ID!
   title: String!
   content: String
+  columns_count: Int
   items(filter: block_cards_grid2_item_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_cards_grid2_item]
   items_func: count_functions
 }
@@ -438,11 +670,13 @@ type block_cards_grid2_aggregated_count {
   id: Int
   title: Int
   content: Int
+  columns_count: Int
   items: Int
 }
 
 type block_cards_grid2_aggregated_fields {
   id: Float
+  columns_count: Float
 }
 
 type block_cards_grid2_item {
@@ -505,10 +739,137 @@ type block_cards_grid2_mutated {
   data: block_cards_grid2
 }
 
+type block_contact_form {
+  id: ID!
+  title: String!
+  content: String
+  form_title: String
+  items(filter: block_contact_form_item_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_contact_form_item]
+  items_func: count_functions
+}
+
+type block_contact_form_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_contact_form_aggregated_count
+  countDistinct: block_contact_form_aggregated_count
+  avg: block_contact_form_aggregated_fields
+  sum: block_contact_form_aggregated_fields
+  avgDistinct: block_contact_form_aggregated_fields
+  sumDistinct: block_contact_form_aggregated_fields
+  min: block_contact_form_aggregated_fields
+  max: block_contact_form_aggregated_fields
+}
+
+type block_contact_form_aggregated_count {
+  id: Int
+  title: Int
+  content: Int
+  form_title: Int
+  items: Int
+}
+
+type block_contact_form_aggregated_fields {
+  id: Float
+}
+
+type block_contact_form_item {
+  id: ID!
+  title: String!
+  description: String!
+  block_contact_form_id(filter: block_contact_form_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): block_contact_form
+  sort: Int
+  links(filter: block_contact_form_item_link_with_icon_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_contact_form_item_link_with_icon]
+  links_func: count_functions
+}
+
+type block_contact_form_item_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_contact_form_item_aggregated_count
+  countDistinct: block_contact_form_item_aggregated_count
+  avg: block_contact_form_item_aggregated_fields
+  sum: block_contact_form_item_aggregated_fields
+  avgDistinct: block_contact_form_item_aggregated_fields
+  sumDistinct: block_contact_form_item_aggregated_fields
+  min: block_contact_form_item_aggregated_fields
+  max: block_contact_form_item_aggregated_fields
+}
+
+type block_contact_form_item_aggregated_count {
+  id: Int
+  title: Int
+  description: Int
+  block_contact_form_id: Int
+  sort: Int
+  links: Int
+}
+
+type block_contact_form_item_aggregated_fields {
+  id: Float
+  block_contact_form_id: Float
+  sort: Float
+}
+
+type block_contact_form_item_link_with_icon {
+  id: ID!
+  block_contact_form_item_id(filter: block_contact_form_item_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): block_contact_form_item
+  link_with_icon_id(filter: link_with_icon_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): link_with_icon
+  sort: Int
+}
+
+type block_contact_form_item_link_with_icon_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_contact_form_item_link_with_icon_aggregated_count
+  countDistinct: block_contact_form_item_link_with_icon_aggregated_count
+  avg: block_contact_form_item_link_with_icon_aggregated_fields
+  sum: block_contact_form_item_link_with_icon_aggregated_fields
+  avgDistinct: block_contact_form_item_link_with_icon_aggregated_fields
+  sumDistinct: block_contact_form_item_link_with_icon_aggregated_fields
+  min: block_contact_form_item_link_with_icon_aggregated_fields
+  max: block_contact_form_item_link_with_icon_aggregated_fields
+}
+
+type block_contact_form_item_link_with_icon_aggregated_count {
+  id: Int
+  block_contact_form_item_id: Int
+  link_with_icon_id: Int
+  sort: Int
+}
+
+type block_contact_form_item_link_with_icon_aggregated_fields {
+  id: Float
+  block_contact_form_item_id: Float
+  link_with_icon_id: Float
+  sort: Float
+}
+
+type block_contact_form_item_link_with_icon_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_contact_form_item_link_with_icon
+}
+
+type block_contact_form_item_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_contact_form_item
+}
+
+type block_contact_form_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_contact_form
+}
+
 type block_content {
   id: ID!
   title: String!
-  content: String!
+  sidebar_items(filter: block_content_sidebar_items_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_content_sidebar_items]
+  sidebar_items_func: count_functions
+  items(filter: block_content_items_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_content_items]
+  items_func: count_functions
 }
 
 type block_content_aggregated {
@@ -527,17 +888,274 @@ type block_content_aggregated {
 type block_content_aggregated_count {
   id: Int
   title: Int
-  content: Int
+  sidebar_items: Int
+  items: Int
 }
 
 type block_content_aggregated_fields {
   id: Float
 }
 
+type block_content_item_alert {
+  id: ID!
+  type: String
+  content: String
+}
+
+type block_content_item_alert_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_content_item_alert_aggregated_count
+  countDistinct: block_content_item_alert_aggregated_count
+  avg: block_content_item_alert_aggregated_fields
+  sum: block_content_item_alert_aggregated_fields
+  avgDistinct: block_content_item_alert_aggregated_fields
+  sumDistinct: block_content_item_alert_aggregated_fields
+  min: block_content_item_alert_aggregated_fields
+  max: block_content_item_alert_aggregated_fields
+}
+
+type block_content_item_alert_aggregated_count {
+  id: Int
+  type: Int
+  content: Int
+}
+
+type block_content_item_alert_aggregated_fields {
+  id: Float
+}
+
+type block_content_item_alert_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_content_item_alert
+}
+
+type block_content_item_rich {
+  id: ID!
+  content: String
+}
+
+type block_content_item_rich_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_content_item_rich_aggregated_count
+  countDistinct: block_content_item_rich_aggregated_count
+  avg: block_content_item_rich_aggregated_fields
+  sum: block_content_item_rich_aggregated_fields
+  avgDistinct: block_content_item_rich_aggregated_fields
+  sumDistinct: block_content_item_rich_aggregated_fields
+  min: block_content_item_rich_aggregated_fields
+  max: block_content_item_rich_aggregated_fields
+}
+
+type block_content_item_rich_aggregated_count {
+  id: Int
+  content: Int
+}
+
+type block_content_item_rich_aggregated_fields {
+  id: Float
+}
+
+type block_content_item_rich_collapsible {
+  id: ID!
+  title: String!
+  content: String
+}
+
+type block_content_item_rich_collapsible_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_content_item_rich_collapsible_aggregated_count
+  countDistinct: block_content_item_rich_collapsible_aggregated_count
+  avg: block_content_item_rich_collapsible_aggregated_fields
+  sum: block_content_item_rich_collapsible_aggregated_fields
+  avgDistinct: block_content_item_rich_collapsible_aggregated_fields
+  sumDistinct: block_content_item_rich_collapsible_aggregated_fields
+  min: block_content_item_rich_collapsible_aggregated_fields
+  max: block_content_item_rich_collapsible_aggregated_fields
+}
+
+type block_content_item_rich_collapsible_aggregated_count {
+  id: Int
+  title: Int
+  content: Int
+}
+
+type block_content_item_rich_collapsible_aggregated_fields {
+  id: Float
+}
+
+type block_content_item_rich_collapsible_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_content_item_rich_collapsible
+}
+
+type block_content_item_rich_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_content_item_rich
+}
+
+type block_content_items {
+  id: ID!
+  block_content_id(filter: block_content_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): block_content
+  item: block_content_items_item_union
+  sort: Int
+  collection: String
+}
+
+type block_content_items_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_content_items_aggregated_count
+  countDistinct: block_content_items_aggregated_count
+  avg: block_content_items_aggregated_fields
+  sum: block_content_items_aggregated_fields
+  avgDistinct: block_content_items_aggregated_fields
+  sumDistinct: block_content_items_aggregated_fields
+  min: block_content_items_aggregated_fields
+  max: block_content_items_aggregated_fields
+}
+
+type block_content_items_aggregated_count {
+  id: Int
+  block_content_id: Int
+  item: Int
+  sort: Int
+  collection: Int
+}
+
+type block_content_items_aggregated_fields {
+  id: Float
+  block_content_id: Float
+  sort: Float
+}
+
+type block_content_items_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_content_items
+}
+
 type block_content_mutated {
   key: ID!
   event: EventEnum
   data: block_content
+}
+
+type block_content_sidebar_item_btn {
+  id: ID!
+  button(filter: button_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): button
+  description: String
+}
+
+type block_content_sidebar_item_btn_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_content_sidebar_item_btn_aggregated_count
+  countDistinct: block_content_sidebar_item_btn_aggregated_count
+  avg: block_content_sidebar_item_btn_aggregated_fields
+  sum: block_content_sidebar_item_btn_aggregated_fields
+  avgDistinct: block_content_sidebar_item_btn_aggregated_fields
+  sumDistinct: block_content_sidebar_item_btn_aggregated_fields
+  min: block_content_sidebar_item_btn_aggregated_fields
+  max: block_content_sidebar_item_btn_aggregated_fields
+}
+
+type block_content_sidebar_item_btn_aggregated_count {
+  id: Int
+  button: Int
+  description: Int
+}
+
+type block_content_sidebar_item_btn_aggregated_fields {
+  id: Float
+  button: Float
+}
+
+type block_content_sidebar_item_btn_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_content_sidebar_item_btn
+}
+
+type block_content_sidebar_item_kv {
+  id: ID!
+  title: String!
+  value: String!
+}
+
+type block_content_sidebar_item_kv_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_content_sidebar_item_kv_aggregated_count
+  countDistinct: block_content_sidebar_item_kv_aggregated_count
+  avg: block_content_sidebar_item_kv_aggregated_fields
+  sum: block_content_sidebar_item_kv_aggregated_fields
+  avgDistinct: block_content_sidebar_item_kv_aggregated_fields
+  sumDistinct: block_content_sidebar_item_kv_aggregated_fields
+  min: block_content_sidebar_item_kv_aggregated_fields
+  max: block_content_sidebar_item_kv_aggregated_fields
+}
+
+type block_content_sidebar_item_kv_aggregated_count {
+  id: Int
+  title: Int
+  value: Int
+}
+
+type block_content_sidebar_item_kv_aggregated_fields {
+  id: Float
+}
+
+type block_content_sidebar_item_kv_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_content_sidebar_item_kv
+}
+
+type block_content_sidebar_items {
+  id: ID!
+  block_content_id(filter: block_content_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): block_content
+  item: block_content_sidebar_items_item_union
+  sort: Int
+  collection: String
+}
+
+type block_content_sidebar_items_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_content_sidebar_items_aggregated_count
+  countDistinct: block_content_sidebar_items_aggregated_count
+  avg: block_content_sidebar_items_aggregated_fields
+  sum: block_content_sidebar_items_aggregated_fields
+  avgDistinct: block_content_sidebar_items_aggregated_fields
+  sumDistinct: block_content_sidebar_items_aggregated_fields
+  min: block_content_sidebar_items_aggregated_fields
+  max: block_content_sidebar_items_aggregated_fields
+}
+
+type block_content_sidebar_items_aggregated_count {
+  id: Int
+  block_content_id: Int
+  item: Int
+  sort: Int
+  collection: Int
+}
+
+type block_content_sidebar_items_aggregated_fields {
+  id: Float
+  block_content_id: Float
+  sort: Float
+}
+
+type block_content_sidebar_items_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_content_sidebar_items
 }
 
 type block_cta {
@@ -618,87 +1236,10 @@ type block_cta_mutated {
   data: block_cta
 }
 
-type block_faq {
-  id: ID!
-  title: String
-  items(filter: block_faq_item_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_faq_item]
-  items_func: count_functions
-}
-
-type block_faq_aggregated {
-  group: JSON
-  countAll: Int
-  count: block_faq_aggregated_count
-  countDistinct: block_faq_aggregated_count
-  avg: block_faq_aggregated_fields
-  sum: block_faq_aggregated_fields
-  avgDistinct: block_faq_aggregated_fields
-  sumDistinct: block_faq_aggregated_fields
-  min: block_faq_aggregated_fields
-  max: block_faq_aggregated_fields
-}
-
-type block_faq_aggregated_count {
-  id: Int
-  title: Int
-  items: Int
-}
-
-type block_faq_aggregated_fields {
-  id: Float
-}
-
-type block_faq_item {
-  id: ID!
-  question: String
-  answer: String
-  block_faq_id(filter: block_faq_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): block_faq
-  sort: Int
-}
-
-type block_faq_item_aggregated {
-  group: JSON
-  countAll: Int
-  count: block_faq_item_aggregated_count
-  countDistinct: block_faq_item_aggregated_count
-  avg: block_faq_item_aggregated_fields
-  sum: block_faq_item_aggregated_fields
-  avgDistinct: block_faq_item_aggregated_fields
-  sumDistinct: block_faq_item_aggregated_fields
-  min: block_faq_item_aggregated_fields
-  max: block_faq_item_aggregated_fields
-}
-
-type block_faq_item_aggregated_count {
-  id: Int
-  question: Int
-  answer: Int
-  block_faq_id: Int
-  sort: Int
-}
-
-type block_faq_item_aggregated_fields {
-  id: Float
-  block_faq_id: Float
-  sort: Float
-}
-
-type block_faq_item_mutated {
-  key: ID!
-  event: EventEnum
-  data: block_faq_item
-}
-
-type block_faq_mutated {
-  key: ID!
-  event: EventEnum
-  data: block_faq
-}
-
 type block_hero {
   id: ID!
   sup_title: String
-  title: String
+  title: String!
   content: String
   image(filter: directus_files_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): directus_files
   show_search_bar: Boolean
@@ -859,7 +1400,7 @@ type block_hero_service_mutated {
 
 type block_hero_with_numbers {
   id: ID!
-  title: String
+  title: String!
   content: String
   image(filter: directus_files_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): directus_files
   buttons(filter: block_hero_with_numbers_button_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_hero_with_numbers_button]
@@ -1185,6 +1726,392 @@ type block_split_banner_mutated {
   data: block_split_banner
 }
 
+type block_split_content {
+  id: ID!
+  title: String!
+  content: String
+}
+
+type block_split_content_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_split_content_aggregated_count
+  countDistinct: block_split_content_aggregated_count
+  avg: block_split_content_aggregated_fields
+  sum: block_split_content_aggregated_fields
+  avgDistinct: block_split_content_aggregated_fields
+  sumDistinct: block_split_content_aggregated_fields
+  min: block_split_content_aggregated_fields
+  max: block_split_content_aggregated_fields
+}
+
+type block_split_content_aggregated_count {
+  id: Int
+  title: Int
+  content: Int
+}
+
+type block_split_content_aggregated_fields {
+  id: Float
+}
+
+type block_split_content_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_split_content
+}
+
+type block_tabs {
+  id: ID!
+  title: String!
+  groups(filter: block_tabs_group_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs_group]
+  groups_func: count_functions
+}
+
+type block_tabs_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_tabs_aggregated_count
+  countDistinct: block_tabs_aggregated_count
+  avg: block_tabs_aggregated_fields
+  sum: block_tabs_aggregated_fields
+  avgDistinct: block_tabs_aggregated_fields
+  sumDistinct: block_tabs_aggregated_fields
+  min: block_tabs_aggregated_fields
+  max: block_tabs_aggregated_fields
+}
+
+type block_tabs_aggregated_count {
+  id: Int
+  title: Int
+  groups: Int
+}
+
+type block_tabs_aggregated_fields {
+  id: Float
+}
+
+type block_tabs_card {
+  id: ID!
+  type: String!
+  url: String
+  file(filter: directus_files_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): directus_files
+  cover(filter: directus_files_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): directus_files
+  title: String
+  description: String
+  link(filter: labeled_link_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): labeled_link
+}
+
+type block_tabs_card_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_tabs_card_aggregated_count
+  countDistinct: block_tabs_card_aggregated_count
+  avg: block_tabs_card_aggregated_fields
+  sum: block_tabs_card_aggregated_fields
+  avgDistinct: block_tabs_card_aggregated_fields
+  sumDistinct: block_tabs_card_aggregated_fields
+  min: block_tabs_card_aggregated_fields
+  max: block_tabs_card_aggregated_fields
+}
+
+type block_tabs_card_aggregated_count {
+  id: Int
+  type: Int
+  url: Int
+  file: Int
+  cover: Int
+  title: Int
+  description: Int
+  link: Int
+}
+
+type block_tabs_card_aggregated_fields {
+  id: Float
+  link: Float
+}
+
+type block_tabs_card_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_tabs_card
+}
+
+type block_tabs_files {
+  id: ID!
+  title: String
+  content: String
+  files(filter: block_tabs_files_files_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs_files_files]
+  files_func: count_functions
+}
+
+type block_tabs_files_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_tabs_files_aggregated_count
+  countDistinct: block_tabs_files_aggregated_count
+  avg: block_tabs_files_aggregated_fields
+  sum: block_tabs_files_aggregated_fields
+  avgDistinct: block_tabs_files_aggregated_fields
+  sumDistinct: block_tabs_files_aggregated_fields
+  min: block_tabs_files_aggregated_fields
+  max: block_tabs_files_aggregated_fields
+}
+
+type block_tabs_files_aggregated_count {
+  id: Int
+  title: Int
+  content: Int
+  files: Int
+}
+
+type block_tabs_files_aggregated_fields {
+  id: Float
+}
+
+type block_tabs_files_files {
+  id: ID!
+  block_tabs_files_id(filter: block_tabs_files_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): block_tabs_files
+  directus_files_id(filter: directus_files_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): directus_files
+  sort: Int
+}
+
+type block_tabs_files_files_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_tabs_files_files_aggregated_count
+  countDistinct: block_tabs_files_files_aggregated_count
+  avg: block_tabs_files_files_aggregated_fields
+  sum: block_tabs_files_files_aggregated_fields
+  avgDistinct: block_tabs_files_files_aggregated_fields
+  sumDistinct: block_tabs_files_files_aggregated_fields
+  min: block_tabs_files_files_aggregated_fields
+  max: block_tabs_files_files_aggregated_fields
+}
+
+type block_tabs_files_files_aggregated_count {
+  id: Int
+  block_tabs_files_id: Int
+  directus_files_id: Int
+  sort: Int
+}
+
+type block_tabs_files_files_aggregated_fields {
+  id: Float
+  block_tabs_files_id: Float
+  sort: Float
+}
+
+type block_tabs_files_files_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_tabs_files_files
+}
+
+type block_tabs_files_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_tabs_files
+}
+
+type block_tabs_group {
+  id: ID!
+  label: String
+  block_tabs_id(filter: block_tabs_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): block_tabs
+  sort: Int
+  blocks(filter: block_tabs_group_blocks_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs_group_blocks]
+  blocks_func: count_functions
+}
+
+type block_tabs_group_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_tabs_group_aggregated_count
+  countDistinct: block_tabs_group_aggregated_count
+  avg: block_tabs_group_aggregated_fields
+  sum: block_tabs_group_aggregated_fields
+  avgDistinct: block_tabs_group_aggregated_fields
+  sumDistinct: block_tabs_group_aggregated_fields
+  min: block_tabs_group_aggregated_fields
+  max: block_tabs_group_aggregated_fields
+}
+
+type block_tabs_group_aggregated_count {
+  id: Int
+  label: Int
+  block_tabs_id: Int
+  sort: Int
+  blocks: Int
+}
+
+type block_tabs_group_aggregated_fields {
+  id: Float
+  block_tabs_id: Float
+  sort: Float
+}
+
+type block_tabs_group_blocks {
+  id: ID!
+  block_tabs_group_id(filter: block_tabs_group_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): block_tabs_group
+  item: block_tabs_group_blocks_item_union
+  sort: Int
+  collection: String
+}
+
+type block_tabs_group_blocks_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_tabs_group_blocks_aggregated_count
+  countDistinct: block_tabs_group_blocks_aggregated_count
+  avg: block_tabs_group_blocks_aggregated_fields
+  sum: block_tabs_group_blocks_aggregated_fields
+  avgDistinct: block_tabs_group_blocks_aggregated_fields
+  sumDistinct: block_tabs_group_blocks_aggregated_fields
+  min: block_tabs_group_blocks_aggregated_fields
+  max: block_tabs_group_blocks_aggregated_fields
+}
+
+type block_tabs_group_blocks_aggregated_count {
+  id: Int
+  block_tabs_group_id: Int
+  item: Int
+  sort: Int
+  collection: Int
+}
+
+type block_tabs_group_blocks_aggregated_fields {
+  id: Float
+  block_tabs_group_id: Float
+  sort: Float
+}
+
+type block_tabs_group_blocks_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_tabs_group_blocks
+}
+
+type block_tabs_group_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_tabs_group
+}
+
+type block_tabs_links {
+  id: ID!
+  title: String
+  links(filter: block_tabs_links_labeled_link_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs_links_labeled_link]
+  links_func: count_functions
+}
+
+type block_tabs_links_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_tabs_links_aggregated_count
+  countDistinct: block_tabs_links_aggregated_count
+  avg: block_tabs_links_aggregated_fields
+  sum: block_tabs_links_aggregated_fields
+  avgDistinct: block_tabs_links_aggregated_fields
+  sumDistinct: block_tabs_links_aggregated_fields
+  min: block_tabs_links_aggregated_fields
+  max: block_tabs_links_aggregated_fields
+}
+
+type block_tabs_links_aggregated_count {
+  id: Int
+  title: Int
+  links: Int
+}
+
+type block_tabs_links_aggregated_fields {
+  id: Float
+}
+
+type block_tabs_links_labeled_link {
+  id: ID!
+  block_tabs_links_id(filter: block_tabs_links_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): block_tabs_links
+  labeled_link_id(filter: labeled_link_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): labeled_link
+  sort: Int
+}
+
+type block_tabs_links_labeled_link_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_tabs_links_labeled_link_aggregated_count
+  countDistinct: block_tabs_links_labeled_link_aggregated_count
+  avg: block_tabs_links_labeled_link_aggregated_fields
+  sum: block_tabs_links_labeled_link_aggregated_fields
+  avgDistinct: block_tabs_links_labeled_link_aggregated_fields
+  sumDistinct: block_tabs_links_labeled_link_aggregated_fields
+  min: block_tabs_links_labeled_link_aggregated_fields
+  max: block_tabs_links_labeled_link_aggregated_fields
+}
+
+type block_tabs_links_labeled_link_aggregated_count {
+  id: Int
+  block_tabs_links_id: Int
+  labeled_link_id: Int
+  sort: Int
+}
+
+type block_tabs_links_labeled_link_aggregated_fields {
+  id: Float
+  block_tabs_links_id: Float
+  labeled_link_id: Float
+  sort: Float
+}
+
+type block_tabs_links_labeled_link_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_tabs_links_labeled_link
+}
+
+type block_tabs_links_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_tabs_links
+}
+
+type block_tabs_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_tabs
+}
+
+type block_tabs_text {
+  id: ID!
+  content: String
+}
+
+type block_tabs_text_aggregated {
+  group: JSON
+  countAll: Int
+  count: block_tabs_text_aggregated_count
+  countDistinct: block_tabs_text_aggregated_count
+  avg: block_tabs_text_aggregated_fields
+  sum: block_tabs_text_aggregated_fields
+  avgDistinct: block_tabs_text_aggregated_fields
+  sumDistinct: block_tabs_text_aggregated_fields
+  min: block_tabs_text_aggregated_fields
+  max: block_tabs_text_aggregated_fields
+}
+
+type block_tabs_text_aggregated_count {
+  id: Int
+  content: Int
+}
+
+type block_tabs_text_aggregated_fields {
+  id: Float
+}
+
+type block_tabs_text_mutated {
+  key: ID!
+  event: EventEnum
+  data: block_tabs_text
+}
+
 type block_text_cards {
   id: ID!
   title: String!
@@ -1369,7 +2296,10 @@ type datetime_functions {
 
 type directus_files {
   id: ID!
+  title: String
   type: String
+  created_on: Date
+  created_on_func: datetime_functions
   filesize: GraphQLBigInt
   width: Int
   height: Int
@@ -2325,9 +3255,36 @@ type version_abstract_link {
 }
 
 """"""
+type version_block_attachments {
+  id: ID!
+  title: String!
+  content: String
+  files: JSON
+  files_func: count_functions
+  links: JSON
+  links_func: count_functions
+}
+
+""""""
+type version_block_attachments_files {
+  id: ID!
+  block_attachments_id: JSON
+  directus_files_id: JSON
+  sort: Int
+}
+
+""""""
+type version_block_attachments_labeled_link {
+  id: ID!
+  block_attachments_id: JSON
+  labeled_link_id: JSON
+  sort: Int
+}
+
+""""""
 type version_block_cards_grid {
   id: ID!
-  title: String
+  title: String!
   items: JSON
   items_func: count_functions
 }
@@ -2348,6 +3305,7 @@ type version_block_cards_grid2 {
   id: ID!
   title: String!
   content: String
+  columns_count: Int
   items: JSON
   items_func: count_functions
 }
@@ -2366,10 +3324,94 @@ type version_block_cards_grid2_item {
 }
 
 """"""
+type version_block_contact_form {
+  id: ID!
+  title: String!
+  content: String
+  form_title: String
+  items: JSON
+  items_func: count_functions
+}
+
+""""""
+type version_block_contact_form_item {
+  id: ID!
+  title: String!
+  description: String!
+  block_contact_form_id: JSON
+  sort: Int
+  links: JSON
+  links_func: count_functions
+}
+
+""""""
+type version_block_contact_form_item_link_with_icon {
+  id: ID!
+  block_contact_form_item_id: JSON
+  link_with_icon_id: JSON
+  sort: Int
+}
+
+""""""
 type version_block_content {
   id: ID!
   title: String!
-  content: String!
+  sidebar_items: JSON
+  sidebar_items_func: count_functions
+  items: JSON
+  items_func: count_functions
+}
+
+""""""
+type version_block_content_item_alert {
+  id: ID!
+  type: String
+  content: String
+}
+
+""""""
+type version_block_content_item_rich {
+  id: ID!
+  content: String
+}
+
+""""""
+type version_block_content_item_rich_collapsible {
+  id: ID!
+  title: String!
+  content: String
+}
+
+""""""
+type version_block_content_items {
+  id: ID!
+  block_content_id: JSON
+  item: String
+  sort: Int
+  collection: String
+}
+
+""""""
+type version_block_content_sidebar_item_btn {
+  id: ID!
+  button: JSON
+  description: String
+}
+
+""""""
+type version_block_content_sidebar_item_kv {
+  id: ID!
+  title: String!
+  value: String!
+}
+
+""""""
+type version_block_content_sidebar_items {
+  id: ID!
+  block_content_id: JSON
+  item: String
+  sort: Int
+  collection: String
 }
 
 """"""
@@ -2390,27 +3432,10 @@ type version_block_cta_button {
 }
 
 """"""
-type version_block_faq {
-  id: ID!
-  title: String
-  items: JSON
-  items_func: count_functions
-}
-
-""""""
-type version_block_faq_item {
-  id: ID!
-  question: String
-  answer: String
-  block_faq_id: JSON
-  sort: Int
-}
-
-""""""
 type version_block_hero {
   id: ID!
   sup_title: String
-  title: String
+  title: String!
   content: String
   image: JSON
   show_search_bar: Boolean
@@ -2446,7 +3471,7 @@ type version_block_hero_service_button {
 """"""
 type version_block_hero_with_numbers {
   id: ID!
-  title: String
+  title: String!
   content: String
   image: JSON
   buttons: JSON
@@ -2518,6 +3543,91 @@ type version_block_split_banner_button {
   block_split_banner_id: JSON
   button_id: JSON
   sort: Int
+}
+
+""""""
+type version_block_split_content {
+  id: ID!
+  title: String!
+  content: String
+}
+
+""""""
+type version_block_tabs {
+  id: ID!
+  title: String!
+  groups: JSON
+  groups_func: count_functions
+}
+
+""""""
+type version_block_tabs_card {
+  id: ID!
+  type: String!
+  url: String
+  file: JSON
+  cover: JSON
+  title: String
+  description: String
+  link: JSON
+}
+
+""""""
+type version_block_tabs_files {
+  id: ID!
+  title: String
+  content: String
+  files: JSON
+  files_func: count_functions
+}
+
+""""""
+type version_block_tabs_files_files {
+  id: ID!
+  block_tabs_files_id: JSON
+  directus_files_id: JSON
+  sort: Int
+}
+
+""""""
+type version_block_tabs_group {
+  id: ID!
+  label: String
+  block_tabs_id: JSON
+  sort: Int
+  blocks: JSON
+  blocks_func: count_functions
+}
+
+""""""
+type version_block_tabs_group_blocks {
+  id: ID!
+  block_tabs_group_id: JSON
+  item: String
+  sort: Int
+  collection: String
+}
+
+""""""
+type version_block_tabs_links {
+  id: ID!
+  title: String
+  links: JSON
+  links_func: count_functions
+}
+
+""""""
+type version_block_tabs_links_labeled_link {
+  id: ID!
+  block_tabs_links_id: JSON
+  labeled_link_id: JSON
+  sort: Int
+}
+
+""""""
+type version_block_tabs_text {
+  id: ID!
+  content: String
 }
 
 """"""
@@ -2814,6 +3924,60 @@ input big_int_filter_operators {
   _nbetween: [GraphQLBigInt]
 }
 
+input block_attachments_files_filter {
+  id: number_filter_operators
+  block_attachments_id: block_attachments_filter
+  directus_files_id: directus_files_filter
+  sort: number_filter_operators
+  _and: [block_attachments_files_filter]
+  _or: [block_attachments_files_filter]
+}
+
+""""""
+input block_attachments_files_quantifier_filter {
+  id: number_filter_operators
+  block_attachments_id: block_attachments_filter
+  directus_files_id: directus_files_filter
+  sort: number_filter_operators
+  _and: [block_attachments_files_filter]
+  _or: [block_attachments_files_filter]
+  _some: block_attachments_files_filter
+  _none: block_attachments_files_filter
+}
+
+input block_attachments_filter {
+  id: number_filter_operators
+  title: string_filter_operators
+  content: string_filter_operators
+  files: block_attachments_files_quantifier_filter
+  files_func: count_function_filter_operators
+  links: block_attachments_labeled_link_quantifier_filter
+  links_func: count_function_filter_operators
+  _and: [block_attachments_filter]
+  _or: [block_attachments_filter]
+}
+
+input block_attachments_labeled_link_filter {
+  id: number_filter_operators
+  block_attachments_id: block_attachments_filter
+  labeled_link_id: labeled_link_filter
+  sort: number_filter_operators
+  _and: [block_attachments_labeled_link_filter]
+  _or: [block_attachments_labeled_link_filter]
+}
+
+""""""
+input block_attachments_labeled_link_quantifier_filter {
+  id: number_filter_operators
+  block_attachments_id: block_attachments_filter
+  labeled_link_id: labeled_link_filter
+  sort: number_filter_operators
+  _and: [block_attachments_labeled_link_filter]
+  _or: [block_attachments_labeled_link_filter]
+  _some: block_attachments_labeled_link_filter
+  _none: block_attachments_labeled_link_filter
+}
+
 input block_cards_grid_filter {
   id: number_filter_operators
   title: string_filter_operators
@@ -2854,6 +4018,7 @@ input block_cards_grid2_filter {
   id: number_filter_operators
   title: string_filter_operators
   content: string_filter_operators
+  columns_count: number_filter_operators
   items: block_cards_grid2_item_quantifier_filter
   items_func: count_function_filter_operators
   _and: [block_cards_grid2_filter]
@@ -2887,12 +4052,165 @@ input block_cards_grid2_item_quantifier_filter {
   _none: block_cards_grid2_item_filter
 }
 
-input block_content_filter {
+input block_contact_form_filter {
   id: number_filter_operators
   title: string_filter_operators
   content: string_filter_operators
+  form_title: string_filter_operators
+  items: block_contact_form_item_quantifier_filter
+  items_func: count_function_filter_operators
+  _and: [block_contact_form_filter]
+  _or: [block_contact_form_filter]
+}
+
+input block_contact_form_item_filter {
+  id: number_filter_operators
+  title: string_filter_operators
+  description: string_filter_operators
+  block_contact_form_id: block_contact_form_filter
+  sort: number_filter_operators
+  links: block_contact_form_item_link_with_icon_quantifier_filter
+  links_func: count_function_filter_operators
+  _and: [block_contact_form_item_filter]
+  _or: [block_contact_form_item_filter]
+}
+
+input block_contact_form_item_link_with_icon_filter {
+  id: number_filter_operators
+  block_contact_form_item_id: block_contact_form_item_filter
+  link_with_icon_id: link_with_icon_filter
+  sort: number_filter_operators
+  _and: [block_contact_form_item_link_with_icon_filter]
+  _or: [block_contact_form_item_link_with_icon_filter]
+}
+
+""""""
+input block_contact_form_item_link_with_icon_quantifier_filter {
+  id: number_filter_operators
+  block_contact_form_item_id: block_contact_form_item_filter
+  link_with_icon_id: link_with_icon_filter
+  sort: number_filter_operators
+  _and: [block_contact_form_item_link_with_icon_filter]
+  _or: [block_contact_form_item_link_with_icon_filter]
+  _some: block_contact_form_item_link_with_icon_filter
+  _none: block_contact_form_item_link_with_icon_filter
+}
+
+""""""
+input block_contact_form_item_quantifier_filter {
+  id: number_filter_operators
+  title: string_filter_operators
+  description: string_filter_operators
+  block_contact_form_id: block_contact_form_filter
+  sort: number_filter_operators
+  links: block_contact_form_item_link_with_icon_quantifier_filter
+  links_func: count_function_filter_operators
+  _and: [block_contact_form_item_filter]
+  _or: [block_contact_form_item_filter]
+  _some: block_contact_form_item_filter
+  _none: block_contact_form_item_filter
+}
+
+input block_content_filter {
+  id: number_filter_operators
+  title: string_filter_operators
+  sidebar_items: block_content_sidebar_items_quantifier_filter
+  sidebar_items_func: count_function_filter_operators
+  items: block_content_items_quantifier_filter
+  items_func: count_function_filter_operators
   _and: [block_content_filter]
   _or: [block_content_filter]
+}
+
+input block_content_item_alert_filter {
+  id: number_filter_operators
+  type: string_filter_operators
+  content: string_filter_operators
+  _and: [block_content_item_alert_filter]
+  _or: [block_content_item_alert_filter]
+}
+
+input block_content_item_rich_collapsible_filter {
+  id: number_filter_operators
+  title: string_filter_operators
+  content: string_filter_operators
+  _and: [block_content_item_rich_collapsible_filter]
+  _or: [block_content_item_rich_collapsible_filter]
+}
+
+input block_content_item_rich_filter {
+  id: number_filter_operators
+  content: string_filter_operators
+  _and: [block_content_item_rich_filter]
+  _or: [block_content_item_rich_filter]
+}
+
+input block_content_items_filter {
+  id: number_filter_operators
+  block_content_id: block_content_filter
+  sort: number_filter_operators
+  collection: string_filter_operators
+  _and: [block_content_items_filter]
+  _or: [block_content_items_filter]
+  item__block_content_item_rich: block_content_item_rich_filter
+  item__block_content_item_rich_collapsible: block_content_item_rich_collapsible_filter
+  item__block_content_item_alert: block_content_item_alert_filter
+}
+
+""""""
+input block_content_items_quantifier_filter {
+  id: number_filter_operators
+  block_content_id: block_content_filter
+  sort: number_filter_operators
+  collection: string_filter_operators
+  _and: [block_content_items_filter]
+  _or: [block_content_items_filter]
+  _some: block_content_items_filter
+  _none: block_content_items_filter
+  item__block_content_item_rich: block_content_item_rich_filter
+  item__block_content_item_rich_collapsible: block_content_item_rich_collapsible_filter
+  item__block_content_item_alert: block_content_item_alert_filter
+}
+
+input block_content_sidebar_item_btn_filter {
+  id: number_filter_operators
+  button: button_filter
+  description: string_filter_operators
+  _and: [block_content_sidebar_item_btn_filter]
+  _or: [block_content_sidebar_item_btn_filter]
+}
+
+input block_content_sidebar_item_kv_filter {
+  id: number_filter_operators
+  title: string_filter_operators
+  value: string_filter_operators
+  _and: [block_content_sidebar_item_kv_filter]
+  _or: [block_content_sidebar_item_kv_filter]
+}
+
+input block_content_sidebar_items_filter {
+  id: number_filter_operators
+  block_content_id: block_content_filter
+  sort: number_filter_operators
+  collection: string_filter_operators
+  _and: [block_content_sidebar_items_filter]
+  _or: [block_content_sidebar_items_filter]
+  item__block_content_sidebar_item_kv: block_content_sidebar_item_kv_filter
+  item__block_content_sidebar_item_btn: block_content_sidebar_item_btn_filter
+}
+
+""""""
+input block_content_sidebar_items_quantifier_filter {
+  id: number_filter_operators
+  block_content_id: block_content_filter
+  sort: number_filter_operators
+  collection: string_filter_operators
+  _and: [block_content_sidebar_items_filter]
+  _or: [block_content_sidebar_items_filter]
+  _some: block_content_sidebar_items_filter
+  _none: block_content_sidebar_items_filter
+  item__block_content_sidebar_item_kv: block_content_sidebar_item_kv_filter
+  item__block_content_sidebar_item_btn: block_content_sidebar_item_btn_filter
 }
 
 input block_cta_button_filter {
@@ -2924,38 +4242,6 @@ input block_cta_filter {
   buttons_func: count_function_filter_operators
   _and: [block_cta_filter]
   _or: [block_cta_filter]
-}
-
-input block_faq_filter {
-  id: number_filter_operators
-  title: string_filter_operators
-  items: block_faq_item_quantifier_filter
-  items_func: count_function_filter_operators
-  _and: [block_faq_filter]
-  _or: [block_faq_filter]
-}
-
-input block_faq_item_filter {
-  id: number_filter_operators
-  question: string_filter_operators
-  answer: string_filter_operators
-  block_faq_id: block_faq_filter
-  sort: number_filter_operators
-  _and: [block_faq_item_filter]
-  _or: [block_faq_item_filter]
-}
-
-""""""
-input block_faq_item_quantifier_filter {
-  id: number_filter_operators
-  question: string_filter_operators
-  answer: string_filter_operators
-  block_faq_id: block_faq_filter
-  sort: number_filter_operators
-  _and: [block_faq_item_filter]
-  _or: [block_faq_item_filter]
-  _some: block_faq_item_filter
-  _none: block_faq_item_filter
 }
 
 input block_hero_button_filter {
@@ -3159,6 +4445,158 @@ input block_split_banner_filter {
   _or: [block_split_banner_filter]
 }
 
+input block_split_content_filter {
+  id: number_filter_operators
+  title: string_filter_operators
+  content: string_filter_operators
+  _and: [block_split_content_filter]
+  _or: [block_split_content_filter]
+}
+
+input block_tabs_card_filter {
+  id: number_filter_operators
+  type: string_filter_operators
+  url: string_filter_operators
+  file: directus_files_filter
+  cover: directus_files_filter
+  title: string_filter_operators
+  description: string_filter_operators
+  link: labeled_link_filter
+  _and: [block_tabs_card_filter]
+  _or: [block_tabs_card_filter]
+}
+
+input block_tabs_files_files_filter {
+  id: number_filter_operators
+  block_tabs_files_id: block_tabs_files_filter
+  directus_files_id: directus_files_filter
+  sort: number_filter_operators
+  _and: [block_tabs_files_files_filter]
+  _or: [block_tabs_files_files_filter]
+}
+
+""""""
+input block_tabs_files_files_quantifier_filter {
+  id: number_filter_operators
+  block_tabs_files_id: block_tabs_files_filter
+  directus_files_id: directus_files_filter
+  sort: number_filter_operators
+  _and: [block_tabs_files_files_filter]
+  _or: [block_tabs_files_files_filter]
+  _some: block_tabs_files_files_filter
+  _none: block_tabs_files_files_filter
+}
+
+input block_tabs_files_filter {
+  id: number_filter_operators
+  title: string_filter_operators
+  content: string_filter_operators
+  files: block_tabs_files_files_quantifier_filter
+  files_func: count_function_filter_operators
+  _and: [block_tabs_files_filter]
+  _or: [block_tabs_files_filter]
+}
+
+input block_tabs_filter {
+  id: number_filter_operators
+  title: string_filter_operators
+  groups: block_tabs_group_quantifier_filter
+  groups_func: count_function_filter_operators
+  _and: [block_tabs_filter]
+  _or: [block_tabs_filter]
+}
+
+input block_tabs_group_blocks_filter {
+  id: number_filter_operators
+  block_tabs_group_id: block_tabs_group_filter
+  sort: number_filter_operators
+  collection: string_filter_operators
+  _and: [block_tabs_group_blocks_filter]
+  _or: [block_tabs_group_blocks_filter]
+  item__block_tabs_text: block_tabs_text_filter
+  item__block_tabs_card: block_tabs_card_filter
+  item__block_tabs_links: block_tabs_links_filter
+  item__block_tabs_files: block_tabs_files_filter
+}
+
+""""""
+input block_tabs_group_blocks_quantifier_filter {
+  id: number_filter_operators
+  block_tabs_group_id: block_tabs_group_filter
+  sort: number_filter_operators
+  collection: string_filter_operators
+  _and: [block_tabs_group_blocks_filter]
+  _or: [block_tabs_group_blocks_filter]
+  _some: block_tabs_group_blocks_filter
+  _none: block_tabs_group_blocks_filter
+  item__block_tabs_text: block_tabs_text_filter
+  item__block_tabs_card: block_tabs_card_filter
+  item__block_tabs_links: block_tabs_links_filter
+  item__block_tabs_files: block_tabs_files_filter
+}
+
+input block_tabs_group_filter {
+  id: number_filter_operators
+  label: string_filter_operators
+  block_tabs_id: block_tabs_filter
+  sort: number_filter_operators
+  blocks: block_tabs_group_blocks_quantifier_filter
+  blocks_func: count_function_filter_operators
+  _and: [block_tabs_group_filter]
+  _or: [block_tabs_group_filter]
+}
+
+""""""
+input block_tabs_group_quantifier_filter {
+  id: number_filter_operators
+  label: string_filter_operators
+  block_tabs_id: block_tabs_filter
+  sort: number_filter_operators
+  blocks: block_tabs_group_blocks_quantifier_filter
+  blocks_func: count_function_filter_operators
+  _and: [block_tabs_group_filter]
+  _or: [block_tabs_group_filter]
+  _some: block_tabs_group_filter
+  _none: block_tabs_group_filter
+}
+
+input block_tabs_links_filter {
+  id: number_filter_operators
+  title: string_filter_operators
+  links: block_tabs_links_labeled_link_quantifier_filter
+  links_func: count_function_filter_operators
+  _and: [block_tabs_links_filter]
+  _or: [block_tabs_links_filter]
+}
+
+input block_tabs_links_labeled_link_filter {
+  id: number_filter_operators
+  block_tabs_links_id: block_tabs_links_filter
+  labeled_link_id: labeled_link_filter
+  sort: number_filter_operators
+  _and: [block_tabs_links_labeled_link_filter]
+  _or: [block_tabs_links_labeled_link_filter]
+}
+
+""""""
+input block_tabs_links_labeled_link_quantifier_filter {
+  id: number_filter_operators
+  block_tabs_links_id: block_tabs_links_filter
+  labeled_link_id: labeled_link_filter
+  sort: number_filter_operators
+  _and: [block_tabs_links_labeled_link_filter]
+  _or: [block_tabs_links_labeled_link_filter]
+  _some: block_tabs_links_labeled_link_filter
+  _none: block_tabs_links_labeled_link_filter
+}
+
+input block_tabs_text_filter {
+  id: number_filter_operators
+  content: string_filter_operators
+  _and: [block_tabs_text_filter]
+  _or: [block_tabs_text_filter]
+}
+
 input block_text_cards_button_filter {
   id: number_filter_operators
   block_text_cards_id: block_text_cards_filter
@@ -3267,7 +4705,10 @@ input datetime_function_filter_operators {
 
 input directus_files_filter {
   id: id_filter_operators
+  title: string_filter_operators
   type: string_filter_operators
+  created_on: date_filter_operators
+  created_on_func: datetime_function_filter_operators
   filesize: big_int_filter_operators
   width: number_filter_operators
   height: number_filter_operators
@@ -3460,18 +4901,21 @@ input pages_translations_blocks_filter {
   collection: string_filter_operators
   _and: [pages_translations_blocks_filter]
   _or: [pages_translations_blocks_filter]
-  item__block_faq: block_faq_filter
   item__block_hero: block_hero_filter
   item__block_cards_grid: block_cards_grid_filter
   item__block_text_cards: block_text_cards_filter
   item__block_list_image: block_list_image_filter
   item__block_split_banner: block_split_banner_filter
+  item__block_split_content: block_split_content_filter
   item__block_hero_with_numbers: block_hero_with_numbers_filter
   item__block_cta: block_cta_filter
   item__block_cards_grid2: block_cards_grid2_filter
   item__block_services_catalog: block_services_catalog_filter
   item__block_content: block_content_filter
   item__block_hero_service: block_hero_service_filter
+  item__block_contact_form: block_contact_form_filter
+  item__block_attachments: block_attachments_filter
+  item__block_tabs: block_tabs_filter
 }
 
 """"""
@@ -3484,18 +4928,21 @@ input pages_translations_blocks_quantifier_filter {
   _or: [pages_translations_blocks_filter]
   _some: pages_translations_blocks_filter
   _none: pages_translations_blocks_filter
-  item__block_faq: block_faq_filter
   item__block_hero: block_hero_filter
   item__block_cards_grid: block_cards_grid_filter
   item__block_text_cards: block_text_cards_filter
   item__block_list_image: block_list_image_filter
   item__block_split_banner: block_split_banner_filter
+  item__block_split_content: block_split_content_filter
   item__block_hero_with_numbers: block_hero_with_numbers_filter
   item__block_cta: block_cta_filter
   item__block_cards_grid2: block_cards_grid2_filter
   item__block_services_catalog: block_services_catalog_filter
   item__block_content: block_content_filter
   item__block_hero_service: block_hero_service_filter
+  item__block_contact_form: block_contact_form_filter
+  item__block_attachments: block_attachments_filter
+  item__block_tabs: block_tabs_filter
 }
 
 input pages_translations_filter {

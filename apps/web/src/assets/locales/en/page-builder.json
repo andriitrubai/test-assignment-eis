@@ -58,6 +58,13 @@
     "phone": "Mobile phone number",
     "companyName": "Company name",
     "message": "Question",
-    "submit": "Send request"
+    "submit": "Send request",
+    "success": "Thank you! Your request has been sent.",
+    "failure": "The request could not be sent. Please try again later.",
+    "errors": {
+      "required": "Fill in this field.",
+      "tooLong": "The text is too long.",
+      "email": "Enter a valid e-mail address."
+    }
   }
 }

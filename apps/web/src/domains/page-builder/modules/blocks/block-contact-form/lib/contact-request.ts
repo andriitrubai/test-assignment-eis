@@ -1,0 +1,65 @@
+import * as z from "zod";
+
+const text = (max: number) => z.string().trim().min(1).max(max);
+
+export const contactRequestSchema = z.strictObject({
+  name: text(255),
+  email: text(255).check(z.email()),
+  phone: text(255),
+  company_name: text(255),
+  message: text(5000),
+});
+
+export type ContactRequest = z.infer<typeof contactRequestSchema>;
+
+export type ContactRequestField = keyof ContactRequest;
+
+export type ContactRequestError = "required" | "tooLong" | "email";
+
+export type ContactRequestErrors = Partial<Record<ContactRequestField, ContactRequestError>>;
+
+export const contactRequestFields = Object.keys(contactRequestSchema.shape) as ContactRequestField[];
+
+export const contactRequestPath = "/api/contact";
+
+const toContactRequestError = (issue: z.core.$ZodIssue): ContactRequestError => {
+  if (issue.code === "too_big") return "tooLong";
+  if (issue.code === "invalid_format") return "email";
+  return "required";
+};
+
+export const parseContactRequest = (
+  values: Record<ContactRequestField, unknown>,
+): { request: ContactRequest; errors: null } | { request: null; errors: ContactRequestErrors } => {
+  const result = contactRequestSchema.safeParse(values);
+
+  if (result.success) {
+    return { request: result.data, errors: null };
+  }
+
+  const errors: ContactRequestErrors = {};
+
+  for (const issue of result.error.issues) {
+    const field = issue.path[0];
+
+    if (typeof field === "string" && contactRequestFields.includes(field as ContactRequestField)) {
+      errors[field as ContactRequestField] ??= toContactRequestError(issue);
+    }
+  }
+
+  return { request: null, errors };
+};
+
+export const sendContactRequest = async (request: ContactRequest): Promise<boolean> => {
+  try {
+    const response = await fetch(contactRequestPath, {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify(request),
+    });
+
+    return response.ok;
+  } catch {
+    return false;
+  }
+};

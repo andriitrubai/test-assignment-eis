@@ -1,0 +1,439 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "31111:22273",
+    "name": "✅ Tag"
+  },
+  "component": {
+    "id": "31111:23732",
+    "name": "Tag",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-27T08:57:39.833Z",
+  "scale": 2,
+  "properties": {
+    "style": {
+      "figma": "Style",
+      "options": {
+        "Neutral": "neutral",
+        "Brand": "brand",
+        "Error": "error",
+        "Success": "success",
+        "Info": "info"
+      }
+    },
+    "variant": {
+      "figma": "Variant",
+      "options": {
+        "Strong": "strong",
+        "Light": "light"
+      }
+    },
+    "size": {
+      "figma": "Size",
+      "options": {
+        "md": "md",
+        "sm": "sm"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "31111:23749",
+      "name": "Style=Neutral, Variant=Light, Size=md",
+      "props": {
+        "style": "neutral",
+        "variant": "light",
+        "size": "md"
+      },
+      "file": "31111-23749.png",
+      "width": 38,
+      "height": 24,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 38,
+        "height": 24
+      },
+      "image": {
+        "width": 76,
+        "height": 48
+      }
+    },
+    {
+      "id": "31111:23741",
+      "name": "Style=Brand, Variant=Light, Size=md",
+      "props": {
+        "style": "brand",
+        "variant": "light",
+        "size": "md"
+      },
+      "file": "31111-23741.png",
+      "width": 38,
+      "height": 24,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 38,
+        "height": 24
+      },
+      "image": {
+        "width": 76,
+        "height": 48
+      }
+    },
+    {
+      "id": "31111:23733",
+      "name": "Style=Brand, Variant=Strong, Size=md",
+      "props": {
+        "style": "brand",
+        "variant": "strong",
+        "size": "md"
+      },
+      "file": "31111-23733.png",
+      "width": 38,
+      "height": 24,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 38,
+        "height": 24
+      },
+      "image": {
+        "width": 76,
+        "height": 48
+      }
+    },
+    {
+      "id": "32624:29750",
+      "name": "Style=Success, Variant=Light, Size=md",
+      "props": {
+        "style": "success",
+        "variant": "light",
+        "size": "md"
+      },
+      "file": "32624-29750.png",
+      "width": 38,
+      "height": 24,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 38,
+        "height": 24
+      },
+      "image": {
+        "width": 76,
+        "height": 48
+      }
+    },
+    {
+      "id": "32624:29760",
+      "name": "Style=Success, Variant=Strong, Size=md",
+      "props": {
+        "style": "success",
+        "variant": "strong",
+        "size": "md"
+      },
+      "file": "32624-29760.png",
+      "width": 38,
+      "height": 24,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 38,
+        "height": 24
+      },
+      "image": {
+        "width": 76,
+        "height": 48
+      }
+    },
+    {
+      "id": "32629:38123",
+      "name": "Style=Error, Variant=Light, Size=md",
+      "props": {
+        "style": "error",
+        "variant": "light",
+        "size": "md"
+      },
+      "file": "32629-38123.png",
+      "width": 38,
+      "height": 24,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 38,
+        "height": 24
+      },
+      "image": {
+        "width": 76,
+        "height": 48
+      }
+    },
+    {
+      "id": "32629:38128",
+      "name": "Style=Error, Variant=Strong, Size=md",
+      "props": {
+        "style": "error",
+        "variant": "strong",
+        "size": "md"
+      },
+      "file": "32629-38128.png",
+      "width": 38,
+      "height": 24,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 38,
+        "height": 24
+      },
+      "image": {
+        "width": 76,
+        "height": 48
+      }
+    },
+    {
+      "id": "32629:38143",
+      "name": "Style=Info, Variant=Light, Size=md",
+      "props": {
+        "style": "info",
+        "variant": "light",
+        "size": "md"
+      },
+      "file": "32629-38143.png",
+      "width": 38,
+      "height": 24,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 38,
+        "height": 24
+      },
+      "image": {
+        "width": 76,
+        "height": 48
+      }
+    },
+    {
+      "id": "32629:38148",
+      "name": "Style=Info, Variant=Strong, Size=md",
+      "props": {
+        "style": "info",
+        "variant": "strong",
+        "size": "md"
+      },
+      "file": "32629-38148.png",
+      "width": 38,
+      "height": 24,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 38,
+        "height": 24
+      },
+      "image": {
+        "width": 76,
+        "height": 48
+      }
+    },
+    {
+      "id": "44804:164114",
+      "name": "Style=Neutral, Variant=Light, Size=sm",
+      "props": {
+        "style": "neutral",
+        "variant": "light",
+        "size": "sm"
+      },
+      "file": "44804-164114.png",
+      "width": 34,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 34,
+        "height": 20
+      },
+      "image": {
+        "width": 68,
+        "height": 40
+      }
+    },
+    {
+      "id": "44804:164119",
+      "name": "Style=Brand, Variant=Light, Size=sm",
+      "props": {
+        "style": "brand",
+        "variant": "light",
+        "size": "sm"
+      },
+      "file": "44804-164119.png",
+      "width": 34,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 34,
+        "height": 20
+      },
+      "image": {
+        "width": 68,
+        "height": 40
+      }
+    },
+    {
+      "id": "44804:164124",
+      "name": "Style=Brand, Variant=Strong, Size=sm",
+      "props": {
+        "style": "brand",
+        "variant": "strong",
+        "size": "sm"
+      },
+      "file": "44804-164124.png",
+      "width": 34,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 34,
+        "height": 20
+      },
+      "image": {
+        "width": 68,
+        "height": 40
+      }
+    },
+    {
+      "id": "44804:164129",
+      "name": "Style=Success, Variant=Light, Size=sm",
+      "props": {
+        "style": "success",
+        "variant": "light",
+        "size": "sm"
+      },
+      "file": "44804-164129.png",
+      "width": 34,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 34,
+        "height": 20
+      },
+      "image": {
+        "width": 68,
+        "height": 40
+      }
+    },
+    {
+      "id": "44804:164134",
+      "name": "Style=Success, Variant=Strong, Size=sm",
+      "props": {
+        "style": "success",
+        "variant": "strong",
+        "size": "sm"
+      },
+      "file": "44804-164134.png",
+      "width": 34,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 34,
+        "height": 20
+      },
+      "image": {
+        "width": 68,
+        "height": 40
+      }
+    },
+    {
+      "id": "44804:164139",
+      "name": "Style=Error, Variant=Light, Size=sm",
+      "props": {
+        "style": "error",
+        "variant": "light",
+        "size": "sm"
+      },
+      "file": "44804-164139.png",
+      "width": 34,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 34,
+        "height": 20
+      },
+      "image": {
+        "width": 68,
+        "height": 40
+      }
+    },
+    {
+      "id": "44804:164144",
+      "name": "Style=Error, Variant=Strong, Size=sm",
+      "props": {
+        "style": "error",
+        "variant": "strong",
+        "size": "sm"
+      },
+      "file": "44804-164144.png",
+      "width": 34,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 34,
+        "height": 20
+      },
+      "image": {
+        "width": 68,
+        "height": 40
+      }
+    },
+    {
+      "id": "44804:164149",
+      "name": "Style=Info, Variant=Light, Size=sm",
+      "props": {
+        "style": "info",
+        "variant": "light",
+        "size": "sm"
+      },
+      "file": "44804-164149.png",
+      "width": 34,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 34,
+        "height": 20
+      },
+      "image": {
+        "width": 68,
+        "height": 40
+      }
+    },
+    {
+      "id": "44804:164154",
+      "name": "Style=Info, Variant=Strong, Size=sm",
+      "props": {
+        "style": "info",
+        "variant": "strong",
+        "size": "sm"
+      },
+      "file": "44804-164154.png",
+      "width": 34,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 34,
+        "height": 20
+      },
+      "image": {
+        "width": 68,
+        "height": 40
+      }
+    }
+  ]
+}

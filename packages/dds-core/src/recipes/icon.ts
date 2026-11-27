@@ -6,6 +6,7 @@ export const icon = defineRecipe({
   base: {
     display: "inline-block",
     flexShrink: "0",
+    boxSize: "6",
   },
   variants: {
     size: {
@@ -24,5 +25,4 @@ export const icon = defineRecipe({
       96: { boxSize: "24" },
     },
   },
-  defaultVariants: { size: 24 },
 });

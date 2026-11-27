@@ -4,5 +4,19 @@
     "title": "Lehte ei leitud",
     "description": "Otsitud lehte ei ole olemas või see on teisaldatud.",
     "homeLink": "Mine avalehele"
+  },
+  "navbar": {
+    "main": "Peamenüü",
+    "directions": "Suunad",
+    "home": "Avaleht",
+    "language": "Keel",
+    "search": "Otsing",
+    "searchLabel": "Otsi saidilt",
+    "searchPlaceholder": "Sisesta märksõna",
+    "searchSubmit": "Otsi",
+    "searchClear": "Tühjenda",
+    "openMenu": "Ava menüü",
+    "closeMenu": "Sulge menüü",
+    "mobileMenu": "Mobiilimenüü"
   }
 }

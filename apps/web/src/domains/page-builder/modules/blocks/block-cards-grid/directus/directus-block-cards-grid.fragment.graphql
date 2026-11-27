@@ -1,0 +1,13 @@
+fragment BlockCardsGrid on block_cards_grid {
+  title
+  items(sort: ["sort"]) {
+    title
+    description
+    image {
+      ...ContentImage
+    }
+    link {
+      ...ContentLink
+    }
+  }
+}

@@ -1,9 +1,14 @@
 import { notFound } from "next/navigation";
 import { getLocale } from "next-intl/server";
 
-import { findPageRedirect, findTranslatedPath, getPageAlternates, resolvePage } from "@/domains/pages/index.server";
+import {
+  findPageRedirect,
+  findTranslatedPath,
+  getPageAlternates,
+  PageContent,
+  resolvePage,
+} from "@/domains/page-builder/index.server";
 import { redirect } from "@/infra/routing";
-import { CmsPageScreen } from "@/screens/public/cms-page";
 
 import type { App } from "@/infra/types";
 
@@ -39,7 +44,7 @@ const Page: App.Page<"/[locale]/[[...slug]]"> = async (props) => {
     notFound();
   }
 
-  return <CmsPageScreen page={page} />;
+  return <PageContent page={page} locale={locale} />;
 };
 
 export default Page;

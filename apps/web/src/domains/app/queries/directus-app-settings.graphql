@@ -1,0 +1,18 @@
+query AppSettings($language: String!) {
+  settings {
+    logo {
+      ...ContentImage
+    }
+    social_links(sort: ["sort"]) {
+      social_link_id {
+        ...AppSocialLink
+      }
+    }
+    header_translations(filter: { languages_code: { code: { _eq: $language } } }, limit: 1) {
+      ...AppNavbar
+    }
+    footer_translations(filter: { languages_code: { code: { _eq: $language } } }, limit: 1) {
+      ...AppFooter
+    }
+  }
+}

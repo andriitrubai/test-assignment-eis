@@ -1,0 +1,36 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "65:520",
+    "name": "✅ Form elements"
+  },
+  "component": {
+    "id": "37713:128759",
+    "name": "Input/Search",
+    "type": "COMPONENT"
+  },
+  "exportedAt": "2026-11-27T08:57:05.306Z",
+  "scale": 2,
+  "properties": {},
+  "variants": [
+    {
+      "id": "37713:128759",
+      "name": "Input/Search",
+      "props": {},
+      "file": "37713-128759.png",
+      "width": 420,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 420,
+        "height": 44
+      },
+      "image": {
+        "width": 840,
+        "height": 88
+      }
+    }
+  ]
+}

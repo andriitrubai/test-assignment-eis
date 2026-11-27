@@ -7,6 +7,11 @@ import { defineConfig } from "vitest/config";
 
 const projectRoot = dirname(fileURLToPath(import.meta.url));
 
+const viewports = [
+  { name: "mobile", width: 390 },
+  { name: "desktop", width: 1440 },
+] as const;
+
 export default defineConfig({
   test: {
     passWithNoTests: true,
@@ -28,11 +33,17 @@ export default defineConfig({
         plugins: [storybookTest({ configDir: join(projectRoot, ".storybook") })],
         test: {
           name: "storybook",
+          setupFiles: [join(projectRoot, "test/viewport.setup.ts")],
           browser: {
             enabled: true,
             provider: playwright(),
             headless: true,
-            instances: [{ browser: "chromium" }],
+            instances: viewports.map(({ name, width }) => ({
+              browser: "chromium",
+              name: `storybook-${name}-${width}`,
+              viewport: { width, height: 900 },
+              provide: { viewport: { width, height: 900 } },
+            })),
           },
         },
       },

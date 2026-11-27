@@ -1,0 +1,14 @@
+fragment BlockHero on block_hero {
+  sup_title
+  title
+  content
+  show_search_bar
+  image {
+    ...ContentImage
+  }
+  buttons(sort: ["sort"]) {
+    button_id {
+      ...ContentButton
+    }
+  }
+}

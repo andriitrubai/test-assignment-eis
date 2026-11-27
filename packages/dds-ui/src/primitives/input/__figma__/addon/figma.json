@@ -1,0 +1,255 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "65:520",
+    "name": "✅ Form elements"
+  },
+  "component": {
+    "id": "29674:22924",
+    "name": "Form elements - addon",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-27T09:01:39.618Z",
+  "scale": 2,
+  "properties": {
+    "variant": {
+      "figma": "Variant",
+      "options": {
+        "Icon": "icon",
+        "Button": "button",
+        "Link": "link",
+        "Dropdown": "dropdown",
+        "Spinner": "spinner",
+        "Tooltip": "tooltip",
+        "Text": "text",
+        "Kbd": "kbd",
+        "Error + tooltip": "error-tooltip",
+        "flag": "flag",
+        "separator": "separator"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "29674:22925",
+      "name": "Variant=Icon",
+      "props": {
+        "variant": "icon"
+      },
+      "file": "29674-22925.png",
+      "width": 16,
+      "height": 16,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 16,
+        "height": 16
+      },
+      "image": {
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "29674:22927",
+      "name": "Variant=Text",
+      "props": {
+        "variant": "text"
+      },
+      "file": "29674-22927.png",
+      "width": 49,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 49,
+        "height": 20
+      },
+      "image": {
+        "width": 98,
+        "height": 40
+      }
+    },
+    {
+      "id": "30443:96017",
+      "name": "Variant=separator",
+      "props": {
+        "variant": "separator"
+      },
+      "file": "30443-96017.png",
+      "width": 1,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 1,
+        "height": 20
+      },
+      "image": {
+        "width": 2,
+        "height": 40
+      }
+    },
+    {
+      "id": "29674:22929",
+      "name": "Variant=Kbd",
+      "props": {
+        "variant": "kbd"
+      },
+      "file": "29674-22929.png",
+      "width": 29,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 29,
+        "height": 20
+      },
+      "image": {
+        "width": 58,
+        "height": 40
+      }
+    },
+    {
+      "id": "29674:22931",
+      "name": "Variant=Spinner",
+      "props": {
+        "variant": "spinner"
+      },
+      "file": "29674-22931.png",
+      "width": 24,
+      "height": 24,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 24,
+        "height": 24
+      },
+      "image": {
+        "width": 48,
+        "height": 48
+      }
+    },
+    {
+      "id": "29674:22933",
+      "name": "Variant=Button",
+      "props": {
+        "variant": "button"
+      },
+      "file": "29674-22933.png",
+      "width": 68,
+      "height": 28,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 68,
+        "height": 28
+      },
+      "image": {
+        "width": 136,
+        "height": 56
+      }
+    },
+    {
+      "id": "29674:22935",
+      "name": "Variant=Tooltip",
+      "props": {
+        "variant": "tooltip"
+      },
+      "file": "29674-22935.png",
+      "width": 16,
+      "height": 16,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 16,
+        "height": 16
+      },
+      "image": {
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "29674:22938",
+      "name": "Variant=Link",
+      "props": {
+        "variant": "link"
+      },
+      "file": "29674-22938.png",
+      "width": 79,
+      "height": 24,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 79,
+        "height": 24
+      },
+      "image": {
+        "width": 158,
+        "height": 48
+      }
+    },
+    {
+      "id": "29674:22940",
+      "name": "Variant=Dropdown",
+      "props": {
+        "variant": "dropdown"
+      },
+      "file": "29674-22940.png",
+      "width": 51,
+      "height": 24,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 51,
+        "height": 24
+      },
+      "image": {
+        "width": 102,
+        "height": 48
+      }
+    },
+    {
+      "id": "29674:22943",
+      "name": "Variant=Error + tooltip",
+      "props": {
+        "variant": "error-tooltip"
+      },
+      "file": "29674-22943.png",
+      "width": 16,
+      "height": 16,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 16,
+        "height": 16
+      },
+      "image": {
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "29674:22946",
+      "name": "Variant=flag",
+      "props": {
+        "variant": "flag"
+      },
+      "file": "29674-22946.png",
+      "width": 20,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 20,
+        "height": 20
+      },
+      "image": {
+        "width": 40,
+        "height": 40
+      }
+    }
+  ]
+}

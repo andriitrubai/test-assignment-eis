@@ -1,0 +1,66 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "22:1400",
+    "name": "✅ Text rich: typography, media, guidelines"
+  },
+  "component": {
+    "id": "29957:14534",
+    "name": "Bulleted list",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-27T10:16:48.839Z",
+  "scale": 2,
+  "properties": {
+    "mobile": {
+      "figma": "Mobile",
+      "options": {
+        "False": "false",
+        "True": "true"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "29957:14535",
+      "name": "Mobile=False",
+      "props": {
+        "mobile": "false"
+      },
+      "file": "29957-14535.png",
+      "width": 555,
+      "height": 120,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 555,
+        "height": 120
+      },
+      "image": {
+        "width": 1110,
+        "height": 240
+      }
+    },
+    {
+      "id": "29957:14539",
+      "name": "Mobile=True",
+      "props": {
+        "mobile": "true"
+      },
+      "file": "29957-14539.png",
+      "width": 555,
+      "height": 104,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 555,
+        "height": 104
+      },
+      "image": {
+        "width": 1110,
+        "height": 208
+      }
+    }
+  ]
+}

@@ -77,6 +77,7 @@ export const footer = defineSlotRecipe({
       flexShrink: "0",
       paddingBlock: "0.5",
       color: "fg.main",
+      "& > svg": { boxSize: "5" },
     },
     socials: {
       display: "flex",
@@ -98,6 +99,7 @@ export const footer = defineSlotRecipe({
       transitionProperty: "background-color",
       transitionDuration: "150ms",
       transitionTimingFunction: "ease-in-out",
+      "& > svg": { boxSize: "5" },
       _hover: { bg: "ui.neutral-subtle-alpha.main-active" },
       _active: { bg: "ui.neutral-subtle-alpha.main-pressed", transitionDuration: "50ms" },
       _focusVisible: focusOutline,

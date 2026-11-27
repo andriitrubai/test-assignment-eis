@@ -6,4 +6,16 @@ export default defineConfig({
   exclude: ["src/**/*.stories.tsx"],
   jsxFramework: "react",
   strictTokens: true,
+  staticCss: {
+    recipes: {
+      richText: [
+        {
+          preset: ["*"],
+          color: ["*"],
+          level: ["*"],
+          conditions: ["base", "xs", "sm", "md", "lg", "xl"],
+        },
+      ],
+    },
+  },
 });

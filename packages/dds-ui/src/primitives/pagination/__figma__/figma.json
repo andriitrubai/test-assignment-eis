@@ -1,0 +1,66 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "31616:71720",
+    "name": "✅ Pagination"
+  },
+  "component": {
+    "id": "31616:71967",
+    "name": "Pagination",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-27T14:06:25.733Z",
+  "scale": 2,
+  "properties": {
+    "type": {
+      "figma": "Type",
+      "options": {
+        "Default": "default",
+        "Full width": "full-width"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "31616:71968",
+      "name": "Type=Default",
+      "props": {
+        "type": "default"
+      },
+      "file": "31616-71968.png",
+      "width": 356,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 356,
+        "height": 44
+      },
+      "image": {
+        "width": 712,
+        "height": 88
+      }
+    },
+    {
+      "id": "31616:71977",
+      "name": "Type=Full width",
+      "props": {
+        "type": "full-width"
+      },
+      "file": "31616-71977.png",
+      "width": 767,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 767,
+        "height": 44
+      },
+      "image": {
+        "width": 1534,
+        "height": 88
+      }
+    }
+  ]
+}

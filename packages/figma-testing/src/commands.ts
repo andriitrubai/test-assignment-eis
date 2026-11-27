@@ -4,7 +4,18 @@ import pixelmatch from "pixelmatch";
 import { PNG } from "pngjs";
 import type { BrowserCommand } from "vitest/node";
 import { renderReport } from "./report.ts";
-import type { CompareInput, CompareResult } from "./types.ts";
+import type { CompareInput, CompareResult, CropInset } from "./types.ts";
+
+const cropImage = (image: PNG, crop: CropInset | null, scale: number): PNG => {
+  if (crop === null) return image;
+  const left = Math.round(crop.left * scale);
+  const top = Math.round(crop.top * scale);
+  const width = Math.max(0, image.width - left - Math.round(crop.right * scale));
+  const height = Math.max(0, image.height - top - Math.round(crop.bottom * scale));
+  const result = new PNG({ width, height });
+  PNG.bitblt(image, result, left, top, width, height, 0, 0);
+  return result;
+};
 
 const flatten = (image: PNG, width: number, height: number): Uint8Array => {
   const result = new Uint8Array(width * height * 4);
@@ -52,7 +63,7 @@ export const createFigmaCommands = ({ outputDir }: FigmaCommandsOptions): FigmaC
     await context.page.mouse.move(viewport.width - 1, viewport.height - 1);
     const referencePath = resolve(dirname(context.testPath ?? ""), input.referenceDir, input.file);
     const expected = PNG.sync.read(await readFile(referencePath));
-    const actual = PNG.sync.read(screenshot);
+    const actual = cropImage(PNG.sync.read(screenshot), input.crop, input.scale);
 
     const width = Math.min(expected.width, actual.width);
     const height = Math.min(expected.height, actual.height);
@@ -75,7 +86,7 @@ export const createFigmaCommands = ({ outputDir }: FigmaCommandsOptions): FigmaC
     const base = input.file.replace(/\.png$/, "");
     await mkdir(dir, { recursive: true });
     await copyFile(referencePath, join(dir, `${base}.figma.png`));
-    await writeFile(join(dir, `${base}.code.png`), screenshot);
+    await writeFile(join(dir, `${base}.code.png`), PNG.sync.write(actual));
     await writeFile(join(dir, `${base}.diff.png`), PNG.sync.write(diff));
 
     const result: CompareResult = {

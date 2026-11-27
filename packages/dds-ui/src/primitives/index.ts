@@ -10,6 +10,8 @@ export * from "./filter-button";
 export * from "./highlight";
 export * from "./input";
 export * from "./keywords";
+export * from "./link";
+export * from "./pagination";
 export * from "./rich-text";
 export * from "./separator";
 export * from "./skip-link";

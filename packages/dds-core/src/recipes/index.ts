@@ -18,6 +18,7 @@ import { gridItem } from "./grid-item";
 import { icon } from "./icon";
 import { input } from "./input";
 import { keywords } from "./keywords";
+import { link } from "./link";
 import { navbar } from "./navbar";
 import { navbarLanguageSelector } from "./navbar-language-selector";
 import { navbarMegamenu } from "./navbar-megamenu";
@@ -27,6 +28,7 @@ import { navbarMobileMenuItem } from "./navbar-mobile-menu-item";
 import { navbarSearch } from "./navbar-search";
 import { navbarSubmenuItem } from "./navbar-submenu-item";
 import { pageGrid } from "./page-grid";
+import { pagination } from "./pagination";
 import { richText } from "./rich-text";
 import { section } from "./section";
 import { separator } from "./separator";
@@ -68,6 +70,7 @@ export const slotRecipes = {
   footer,
   highlight,
   input,
+  link,
   navbar,
   navbarLanguageSelector,
   navbarMegamenu,
@@ -76,6 +79,7 @@ export const slotRecipes = {
   navbarMobileMenuItem,
   navbarSearch,
   navbarSubmenuItem,
+  pagination,
   richText,
   separator,
   tag,

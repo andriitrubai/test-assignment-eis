@@ -25,3 +25,4 @@ export * from "./skip-link";
 export * from "./tabs";
 export * from "./tag";
 export * from "./textarea";
+export * from "./video-player";

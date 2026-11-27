@@ -48,6 +48,7 @@ import { textarea } from "./textarea";
 import { typographyDisplay } from "./typography-display";
 import { typographyHeading } from "./typography-heading";
 import { typographyText } from "./typography-text";
+import { videoPlayer } from "./video-player";
 
 export const recipes = {
   aspectRatio,
@@ -103,4 +104,5 @@ export const slotRecipes = {
   tabs,
   tag,
   textarea,
+  videoPlayer,
 };

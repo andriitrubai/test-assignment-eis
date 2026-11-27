@@ -1,0 +1,203 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "30802:6431",
+    "name": "✅ Video player"
+  },
+  "component": {
+    "id": "30802:6904",
+    "name": "Video player",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-27T19:27:24.075Z",
+  "scale": 2,
+  "properties": {
+    "state": {
+      "figma": "State",
+      "options": {
+        "Default : static": "default-static",
+        "Default : looping": "default-looping",
+        "Playing": "playing",
+        "Fullscreen": "fullscreen"
+      }
+    },
+    "mobile": {
+      "figma": "Mobile",
+      "options": {
+        "False": "false",
+        "True": "true"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "30802:6905",
+      "name": "State=Default : looping, Mobile=False",
+      "props": {
+        "state": "default-looping",
+        "mobile": "false"
+      },
+      "file": "30802-6905.png",
+      "width": 1376,
+      "height": 774,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 1376,
+        "height": 774
+      },
+      "image": {
+        "width": 2752,
+        "height": 1548
+      }
+    },
+    {
+      "id": "30802:6909",
+      "name": "State=Default : looping, Mobile=True",
+      "props": {
+        "state": "default-looping",
+        "mobile": "true"
+      },
+      "file": "30802-6909.png",
+      "width": 343,
+      "height": 192.94,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 343,
+        "height": 192.94
+      },
+      "image": {
+        "width": 686,
+        "height": 386
+      }
+    },
+    {
+      "id": "30802:6913",
+      "name": "State=Playing, Mobile=False",
+      "props": {
+        "state": "playing",
+        "mobile": "false"
+      },
+      "file": "30802-6913.png",
+      "width": 1376,
+      "height": 774,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 1376,
+        "height": 774
+      },
+      "image": {
+        "width": 2752,
+        "height": 1548
+      }
+    },
+    {
+      "id": "30802:6916",
+      "name": "State=Playing, Mobile=True",
+      "props": {
+        "state": "playing",
+        "mobile": "true"
+      },
+      "file": "30802-6916.png",
+      "width": 343,
+      "height": 192.94,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 343,
+        "height": 192.94
+      },
+      "image": {
+        "width": 686,
+        "height": 386
+      }
+    },
+    {
+      "id": "30802:6919",
+      "name": "State=Fullscreen, Mobile=False",
+      "props": {
+        "state": "fullscreen",
+        "mobile": "false"
+      },
+      "file": "30802-6919.png",
+      "width": 1440,
+      "height": 810,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 810
+      },
+      "image": {
+        "width": 2880,
+        "height": 1620
+      }
+    },
+    {
+      "id": "30802:6921",
+      "name": "State=Fullscreen, Mobile=True",
+      "props": {
+        "state": "fullscreen",
+        "mobile": "true"
+      },
+      "file": "30802-6921.png",
+      "width": 343,
+      "height": 640,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 343,
+        "height": 640
+      },
+      "image": {
+        "width": 686,
+        "height": 1280
+      }
+    },
+    {
+      "id": "30802:6923",
+      "name": "State=Default : static, Mobile=False",
+      "props": {
+        "state": "default-static",
+        "mobile": "false"
+      },
+      "file": "30802-6923.png",
+      "width": 1376,
+      "height": 774,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 1376,
+        "height": 774
+      },
+      "image": {
+        "width": 2752,
+        "height": 1548
+      }
+    },
+    {
+      "id": "30802:6926",
+      "name": "State=Default : static, Mobile=True",
+      "props": {
+        "state": "default-static",
+        "mobile": "true"
+      },
+      "file": "30802-6926.png",
+      "width": 343,
+      "height": 192.94,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 343,
+        "height": 192.94
+      },
+      "image": {
+        "width": 686,
+        "height": 386
+      }
+    }
+  ]
+}

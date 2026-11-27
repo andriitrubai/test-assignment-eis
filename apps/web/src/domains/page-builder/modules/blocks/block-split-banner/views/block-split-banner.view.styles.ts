@@ -4,7 +4,6 @@ export const blockSplitBannerViewStyles = {
   layout: css({
     display: "flex",
     flexDirection: { base: "column", lg: "row" },
-    gap: { base: "8", lg: "0" },
     borderRadius: "lg",
     overflow: "clip",
   }),
@@ -52,6 +51,7 @@ export const blockSplitBannerViewStyles = {
     flexShrink: "0",
     flexBasis: { base: "auto", lg: "1/2" },
     minWidth: "0",
+    marginBlockStart: { base: "-8", lg: "0" },
     aspectRatio: { base: "16 / 9", lg: "auto" },
     background: "ui.inverted-alpha.main",
   }),

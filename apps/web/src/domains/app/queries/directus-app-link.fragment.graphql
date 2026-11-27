@@ -1,0 +1,23 @@
+fragment AppLabeledLink on labeled_link {
+  label
+  link {
+    ...ContentLink
+  }
+}
+
+fragment AppIconLink on link_with_icon {
+  label
+  icon_left
+  icon_right
+  link {
+    ...ContentLink
+  }
+}
+
+fragment AppSocialLink on social_link {
+  label
+  icon
+  link {
+    ...ContentLink
+  }
+}

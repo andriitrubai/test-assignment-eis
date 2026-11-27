@@ -1,8 +1,8 @@
 import { getLocale } from "next-intl/server";
 
 import { PublicRootEntry } from "@/bootstrap/entries/public/public.root.entry";
-import { getPagePathResolver } from "@/domains/pages/index.server";
-import { AppShell } from "@/domains/scaffold/index.server";
+import { getPagePathResolver } from "@/domains/page-builder/index.server";
+import { AppShell } from "@/domains/app/index.server";
 
 import type { App } from "@/infra/types";
 

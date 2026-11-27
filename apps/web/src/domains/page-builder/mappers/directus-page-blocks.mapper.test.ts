@@ -300,7 +300,7 @@ describe("toBlocks", () => {
         collection: "block_cards_grid",
         item: {
           __typename: "block_cards_grid",
-          title: null,
+          title: "Goals",
           items: [
             { title: "A", description: "a", image: null, link: { type: "page", raw_url: null, page: { id: "404" } } },
             { title: "B", description: "b", image: null, link: { type: "page", raw_url: null, page: null } },
@@ -315,7 +315,7 @@ describe("toBlocks", () => {
     );
 
     expect(cards?.data).toEqual({
-      title: null,
+      title: "Goals",
       items: ["A", "B", "C", "D", "E"].map((title) => ({
         title,
         description: title.toLowerCase(),
@@ -405,7 +405,7 @@ describe("toBlocks", () => {
   it("skips a block without a mapper, a junction without an item and an empty junction", () => {
     const blocks = toBlocks(
       toResponse(
-        { id: "4", collection: "block_faq", item: { __typename: "block_faq" } },
+        { id: "4", collection: "block_tabs", item: { __typename: "block_tabs" } },
         { id: "5", collection: "block_hero", item: null },
         null as never,
         recordedHero,

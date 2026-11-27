@@ -1,0 +1,87 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "29010:1908",
+    "name": "✅ Meta"
+  },
+  "component": {
+    "id": "30676:27519",
+    "name": "Meta - dot",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-27T17:43:23.472Z",
+  "scale": 2,
+  "properties": {
+    "size": {
+      "figma": "Size",
+      "options": {
+        "sm • 14px": "sm-14px",
+        "md • 16px": "md-16px",
+        "xs • 12px": "xs-12px"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "30676:27520",
+      "name": "Size=sm • 14px",
+      "props": {
+        "size": "sm-14px"
+      },
+      "file": "30676-27520.png",
+      "width": 291,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 291,
+        "height": 20
+      },
+      "image": {
+        "width": 582,
+        "height": 40
+      }
+    },
+    {
+      "id": "30676:27529",
+      "name": "Size=md • 16px",
+      "props": {
+        "size": "md-16px"
+      },
+      "file": "30676-27529.png",
+      "width": 291,
+      "height": 24,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 291,
+        "height": 24
+      },
+      "image": {
+        "width": 582,
+        "height": 48
+      }
+    },
+    {
+      "id": "32955:82625",
+      "name": "Size=xs • 12px",
+      "props": {
+        "size": "xs-12px"
+      },
+      "file": "32955-82625.png",
+      "width": 291,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 291,
+        "height": 20
+      },
+      "image": {
+        "width": 582,
+        "height": 40
+      }
+    }
+  ]
+}

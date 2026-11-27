@@ -1,6 +1,7 @@
 import {
   createPageRevalidationHandler,
   findPageProblem,
+  getPageIndex,
   getPagePathResolver,
 } from "@/domains/page-builder/index.server";
 import { findAppSettingsProblem } from "@/domains/app/index.server";
@@ -15,7 +16,14 @@ const findAppSettingsProblems = async (locales: readonly Locale[]): Promise<stri
   return problems.find((problem) => problem !== null) ?? null;
 };
 
+const resolvePagePaths = async (id: string) => {
+  const page = (await getPageIndex()).pages.find((candidate) => candidate.id === id);
+
+  return page === undefined ? null : page.paths;
+};
+
 export const POST = createPageRevalidationHandler(
   async ({ locale, path }) => (await findAppSettingsProblems([locale])) ?? findPageProblem(locale, path),
   () => findAppSettingsProblems(routing.locales),
+  resolvePagePaths,
 );

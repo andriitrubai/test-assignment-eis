@@ -43,6 +43,9 @@
       "path": "./apps/cms/src/hook-constraints"
     },
     {
+      "path": "./apps/cms/src/hook-revalidate"
+    },
+    {
       "path": "./apps/cms/src/inline-form-interface"
     },
     {

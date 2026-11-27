@@ -149,3 +149,48 @@ describe("site revalidation", () => {
     expect(revalidatePath).not.toHaveBeenCalled();
   });
 });
+
+describe("revalidation by page id", () => {
+  const resolvePagePaths = vi.fn(() => Promise.resolve({ et: "/teenused", en: "/services" }));
+
+  it("checks every locale path and revalidates them", async () => {
+    const check = vi.fn(() => Promise.resolve(null));
+
+    const response = await createPageRevalidationHandler(
+      check,
+      undefined,
+      resolvePagePaths,
+    )(toRequest({ id: "2" }, "s3cret"));
+
+    expect(response.status).toBe(200);
+    expect(await response.json()).toEqual({ revalidated: true, id: "2", paths: { et: "/teenused", en: "/services" } });
+    expect(resolvePagePaths).toHaveBeenCalledExactlyOnceWith("2");
+    expect(revalidatePath).toHaveBeenCalledTimes(2);
+    expect(revalidatePath).toHaveBeenNthCalledWith(1, "/et/teenused");
+    expect(revalidatePath).toHaveBeenNthCalledWith(2, "/en/services");
+  });
+
+  it("answers 404 when the page is not published", async () => {
+    const response = await createPageRevalidationHandler(
+      undefined,
+      undefined,
+      async () => null,
+    )(toRequest({ id: "9" }, "s3cret"));
+
+    expect(response.status).toBe(404);
+    expect(revalidatePath).not.toHaveBeenCalled();
+  });
+
+  it("answers 422 and leaves the cache when a locale check finds a problem", async () => {
+    const check = vi.fn(() => Promise.resolve('The block "block-hero" (id 1) has invalid data. title: Required'));
+
+    const response = await createPageRevalidationHandler(
+      check,
+      undefined,
+      resolvePagePaths,
+    )(toRequest({ id: 2 }, "s3cret"));
+
+    expect(response.status).toBe(422);
+    expect(revalidatePath).not.toHaveBeenCalled();
+  });
+});

@@ -219,3 +219,56 @@ data:
     filter: null
     icon: bookmark
     color: null
+  "10":
+    id: 10
+    bookmark: null
+    user: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    role: null
+    collection: revalidation_log
+    search: null
+    layout: null
+    layout_query:
+      tabular:
+        page: 1
+        fields:
+          - date_created
+          - status_code
+          - path
+          - locale
+          - source_collection
+          - source_item
+          - error
+          - response
+        sort:
+          - "-date_created"
+    layout_options:
+      tabular:
+        widths:
+          date_created: 160
+          status_code: 160
+          path: 160
+          locale: 160
+          source_collection: 160
+          source_item: 160
+          error: 281.66015625
+          response: 160
+    refresh_interval: null
+    filter: null
+    icon: bookmark
+    color: null
+  "11":
+    id: 11
+    bookmark: null
+    user: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    role: null
+    collection: ai_prompts
+    search: null
+    layout: null
+    layout_query:
+      tabular:
+        page: 1
+    layout_options: null
+    refresh_interval: null
+    filter: null
+    icon: bookmark
+    color: null

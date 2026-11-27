@@ -20,6 +20,7 @@
               "@eis/bundle-migrator",
               "@eis/bundle-dds-icons",
               "@eis/hook-constraints",
+              "@eis/hook-revalidate",
               "@eis/inline-form-interface"
             ],
             "target": "build"

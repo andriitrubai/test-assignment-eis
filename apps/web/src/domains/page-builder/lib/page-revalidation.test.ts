@@ -1,10 +1,30 @@
 import { describe, expect, it } from "vitest";
 
-import { isSiteRevalidationRequest, toPageRevalidationTarget } from "./page-revalidation";
+import { isSiteRevalidationRequest, toPageId, toPageRevalidationTarget } from "./page-revalidation";
 
 import type { Locale } from "next-intl";
 
 const locales: readonly Locale[] = ["et", "en"];
+
+describe("toPageId", () => {
+  it("accepts a positive integer id as a string or a number", () => {
+    expect(toPageId({ id: "2" })).toBe("2");
+    expect(toPageId({ id: 2 })).toBe("2");
+  });
+
+  it("rejects anything that is not a page id", () => {
+    expect(toPageId({ id: "0" })).toBeNull();
+    expect(toPageId({ id: 0 })).toBeNull();
+    expect(toPageId({ id: -1 })).toBeNull();
+    expect(toPageId({ id: 1.5 })).toBeNull();
+    expect(toPageId({ id: "01" })).toBeNull();
+    expect(toPageId({ id: "2/teenused" })).toBeNull();
+    expect(toPageId({ id: "" })).toBeNull();
+    expect(toPageId({})).toBeNull();
+    expect(toPageId(null)).toBeNull();
+    expect(toPageId("2")).toBeNull();
+  });
+});
 
 describe("toPageRevalidationTarget", () => {
   it("builds the route path with the locale prefix", () => {

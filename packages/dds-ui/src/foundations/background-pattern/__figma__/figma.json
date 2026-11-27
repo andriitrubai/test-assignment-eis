@@ -1,0 +1,203 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "26296:43671",
+    "name": "✅ Background patterns"
+  },
+  "component": {
+    "id": "26312:5611",
+    "name": "Background pattern",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-27T12:31:42.263Z",
+  "scale": 2,
+  "properties": {
+    "pattern": {
+      "figma": "Pattern",
+      "options": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4"
+      }
+    },
+    "mobile": {
+      "figma": "Mobile",
+      "options": {
+        "True": "true",
+        "False": "false"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "26310:42562",
+      "name": "Pattern=1, Mobile=False",
+      "props": {
+        "pattern": "1",
+        "mobile": "false"
+      },
+      "file": "26310-42562.png",
+      "width": 1424,
+      "height": 821,
+      "render": {
+        "x": 0,
+        "y": -16,
+        "width": 1448,
+        "height": 844
+      },
+      "image": {
+        "width": 2896,
+        "height": 1688
+      }
+    },
+    {
+      "id": "26312:5618",
+      "name": "Pattern=1, Mobile=True",
+      "props": {
+        "pattern": "1",
+        "mobile": "true"
+      },
+      "file": "26312-5618.png",
+      "width": 626,
+      "height": 821,
+      "render": {
+        "x": -80,
+        "y": 0,
+        "width": 706,
+        "height": 828
+      },
+      "image": {
+        "width": 1412,
+        "height": 1656
+      }
+    },
+    {
+      "id": "26312:6785",
+      "name": "Pattern=2, Mobile=False",
+      "props": {
+        "pattern": "2",
+        "mobile": "false"
+      },
+      "file": "26312-6785.png",
+      "width": 1424,
+      "height": 821,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 1424,
+        "height": 828
+      },
+      "image": {
+        "width": 2848,
+        "height": 1656
+      }
+    },
+    {
+      "id": "26312:6791",
+      "name": "Pattern=2, Mobile=True",
+      "props": {
+        "pattern": "2",
+        "mobile": "true"
+      },
+      "file": "26312-6791.png",
+      "width": 626,
+      "height": 821,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 682,
+        "height": 828
+      },
+      "image": {
+        "width": 1364,
+        "height": 1656
+      }
+    },
+    {
+      "id": "26312:6896",
+      "name": "Pattern=3, Mobile=False",
+      "props": {
+        "pattern": "3",
+        "mobile": "false"
+      },
+      "file": "26312-6896.png",
+      "width": 1424,
+      "height": 821,
+      "render": {
+        "x": 0,
+        "y": -128,
+        "width": 1448,
+        "height": 956
+      },
+      "image": {
+        "width": 2896,
+        "height": 1912
+      }
+    },
+    {
+      "id": "26312:6902",
+      "name": "Pattern=3, Mobile=True",
+      "props": {
+        "pattern": "3",
+        "mobile": "true"
+      },
+      "file": "26312-6902.png",
+      "width": 626,
+      "height": 821,
+      "render": {
+        "x": -80,
+        "y": -128,
+        "width": 706,
+        "height": 949
+      },
+      "image": {
+        "width": 1412,
+        "height": 1898
+      }
+    },
+    {
+      "id": "31679:39421",
+      "name": "Pattern=4, Mobile=False",
+      "props": {
+        "pattern": "4",
+        "mobile": "false"
+      },
+      "file": "31679-39421.png",
+      "width": 1424,
+      "height": 821,
+      "render": {
+        "x": -24,
+        "y": 0,
+        "width": 1448,
+        "height": 828
+      },
+      "image": {
+        "width": 2896,
+        "height": 1656
+      }
+    },
+    {
+      "id": "31679:39429",
+      "name": "Pattern=4, Mobile=True",
+      "props": {
+        "pattern": "4",
+        "mobile": "true"
+      },
+      "file": "31679-39429.png",
+      "width": 626,
+      "height": 821,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 682,
+        "height": 828
+      },
+      "image": {
+        "width": 1364,
+        "height": 1656
+      }
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import { backgroundPattern } from "./background-pattern";
 import { button } from "./button";
 import { container } from "./container";
 import { footer } from "./footer";
@@ -39,6 +40,7 @@ export const recipes = {
 };
 
 export const slotRecipes = {
+  backgroundPattern,
   button,
   footer,
   input,

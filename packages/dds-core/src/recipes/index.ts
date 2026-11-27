@@ -17,6 +17,7 @@ import { pageGrid } from "./page-grid";
 import { section } from "./section";
 import { separator } from "./separator";
 import { stack } from "./stack";
+import { tag } from "./tag";
 import { typographyDisplay } from "./typography-display";
 import { typographyHeading } from "./typography-heading";
 import { typographyText } from "./typography-text";
@@ -47,4 +48,5 @@ export const slotRecipes = {
   navbarSearch,
   navbarSubmenuItem,
   separator,
+  tag,
 };

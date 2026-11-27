@@ -219,6 +219,69 @@ describe("toBlocks", () => {
     });
   });
 
+  it("maps the list image block, its direction and missing values", () => {
+    const [listImage, fallback] = toBlocks(
+      toResponse(
+        {
+          id: "6",
+          collection: "block_list_image",
+          item: {
+            __typename: "block_list_image",
+            list_image_title: "Toetame Eesti ettevõtete kasvu",
+            content_1: "<p>EIS aitab ettev&otilde;tetel oma eesm&auml;rke ellu viia.</p>",
+            content_2: " ",
+            direction: "rtl",
+            image: { id: "659f7154-41e5-4641-9e65-305e9157733c", width: 1200, height: 1200 },
+            items: [
+              {
+                title: "2+ mld",
+                description: "Meie teenuste abil loodud lisandväärtust",
+                icon: "Pictogram.Briefcase1",
+              },
+              { title: "147", description: "Riiki, kuhu meie kliendid ekspordivad", icon: null },
+              null,
+            ],
+          },
+        },
+        {
+          id: "7",
+          collection: "block_list_image",
+          item: {
+            __typename: "block_list_image",
+            list_image_title: "Title",
+            content_1: null,
+            content_2: null,
+            direction: null,
+            image: null,
+            items: null,
+          },
+        },
+      ),
+      context,
+    );
+
+    expect(listImage?.key).toBe("block-list-image");
+    expect(listImage?.data).toEqual({
+      title: "Toetame Eesti ettevõtete kasvu",
+      content1: "<p>EIS aitab ettev&otilde;tetel oma eesm&auml;rke ellu viia.</p>",
+      content2: null,
+      direction: "rtl",
+      image: { src: "/api/assets/659f7154-41e5-4641-9e65-305e9157733c", width: 1200, height: 1200 },
+      items: [
+        { title: "2+ mld", description: "Meie teenuste abil loodud lisandväärtust", icon: "Pictogram.Briefcase1" },
+        { title: "147", description: "Riiki, kuhu meie kliendid ekspordivad", icon: null },
+      ],
+    });
+    expect(fallback?.data).toEqual({
+      title: "Title",
+      content1: null,
+      content2: null,
+      direction: "ltr",
+      image: null,
+      items: [],
+    });
+  });
+
   it("passes invalid values on, so that the schema reports them", () => {
     const blocks = toBlocks(
       toResponse({ ...recordedHero, item: { ...recordedHero.item, __typename: "block_hero", title: null } as never }),

@@ -2,13 +2,14 @@ import { describe, expect, it } from "vitest";
 
 import { blockCardsGridMocks } from "../modules/blocks/block-cards-grid/index";
 import { blockHeroMocks } from "../modules/blocks/block-hero/index";
+import { blockListImageMocks } from "../modules/blocks/block-list-image/index";
 import { parseBlock } from "../lib/parse-block";
 
 import { siteBlockRegistry } from "./site-block-registry";
 
 describe("siteBlockRegistry", () => {
   it("holds the blocks of the site", () => {
-    expect(siteBlockRegistry.keys).toEqual(["block-hero", "block-cards-grid"]);
+    expect(siteBlockRegistry.keys).toEqual(["block-hero", "block-cards-grid", "block-list-image"]);
   });
 
   it("parses the mocks of its blocks", () => {
@@ -19,7 +20,14 @@ describe("siteBlockRegistry", () => {
       data: blockCardsGridMocks.full,
     });
 
+    const listImage = parseBlock(siteBlockRegistry, {
+      id: "1",
+      key: "block-list-image",
+      data: blockListImageMocks.full,
+    });
+
     expect(hero.data).toEqual(blockHeroMocks.full);
     expect(cards.data).toEqual(blockCardsGridMocks.full);
+    expect(listImage.data).toEqual(blockListImageMocks.full);
   });
 });

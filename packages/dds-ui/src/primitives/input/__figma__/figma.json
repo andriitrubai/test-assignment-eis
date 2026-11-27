@@ -1,0 +1,352 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "65:520",
+    "name": "✅ Form elements"
+  },
+  "component": {
+    "id": "37319:114424",
+    "name": "Input",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-27T09:02:14.335Z",
+  "scale": 2,
+  "properties": {
+    "state": {
+      "figma": "State",
+      "options": {
+        "Default": "default",
+        "Filled": "filled",
+        "Hover": "hover",
+        "Focus": "focus",
+        "Disabled": "disabled",
+        "Skeleton": "skeleton"
+      }
+    },
+    "error": {
+      "figma": "Error",
+      "options": {
+        "False": "false",
+        "True": "true"
+      }
+    },
+    "size": {
+      "figma": "Size",
+      "options": {
+        "md • default": "md-default",
+        "sm": "sm"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "37319:114425",
+      "name": "State=Filled, Error=False, Size=md • default",
+      "props": {
+        "state": "filled",
+        "error": "false",
+        "size": "md-default"
+      },
+      "file": "37319-114425.png",
+      "width": 420,
+      "height": 72,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 420,
+        "height": 72
+      },
+      "image": {
+        "width": 840,
+        "height": 144
+      }
+    },
+    {
+      "id": "37319:114480",
+      "name": "State=Default, Error=False, Size=md • default",
+      "props": {
+        "state": "default",
+        "error": "false",
+        "size": "md-default"
+      },
+      "file": "37319-114480.png",
+      "width": 420,
+      "height": 72,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 420,
+        "height": 72
+      },
+      "image": {
+        "width": 840,
+        "height": 144
+      }
+    },
+    {
+      "id": "37319:114499",
+      "name": "State=Hover, Error=False, Size=md • default",
+      "props": {
+        "state": "hover",
+        "error": "false",
+        "size": "md-default"
+      },
+      "file": "37319-114499.png",
+      "width": 420,
+      "height": 72,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 420,
+        "height": 72
+      },
+      "image": {
+        "width": 840,
+        "height": 144
+      }
+    },
+    {
+      "id": "37319:114536",
+      "name": "State=Focus, Error=False, Size=md • default",
+      "props": {
+        "state": "focus",
+        "error": "false",
+        "size": "md-default"
+      },
+      "file": "37319-114536.png",
+      "width": 420,
+      "height": 72,
+      "render": {
+        "x": -6,
+        "y": 0,
+        "width": 432,
+        "height": 78
+      },
+      "image": {
+        "width": 864,
+        "height": 156
+      }
+    },
+    {
+      "id": "37319:114429",
+      "name": "State=Filled, Error=True, Size=md • default",
+      "props": {
+        "state": "filled",
+        "error": "true",
+        "size": "md-default"
+      },
+      "file": "37319-114429.png",
+      "width": 420,
+      "height": 100,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 420,
+        "height": 100
+      },
+      "image": {
+        "width": 840,
+        "height": 200
+      }
+    },
+    {
+      "id": "37319:114550",
+      "name": "State=Disabled, Error=False, Size=md • default",
+      "props": {
+        "state": "disabled",
+        "error": "false",
+        "size": "md-default"
+      },
+      "file": "37319-114550.png",
+      "width": 420,
+      "height": 72,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 420,
+        "height": 72
+      },
+      "image": {
+        "width": 840,
+        "height": 144
+      }
+    },
+    {
+      "id": "37319:114435",
+      "name": "State=Skeleton, Error=False, Size=md • default",
+      "props": {
+        "state": "skeleton",
+        "error": "false",
+        "size": "md-default"
+      },
+      "file": "37319-114435.png",
+      "width": 420,
+      "height": 72,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 420,
+        "height": 72
+      },
+      "image": {
+        "width": 840,
+        "height": 144
+      }
+    },
+    {
+      "id": "37319:114760",
+      "name": "State=Filled, Error=False, Size=sm",
+      "props": {
+        "state": "filled",
+        "error": "false",
+        "size": "sm"
+      },
+      "file": "37319-114760.png",
+      "width": 420,
+      "height": 64,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 420,
+        "height": 64
+      },
+      "image": {
+        "width": 840,
+        "height": 128
+      }
+    },
+    {
+      "id": "37319:114764",
+      "name": "State=Default, Error=False, Size=sm",
+      "props": {
+        "state": "default",
+        "error": "false",
+        "size": "sm"
+      },
+      "file": "37319-114764.png",
+      "width": 420,
+      "height": 64,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 420,
+        "height": 64
+      },
+      "image": {
+        "width": 840,
+        "height": 128
+      }
+    },
+    {
+      "id": "37319:114768",
+      "name": "State=Hover, Error=False, Size=sm",
+      "props": {
+        "state": "hover",
+        "error": "false",
+        "size": "sm"
+      },
+      "file": "37319-114768.png",
+      "width": 420,
+      "height": 64,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 420,
+        "height": 64
+      },
+      "image": {
+        "width": 840,
+        "height": 128
+      }
+    },
+    {
+      "id": "37319:114772",
+      "name": "State=Focus, Error=False, Size=sm",
+      "props": {
+        "state": "focus",
+        "error": "false",
+        "size": "sm"
+      },
+      "file": "37319-114772.png",
+      "width": 420,
+      "height": 64,
+      "render": {
+        "x": -6,
+        "y": 0,
+        "width": 432,
+        "height": 70
+      },
+      "image": {
+        "width": 864,
+        "height": 140
+      }
+    },
+    {
+      "id": "37319:114776",
+      "name": "State=Filled, Error=True, Size=sm",
+      "props": {
+        "state": "filled",
+        "error": "true",
+        "size": "sm"
+      },
+      "file": "37319-114776.png",
+      "width": 420,
+      "height": 92,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 420,
+        "height": 92
+      },
+      "image": {
+        "width": 840,
+        "height": 184
+      }
+    },
+    {
+      "id": "37319:114798",
+      "name": "State=Disabled, Error=False, Size=sm",
+      "props": {
+        "state": "disabled",
+        "error": "false",
+        "size": "sm"
+      },
+      "file": "37319-114798.png",
+      "width": 420,
+      "height": 64,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 420,
+        "height": 64
+      },
+      "image": {
+        "width": 840,
+        "height": 128
+      }
+    },
+    {
+      "id": "37319:114802",
+      "name": "State=Skeleton, Error=False, Size=sm",
+      "props": {
+        "state": "skeleton",
+        "error": "false",
+        "size": "sm"
+      },
+      "file": "37319-114802.png",
+      "width": 420,
+      "height": 64,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 420,
+        "height": 64
+      },
+      "image": {
+        "width": 840,
+        "height": 128
+      }
+    }
+  ]
+}

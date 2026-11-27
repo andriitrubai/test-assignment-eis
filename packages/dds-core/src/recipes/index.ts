@@ -4,6 +4,7 @@ import { footer } from "./footer";
 import { grid } from "./grid";
 import { gridItem } from "./grid-item";
 import { icon } from "./icon";
+import { input } from "./input";
 import { navbar } from "./navbar";
 import { navbarLanguageSelector } from "./navbar-language-selector";
 import { navbarMegamenu } from "./navbar-megamenu";
@@ -36,6 +37,7 @@ export const recipes = {
 export const slotRecipes = {
   button,
   footer,
+  input,
   navbar,
   navbarLanguageSelector,
   navbarMegamenu,

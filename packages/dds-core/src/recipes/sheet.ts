@@ -8,7 +8,9 @@ export const sheet = defineSlotRecipe({
   base: {
     overlay: {
       position: "fixed",
-      inset: "0",
+      top: "0",
+      insetInline: "0",
+      height: "[var(--visual-viewport-height, 100dvh)]",
       zIndex: 10,
       display: "flex",
       flexDirection: "column",
@@ -26,9 +28,11 @@ export const sheet = defineSlotRecipe({
       _motionReduce: { animationName: "none", "&[data-exiting]": { animationName: "none" } },
     },
     modal: {
+      display: "flex",
+      flexDirection: "column",
       width: "100%",
       maxHeight: "[85dvh]",
-      overflowY: "auto",
+      overflow: "hidden",
       bg: "bg.surface",
       borderTopRadius: "md",
       outline: "none",
@@ -46,8 +50,8 @@ export const sheet = defineSlotRecipe({
     dialog: {
       display: "flex",
       flexDirection: "column",
-      gap: "6",
-      padding: "6",
+      flex: "1",
+      minHeight: "0",
       outline: "none",
     },
     header: {
@@ -55,6 +59,8 @@ export const sheet = defineSlotRecipe({
       alignItems: "center",
       justifyContent: "space-between",
       gap: "4",
+      flexShrink: "0",
+      padding: "6",
     },
     actions: {
       display: "flex",
@@ -65,12 +71,23 @@ export const sheet = defineSlotRecipe({
     body: {
       display: "flex",
       flexDirection: "column",
+      flex: "1",
       minWidth: "0",
+      minHeight: "0",
+      overflowY: "auto",
+      overscrollBehavior: "contain",
+      paddingInline: "6",
+      paddingBottom: "6",
+      "&:last-child": { paddingBottom: "[calc({spacing.6} + env(safe-area-inset-bottom))]" },
     },
     footer: {
       display: "flex",
       flexDirection: "column",
       gap: "3",
+      flexShrink: "0",
+      paddingInline: "6",
+      paddingTop: "4",
+      paddingBottom: "[calc({spacing.6} + env(safe-area-inset-bottom))]",
       "& > *": { width: "100%", maxWidth: "100%" },
     },
   },

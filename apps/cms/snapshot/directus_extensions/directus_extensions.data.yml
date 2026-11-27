@@ -53,6 +53,12 @@ data:
     folder: bundle-dds-icons
     source: local
     bundle: null
+  7d2c8e41-5a16-4b90-9f38-1c6e0a4b8d27:
+    enabled: true
+    id: 7d2c8e41-5a16-4b90-9f38-1c6e0a4b8d27
+    folder: endpoint-contact
+    source: local
+    bundle: null
   8e2b0f35-7c1e-4069-ab42-3f9e5d7c02bb:
     enabled: true
     id: 8e2b0f35-7c1e-4069-ab42-3f9e5d7c02bb

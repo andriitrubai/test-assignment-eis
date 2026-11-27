@@ -17,7 +17,7 @@ data:
     id: 3
     label: Võta ühendust
     link: 20
-    appearance: secondary
+    appearance: primary
     icon_left: Icon.Phone
     icon_right: null
   "4":
@@ -38,7 +38,7 @@ data:
     id: 6
     label: Contact us
     link: 21
-    appearance: secondary
+    appearance: primary
     icon_left: Icon.Phone
     icon_right: null
   "7":
@@ -57,14 +57,14 @@ data:
     icon_right: Icon.ArrowRight
   "9":
     id: 9
-    label: Contact us
+    label: Võta ühendust
     link: 24
     appearance: primary
     icon_left: null
     icon_right: Icon.ArrowRight
   "10":
     id: 10
-    label: Contact us
+    label: Võta ühendust
     link: 25
     appearance: primary
     icon_left: null

@@ -45,13 +45,13 @@ data:
     id: 8
     pages_translations_id: 1
     item: "2"
-    sort: 3
+    sort: 4
     collection: block_list_image
   "9":
     id: 9
     pages_translations_id: 1
     item: "2"
-    sort: 4
+    sort: 3
     collection: block_text_cards
   "10":
     id: 10

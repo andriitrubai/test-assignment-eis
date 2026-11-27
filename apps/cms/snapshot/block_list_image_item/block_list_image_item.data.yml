@@ -19,7 +19,7 @@ data:
     description: Riiki, kuhu meie kliendid ekspordivad
     sort: 3
     block_list_image_id: 1
-    icon: Icon.Globe
+    icon: Pictogram.World1
   "4":
     id: 4
     title: 2+ bln

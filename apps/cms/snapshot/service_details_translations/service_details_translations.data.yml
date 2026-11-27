@@ -6,11 +6,17 @@ data:
     short_description: >-
       Toetus ettevõtete digitaliseerimise ja automatiseerimise tegevuste
       elluviimiseks.
+    key_info: |-
+      Suurim toetus: 35 000 €
+      Omafinantseering: 30-50%
   "2":
     id: 2
     service_details_id: 1
     languages_code: en-US
     short_description: Support for implementing business digitalisation and automation projects.
+    key_info: |-
+      Maximum grant: €35,000
+      Own financing: 30-50%
   "3":
     id: 3
     service_details_id: 2
@@ -18,6 +24,9 @@ data:
     short_description: >-
       Loan guarantees for businesses lacking sufficient collateral or operating
       history.
+    key_info: |-
+      Guarantee amount up to: €25 million
+      Guarantee coverage up to: 80%
   "4":
     id: 4
     service_details_id: 2
@@ -25,6 +34,9 @@ data:
     short_description: >-
       Laenukäendus ettevõtetele, kellel puuduvad piisavad tagatised või
       tegutsemisajalugu.
+    key_info: |-
+      Käenduse summa kuni: 25 mln €
+      Käenduse ulatus kuni: 80%
   "5":
     id: 5
     service_details_id: 3
@@ -32,6 +44,9 @@ data:
     short_description: >-
       Praktiline tööriistakast IT-lahenduste teadlikuks ja efektiivseks
       tellimiseks.
+    key_info: |-
+      Õppevideod
+      Praktilised materjalid
   "6":
     id: 6
     service_details_id: 3
@@ -39,3 +54,6 @@ data:
     short_description: >-
       A practical toolkit for informed and efficient procurement of IT
       solutions.
+    key_info: |-
+      Training videos
+      Practical materials

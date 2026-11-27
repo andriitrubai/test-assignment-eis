@@ -1,0 +1,117 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "26314:52763",
+    "name": "✅ Cards"
+  },
+  "component": {
+    "id": "31595:57192",
+    "name": "Card - minimal",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-27T12:29:55.784Z",
+  "scale": 2,
+  "properties": {
+    "state": {
+      "figma": "State",
+      "options": {
+        "Default": "default",
+        "Hover": "hover"
+      }
+    },
+    "direction": {
+      "figma": "Direction",
+      "options": {
+        "Vertical": "vertical",
+        "Horizontal": "horizontal"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "31595:57193",
+      "name": "State=Default, Direction=Vertical",
+      "props": {
+        "state": "default",
+        "direction": "vertical"
+      },
+      "file": "31595-57193.png",
+      "width": 395,
+      "height": 178,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 395,
+        "height": 178
+      },
+      "image": {
+        "width": 790,
+        "height": 356
+      }
+    },
+    {
+      "id": "31595:57199",
+      "name": "State=Hover, Direction=Vertical",
+      "props": {
+        "state": "hover",
+        "direction": "vertical"
+      },
+      "file": "31595-57199.png",
+      "width": 395,
+      "height": 178,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 395,
+        "height": 178
+      },
+      "image": {
+        "width": 790,
+        "height": 356
+      }
+    },
+    {
+      "id": "31595:57205",
+      "name": "State=Hover, Direction=Horizontal",
+      "props": {
+        "state": "hover",
+        "direction": "horizontal"
+      },
+      "file": "31595-57205.png",
+      "width": 395,
+      "height": 114,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 395,
+        "height": 114
+      },
+      "image": {
+        "width": 790,
+        "height": 228
+      }
+    },
+    {
+      "id": "31595:57211",
+      "name": "State=Default, Direction=Horizontal",
+      "props": {
+        "state": "default",
+        "direction": "horizontal"
+      },
+      "file": "31595-57211.png",
+      "width": 395,
+      "height": 114,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 395,
+        "height": 114
+      },
+      "image": {
+        "width": 790,
+        "height": 228
+      }
+    }
+  ]
+}

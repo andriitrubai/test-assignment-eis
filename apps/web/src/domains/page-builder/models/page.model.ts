@@ -9,6 +9,11 @@ export type Page = {
   paths: PagePaths;
 };
 
+export type PageCrumb = {
+  title: string;
+  href: string;
+};
+
 export type ResolvedPage = {
   id: string;
   title: string;

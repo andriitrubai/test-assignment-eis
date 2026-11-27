@@ -13,9 +13,9 @@ import type { DirectusServer } from "@/infra/directus/index.server";
 
 export const createDirectusPageBlocksRepository = (query: DirectusServer["query"]): PageBlocksRepository => {
   return {
-    findPageBlocks: async (pageId, locale, resolvePagePath) => {
+    findPageBlocks: async (pageId, locale, { resolvePagePath, pageTrail }) => {
       const language = toDirectusLocale(locale);
-      const context = { locale, resolvePagePath };
+      const context = { locale, resolvePagePath, pageTrail };
       const response = await query(PageBlocksDocument, { pageId, language, collections: directusBlockCollections });
       const blocks = toBlocks(response, context);
 

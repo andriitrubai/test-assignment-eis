@@ -3,15 +3,16 @@ import { toBlockHeroData } from "../modules/blocks/block-hero/directus/directus-
 import { toBlockSplitBannerData } from "../modules/blocks/block-split-banner/directus/directus-block-split-banner.mapper";
 import { toBlockTextCardsData } from "../modules/blocks/block-text-cards/directus/directus-block-text-cards.mapper";
 import { toBlockListImageData } from "../modules/blocks/block-list-image/directus/directus-block-list-image.mapper";
+import { toBlockHeroWithNumbersData } from "../modules/blocks/block-hero-with-numbers/directus/directus-block-hero-with-numbers.mapper";
 import { toBlockServicesCatalogData } from "../modules/blocks/block-services-catalog/directus/directus-block-services-catalog.mapper";
 import { toBlockKey } from "../lib/block-key";
 
 import type { Block } from "../models/block.model";
-import type { DirectusContentMapperContext } from "@/infra/directus";
 import type {
   DirectusBlockCollection,
   DirectusBlockItem,
   DirectusBlockMapper,
+  DirectusBlockMapperContext,
   DirectusPageBlocksResponse,
 } from "../types/directus-page-blocks.types";
 
@@ -27,6 +28,7 @@ const directusBlockMappers = {
   block_split_banner: toBlockSplitBannerData,
   block_text_cards: toBlockTextCardsData,
   block_list_image: toBlockListImageData,
+  block_hero_with_numbers: toBlockHeroWithNumbersData,
   block_services_catalog: toBlockServicesCatalogData,
 } satisfies DirectusBlockMappers;
 
@@ -42,7 +44,7 @@ const findMapper = (collection: string): DirectusBlockMapper<DirectusBlockItem> 
   ] as DirectusBlockMapper<DirectusBlockItem>;
 };
 
-export const toBlocks = (response: DirectusPageBlocksResponse, context: DirectusContentMapperContext): Block[] => {
+export const toBlocks = (response: DirectusPageBlocksResponse, context: DirectusBlockMapperContext): Block[] => {
   const blocks: Block[] = [];
 
   for (const junction of response.pages_translations[0]?.blocks ?? []) {

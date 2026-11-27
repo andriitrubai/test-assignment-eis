@@ -42,7 +42,7 @@ describe("createDirectusPageBlocksRepository", () => {
   it("asks for the blocks of a page in the Directus language, for the collections that have a mapper", async () => {
     const { query, repository } = createRepository();
 
-    await repository.findPageBlocks("1", "en", () => null);
+    await repository.findPageBlocks("1", "en", { resolvePagePath: () => null, pageTrail: [] });
 
     expect(query).toHaveBeenCalledOnce();
     expect(query).toHaveBeenCalledWith(PageBlocksDocument, {
@@ -54,6 +54,7 @@ describe("createDirectusPageBlocksRepository", () => {
         "block_split_banner",
         "block_text_cards",
         "block_list_image",
+        "block_hero_with_numbers",
         "block_services_catalog",
       ],
     });
@@ -63,7 +64,7 @@ describe("createDirectusPageBlocksRepository", () => {
     const { repository } = createRepository();
     const resolvePagePath = vi.fn(() => "/services");
 
-    const blocks = await repository.findPageBlocks("1", "en", resolvePagePath);
+    const blocks = await repository.findPageBlocks("1", "en", { resolvePagePath, pageTrail: [] });
 
     expect(resolvePagePath).toHaveBeenCalledWith("2", "en");
     expect(blocks).toEqual([
@@ -118,7 +119,7 @@ describe("createDirectusPageBlocksRepository with the services catalog", () => {
     );
     const repository = createDirectusPageBlocksRepository(query as unknown as DirectusServer["query"]);
 
-    const blocks = await repository.findPageBlocks("2", "et", () => "/laenukaeendus");
+    const blocks = await repository.findPageBlocks("2", "et", { resolvePagePath: () => "/laenukaeendus", pageTrail: [] });
 
     expect(query).toHaveBeenCalledTimes(2);
     expect(query).toHaveBeenLastCalledWith(ServicesCatalogDocument, { language: "et-EE" });

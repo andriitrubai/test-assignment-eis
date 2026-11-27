@@ -4,13 +4,18 @@ import { findBlockError } from "../lib/find-block-error";
 import { siteBlockRegistry } from "../registry/site-block-registry";
 import { pageBlocksRepository } from "../repositories/directus-page-blocks.repository.server";
 
-import { findPageByPath, getPagePathResolver } from "./pages.service.server";
+import { findPageByPath, getPageIndex, getPagePathResolver } from "./pages.service.server";
 
 import type { Block } from "../models/block.model";
 import type { Locale } from "next-intl";
 
 export const getPageBlocks = async (pageId: string, locale: Locale): Promise<Block[]> => {
-  return pageBlocksRepository.findPageBlocks(pageId, locale, await getPagePathResolver());
+  const [index, resolvePagePath] = await Promise.all([getPageIndex(), getPagePathResolver()]);
+
+  return pageBlocksRepository.findPageBlocks(pageId, locale, {
+    resolvePagePath,
+    pageTrail: index.findTrail(locale, pageId),
+  });
 };
 
 export const findPageProblem = async (locale: Locale, path: string): Promise<string | null> => {

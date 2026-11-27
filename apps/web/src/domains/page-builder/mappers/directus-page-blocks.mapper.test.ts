@@ -7,12 +7,16 @@ import { directusBlockCollections, toBlocks } from "./directus-page-blocks.mappe
 
 import { toBlockKey } from "../lib/block-key";
 
-import type { DirectusContentMapperContext } from "@/infra/directus";
-import type { DirectusPageBlock, DirectusPageBlocksResponse } from "../types/directus-page-blocks.types";
+import type {
+  DirectusBlockMapperContext,
+  DirectusPageBlock,
+  DirectusPageBlocksResponse,
+} from "../types/directus-page-blocks.types";
 
-const context: DirectusContentMapperContext = {
+const context: DirectusBlockMapperContext = {
   locale: "et",
   resolvePagePath: (pageId, locale) => (pageId === "6" ? `/${locale}-path-of-6` : null),
+  pageTrail: [],
 };
 
 const heroImage = { id: "f755613b-9954-4e3a-8580-aadad25713a7", width: 1122, height: 1402 };
@@ -291,6 +295,67 @@ describe("toBlocks", () => {
       },
     });
     expect(parseBlock(siteBlockRegistry, textCards as NonNullable<typeof textCards>).key).toBe("block-text-cards");
+  });
+
+  it("maps the hero with numbers block with the page trail from the context", () => {
+    const [heroWithNumbers] = toBlocks(
+      toResponse({
+        id: "9",
+        collection: "block_hero_with_numbers",
+        item: {
+          __typename: "block_hero_with_numbers",
+          title: "Kasva ettevõttena",
+          content: "<p>Sea ambitsioonikaid eesmärke.</p>",
+          image: null,
+          buttons: [
+            {
+              button_id: {
+                label: "Leia sobiv teenus",
+                appearance: "primary",
+                icon_left: null,
+                icon_right: "Icon.ArrowDown",
+                link: null,
+              },
+            },
+          ],
+          items: [{ title: "215", description: "Uut toodet turule toodud." }, null],
+        },
+      }),
+      {
+        ...context,
+        pageTrail: [
+          { title: "Ettevõte Eestis", href: "/" },
+          { title: "Kasva ettevõttena", href: "/teenused" },
+        ],
+      },
+    );
+
+    expect(heroWithNumbers).toEqual({
+      id: "9",
+      key: "block-hero-with-numbers",
+      data: {
+        breadcrumbs: [
+          { title: "Ettevõte Eestis", href: "/" },
+          { title: "Kasva ettevõttena", href: "/teenused" },
+        ],
+        title: "Kasva ettevõttena",
+        content: "<p>Sea ambitsioonikaid eesmärke.</p>",
+        image: null,
+        buttons: [
+          {
+            label: "Leia sobiv teenus",
+            appearance: "primary",
+            iconLeft: null,
+            iconRight: "Icon.ArrowDown",
+            link: null,
+          },
+        ],
+        items: [{ title: "215", description: "Uut toodet turule toodud." }],
+      },
+    });
+    expect(parseBlock(siteBlockRegistry, heroWithNumbers as NonNullable<typeof heroWithNumbers>).key).toBe(
+      "block-hero-with-numbers",
+    );
   });
 
   it("maps a link with no target to no link", () => {

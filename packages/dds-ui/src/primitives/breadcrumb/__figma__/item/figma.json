@@ -1,0 +1,246 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "23:1004",
+    "name": "✅ Breadcrumb"
+  },
+  "component": {
+    "id": "195:1993",
+    "name": "Breadcrumb - item",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-27T14:04:31.573Z",
+  "scale": 2,
+  "properties": {
+    "variant": {
+      "figma": "Variant",
+      "options": {
+        "Link": "link",
+        "Ellipsis": "ellipsis",
+        "Link Current": "link-current"
+      }
+    },
+    "state": {
+      "figma": "State",
+      "options": {
+        "Default": "default",
+        "Hover": "hover",
+        "Focus": "focus",
+        "Pressed": "pressed"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "111:1134",
+      "name": "Variant=Link, State=Default",
+      "props": {
+        "variant": "link",
+        "state": "default"
+      },
+      "file": "111-1134.png",
+      "width": 82,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 82,
+        "height": 20
+      },
+      "image": {
+        "width": 164,
+        "height": 40
+      }
+    },
+    {
+      "id": "980:14181",
+      "name": "Variant=Link, State=Hover",
+      "props": {
+        "variant": "link",
+        "state": "hover"
+      },
+      "file": "980-14181.png",
+      "width": 82,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 82,
+        "height": 20
+      },
+      "image": {
+        "width": 164,
+        "height": 40
+      }
+    },
+    {
+      "id": "109:375",
+      "name": "Variant=Ellipsis, State=Default",
+      "props": {
+        "variant": "ellipsis",
+        "state": "default"
+      },
+      "file": "109-375.png",
+      "width": 16,
+      "height": 16,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 16,
+        "height": 16
+      },
+      "image": {
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "980:14187",
+      "name": "Variant=Ellipsis, State=Hover",
+      "props": {
+        "variant": "ellipsis",
+        "state": "hover"
+      },
+      "file": "980-14187.png",
+      "width": 16,
+      "height": 16,
+      "render": {
+        "x": -2,
+        "y": -2,
+        "width": 20,
+        "height": 20
+      },
+      "image": {
+        "width": 40,
+        "height": 40
+      }
+    },
+    {
+      "id": "111:1136",
+      "name": "Variant=Link Current, State=Default",
+      "props": {
+        "variant": "link-current",
+        "state": "default"
+      },
+      "file": "111-1136.png",
+      "width": 82,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 82,
+        "height": 20
+      },
+      "image": {
+        "width": 164,
+        "height": 40
+      }
+    },
+    {
+      "id": "18437:15336",
+      "name": "Variant=Link, State=Focus",
+      "props": {
+        "variant": "link",
+        "state": "focus"
+      },
+      "file": "18437-15336.png",
+      "width": 82,
+      "height": 20,
+      "render": {
+        "x": -4,
+        "y": -4,
+        "width": 90,
+        "height": 28
+      },
+      "image": {
+        "width": 180,
+        "height": 56
+      }
+    },
+    {
+      "id": "18437:15338",
+      "name": "Variant=Ellipsis, State=Focus",
+      "props": {
+        "variant": "ellipsis",
+        "state": "focus"
+      },
+      "file": "18437-15338.png",
+      "width": 16,
+      "height": 16,
+      "render": {
+        "x": -4,
+        "y": -4,
+        "width": 24,
+        "height": 24
+      },
+      "image": {
+        "width": 48,
+        "height": 48
+      }
+    },
+    {
+      "id": "18437:15340",
+      "name": "Variant=Link Current, State=Focus",
+      "props": {
+        "variant": "link-current",
+        "state": "focus"
+      },
+      "file": "18437-15340.png",
+      "width": 82,
+      "height": 20,
+      "render": {
+        "x": -4,
+        "y": -4,
+        "width": 90,
+        "height": 28
+      },
+      "image": {
+        "width": 180,
+        "height": 56
+      }
+    },
+    {
+      "id": "31251:43392",
+      "name": "Variant=Link, State=Pressed",
+      "props": {
+        "variant": "link",
+        "state": "pressed"
+      },
+      "file": "31251-43392.png",
+      "width": 82,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 82,
+        "height": 20
+      },
+      "image": {
+        "width": 164,
+        "height": 40
+      }
+    },
+    {
+      "id": "31251:43394",
+      "name": "Variant=Ellipsis, State=Pressed",
+      "props": {
+        "variant": "ellipsis",
+        "state": "pressed"
+      },
+      "file": "31251-43394.png",
+      "width": 16,
+      "height": 16,
+      "render": {
+        "x": -2,
+        "y": -2,
+        "width": 20,
+        "height": 20
+      },
+      "image": {
+        "width": 40,
+        "height": 40
+      }
+    }
+  ]
+}

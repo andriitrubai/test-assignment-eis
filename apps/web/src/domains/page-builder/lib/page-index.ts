@@ -1,4 +1,4 @@
-import type { Page } from "../models/page.model";
+import type { Page, PageCrumb } from "../models/page.model";
 import type { PageIndex, PageNode } from "../models/page-tree.model";
 import type { Locale } from "next-intl";
 
@@ -80,6 +80,39 @@ const toPage = (
   return page;
 };
 
+const toCrumb = (page: Page | undefined, locale: Locale): PageCrumb | null => {
+  const title = page?.titles[locale];
+  const href = page?.paths[locale];
+
+  return title === undefined || href === undefined ? null : { title, href };
+};
+
+const findTrail = (
+  pageId: string,
+  locale: Locale,
+  nodes: ReadonlyMap<string, PageNode>,
+  pagesById: ReadonlyMap<string, Page>,
+  homeId: string | null,
+): PageCrumb[] => {
+  const trail: PageCrumb[] = [];
+  const visited = new Set<string>();
+
+  for (let current = nodes.get(pageId); current !== undefined; current = nodes.get(current.parentId ?? "")) {
+    const crumb = toCrumb(pagesById.get(current.id), locale);
+
+    if (crumb === null || visited.has(current.id)) {
+      return [];
+    }
+
+    visited.add(current.id);
+    trail.unshift(crumb);
+  }
+
+  const home = homeId === null || visited.has(homeId) ? null : toCrumb(pagesById.get(homeId), locale);
+
+  return home === null || trail.length === 0 ? trail : [home, ...trail];
+};
+
 export const buildPageIndex = (nodes: readonly PageNode[], locales: readonly Locale[]): PageIndex => {
   const byId = new Map(nodes.map((node) => [node.id, node]));
   const homeId = nodes.find((node) => node.type === "home")?.id ?? null;
@@ -119,9 +152,12 @@ export const buildPageIndex = (nodes: readonly PageNode[], locales: readonly Loc
     }
   }
 
+  const pagesById = new Map(pages.map((page) => [page.id, page]));
+
   return {
     pages,
     find: (locale, path) => byPath.get(`${locale}:${path}`) ?? null,
     findRedirect: (locale, path) => redirects.get(`${locale}:${path}`) ?? null,
+    findTrail: (locale, pageId) => findTrail(pageId, locale, byId, pagesById, homeId),
   };
 };

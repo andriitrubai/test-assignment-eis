@@ -188,3 +188,46 @@ describe("buildPageIndex", () => {
     expect(buildPageIndex([noSlug], locales).findRedirect("en", "/")).toBeNull();
   });
 });
+
+describe("findTrail", () => {
+  const index = buildPageIndex([home, services, grants], locales);
+
+  it("starts with the homepage and follows the parents down to the page", () => {
+    expect(index.findTrail("et", "3")).toEqual([
+      { title: "Avaleht", href: "/" },
+      { title: "Teenused", href: "/teenused" },
+      { title: "Toetused", href: "/teenused/toetused" },
+    ]);
+    expect(index.findTrail("en", "2")).toEqual([
+      { title: "Home", href: "/" },
+      { title: "Services", href: "/services" },
+    ]);
+  });
+
+  it("does not repeat the homepage for a child of the homepage or for the homepage itself", () => {
+    const child: PageNode = { ...services, parentId: "1" };
+    const nested = buildPageIndex([home, child], locales);
+
+    expect(nested.findTrail("en", "2")).toEqual([
+      { title: "Home", href: "/" },
+      { title: "Services", href: "/services" },
+    ]);
+    expect(nested.findTrail("en", "1")).toEqual([{ title: "Home", href: "/" }]);
+  });
+
+  it("leaves out the homepage when it has no translation in the locale", () => {
+    const etHome: PageNode = { ...home, translations: { et: home.translations.et } };
+
+    expect(buildPageIndex([etHome, services], locales).findTrail("en", "2")).toEqual([
+      { title: "Services", href: "/services" },
+    ]);
+  });
+
+  it("is empty for an unknown page or a page without a path in the locale", () => {
+    const etOnly: PageNode = { ...grants, id: "4", translations: { et: grants.translations.et } };
+    const partial = buildPageIndex([home, services, etOnly], locales);
+
+    expect(partial.findTrail("en", "99")).toEqual([]);
+    expect(partial.findTrail("en", "4")).toEqual([]);
+  });
+});

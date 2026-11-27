@@ -1,0 +1,16 @@
+fragment BlockHeroWithNumbers on block_hero_with_numbers {
+  title
+  content
+  image {
+    ...ContentImage
+  }
+  buttons(sort: ["sort"]) {
+    button_id {
+      ...ContentButton
+    }
+  }
+  items(sort: ["sort"]) {
+    title
+    description
+  }
+}

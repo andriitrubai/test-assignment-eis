@@ -1,5 +1,6 @@
 import { aspectRatio } from "./aspect-ratio";
 import { backgroundPattern } from "./background-pattern";
+import { breadcrumb } from "./breadcrumb";
 import { button } from "./button";
 import { cardActionCue } from "./card-action-cue";
 import { cardHorizontal } from "./card-horizontal";
@@ -59,6 +60,7 @@ export const recipes = {
 
 export const slotRecipes = {
   backgroundPattern,
+  breadcrumb,
   button,
   cardHorizontal,
   cardMinimal,

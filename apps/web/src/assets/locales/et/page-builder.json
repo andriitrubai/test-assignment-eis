@@ -10,6 +10,10 @@
       "digitalisation": "Digitaliseerimine"
     }
   },
+  "blockHeroWithNumbers": {
+    "breadcrumbLabel": "Leivapururada",
+    "breadcrumbExpand": "Näita kõiki"
+  },
   "blockServicesCatalog": {
     "searchLabel": "Otsi teenust",
     "searchPlaceholder": "Sisesta märksõna",

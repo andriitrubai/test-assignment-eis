@@ -492,7 +492,15 @@ describe("toBlocks", () => {
 
   it("gives data that the site registry accepts", () => {
     const blocks = toBlocks(
-      toResponse(recordedHero, recordedCardsGrid, recordedSplitBanner, recordedCta, recordedSplitContent, recordedAttachments, recordedContactForm),
+      toResponse(
+        recordedHero,
+        recordedCardsGrid,
+        recordedSplitBanner,
+        recordedCta,
+        recordedSplitContent,
+        recordedAttachments,
+        recordedContactForm,
+      ),
       context,
     );
 

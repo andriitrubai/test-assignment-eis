@@ -1,7 +1,7 @@
 import { type FigmaComparisonDefinition, figmaReportSlug, figmaUrl, type FigmaReference } from "@eis/storybook-utils";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { commands, page } from "vitest/browser";
-import type { FigmaComparison } from "./types.ts";
+import type { CropInset, FigmaComparison } from "./types.ts";
 
 type Box = { x: number; y: number; width: number; height: number };
 type Variant = FigmaReference["variants"][number] & {
@@ -39,11 +39,25 @@ const frameGroupType = "FRAME_GROUP";
 const canvas = document.createElement("div");
 canvas.setAttribute(TARGET, "");
 
+const renderOf = (variant: Variant): Box =>
+  variant.render ?? { x: 0, y: 0, width: variant.width, height: variant.height };
+
+const cropOf = (variant: Variant): CropInset | null => {
+  const render = renderOf(variant);
+  const crop = {
+    top: Math.max(0, render.y),
+    right: Math.max(0, variant.width - render.x - render.width),
+    bottom: Math.max(0, variant.height - render.y - render.height),
+    left: Math.max(0, render.x),
+  };
+  return Object.values(crop).some((value) => value > 0) ? crop : null;
+};
+
 const mount = (variant: Variant, frame: boolean): HTMLElement => {
   canvas.style.display = frame ? "block" : "inline-flex";
   canvas.style.margin = frame ? "0" : "16px";
   canvas.style.width = frame ? `${variant.width}px` : "";
-  const render = variant.render ?? { x: 0, y: 0, width: variant.width, height: variant.height };
+  const render = renderOf(variant);
   const padding = [
     -render.y,
     render.x + render.width - variant.width,
@@ -117,6 +131,7 @@ export const runFigmaComparisons = <TStories>({
         const limits = { ...comparison, ...options.thresholds?.(variant.props) };
         const result = await commands.compareWithFigma({
           selector: `[${TARGET}]`,
+          crop: cropOf(variant),
           target: `[${TARGET}] :is(${options.target ?? FOCUSABLE})`,
           interaction: options.interaction?.(variant.props) ?? null,
           referenceDir: `${referenceDir}/snapshots`,

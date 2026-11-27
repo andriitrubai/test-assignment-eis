@@ -11,7 +11,7 @@ export const RichTextListItem = createComponent<RichTextListItemProps>()({
 
     return (
       <Component className={cx(styles.listItem, className)} {...props}>
-        <span className={styles.marker} aria-hidden="true" />
+        <span data-rich-text-marker="" className={styles.marker} aria-hidden="true" />
         <span className={styles.listItemContent}>{children}</span>
       </Component>
     );

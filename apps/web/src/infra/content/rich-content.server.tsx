@@ -16,6 +16,7 @@ type RichContentProps = {
   html: string | null | undefined;
   preset?: RichText.Root.Props["preset"];
   color?: RichText.Root.Props["color"];
+  lists?: RichText.Root.Props["lists"];
   className?: string;
 };
 
@@ -112,13 +113,13 @@ const renderBlock = (block: RichContentBlock, key: number): ReactNode => {
   return <RichText.Paragraph key={key}>{children}</RichText.Paragraph>;
 };
 
-export const RichContent = ({ html, preset, color, className }: RichContentProps) => {
+export const RichContent = ({ html, preset, color, lists, className }: RichContentProps) => {
   const blocks = parseRichContent(html);
 
   if (blocks.length === 0) return null;
 
   return (
-    <RichText.Root preset={preset} color={color} className={className}>
+    <RichText.Root preset={preset} color={color} lists={lists} className={className}>
       {blocks.map(renderBlock)}
     </RichText.Root>
   );

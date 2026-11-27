@@ -1,0 +1,66 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "26994:10275",
+    "name": "✅ Lists"
+  },
+  "component": {
+    "id": "26264:105506",
+    "name": "Numbered list item",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-27T17:42:29.538Z",
+  "scale": 2,
+  "properties": {
+    "size": {
+      "figma": "Size",
+      "options": {
+        "lg - 18px": "lg-18px",
+        "md - 16px": "md-16px"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "26264:105507",
+      "name": "Size=lg - 18px",
+      "props": {
+        "size": "lg-18px"
+      },
+      "file": "26264-105507.png",
+      "width": 522,
+      "height": 28,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 522,
+        "height": 28
+      },
+      "image": {
+        "width": 1044,
+        "height": 56
+      }
+    },
+    {
+      "id": "26264:105512",
+      "name": "Size=md - 16px",
+      "props": {
+        "size": "md-16px"
+      },
+      "file": "26264-105512.png",
+      "width": 522,
+      "height": 24,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 522,
+        "height": 24
+      },
+      "image": {
+        "width": 1044,
+        "height": 48
+      }
+    }
+  ]
+}

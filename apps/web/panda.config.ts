@@ -14,6 +14,7 @@ export default defineConfig({
             preset: ["*"],
             color: ["*"],
             level: ["*"],
+            lists: ["*"],
             conditions: ["base", "xs", "sm", "md", "lg", "xl"],
           },
         ],

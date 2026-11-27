@@ -1,0 +1,9 @@
+fragment BlockCta on block_cta {
+  title
+  content
+  buttons(sort: ["sort"]) {
+    button_id {
+      ...ContentButton
+    }
+  }
+}

@@ -125,10 +125,99 @@ const recordedSplitContent: DirectusPageBlock = {
 };
 
 const toResponse = (...blocks: DirectusPageBlock[]): DirectusPageBlocksResponse => {
-  return { pages_translations: [{ blocks }] };
+  return { pages_translations: [{ pages_id: null, blocks }] };
 };
 
 describe("toBlocks", () => {
+  it("maps the hero service block with the page trail and the service details of the page", () => {
+    const response: DirectusPageBlocksResponse = {
+      pages_translations: [
+        {
+          pages_id: { service_details: { service_type: "finding_financing", status: "open" } },
+          blocks: [
+            {
+              id: "10",
+              collection: "block_hero_service",
+              item: {
+                __typename: "block_hero_service",
+                title: "Digitaliseerimise teekaardi toetus",
+                content: "<p>Toetame ettev&otilde;tete digitaliseerimist.</p>",
+                buttons: [
+                  {
+                    button_id: {
+                      label: "Esita taotlus",
+                      appearance: "primary",
+                      icon_left: null,
+                      icon_right: "Icon.LinkExternal",
+                      link: null,
+                    },
+                  },
+                ],
+              },
+            },
+          ],
+        },
+      ],
+    };
+    const [heroService] = toBlocks(response, {
+      ...context,
+      pageTrail: [
+        { title: "Ettevõte Eestis", href: "/" },
+        { title: "Kasva ettevõttena", href: "/teenused" },
+      ],
+    });
+
+    expect(heroService).toEqual({
+      id: "10",
+      key: "block-hero-service",
+      data: {
+        breadcrumbs: [
+          { title: "Ettevõte Eestis", href: "/" },
+          { title: "Kasva ettevõttena", href: "/teenused" },
+        ],
+        serviceType: "finding_financing",
+        serviceStatus: "open",
+        title: "Digitaliseerimise teekaardi toetus",
+        content: "<p>Toetame ettev&otilde;tete digitaliseerimist.</p>",
+        buttons: [
+          {
+            label: "Esita taotlus",
+            appearance: "primary",
+            iconLeft: null,
+            iconRight: "Icon.LinkExternal",
+            link: null,
+          },
+        ],
+      },
+    });
+    expect(parseBlock(siteBlockRegistry, heroService as NonNullable<typeof heroService>).key).toBe(
+      "block-hero-service",
+    );
+  });
+
+  it("maps the hero service block without tags when the page has no or unknown service details", () => {
+    const item = {
+      __typename: "block_hero_service" as const,
+      title: "Tark tellija",
+      content: null,
+      buttons: [],
+    };
+    const [withoutDetails] = toBlocks(toResponse({ id: "11", collection: "block_hero_service", item }), context);
+    const [withUnknownDetails] = toBlocks(
+      {
+        pages_translations: [
+          {
+            pages_id: { service_details: { service_type: "grant", status: null } },
+            blocks: [{ id: "12", collection: "block_hero_service", item }],
+          },
+        ],
+      },
+      context,
+    );
+
+    expect(withoutDetails?.data).toMatchObject({ serviceType: null, serviceStatus: null });
+    expect(withUnknownDetails?.data).toMatchObject({ serviceType: null, serviceStatus: null });
+  });
   it("maps the recorded homepage answer in the order of the page", () => {
     const blocks = toBlocks(toResponse(recordedHero, recordedCardsGrid), context);
 

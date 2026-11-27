@@ -29,6 +29,7 @@ describe("siteBlockRegistry", () => {
       "block-cta",
       "block-content",
       "block-split-content",
+      "block-hero-service",
     ]);
   });
 

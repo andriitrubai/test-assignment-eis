@@ -10,6 +10,7 @@ import type { DirectusServer } from "@/infra/directus/index.server";
 const response: DirectusPageBlocksResponse = {
   pages_translations: [
     {
+      pages_id: null,
       blocks: [
         {
           id: "7",
@@ -58,6 +59,7 @@ describe("createDirectusPageBlocksRepository", () => {
         "block_services_catalog",
         "block_cards_grid2",
         "block_cta",
+        "block_hero_service",
       ],
     });
   });
@@ -87,6 +89,7 @@ describe("createDirectusPageBlocksRepository", () => {
 const catalogResponse: DirectusPageBlocksResponse = {
   pages_translations: [
     {
+      pages_id: null,
       blocks: [
         {
           id: "9",

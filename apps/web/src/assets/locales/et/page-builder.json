@@ -14,6 +14,10 @@
     "breadcrumbLabel": "Leivapururada",
     "breadcrumbExpand": "Näita kõiki"
   },
+  "blockHeroService": {
+    "breadcrumbLabel": "Leivapururada",
+    "breadcrumbExpand": "Näita kõiki"
+  },
   "blockServicesCatalog": {
     "searchLabel": "Otsi teenust",
     "searchPlaceholder": "Sisesta märksõna",

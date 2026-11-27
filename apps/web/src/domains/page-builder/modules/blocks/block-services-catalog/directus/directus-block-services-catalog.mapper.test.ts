@@ -8,7 +8,7 @@ import {
 } from "./directus-block-services-catalog.mapper";
 
 import type {
-  DirectusBlockMapperContext,
+  DirectusBlockPageContext,
   DirectusServicesCatalogResponse,
 } from "../../../../types/directus-page-blocks.types";
 
@@ -32,10 +32,11 @@ const page: DirectusServicePage = {
 
 const paths: Record<string, string> = { "4": "/laenukaeendus", "5": "/tark-tellija" };
 
-const context: DirectusBlockMapperContext = {
+const context: DirectusBlockPageContext = {
   locale: "et",
   resolvePagePath: (pageId) => paths[pageId] ?? null,
   pageTrail: [],
+  serviceDetails: null,
 };
 
 describe("toBlockServicesCatalogData", () => {

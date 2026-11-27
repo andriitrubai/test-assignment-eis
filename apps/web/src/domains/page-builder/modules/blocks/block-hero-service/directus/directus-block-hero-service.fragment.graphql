@@ -1,0 +1,9 @@
+fragment BlockHeroService on block_hero_service {
+  title
+  content
+  buttons(sort: ["sort"]) {
+    button_id {
+      ...ContentButton
+    }
+  }
+}

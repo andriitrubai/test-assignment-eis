@@ -3,6 +3,7 @@ import { blockCta } from "../modules/blocks/block-cta/index";
 import { blockCardsGrid } from "../modules/blocks/block-cards-grid/index";
 import { blockCardsGrid2 } from "../modules/blocks/block-cards-grid2/index";
 import { blockHero } from "../modules/blocks/block-hero/index";
+import { blockHeroService } from "../modules/blocks/block-hero-service/index";
 import { blockHeroWithNumbers } from "../modules/blocks/block-hero-with-numbers/index";
 import { blockListImage } from "../modules/blocks/block-list-image/index";
 import { blockServicesCatalog } from "../modules/blocks/block-services-catalog/index";
@@ -19,4 +20,5 @@ export const siteBlockRegistry = createBlockRegistry([
   blockServicesCatalog,
   blockCardsGrid2,
   blockCta,
+  blockHeroService,
 ]);

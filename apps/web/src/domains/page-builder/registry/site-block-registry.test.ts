@@ -25,6 +25,7 @@ describe("siteBlockRegistry", () => {
       "block-services-catalog",
       "block-cards-grid2",
       "block-cta",
+      "block-hero-service",
     ]);
   });
 

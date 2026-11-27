@@ -9,5 +9,9 @@
       "export": "Eksport",
       "digitalisation": "Digitaliseerimine"
     }
+  },
+  "blockHeroWithNumbers": {
+    "breadcrumbLabel": "Leivapururada",
+    "breadcrumbExpand": "Näita kõiki"
   }
 }

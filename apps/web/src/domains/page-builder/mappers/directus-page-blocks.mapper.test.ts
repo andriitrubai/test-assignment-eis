@@ -297,6 +297,67 @@ describe("toBlocks", () => {
     expect(parseBlock(siteBlockRegistry, textCards as NonNullable<typeof textCards>).key).toBe("block-text-cards");
   });
 
+  it("maps the hero with numbers block with the page trail from the context", () => {
+    const [heroWithNumbers] = toBlocks(
+      toResponse({
+        id: "9",
+        collection: "block_hero_with_numbers",
+        item: {
+          __typename: "block_hero_with_numbers",
+          title: "Kasva ettevõttena",
+          content: "<p>Sea ambitsioonikaid eesmärke.</p>",
+          image: null,
+          buttons: [
+            {
+              button_id: {
+                label: "Leia sobiv teenus",
+                appearance: "primary",
+                icon_left: null,
+                icon_right: "Icon.ArrowDown",
+                link: null,
+              },
+            },
+          ],
+          items: [{ title: "215", description: "Uut toodet turule toodud." }, null],
+        },
+      }),
+      {
+        ...context,
+        pageTrail: [
+          { title: "Ettevõte Eestis", href: "/" },
+          { title: "Kasva ettevõttena", href: "/teenused" },
+        ],
+      },
+    );
+
+    expect(heroWithNumbers).toEqual({
+      id: "9",
+      key: "block-hero-with-numbers",
+      data: {
+        breadcrumbs: [
+          { title: "Ettevõte Eestis", href: "/" },
+          { title: "Kasva ettevõttena", href: "/teenused" },
+        ],
+        title: "Kasva ettevõttena",
+        content: "<p>Sea ambitsioonikaid eesmärke.</p>",
+        image: null,
+        buttons: [
+          {
+            label: "Leia sobiv teenus",
+            appearance: "primary",
+            iconLeft: null,
+            iconRight: "Icon.ArrowDown",
+            link: null,
+          },
+        ],
+        items: [{ title: "215", description: "Uut toodet turule toodud." }],
+      },
+    });
+    expect(parseBlock(siteBlockRegistry, heroWithNumbers as NonNullable<typeof heroWithNumbers>).key).toBe(
+      "block-hero-with-numbers",
+    );
+  });
+
   it("maps a link with no target to no link", () => {
     const [cards] = toBlocks(
       toResponse({

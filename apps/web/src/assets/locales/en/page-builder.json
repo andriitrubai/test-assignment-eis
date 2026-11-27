@@ -9,5 +9,9 @@
       "export": "Export",
       "digitalisation": "Digitalisation"
     }
+  },
+  "blockHeroWithNumbers": {
+    "breadcrumbLabel": "Breadcrumb",
+    "breadcrumbExpand": "Show all breadcrumbs"
   }
 }

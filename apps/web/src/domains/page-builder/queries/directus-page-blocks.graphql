@@ -26,6 +26,9 @@ query PageBlocks($pageId: GraphQLStringOrFloat!, $language: String!, $collection
         ... on block_list_image {
           ...BlockListImage
         }
+        ... on block_hero_with_numbers {
+          ...BlockHeroWithNumbers
+        }
       }
     }
   }

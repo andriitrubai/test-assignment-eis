@@ -3,6 +3,7 @@ import { backgroundPattern } from "./background-pattern";
 import { breadcrumb } from "./breadcrumb";
 import { button } from "./button";
 import { cardActionCue } from "./card-action-cue";
+import { cardFile } from "./card-file";
 import { cardHorizontal } from "./card-horizontal";
 import { cardMinimal } from "./card-minimal";
 import { cardService } from "./card-service";
@@ -63,6 +64,7 @@ export const slotRecipes = {
   backgroundPattern,
   breadcrumb,
   button,
+  cardFile,
   cardHorizontal,
   cardMinimal,
   cardService,

@@ -1,6 +1,7 @@
 export * from "./breadcrumb";
 export * from "./button";
 export * from "./card-action-cue";
+export * from "./card-file";
 export * from "./card-horizontal";
 export * from "./card-minimal";
 export * from "./card-service";

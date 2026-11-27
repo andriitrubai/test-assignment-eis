@@ -1,0 +1,160 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "31438:44095",
+    "name": "🚧 File"
+  },
+  "component": {
+    "id": "26988:32822",
+    "name": "Card / file",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-27T17:42:58.335Z",
+  "scale": 2,
+  "properties": {
+    "state": {
+      "figma": "State",
+      "options": {
+        "Default": "default",
+        "hover/pressed": "hover-pressed",
+        "focus (keyboard only)": "focus-keyboard-only"
+      }
+    },
+    "size": {
+      "figma": "Size",
+      "options": {
+        "md": "md",
+        "lg": "lg"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "26988:32823",
+      "name": "State=Default, Size=md",
+      "props": {
+        "state": "default",
+        "size": "md"
+      },
+      "file": "26988-32823.png",
+      "width": 510,
+      "height": 102,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 510,
+        "height": 102
+      },
+      "image": {
+        "width": 1020,
+        "height": 204
+      }
+    },
+    {
+      "id": "26988:33398",
+      "name": "State=hover/pressed, Size=md",
+      "props": {
+        "state": "hover-pressed",
+        "size": "md"
+      },
+      "file": "26988-33398.png",
+      "width": 510,
+      "height": 102,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 510,
+        "height": 102
+      },
+      "image": {
+        "width": 1020,
+        "height": 204
+      }
+    },
+    {
+      "id": "26988:33509",
+      "name": "State=focus (keyboard only), Size=md",
+      "props": {
+        "state": "focus-keyboard-only",
+        "size": "md"
+      },
+      "file": "26988-33509.png",
+      "width": 510,
+      "height": 102,
+      "render": {
+        "x": -4,
+        "y": -4,
+        "width": 518,
+        "height": 110
+      },
+      "image": {
+        "width": 1036,
+        "height": 220
+      }
+    },
+    {
+      "id": "44201:127517",
+      "name": "State=Default, Size=lg",
+      "props": {
+        "state": "default",
+        "size": "lg"
+      },
+      "file": "44201-127517.png",
+      "width": 510,
+      "height": 164,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 510,
+        "height": 164
+      },
+      "image": {
+        "width": 1020,
+        "height": 328
+      }
+    },
+    {
+      "id": "44201:127525",
+      "name": "State=hover/pressed, Size=lg",
+      "props": {
+        "state": "hover-pressed",
+        "size": "lg"
+      },
+      "file": "44201-127525.png",
+      "width": 510,
+      "height": 164,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 510,
+        "height": 164
+      },
+      "image": {
+        "width": 1020,
+        "height": 328
+      }
+    },
+    {
+      "id": "44201:127533",
+      "name": "State=focus (keyboard only), Size=lg",
+      "props": {
+        "state": "focus-keyboard-only",
+        "size": "lg"
+      },
+      "file": "44201-127533.png",
+      "width": 510,
+      "height": 164,
+      "render": {
+        "x": -4,
+        "y": -4,
+        "width": 518,
+        "height": 172
+      },
+      "image": {
+        "width": 1036,
+        "height": 344
+      }
+    }
+  ]
+}

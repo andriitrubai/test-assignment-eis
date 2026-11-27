@@ -14,5 +14,6 @@ export * from "./link";
 export * from "./pagination";
 export * from "./rich-text";
 export * from "./separator";
+export * from "./sheet";
 export * from "./skip-link";
 export * from "./tag";

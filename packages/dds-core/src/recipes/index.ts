@@ -32,6 +32,7 @@ import { pagination } from "./pagination";
 import { richText } from "./rich-text";
 import { section } from "./section";
 import { separator } from "./separator";
+import { sheet } from "./sheet";
 import { skipLink } from "./skip-link";
 import { stack } from "./stack";
 import { tag } from "./tag";
@@ -82,5 +83,6 @@ export const slotRecipes = {
   pagination,
   richText,
   separator,
+  sheet,
   tag,
 };

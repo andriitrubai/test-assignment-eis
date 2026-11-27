@@ -1,0 +1,77 @@
+import { defineSlotRecipe } from "@pandacss/dev";
+
+export const sheet = defineSlotRecipe({
+  className: "sheet",
+  description: "Bottom sheet dialog over a page overlay, with a title, actions, a close button, a body and a footer",
+  jsx: ["Sheet.Root"],
+  slots: ["overlay", "modal", "dialog", "header", "actions", "body", "footer"],
+  base: {
+    overlay: {
+      position: "fixed",
+      inset: "0",
+      zIndex: 10,
+      display: "flex",
+      flexDirection: "column",
+      justifyContent: "flex-end",
+      bg: "other.page-overlay",
+      animationName: "fade-in",
+      animationDuration: "200ms",
+      animationTimingFunction: "ease-out",
+      animationFillMode: "both",
+      "&[data-exiting]": {
+        animationName: "fade-out",
+        animationDuration: "150ms",
+        animationTimingFunction: "ease-in-out",
+      },
+      _motionReduce: { animationName: "none", "&[data-exiting]": { animationName: "none" } },
+    },
+    modal: {
+      width: "100%",
+      maxHeight: "[85dvh]",
+      overflowY: "auto",
+      bg: "bg.surface",
+      borderTopRadius: "md",
+      outline: "none",
+      animationName: "sheet-in",
+      animationDuration: "200ms",
+      animationTimingFunction: "ease-out",
+      animationFillMode: "both",
+      "&[data-exiting]": {
+        animationName: "sheet-out",
+        animationDuration: "150ms",
+        animationTimingFunction: "ease-in-out",
+      },
+      _motionReduce: { animationName: "none", "&[data-exiting]": { animationName: "none" } },
+    },
+    dialog: {
+      display: "flex",
+      flexDirection: "column",
+      gap: "6",
+      padding: "6",
+      outline: "none",
+    },
+    header: {
+      display: "flex",
+      alignItems: "center",
+      justifyContent: "space-between",
+      gap: "4",
+    },
+    actions: {
+      display: "flex",
+      alignItems: "center",
+      gap: "4",
+      flexShrink: "0",
+    },
+    body: {
+      display: "flex",
+      flexDirection: "column",
+      minWidth: "0",
+    },
+    footer: {
+      display: "flex",
+      flexDirection: "column",
+      gap: "3",
+      "& > *": { width: "100%", maxWidth: "100%" },
+    },
+  },
+});

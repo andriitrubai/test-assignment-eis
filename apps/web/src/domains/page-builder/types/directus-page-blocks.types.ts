@@ -1,5 +1,10 @@
 import type { DirectusContentMapperContext } from "@/infra/directus";
-import type { BlockCardsGridFragment, BlockHeroFragment, PageBlocksQuery } from "@/infra/directus/generated/graphql";
+import type {
+  BlockCardsGridFragment,
+  BlockHeroFragment,
+  BlockTextCardsFragment,
+  PageBlocksQuery,
+} from "@/infra/directus/generated/graphql";
 
 export type DirectusPageBlocksResponse = PageBlocksQuery;
 
@@ -12,5 +17,7 @@ export type DirectusBlockCollection = DirectusBlockItem["__typename"];
 export type DirectusBlockHero = BlockHeroFragment;
 
 export type DirectusBlockCardsGrid = BlockCardsGridFragment;
+
+export type DirectusBlockTextCards = BlockTextCardsFragment;
 
 export type DirectusBlockMapper<TItem> = (item: TItem, context: DirectusContentMapperContext) => unknown;

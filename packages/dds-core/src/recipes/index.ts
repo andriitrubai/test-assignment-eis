@@ -1,3 +1,4 @@
+import { backgroundPattern } from "./background-pattern";
 import { button } from "./button";
 import { cardActionCue } from "./card-action-cue";
 import { cardHorizontal } from "./card-horizontal";
@@ -42,6 +43,7 @@ export const recipes = {
 };
 
 export const slotRecipes = {
+  backgroundPattern,
   button,
   cardHorizontal,
   footer,

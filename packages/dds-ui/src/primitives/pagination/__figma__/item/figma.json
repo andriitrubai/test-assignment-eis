@@ -1,0 +1,161 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "31616:71720",
+    "name": "✅ Pagination"
+  },
+  "component": {
+    "id": "31616:71956",
+    "name": "Pagination - item",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-27T14:06:25.707Z",
+  "scale": 2,
+  "properties": {
+    "selected": {
+      "figma": "Selected",
+      "options": {
+        "True": "true",
+        "False": "false"
+      }
+    },
+    "state": {
+      "figma": "State",
+      "options": {
+        "Default": "default",
+        "Hover": "hover",
+        "Pressed": "pressed",
+        "Focus (keyboard)": "focus-keyboard"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "31616:71957",
+      "name": "Selected=True, State=Default",
+      "props": {
+        "selected": "true",
+        "state": "default"
+      },
+      "file": "31616-71957.png",
+      "width": 44,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 44,
+        "height": 44
+      },
+      "image": {
+        "width": 88,
+        "height": 88
+      }
+    },
+    {
+      "id": "38642:120572",
+      "name": "Selected=True, State=Focus (keyboard)",
+      "props": {
+        "selected": "true",
+        "state": "focus-keyboard"
+      },
+      "file": "38642-120572.png",
+      "width": 44,
+      "height": 44,
+      "render": {
+        "x": -4,
+        "y": -4,
+        "width": 52,
+        "height": 52
+      },
+      "image": {
+        "width": 104,
+        "height": 104
+      }
+    },
+    {
+      "id": "31616:71959",
+      "name": "Selected=False, State=Default",
+      "props": {
+        "selected": "false",
+        "state": "default"
+      },
+      "file": "31616-71959.png",
+      "width": 44,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 44,
+        "height": 44
+      },
+      "image": {
+        "width": 88,
+        "height": 88
+      }
+    },
+    {
+      "id": "31616:71961",
+      "name": "Selected=False, State=Focus (keyboard)",
+      "props": {
+        "selected": "false",
+        "state": "focus-keyboard"
+      },
+      "file": "31616-71961.png",
+      "width": 44,
+      "height": 44,
+      "render": {
+        "x": -4,
+        "y": -4,
+        "width": 52,
+        "height": 52
+      },
+      "image": {
+        "width": 104,
+        "height": 104
+      }
+    },
+    {
+      "id": "31616:71963",
+      "name": "Selected=False, State=Hover",
+      "props": {
+        "selected": "false",
+        "state": "hover"
+      },
+      "file": "31616-71963.png",
+      "width": 44,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 44,
+        "height": 44
+      },
+      "image": {
+        "width": 88,
+        "height": 88
+      }
+    },
+    {
+      "id": "31616:71965",
+      "name": "Selected=False, State=Pressed",
+      "props": {
+        "selected": "false",
+        "state": "pressed"
+      },
+      "file": "31616-71965.png",
+      "width": 44,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 44,
+        "height": 44
+      },
+      "image": {
+        "width": 88,
+        "height": 88
+      }
+    }
+  ]
+}

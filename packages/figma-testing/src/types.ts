@@ -4,8 +4,11 @@ export type FigmaComparison = {
   pixelThreshold: number;
 };
 
+export type CropInset = { top: number; right: number; bottom: number; left: number };
+
 export type CompareInput = {
   selector: string;
+  crop: CropInset | null;
   target: string;
   interaction: "hover" | "pressed" | "focus-visible" | null;
   referenceDir: string;

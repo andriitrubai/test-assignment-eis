@@ -1,0 +1,97 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "65:520",
+    "name": "✅ Form elements"
+  },
+  "component": {
+    "id": "41969:56511",
+    "name": "Checkbox group",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-27T14:06:10.746Z",
+  "scale": 2,
+  "properties": {
+    "state": {
+      "figma": "State",
+      "options": {
+        "Default": "default",
+        "Filled": "filled",
+        "Disabled": "disabled"
+      }
+    },
+    "error": {
+      "figma": "Error",
+      "options": {
+        "False": "false",
+        "True": "true"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "41969:56522",
+      "name": "State=Default, Error=False",
+      "props": {
+        "state": "default",
+        "error": "false"
+      },
+      "file": "41969-56522.png",
+      "width": 419,
+      "height": 148,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 419,
+        "height": 148
+      },
+      "image": {
+        "width": 838,
+        "height": 296
+      }
+    },
+    {
+      "id": "41969:56552",
+      "name": "State=Filled, Error=True",
+      "props": {
+        "state": "filled",
+        "error": "true"
+      },
+      "file": "41969-56552.png",
+      "width": 419,
+      "height": 176,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 419,
+        "height": 176
+      },
+      "image": {
+        "width": 838,
+        "height": 352
+      }
+    },
+    {
+      "id": "41969:56565",
+      "name": "State=Disabled, Error=False",
+      "props": {
+        "state": "disabled",
+        "error": "false"
+      },
+      "file": "41969-56565.png",
+      "width": 419,
+      "height": 148,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 419,
+        "height": 148
+      },
+      "image": {
+        "width": 838,
+        "height": 296
+      }
+    }
+  ]
+}

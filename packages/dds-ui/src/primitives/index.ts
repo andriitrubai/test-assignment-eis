@@ -5,6 +5,7 @@ export * from "./card-minimal";
 export * from "./card-service";
 export * from "./checkbox";
 export * from "./checkbox-group";
+export * from "./filter-button";
 export * from "./highlight";
 export * from "./input";
 export * from "./keywords";

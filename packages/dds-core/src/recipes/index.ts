@@ -8,6 +8,7 @@ import { cardService } from "./card-service";
 import { checkbox } from "./checkbox";
 import { checkboxGroup } from "./checkbox-group";
 import { container } from "./container";
+import { filterButton } from "./filter-button";
 import { footer } from "./footer";
 import { grid } from "./grid";
 import { highlight } from "./highlight";
@@ -59,6 +60,7 @@ export const slotRecipes = {
   cardService,
   checkbox,
   checkboxGroup,
+  filterButton,
   footer,
   highlight,
   input,

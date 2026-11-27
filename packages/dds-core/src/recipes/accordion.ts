@@ -117,13 +117,13 @@ export const accordion = defineSlotRecipe({
     mobile: {
       false: {
         iconWrap: { order: "0" },
-        content: { flexDirection: "row", alignItems: "baseline", gap: "8" },
+        content: { flexDirection: "row", alignItems: "baseline", justifyContent: "flex-start", gap: "8" },
         subtext: { textStyle: "text.xl" },
         panelContent: { paddingInlineStart: "[var(--accordion-indent)]" },
       },
       true: {
         iconWrap: { order: "1" },
-        content: { flexDirection: "column", justifyContent: "center", gap: "2" },
+        content: { flexDirection: "column", alignItems: "stretch", justifyContent: "center", gap: "2" },
         subtext: { textStyle: "text.base" },
         panelContent: { paddingInlineStart: "0" },
       },

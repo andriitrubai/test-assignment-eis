@@ -13,6 +13,7 @@ export type DirectusAssetTransform = {
   withoutEnlargement?: boolean;
   format?: (typeof directusAssetFormats)[number];
   fit?: (typeof directusAssetFits)[number];
+  download?: boolean;
 };
 
 const assetIdPattern = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
@@ -28,6 +29,10 @@ const toSearch = (transform: DirectusAssetTransform): string => {
     if (value !== undefined) {
       params.set(key, String(value));
     }
+  }
+
+  if (transform.download === true) {
+    params.set("download", "true");
   }
 
   const search = params.toString();
@@ -56,7 +61,10 @@ const transformParamChecks: Record<keyof DirectusAssetTransform, (value: string)
   withoutEnlargement: (value) => value === "true" || value === "false",
   format: (value) => (directusAssetFormats as readonly string[]).includes(value),
   fit: (value) => (directusAssetFits as readonly string[]).includes(value),
+  download: (value) => value === "true",
 };
+
+export const isDirectusAssetDownload = (params: URLSearchParams): boolean => params.get("download") === "true";
 
 export const toDirectusAssetSearch = (params: URLSearchParams): string => {
   const allowed = new URLSearchParams();

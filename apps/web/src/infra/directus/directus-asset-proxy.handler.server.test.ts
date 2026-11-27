@@ -66,6 +66,30 @@ describe("proxyDirectusAsset", () => {
     expect(fetchMock.mock.calls[0]?.[0]).toBe(`http://cms:8055/assets/${assetId}?width=640&format=webp`);
   });
 
+  it("returns content-disposition only for a download", async () => {
+    const respond = () =>
+      new Response("file-bytes", {
+        status: 200,
+        headers: {
+          "content-type": "application/pdf",
+          "content-disposition": 'attachment; filename="Infotunni slaidid.pdf"',
+        },
+      });
+
+    const fetchMock = stubFetch(respond);
+    const download = await proxyDirectusAsset(toRequest("?download=true"), assetId);
+
+    expect(fetchMock.mock.calls[0]?.[0]).toBe(`http://cms:8055/assets/${assetId}?download=true`);
+    expect(download.headers.get("content-disposition")).toBe('attachment; filename="Infotunni slaidid.pdf"');
+
+    const inlineFetchMock = stubFetch(respond);
+    const inline = await proxyDirectusAsset(toRequest(), assetId);
+
+    expect(inlineFetchMock.mock.calls[0]?.[0]).toBe(`http://cms:8055/assets/${assetId}`);
+    expect(inline.headers.get("content-disposition")).toBeNull();
+    expect(inline.headers.get("content-type")).toBe("application/pdf");
+  });
+
   it("forwards the negotiation headers and no credentials of the visitor", async () => {
     const fetchMock = stubFetch(() => new Response("", { status: 200 }));
 

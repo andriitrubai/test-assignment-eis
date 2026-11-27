@@ -38,6 +38,14 @@ describe("toDirectusAssetPath", () => {
     ).toBe(`/api/assets/${assetId}?width=640&height=360&quality=80&withoutEnlargement=true&format=webp&fit=contain`);
   });
 
+  it("asks Directus for a download", () => {
+    expect(toDirectusAssetPath(assetId, { download: true })).toBe(`/api/assets/${assetId}?download=true`);
+    expect(toDirectusAssetPath(assetId, { width: 640, download: true })).toBe(
+      `/api/assets/${assetId}?width=640&download=true`,
+    );
+    expect(toDirectusAssetPath(assetId, { download: false })).toBe(`/api/assets/${assetId}`);
+  });
+
   it("skips a parameter that is undefined", () => {
     expect(toDirectusAssetPath(assetId, { width: undefined, height: 200 })).toBe(`/api/assets/${assetId}?height=200`);
   });
@@ -86,6 +94,13 @@ describe("toDirectusAssetSearch", () => {
     "fit=fill",
   ])("drops the invalid value %s", (query) => {
     expect(search(query)).toBe("");
+  });
+
+  it("keeps download=true only", () => {
+    expect(search("download=true")).toBe("download=true");
+    expect(search("width=640&download=true")).toBe("width=640&download=true");
+    expect(search("download=false")).toBe("");
+    expect(search("download")).toBe("");
   });
 
   it("takes the first value of a repeated parameter", () => {

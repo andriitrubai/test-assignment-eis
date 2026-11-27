@@ -82,6 +82,37 @@ const recordedSplitBanner: DirectusPageBlock = {
   },
 };
 
+const recordedCta: DirectusPageBlock = {
+  id: "12",
+  collection: "block_cta",
+  item: {
+    __typename: "block_cta",
+    title: "Vajad abi?",
+    content:
+      "<p>Ei leidnud sobivat teenust? V&otilde;ta meiega &uuml;hendust ja aitame leida sinu ettev&otilde;tte vajadustele sobiva lahenduse.</p>",
+    buttons: [
+      {
+        button_id: {
+          label: "Võta ühendust",
+          appearance: "secondary",
+          icon_left: null,
+          icon_right: null,
+          link: { type: "contact_us_popup", raw_url: null, page: null },
+        },
+      },
+      {
+        button_id: {
+          label: "627 9700",
+          appearance: "primary",
+          icon_left: "Icon.Phone",
+          icon_right: null,
+          link: { type: "phone", raw_url: "627 9700", page: null },
+        },
+      },
+    ],
+  },
+};
+
 const toResponse = (...blocks: DirectusPageBlock[]): DirectusPageBlocksResponse => {
   return { pages_translations: [{ blocks }] };
 };
@@ -152,13 +183,44 @@ describe("toBlocks", () => {
     });
   });
 
+  it("maps the recorded cta", () => {
+    const [cta] = toBlocks(toResponse(recordedCta), context);
+
+    expect(cta).toEqual({
+      id: "12",
+      key: "block-cta",
+      data: {
+        title: "Vajad abi?",
+        content:
+          "<p>Ei leidnud sobivat teenust? V&otilde;ta meiega &uuml;hendust ja aitame leida sinu ettev&otilde;tte vajadustele sobiva lahenduse.</p>",
+        buttons: [
+          {
+            label: "Võta ühendust",
+            appearance: "secondary",
+            iconLeft: null,
+            iconRight: null,
+            link: { type: "action", action: "contact-popup" },
+          },
+          {
+            label: "627 9700",
+            appearance: "primary",
+            iconLeft: "Icon.Phone",
+            iconRight: null,
+            link: null,
+          },
+        ],
+      },
+    });
+  });
+
   it("gives data that the site registry accepts", () => {
-    const blocks = toBlocks(toResponse(recordedHero, recordedCardsGrid, recordedSplitBanner), context);
+    const blocks = toBlocks(toResponse(recordedHero, recordedCardsGrid, recordedSplitBanner, recordedCta), context);
 
     expect(blocks.map((block) => parseBlock(siteBlockRegistry, block).key)).toEqual([
       "block-hero",
       "block-cards-grid",
       "block-split-banner",
+      "block-cta",
     ]);
   });
 

@@ -57,6 +57,7 @@ describe("createDirectusPageBlocksRepository", () => {
         "block_hero_with_numbers",
         "block_services_catalog",
         "block_cards_grid2",
+        "block_cta",
       ],
     });
   });

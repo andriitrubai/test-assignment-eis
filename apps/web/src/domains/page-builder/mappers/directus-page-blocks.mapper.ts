@@ -6,6 +6,7 @@ import { toBlockListImageData } from "../modules/blocks/block-list-image/directu
 import { toBlockHeroWithNumbersData } from "../modules/blocks/block-hero-with-numbers/directus/directus-block-hero-with-numbers.mapper";
 import { toBlockServicesCatalogData } from "../modules/blocks/block-services-catalog/directus/directus-block-services-catalog.mapper";
 import { toBlockCardsGrid2Data } from "../modules/blocks/block-cards-grid2/directus/directus-block-cards-grid2.mapper";
+import { toBlockCtaData } from "../modules/blocks/block-cta/directus/directus-block-cta.mapper";
 import { toBlockKey } from "../lib/block-key";
 
 import type { Block } from "../models/block.model";
@@ -32,6 +33,7 @@ const directusBlockMappers = {
   block_hero_with_numbers: toBlockHeroWithNumbersData,
   block_services_catalog: toBlockServicesCatalogData,
   block_cards_grid2: toBlockCardsGrid2Data,
+  block_cta: toBlockCtaData,
 } satisfies DirectusBlockMappers;
 
 export const directusBlockCollections = Object.keys(directusBlockMappers);

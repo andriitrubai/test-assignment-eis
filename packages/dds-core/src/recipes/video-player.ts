@@ -8,7 +8,7 @@ export const videoPlayer = defineSlotRecipe({
     root: {
       position: "relative",
       display: "block",
-      width: "full",
+      width: "100%",
       aspectRatio: "16-9",
       overflow: "hidden",
       bg: "bg.main",
@@ -26,8 +26,8 @@ export const videoPlayer = defineSlotRecipe({
       inset: "0",
       "& img, & video": {
         display: "block",
-        width: "full",
-        height: "full",
+        width: "100%",
+        height: "100%",
         objectFit: "cover",
       },
     },

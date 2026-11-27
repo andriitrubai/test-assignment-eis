@@ -1,3 +1,4 @@
+import type { PageCrumb } from "../models/page.model";
 import type { DirectusContentMapperContext } from "@/infra/directus";
 import type {
   BlockCardsGridFragment,
@@ -24,4 +25,8 @@ export type DirectusBlockSplitBanner = BlockSplitBannerFragment;
 export type DirectusBlockTextCards = BlockTextCardsFragment;
 export type DirectusBlockListImage = BlockListImageFragment;
 
-export type DirectusBlockMapper<TItem> = (item: TItem, context: DirectusContentMapperContext) => unknown;
+export type DirectusBlockMapperContext = DirectusContentMapperContext & {
+  pageTrail: readonly PageCrumb[];
+};
+
+export type DirectusBlockMapper<TItem> = (item: TItem, context: DirectusBlockMapperContext) => unknown;

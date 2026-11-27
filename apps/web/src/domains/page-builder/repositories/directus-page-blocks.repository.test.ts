@@ -42,7 +42,7 @@ describe("createDirectusPageBlocksRepository", () => {
   it("asks for the blocks of a page in the Directus language, for the collections that have a mapper", async () => {
     const { query, repository } = createRepository();
 
-    await repository.findPageBlocks("1", "en", () => null);
+    await repository.findPageBlocks("1", "en", { resolvePagePath: () => null, pageTrail: [] });
 
     expect(query).toHaveBeenCalledOnce();
     expect(query).toHaveBeenCalledWith(PageBlocksDocument, {
@@ -56,7 +56,7 @@ describe("createDirectusPageBlocksRepository", () => {
     const { repository } = createRepository();
     const resolvePagePath = vi.fn(() => "/services");
 
-    const blocks = await repository.findPageBlocks("1", "en", resolvePagePath);
+    const blocks = await repository.findPageBlocks("1", "en", { resolvePagePath, pageTrail: [] });
 
     expect(resolvePagePath).toHaveBeenCalledWith("2", "en");
     expect(blocks).toEqual([

@@ -6,11 +6,11 @@ import { toBlockListImageData } from "../modules/blocks/block-list-image/directu
 import { toBlockKey } from "../lib/block-key";
 
 import type { Block } from "../models/block.model";
-import type { DirectusContentMapperContext } from "@/infra/directus";
 import type {
   DirectusBlockCollection,
   DirectusBlockItem,
   DirectusBlockMapper,
+  DirectusBlockMapperContext,
   DirectusPageBlocksResponse,
 } from "../types/directus-page-blocks.types";
 
@@ -40,7 +40,7 @@ const findMapper = (collection: string): DirectusBlockMapper<DirectusBlockItem> 
   ] as DirectusBlockMapper<DirectusBlockItem>;
 };
 
-export const toBlocks = (response: DirectusPageBlocksResponse, context: DirectusContentMapperContext): Block[] => {
+export const toBlocks = (response: DirectusPageBlocksResponse, context: DirectusBlockMapperContext): Block[] => {
   const blocks: Block[] = [];
 
   for (const junction of response.pages_translations[0]?.blocks ?? []) {

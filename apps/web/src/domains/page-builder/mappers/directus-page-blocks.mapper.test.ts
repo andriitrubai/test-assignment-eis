@@ -7,12 +7,16 @@ import { directusBlockCollections, toBlocks } from "./directus-page-blocks.mappe
 
 import { toBlockKey } from "../lib/block-key";
 
-import type { DirectusContentMapperContext } from "@/infra/directus";
-import type { DirectusPageBlock, DirectusPageBlocksResponse } from "../types/directus-page-blocks.types";
+import type {
+  DirectusBlockMapperContext,
+  DirectusPageBlock,
+  DirectusPageBlocksResponse,
+} from "../types/directus-page-blocks.types";
 
-const context: DirectusContentMapperContext = {
+const context: DirectusBlockMapperContext = {
   locale: "et",
   resolvePagePath: (pageId, locale) => (pageId === "6" ? `/${locale}-path-of-6` : null),
+  pageTrail: [],
 };
 
 const heroImage = { id: "f755613b-9954-4e3a-8580-aadad25713a7", width: 1122, height: 1402 };

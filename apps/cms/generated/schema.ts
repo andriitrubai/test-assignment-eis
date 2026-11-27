@@ -22,6 +22,20 @@ export interface AbstractLinkEntity {
   type: string | null;
 }
 
+export interface AiPromptsEntity {
+  date_created: string | null;
+  date_updated: string | null;
+  description: string | null;
+  id: string;
+  messages: Json | null;
+  name: string | null;
+  sort: number | null;
+  status: string | null;
+  system_prompt: string | null;
+  user_created: string | DirectusUsersEntity | null;
+  user_updated: string | DirectusUsersEntity | null;
+}
+
 export interface BlockAttachmentsEntity {
   content: string | null;
   files: number[] | BlockAttachmentsFilesEntity[];
@@ -991,6 +1005,7 @@ export interface SocialLinkEntity {
 
 export type Schema = {
   abstract_link: AbstractLinkEntity;
+  ai_prompts: AiPromptsEntity;
   block_attachments: BlockAttachmentsEntity;
   block_attachments_files: BlockAttachmentsFilesEntity;
   block_attachments_labeled_link: BlockAttachmentsLabeledLinkEntity;

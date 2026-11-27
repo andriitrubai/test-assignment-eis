@@ -640,3 +640,1938 @@ data:
     presets: null
     fields: "*"
     policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "74":
+    id: 74
+    collection: abstract_link
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "75":
+    id: 75
+    collection: abstract_link
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "76":
+    id: 76
+    collection: abstract_link
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "77":
+    id: 77
+    collection: block_attachments
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "78":
+    id: 78
+    collection: block_attachments
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "79":
+    id: 79
+    collection: block_attachments
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "80":
+    id: 80
+    collection: block_attachments_files
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "81":
+    id: 81
+    collection: block_attachments_files
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "82":
+    id: 82
+    collection: block_attachments_files
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "83":
+    id: 83
+    collection: block_attachments_labeled_link
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "84":
+    id: 84
+    collection: block_attachments_labeled_link
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "85":
+    id: 85
+    collection: block_attachments_labeled_link
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "86":
+    id: 86
+    collection: block_cards_grid
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "87":
+    id: 87
+    collection: block_cards_grid
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "88":
+    id: 88
+    collection: block_cards_grid
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "89":
+    id: 89
+    collection: block_cards_grid2
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "90":
+    id: 90
+    collection: block_cards_grid2
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "91":
+    id: 91
+    collection: block_cards_grid2
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "92":
+    id: 92
+    collection: block_cards_grid2_item
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "93":
+    id: 93
+    collection: block_cards_grid2_item
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "94":
+    id: 94
+    collection: block_cards_grid2_item
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "95":
+    id: 95
+    collection: block_cards_grid_item
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "96":
+    id: 96
+    collection: block_cards_grid_item
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "97":
+    id: 97
+    collection: block_cards_grid_item
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "98":
+    id: 98
+    collection: block_contact_form
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "99":
+    id: 99
+    collection: block_contact_form
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "100":
+    id: 100
+    collection: block_contact_form
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "101":
+    id: 101
+    collection: block_contact_form_item
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "102":
+    id: 102
+    collection: block_contact_form_item
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "103":
+    id: 103
+    collection: block_contact_form_item
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "104":
+    id: 104
+    collection: block_contact_form_item_link_with_icon
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "105":
+    id: 105
+    collection: block_contact_form_item_link_with_icon
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "106":
+    id: 106
+    collection: block_contact_form_item_link_with_icon
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "107":
+    id: 107
+    collection: block_content
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "108":
+    id: 108
+    collection: block_content
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "109":
+    id: 109
+    collection: block_content
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "110":
+    id: 110
+    collection: block_content_item_alert
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "111":
+    id: 111
+    collection: block_content_item_alert
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "112":
+    id: 112
+    collection: block_content_item_alert
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "113":
+    id: 113
+    collection: block_content_item_rich
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "114":
+    id: 114
+    collection: block_content_item_rich
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "115":
+    id: 115
+    collection: block_content_item_rich
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "116":
+    id: 116
+    collection: block_content_item_rich_collapsible
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "117":
+    id: 117
+    collection: block_content_item_rich_collapsible
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "118":
+    id: 118
+    collection: block_content_item_rich_collapsible
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "119":
+    id: 119
+    collection: block_content_items
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "120":
+    id: 120
+    collection: block_content_items
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "121":
+    id: 121
+    collection: block_content_items
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "122":
+    id: 122
+    collection: block_content_sidebar_item_btn
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "123":
+    id: 123
+    collection: block_content_sidebar_item_btn
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "124":
+    id: 124
+    collection: block_content_sidebar_item_btn
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "125":
+    id: 125
+    collection: block_content_sidebar_item_kv
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "126":
+    id: 126
+    collection: block_content_sidebar_item_kv
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "127":
+    id: 127
+    collection: block_content_sidebar_item_kv
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "128":
+    id: 128
+    collection: block_content_sidebar_items
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "129":
+    id: 129
+    collection: block_content_sidebar_items
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "130":
+    id: 130
+    collection: block_content_sidebar_items
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "131":
+    id: 131
+    collection: block_cta
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "132":
+    id: 132
+    collection: block_cta
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "133":
+    id: 133
+    collection: block_cta
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "134":
+    id: 134
+    collection: block_cta_button
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "135":
+    id: 135
+    collection: block_cta_button
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "136":
+    id: 136
+    collection: block_cta_button
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "137":
+    id: 137
+    collection: block_hero
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "138":
+    id: 138
+    collection: block_hero
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "139":
+    id: 139
+    collection: block_hero
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "140":
+    id: 140
+    collection: block_hero_button
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "141":
+    id: 141
+    collection: block_hero_button
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "142":
+    id: 142
+    collection: block_hero_button
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "143":
+    id: 143
+    collection: block_hero_service
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "144":
+    id: 144
+    collection: block_hero_service
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "145":
+    id: 145
+    collection: block_hero_service
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "146":
+    id: 146
+    collection: block_hero_service_button
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "147":
+    id: 147
+    collection: block_hero_service_button
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "148":
+    id: 148
+    collection: block_hero_service_button
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "149":
+    id: 149
+    collection: block_hero_with_numbers
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "150":
+    id: 150
+    collection: block_hero_with_numbers
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "151":
+    id: 151
+    collection: block_hero_with_numbers
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "152":
+    id: 152
+    collection: block_hero_with_numbers_button
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "153":
+    id: 153
+    collection: block_hero_with_numbers_button
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "154":
+    id: 154
+    collection: block_hero_with_numbers_button
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "155":
+    id: 155
+    collection: block_hero_with_numbers_item
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "156":
+    id: 156
+    collection: block_hero_with_numbers_item
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "157":
+    id: 157
+    collection: block_hero_with_numbers_item
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "158":
+    id: 158
+    collection: block_list_image
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "159":
+    id: 159
+    collection: block_list_image
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "160":
+    id: 160
+    collection: block_list_image
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "161":
+    id: 161
+    collection: block_list_image_item
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "162":
+    id: 162
+    collection: block_list_image_item
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "163":
+    id: 163
+    collection: block_list_image_item
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "164":
+    id: 164
+    collection: block_services_catalog
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "165":
+    id: 165
+    collection: block_services_catalog
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "166":
+    id: 166
+    collection: block_services_catalog
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "167":
+    id: 167
+    collection: block_split_banner
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "168":
+    id: 168
+    collection: block_split_banner
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "169":
+    id: 169
+    collection: block_split_banner
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "170":
+    id: 170
+    collection: block_split_banner_button
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "171":
+    id: 171
+    collection: block_split_banner_button
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "172":
+    id: 172
+    collection: block_split_banner_button
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "173":
+    id: 173
+    collection: block_split_content
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "174":
+    id: 174
+    collection: block_split_content
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "175":
+    id: 175
+    collection: block_split_content
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "176":
+    id: 176
+    collection: block_tabs
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "177":
+    id: 177
+    collection: block_tabs
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "178":
+    id: 178
+    collection: block_tabs
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "179":
+    id: 179
+    collection: block_tabs_card
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "180":
+    id: 180
+    collection: block_tabs_card
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "181":
+    id: 181
+    collection: block_tabs_card
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "182":
+    id: 182
+    collection: block_tabs_files
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "183":
+    id: 183
+    collection: block_tabs_files
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "184":
+    id: 184
+    collection: block_tabs_files
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "185":
+    id: 185
+    collection: block_tabs_files_files
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "186":
+    id: 186
+    collection: block_tabs_files_files
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "187":
+    id: 187
+    collection: block_tabs_files_files
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "188":
+    id: 188
+    collection: block_tabs_group
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "189":
+    id: 189
+    collection: block_tabs_group
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "190":
+    id: 190
+    collection: block_tabs_group
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "191":
+    id: 191
+    collection: block_tabs_group_blocks
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "192":
+    id: 192
+    collection: block_tabs_group_blocks
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "193":
+    id: 193
+    collection: block_tabs_group_blocks
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "194":
+    id: 194
+    collection: block_tabs_links
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "195":
+    id: 195
+    collection: block_tabs_links
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "196":
+    id: 196
+    collection: block_tabs_links
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "197":
+    id: 197
+    collection: block_tabs_links_labeled_link
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "198":
+    id: 198
+    collection: block_tabs_links_labeled_link
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "199":
+    id: 199
+    collection: block_tabs_links_labeled_link
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "200":
+    id: 200
+    collection: block_tabs_text
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "201":
+    id: 201
+    collection: block_tabs_text
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "202":
+    id: 202
+    collection: block_tabs_text
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "203":
+    id: 203
+    collection: block_text_cards
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "204":
+    id: 204
+    collection: block_text_cards
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "205":
+    id: 205
+    collection: block_text_cards
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "206":
+    id: 206
+    collection: block_text_cards_button
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "207":
+    id: 207
+    collection: block_text_cards_button
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "208":
+    id: 208
+    collection: block_text_cards_button
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "209":
+    id: 209
+    collection: block_text_cards_item
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "210":
+    id: 210
+    collection: block_text_cards_item
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "211":
+    id: 211
+    collection: block_text_cards_item
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "212":
+    id: 212
+    collection: button
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "213":
+    id: 213
+    collection: button
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "214":
+    id: 214
+    collection: button
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "215":
+    id: 215
+    collection: directus_files
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "216":
+    id: 216
+    collection: directus_files
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "217":
+    id: 217
+    collection: directus_files
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "218":
+    id: 218
+    collection: labeled_link
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "219":
+    id: 219
+    collection: labeled_link
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "220":
+    id: 220
+    collection: labeled_link
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "221":
+    id: 221
+    collection: link_with_icon
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "222":
+    id: 222
+    collection: link_with_icon
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "223":
+    id: 223
+    collection: link_with_icon
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "224":
+    id: 224
+    collection: navigation_item_level1
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "225":
+    id: 225
+    collection: navigation_item_level1
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "226":
+    id: 226
+    collection: navigation_item_level1
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "227":
+    id: 227
+    collection: navigation_item_level2
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "228":
+    id: 228
+    collection: navigation_item_level2
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "229":
+    id: 229
+    collection: navigation_item_level2
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "230":
+    id: 230
+    collection: navigation_item_level3
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "231":
+    id: 231
+    collection: navigation_item_level3
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "232":
+    id: 232
+    collection: navigation_item_level3
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "233":
+    id: 233
+    collection: navigation_item_level3_labeled_link
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "234":
+    id: 234
+    collection: navigation_item_level3_labeled_link
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "235":
+    id: 235
+    collection: navigation_item_level3_labeled_link
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "236":
+    id: 236
+    collection: pages
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "237":
+    id: 237
+    collection: pages
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "238":
+    id: 238
+    collection: pages
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "239":
+    id: 239
+    collection: pages_translations
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "240":
+    id: 240
+    collection: pages_translations
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "241":
+    id: 241
+    collection: pages_translations
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "242":
+    id: 242
+    collection: pages_translations_blocks
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "243":
+    id: 243
+    collection: pages_translations_blocks
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "244":
+    id: 244
+    collection: pages_translations_blocks
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "245":
+    id: 245
+    collection: service_details
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "246":
+    id: 246
+    collection: service_details
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "247":
+    id: 247
+    collection: service_details
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "248":
+    id: 248
+    collection: service_details_translations
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "249":
+    id: 249
+    collection: service_details_translations
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "250":
+    id: 250
+    collection: service_details_translations
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "251":
+    id: 251
+    collection: social_link
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "252":
+    id: 252
+    collection: social_link
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "253":
+    id: 253
+    collection: social_link
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "254":
+    id: 254
+    collection: languages
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "255":
+    id: 255
+    collection: settings
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "256":
+    id: 256
+    collection: settings
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "257":
+    id: 257
+    collection: settings
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "258":
+    id: 258
+    collection: settings_footer_translations
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "259":
+    id: 259
+    collection: settings_footer_translations
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "260":
+    id: 260
+    collection: settings_footer_translations
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "261":
+    id: 261
+    collection: settings_footer_translations_link_with_icon
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "262":
+    id: 262
+    collection: settings_footer_translations_link_with_icon
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "263":
+    id: 263
+    collection: settings_footer_translations_link_with_icon
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "264":
+    id: 264
+    collection: settings_footer_translations_link_with_icon_1
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "265":
+    id: 265
+    collection: settings_footer_translations_link_with_icon_1
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "266":
+    id: 266
+    collection: settings_footer_translations_link_with_icon_1
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "267":
+    id: 267
+    collection: settings_footer_translations_link_with_icon_2
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "268":
+    id: 268
+    collection: settings_footer_translations_link_with_icon_2
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "269":
+    id: 269
+    collection: settings_footer_translations_link_with_icon_2
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "270":
+    id: 270
+    collection: settings_footer_translations_link_with_icon_3
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "271":
+    id: 271
+    collection: settings_footer_translations_link_with_icon_3
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "272":
+    id: 272
+    collection: settings_footer_translations_link_with_icon_3
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "273":
+    id: 273
+    collection: settings_header_translations
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "274":
+    id: 274
+    collection: settings_header_translations
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "275":
+    id: 275
+    collection: settings_header_translations
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "276":
+    id: 276
+    collection: settings_header_translations_link_with_icon
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "277":
+    id: 277
+    collection: settings_header_translations_link_with_icon
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "278":
+    id: 278
+    collection: settings_header_translations_link_with_icon
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "279":
+    id: 279
+    collection: settings_seo_translations
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "280":
+    id: 280
+    collection: settings_seo_translations
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "281":
+    id: 281
+    collection: settings_seo_translations
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "282":
+    id: 282
+    collection: settings_social_link
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "283":
+    id: 283
+    collection: settings_social_link
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "284":
+    id: 284
+    collection: settings_social_link
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "285":
+    id: 285
+    collection: revalidation_log
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "286":
+    id: 286
+    collection: ai_prompts
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "287":
+    id: 287
+    collection: ai_prompts
+    action: create
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+  "288":
+    id: 288
+    collection: ai_prompts
+    action: update
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545

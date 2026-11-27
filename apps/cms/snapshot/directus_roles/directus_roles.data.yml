@@ -1,4 +1,10 @@
 data:
+  3b0cb174-119f-4f04-9dd5-eb93a5a92688:
+    id: 3b0cb174-119f-4f04-9dd5-eb93a5a92688
+    name: MCP
+    icon: supervised_user_circle
+    description: null
+    parent: null
   fceb9eba-1bbd-4240-b137-50c7881501a3:
     id: fceb9eba-1bbd-4240-b137-50c7881501a3
     name: Administrator

@@ -111,9 +111,9 @@ data:
     public_registration_email_filter: null
     visual_editor_urls: null
     project_id: 01a20da2-6c44-7248-8630-d115fb9f47ab
-    mcp_enabled: false
+    mcp_enabled: true
     mcp_allow_deletes: false
-    mcp_prompts_collection: null
+    mcp_prompts_collection: ai_prompts
     mcp_system_prompt_enabled: true
     mcp_system_prompt: null
     project_owner: null

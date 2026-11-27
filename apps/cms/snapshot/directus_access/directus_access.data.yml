@@ -1,4 +1,10 @@
 data:
+  1cf583bd-6247-40dd-b2e4-c2863339d896:
+    id: 1cf583bd-6247-40dd-b2e4-c2863339d896
+    role: 3b0cb174-119f-4f04-9dd5-eb93a5a92688
+    user: null
+    policy: 9604d872-a1c0-4f46-8a6e-47948f11e545
+    sort: 1
   cce4c014-827d-48bb-b647-fd819a6b27e3:
     id: cce4c014-827d-48bb-b647-fd819a6b27e3
     role: fceb9eba-1bbd-4240-b137-50c7881501a3

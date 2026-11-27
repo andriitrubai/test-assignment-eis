@@ -93,6 +93,10 @@ pass: admin
 
 Change them with `DIRECTUS_ADMIN_EMAIL` and `DIRECTUS_ADMIN_PASSWORD` in `.env` before the first start.
 
+### Directus MCP
+
+Connect a client to `${DIRECTUS_PUBLIC_URL}/mcp?access_token=PN5TgdqHzUG7oeWJSXi1Ed3yxiPbB-Ir`. The token belongs to the seeded MCP user.
+
 ## Repository structure
 
 The tree shows the key parts of the system only.

@@ -1,0 +1,35 @@
+data:
+  7c2a1e40-6b58-4d1a-9f3e-2a8c5d0b1e74:
+    id: 7c2a1e40-6b58-4d1a-9f3e-2a8c5d0b1e74
+    sort: 1
+    date_created: "2026-11-27T12:51:00.000Z"
+    user_created: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    date_updated: "2026-11-27T12:51:00.000Z"
+    user_updated: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    name: review-page
+    status: published
+    description: Read one page and report missing titles, slugs, and empty required block fields. Do not change the page.
+    system_prompt: |
+      You work in this Directus project. Read the page and its translations before you answer. Report only what is missing or empty. Do not create, update, or delete items. Do not change settings or the data model. Do not invent titles, slugs, links, or translations.
+    messages:
+      - role: user
+        text: Review the page {{page}}. List translations that have no title or slug, and blocks that have an empty required field.
+      - role: assistant
+        text: I will read that page and its translations first, then list only the gaps. I will not change anything.
+  3e9b6f12-8a44-4c70-b1d5-6f0c2a9e4d18:
+    id: 3e9b6f12-8a44-4c70-b1d5-6f0c2a9e4d18
+    sort: 2
+    date_created: "2026-11-27T12:51:00.000Z"
+    user_created: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    date_updated: "2026-11-27T12:51:00.000Z"
+    user_updated: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
+    name: draft-page-copy
+    status: published
+    description: Draft a title, slug, and short introduction for one locale of a page. Save only after the user agrees.
+    system_prompt: |
+      You draft copy for one locale of one page. Write Estonian when the locale is et, and English when it is en. Do not fill the other locale unless asked. A slug has no leading or trailing slash. Do not invent facts or links. Show the draft and wait for approval before saving.
+    messages:
+      - role: user
+        text: Draft a title, slug, and short introduction for the {{locale}} translation of {{page}}. The page is about {{topic}}.
+      - role: assistant
+        text: I will propose a title, a slug, and a short introduction in that locale, and I will not save them until you agree.

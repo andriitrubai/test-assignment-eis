@@ -1,0 +1,160 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "26314:52763",
+    "name": "✅ Cards"
+  },
+  "component": {
+    "id": "31595:57295",
+    "name": "Card - horizontal",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-27T12:30:23.832Z",
+  "scale": 2,
+  "properties": {
+    "mobileTablet": {
+      "figma": "Mobile/Tablet",
+      "options": {
+        "False": "false",
+        "True": "true"
+      }
+    },
+    "state": {
+      "figma": "State",
+      "options": {
+        "Default": "default",
+        "Hover": "hover",
+        "Blur": "blur"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "31595:57296",
+      "name": "Mobile/Tablet=False, State=Default",
+      "props": {
+        "mobileTablet": "false",
+        "state": "default"
+      },
+      "file": "31595-57296.png",
+      "width": 608,
+      "height": 204,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 608,
+        "height": 204
+      },
+      "image": {
+        "width": 1216,
+        "height": 408
+      }
+    },
+    {
+      "id": "31595:57303",
+      "name": "Mobile/Tablet=False, State=Blur",
+      "props": {
+        "mobileTablet": "false",
+        "state": "blur"
+      },
+      "file": "31595-57303.png",
+      "width": 608,
+      "height": 204,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 608,
+        "height": 204
+      },
+      "image": {
+        "width": 1216,
+        "height": 408
+      }
+    },
+    {
+      "id": "31595:57311",
+      "name": "Mobile/Tablet=False, State=Hover",
+      "props": {
+        "mobileTablet": "false",
+        "state": "hover"
+      },
+      "file": "31595-57311.png",
+      "width": 608,
+      "height": 204,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 608,
+        "height": 204
+      },
+      "image": {
+        "width": 1216,
+        "height": 408
+      }
+    },
+    {
+      "id": "31595:57318",
+      "name": "Mobile/Tablet=True, State=Default",
+      "props": {
+        "mobileTablet": "true",
+        "state": "default"
+      },
+      "file": "31595-57318.png",
+      "width": 343,
+      "height": 350,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 343,
+        "height": 350
+      },
+      "image": {
+        "width": 686,
+        "height": 700
+      }
+    },
+    {
+      "id": "31595:57325",
+      "name": "Mobile/Tablet=True, State=Hover",
+      "props": {
+        "mobileTablet": "true",
+        "state": "hover"
+      },
+      "file": "31595-57325.png",
+      "width": 343,
+      "height": 350,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 343,
+        "height": 350
+      },
+      "image": {
+        "width": 686,
+        "height": 700
+      }
+    },
+    {
+      "id": "31595:57332",
+      "name": "Mobile/Tablet=True, State=Blur",
+      "props": {
+        "mobileTablet": "true",
+        "state": "blur"
+      },
+      "file": "31595-57332.png",
+      "width": 343,
+      "height": 350,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 343,
+        "height": 350
+      },
+      "image": {
+        "width": 686,
+        "height": 700
+      }
+    }
+  ]
+}

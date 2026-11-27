@@ -1,0 +1,1 @@
+export { CardHorizontal } from "./namespace";

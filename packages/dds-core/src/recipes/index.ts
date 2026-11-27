@@ -2,6 +2,7 @@ import { aspectRatio } from "./aspect-ratio";
 import { backgroundPattern } from "./background-pattern";
 import { button } from "./button";
 import { cardActionCue } from "./card-action-cue";
+import { cardHorizontal } from "./card-horizontal";
 import { cardMinimal } from "./card-minimal";
 import { container } from "./container";
 import { footer } from "./footer";
@@ -48,6 +49,7 @@ export const recipes = {
 export const slotRecipes = {
   backgroundPattern,
   button,
+  cardHorizontal,
   cardMinimal,
   footer,
   highlight,

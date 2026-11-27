@@ -107,13 +107,13 @@ describe("toBlocks", () => {
           title: "Viime ühiselt sinu eesmärgid ellu",
           items: [
             {
-              title: "Kasvada\u2028ettevõttena",
+              title: "Kasvada\nettevõttena",
               description: "Leia rahastust, eksperdinõu ja praktilist tuge oma ettevõtte kasvatamiseks.",
               image: { src: "/api/assets/0ef75a68-a3d7-4b92-bfc5-cc859eaabe00", width: 1122, height: 1402 },
               link: null,
             },
             {
-              title: "Laieneda\u2028uutele turgudele",
+              title: "Laieneda\nuutele turgudele",
               description: "Avasta ekspordivõimalusi ja loo kontakte rahvusvahelistel turgudel.",
               image: { src: "/api/assets/9ae5e392-8c7d-4644-a243-6522cffcb8f9", width: 1122, height: 1402 },
               link: null,

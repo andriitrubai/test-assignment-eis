@@ -40,4 +40,4 @@ data:
     description: Different countries our clients export to
     sort: 3
     block_list_image_id: 2
-    icon: Icon.Globe
+    icon: Pictogram.World1

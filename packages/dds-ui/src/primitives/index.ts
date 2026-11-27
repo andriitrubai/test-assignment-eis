@@ -4,6 +4,7 @@ export * from "./card-horizontal";
 export * from "./card-minimal";
 export * from "./highlight";
 export * from "./input";
+export * from "./keywords";
 export * from "./rich-text";
 export * from "./separator";
 export * from "./skip-link";

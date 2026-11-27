@@ -11,6 +11,7 @@ import { highlight } from "./highlight";
 import { gridItem } from "./grid-item";
 import { icon } from "./icon";
 import { input } from "./input";
+import { keywords } from "./keywords";
 import { navbar } from "./navbar";
 import { navbarLanguageSelector } from "./navbar-language-selector";
 import { navbarMegamenu } from "./navbar-megamenu";
@@ -37,6 +38,7 @@ export const recipes = {
   grid,
   gridItem,
   icon,
+  keywords,
   pageGrid,
   section,
   skipLink,

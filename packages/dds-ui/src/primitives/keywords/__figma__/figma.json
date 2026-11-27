@@ -1,0 +1,66 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "31111:22273",
+    "name": "✅ Tag"
+  },
+  "component": {
+    "id": "31379:2389",
+    "name": "Keywords",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-27T14:07:48.837Z",
+  "scale": 2,
+  "properties": {
+    "wrapOnTheSecondRow": {
+      "figma": "Wrap on the second row",
+      "options": {
+        "True": "true",
+        "False": "false"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "31112:50535",
+      "name": "Wrap on the second row=True",
+      "props": {
+        "wrapOnTheSecondRow": "true"
+      },
+      "file": "31112-50535.png",
+      "width": 324,
+      "height": 24,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 324,
+        "height": 24
+      },
+      "image": {
+        "width": 648,
+        "height": 48
+      }
+    },
+    {
+      "id": "31379:2404",
+      "name": "Wrap on the second row=False",
+      "props": {
+        "wrapOnTheSecondRow": "false"
+      },
+      "file": "31379-2404.png",
+      "width": 324,
+      "height": 24,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 324,
+        "height": 24
+      },
+      "image": {
+        "width": 648,
+        "height": 48
+      }
+    }
+  ]
+}

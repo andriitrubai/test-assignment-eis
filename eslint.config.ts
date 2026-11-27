@@ -43,6 +43,7 @@ export default [
                 "type:fonts",
                 "type:utils",
                 "type:storybook-utils",
+                "type:test-utils",
               ],
             },
             {
@@ -53,6 +54,7 @@ export default [
                 "type:fonts",
                 "type:utils",
                 "type:storybook-utils",
+                "type:test-utils",
               ],
             },
             {
@@ -63,6 +65,7 @@ export default [
             { sourceTag: "type:fonts", onlyDependOnLibsWithTags: [] },
             { sourceTag: "type:utils", onlyDependOnLibsWithTags: [] },
             { sourceTag: "type:storybook-utils", onlyDependOnLibsWithTags: [] },
+            { sourceTag: "type:test-utils", onlyDependOnLibsWithTags: ["type:storybook-utils"] },
             { sourceTag: "type:storybook-host", onlyDependOnLibsWithTags: [] },
             { sourceTag: "type:cms", onlyDependOnLibsWithTags: ["type:cms-common"] },
             { sourceTag: "type:cms-common", onlyDependOnLibsWithTags: [] },

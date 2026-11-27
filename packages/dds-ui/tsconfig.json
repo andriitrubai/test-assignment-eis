@@ -36,6 +36,9 @@
       "path": "../storybook-utils"
     },
     {
+      "path": "../figma-testing"
+    },
+    {
       "path": "../dds-branding"
     }
   ]

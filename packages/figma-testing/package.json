@@ -1,0 +1,30 @@
+{
+  "name": "@eis/figma-testing",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./node": "./src/node.ts",
+    "./storybook": "./src/storybook.ts"
+  },
+  "peerDependencies": {
+    "vitest": "^5.0.0"
+  },
+  "dependencies": {
+    "@eis/storybook-utils": "workspace:*",
+    "pixelmatch": "catalog:",
+    "pngjs": "catalog:"
+  },
+  "devDependencies": {
+    "@types/pngjs": "catalog:",
+    "@vitest/browser-playwright": "catalog:",
+    "vitest": "catalog:"
+  },
+  "nx": {
+    "tags": [
+      "type:test-utils"
+    ]
+  }
+}

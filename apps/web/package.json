@@ -27,6 +27,7 @@
     "zod": "catalog:"
   },
   "devDependencies": {
+    "@eis/figma-testing": "workspace:*",
     "@eis/storybook-utils": "workspace:*",
     "@graphql-codegen/cli": "catalog:",
     "@graphql-codegen/typed-document-node": "catalog:",
@@ -35,6 +36,7 @@
     "@pandacss/postcss": "catalog:",
     "@pandacss/vite": "catalog:",
     "@storybook/addon-a11y": "catalog:",
+    "@storybook/addon-designs": "catalog:",
     "@storybook/addon-docs": "catalog:",
     "@storybook/addon-mcp": "catalog:",
     "@storybook/addon-vitest": "catalog:",
@@ -124,6 +126,16 @@
         }
       },
       "test": {
+        "dependsOn": [
+          "codegen",
+          "^lib"
+        ]
+      },
+      "test:figma": {
+        "command": "vitest run -c vitest.figma.config.ts",
+        "options": {
+          "cwd": "{projectRoot}"
+        },
         "dependsOn": [
           "codegen",
           "^lib"

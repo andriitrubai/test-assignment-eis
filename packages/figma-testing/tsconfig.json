@@ -1,0 +1,16 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "out-tsc",
+    "tsBuildInfoFile": "out-tsc/tsconfig.tsbuildinfo",
+    "allowImportingTsExtensions": true,
+    "lib": ["es2022", "dom", "dom.iterable"],
+    "types": ["node", "@vitest/browser-playwright"]
+  },
+  "include": ["src/**/*.ts"],
+  "references": [
+    {
+      "path": "../storybook-utils"
+    }
+  ]
+}

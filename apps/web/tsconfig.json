@@ -34,6 +34,9 @@
     "panda.config.ts",
     "eslint.config.ts",
     ".storybook/**/*.ts",
+    "test/**/*.ts",
+    "test/**/*.tsx",
+    "vitest.figma.config.ts",
     "panda.storybook.config.ts",
     "postcss.config.ts"
   ],
@@ -56,6 +59,9 @@
     },
     {
       "path": "../../packages/storybook-utils"
+    },
+    {
+      "path": "../../packages/figma-testing"
     }
   ]
 }

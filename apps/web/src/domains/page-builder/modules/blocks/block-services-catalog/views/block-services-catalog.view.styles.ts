@@ -1,0 +1,77 @@
+import { css } from "@eis/dds-core/css";
+
+export const blockServicesCatalogViewStyles = {
+  root: css({ bg: "bg.main" }),
+  heading: css({ paddingInlineEnd: { base: "0", lg: "8" } }),
+  title: css({ maxWidth: "container.4xl", textWrap: "wrap" }),
+  lead: css({ maxWidth: "container.3xl" }),
+  layout: css({
+    display: "flex",
+    alignItems: "flex-start",
+    gap: "6",
+  }),
+  sidebar: css({
+    display: { base: "none", lg: "flex" },
+    flexDirection: "column",
+    gap: "8",
+    flexShrink: "0",
+    width: "container.sm",
+    padding: "6",
+    bg: "bg.surface",
+    borderWidth: "1",
+    borderStyle: "solid",
+    borderColor: "border.main",
+    borderRadius: "md",
+  }),
+  sidebarHeader: css({
+    display: "flex",
+    flexDirection: "column",
+    gap: "3",
+  }),
+  sidebarTitleRow: css({
+    display: "flex",
+    alignItems: "center",
+    justifyContent: "space-between",
+    gap: "4",
+  }),
+  filterGroups: css({
+    display: "flex",
+    flexDirection: "column",
+    gap: "8",
+  }),
+  filterGroup: css({
+    display: "flex",
+    flexDirection: "column",
+    gap: "2",
+  }),
+  results: css({
+    display: "flex",
+    flexDirection: "column",
+    gap: "6",
+    flex: "1",
+    minWidth: "0",
+    scrollMarginTop: "6",
+  }),
+  searchArea: css({
+    display: "flex",
+    flexDirection: "column",
+    gap: { base: "4", lg: "2" },
+  }),
+  searchDesktop: css({ display: { base: "none", lg: "flex" } }),
+  searchMobile: css({ display: { base: "flex", lg: "none" } }),
+  toolbar: css({
+    display: "flex",
+    alignItems: "center",
+    justifyContent: "space-between",
+    gap: "4",
+  }),
+  filterTrigger: css({ display: { base: "flex", lg: "none" } }),
+  content: css({
+    display: "flex",
+    flexDirection: "column",
+    alignItems: "center",
+    gap: "8",
+  }),
+  cards: css({ width: "[100%]", gap: { base: "3", xs: "4" } }),
+  pagination: css({ width: { base: "auto", lg: "[100%]" } }),
+};

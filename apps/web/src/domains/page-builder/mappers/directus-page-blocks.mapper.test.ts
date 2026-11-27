@@ -7,12 +7,16 @@ import { directusBlockCollections, toBlocks } from "./directus-page-blocks.mappe
 
 import { toBlockKey } from "../lib/block-key";
 
-import type { DirectusContentMapperContext } from "@/infra/directus";
-import type { DirectusPageBlock, DirectusPageBlocksResponse } from "../types/directus-page-blocks.types";
+import type {
+  DirectusBlockMapperContext,
+  DirectusPageBlock,
+  DirectusPageBlocksResponse,
+} from "../types/directus-page-blocks.types";
 
-const context: DirectusContentMapperContext = {
+const context: DirectusBlockMapperContext = {
   locale: "et",
   resolvePagePath: (pageId, locale) => (pageId === "6" ? `/${locale}-path-of-6` : null),
+  pageTrail: [],
 };
 
 const heroImage = { id: "f755613b-9954-4e3a-8580-aadad25713a7", width: 1122, height: 1402 };
@@ -72,6 +76,37 @@ const recordedSplitBanner: DirectusPageBlock = {
           icon_left: "Icon.Phone",
           icon_right: null,
           link: { type: "contact_us_popup", raw_url: null, page: null },
+        },
+      },
+    ],
+  },
+};
+
+const recordedCta: DirectusPageBlock = {
+  id: "12",
+  collection: "block_cta",
+  item: {
+    __typename: "block_cta",
+    title: "Vajad abi?",
+    content:
+      "<p>Ei leidnud sobivat teenust? V&otilde;ta meiega &uuml;hendust ja aitame leida sinu ettev&otilde;tte vajadustele sobiva lahenduse.</p>",
+    buttons: [
+      {
+        button_id: {
+          label: "Võta ühendust",
+          appearance: "secondary",
+          icon_left: null,
+          icon_right: null,
+          link: { type: "contact_us_popup", raw_url: null, page: null },
+        },
+      },
+      {
+        button_id: {
+          label: "627 9700",
+          appearance: "primary",
+          icon_left: "Icon.Phone",
+          icon_right: null,
+          link: { type: "phone", raw_url: "627 9700", page: null },
         },
       },
     ],
@@ -148,13 +183,44 @@ describe("toBlocks", () => {
     });
   });
 
+  it("maps the recorded cta", () => {
+    const [cta] = toBlocks(toResponse(recordedCta), context);
+
+    expect(cta).toEqual({
+      id: "12",
+      key: "block-cta",
+      data: {
+        title: "Vajad abi?",
+        content:
+          "<p>Ei leidnud sobivat teenust? V&otilde;ta meiega &uuml;hendust ja aitame leida sinu ettev&otilde;tte vajadustele sobiva lahenduse.</p>",
+        buttons: [
+          {
+            label: "Võta ühendust",
+            appearance: "secondary",
+            iconLeft: null,
+            iconRight: null,
+            link: { type: "action", action: "contact-popup" },
+          },
+          {
+            label: "627 9700",
+            appearance: "primary",
+            iconLeft: "Icon.Phone",
+            iconRight: null,
+            link: null,
+          },
+        ],
+      },
+    });
+  });
+
   it("gives data that the site registry accepts", () => {
-    const blocks = toBlocks(toResponse(recordedHero, recordedCardsGrid, recordedSplitBanner), context);
+    const blocks = toBlocks(toResponse(recordedHero, recordedCardsGrid, recordedSplitBanner, recordedCta), context);
 
     expect(blocks.map((block) => parseBlock(siteBlockRegistry, block).key)).toEqual([
       "block-hero",
       "block-cards-grid",
       "block-split-banner",
+      "block-cta",
     ]);
   });
 
@@ -293,6 +359,124 @@ describe("toBlocks", () => {
     expect(parseBlock(siteBlockRegistry, textCards as NonNullable<typeof textCards>).key).toBe("block-text-cards");
   });
 
+  it("maps the hero with numbers block with the page trail from the context", () => {
+    const [heroWithNumbers] = toBlocks(
+      toResponse({
+        id: "9",
+        collection: "block_hero_with_numbers",
+        item: {
+          __typename: "block_hero_with_numbers",
+          title: "Kasva ettevõttena",
+          content: "<p>Sea ambitsioonikaid eesmärke.</p>",
+          image: null,
+          buttons: [
+            {
+              button_id: {
+                label: "Leia sobiv teenus",
+                appearance: "primary",
+                icon_left: null,
+                icon_right: "Icon.ArrowDown",
+                link: null,
+              },
+            },
+          ],
+          items: [{ title: "215", description: "Uut toodet turule toodud." }, null],
+        },
+      }),
+      {
+        ...context,
+        pageTrail: [
+          { title: "Ettevõte Eestis", href: "/" },
+          { title: "Kasva ettevõttena", href: "/teenused" },
+        ],
+      },
+    );
+
+    expect(heroWithNumbers).toEqual({
+      id: "9",
+      key: "block-hero-with-numbers",
+      data: {
+        breadcrumbs: [
+          { title: "Ettevõte Eestis", href: "/" },
+          { title: "Kasva ettevõttena", href: "/teenused" },
+        ],
+        title: "Kasva ettevõttena",
+        content: "<p>Sea ambitsioonikaid eesmärke.</p>",
+        image: null,
+        buttons: [
+          {
+            label: "Leia sobiv teenus",
+            appearance: "primary",
+            iconLeft: null,
+            iconRight: "Icon.ArrowDown",
+            link: null,
+          },
+        ],
+        items: [{ title: "215", description: "Uut toodet turule toodud." }],
+      },
+    });
+    expect(parseBlock(siteBlockRegistry, heroWithNumbers as NonNullable<typeof heroWithNumbers>).key).toBe(
+      "block-hero-with-numbers",
+    );
+  });
+
+  it("maps the recorded cards grid 2 block with its items", () => {
+    const [cardsGrid2] = toBlocks(
+      toResponse({
+        id: "7",
+        collection: "block_cards_grid2",
+        item: {
+          __typename: "block_cards_grid2",
+          title: "Leia oma ettevõtte arengusuund.",
+          content: "<p>Vali valdkond v&otilde;i leia teenus.</p>",
+          columns_count: 4,
+          items: [
+            { title: "Digitaliseerimine", description: "Muuda oma ettevõte digitaalsemaks.", link: null },
+            {
+              title: "Finantseerimine",
+              description: "Leia ettevõttele sobiv rahastus.",
+              link: { type: "page", raw_url: null, page: { id: "6" } },
+            },
+            null,
+          ],
+        },
+      }),
+      context,
+    );
+
+    expect(cardsGrid2).toEqual({
+      id: "7",
+      key: "block-cards-grid2",
+      data: {
+        title: "Leia oma ettevõtte arengusuund.",
+        content: "<p>Vali valdkond v&otilde;i leia teenus.</p>",
+        columnsCount: 4,
+        items: [
+          { title: "Digitaliseerimine", description: "Muuda oma ettevõte digitaalsemaks.", link: null },
+          {
+            title: "Finantseerimine",
+            description: "Leia ettevõttele sobiv rahastus.",
+            link: { type: "page", href: "/et-path-of-6" },
+          },
+        ],
+      },
+    });
+    expect(parseBlock(siteBlockRegistry, cardsGrid2 as NonNullable<typeof cardsGrid2>).key).toBe("block-cards-grid2");
+  });
+
+  it("maps a cards grid 2 block without a column count to three columns", () => {
+    const [cardsGrid2] = toBlocks(
+      toResponse({
+        id: "8",
+        collection: "block_cards_grid2",
+        item: { __typename: "block_cards_grid2", title: "Goals", content: null, columns_count: null, items: null },
+      }),
+      context,
+    );
+
+    expect(cardsGrid2?.data).toEqual({ title: "Goals", content: null, columnsCount: 3, items: [] });
+  });
+
   it("maps a link with no target to no link", () => {
     const [cards] = toBlocks(
       toResponse({
@@ -300,7 +484,7 @@ describe("toBlocks", () => {
         collection: "block_cards_grid",
         item: {
           __typename: "block_cards_grid",
-          title: null,
+          title: "Goals",
           items: [
             { title: "A", description: "a", image: null, link: { type: "page", raw_url: null, page: { id: "404" } } },
             { title: "B", description: "b", image: null, link: { type: "page", raw_url: null, page: null } },
@@ -315,7 +499,7 @@ describe("toBlocks", () => {
     );
 
     expect(cards?.data).toEqual({
-      title: null,
+      title: "Goals",
       items: ["A", "B", "C", "D", "E"].map((title) => ({
         title,
         description: title.toLowerCase(),
@@ -405,7 +589,7 @@ describe("toBlocks", () => {
   it("skips a block without a mapper, a junction without an item and an empty junction", () => {
     const blocks = toBlocks(
       toResponse(
-        { id: "4", collection: "block_faq", item: { __typename: "block_faq" } },
+        { id: "4", collection: "block_tabs", item: { __typename: "block_tabs" } },
         { id: "5", collection: "block_hero", item: null },
         null as never,
         recordedHero,

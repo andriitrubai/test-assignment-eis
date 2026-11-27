@@ -1,0 +1,96 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "39463:18088",
+    "name": "✅ Assets"
+  },
+  "component": {
+    "id": "42826:12803",
+    "name": "Empty state + message",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-27T14:08:44.337Z",
+  "scale": 2,
+  "properties": {
+    "compact": {
+      "figma": "compact",
+      "options": {
+        "false": "false",
+        "true": "true"
+      }
+    },
+    "style": {
+      "figma": "Style",
+      "options": {
+        "Expressive": "expressive",
+        "Minimal": "minimal"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "39463:69694",
+      "name": "compact=false, Style=Expressive",
+      "props": {
+        "compact": "false",
+        "style": "expressive"
+      },
+      "file": "39463-69694.png",
+      "width": 368,
+      "height": 258,
+      "render": {
+        "x": -16,
+        "y": -16,
+        "width": 384,
+        "height": 275
+      },
+      "image": {
+        "width": 768,
+        "height": 550
+      }
+    },
+    {
+      "id": "42826:17294",
+      "name": "compact=true, Style=Expressive",
+      "props": {
+        "compact": "true",
+        "style": "expressive"
+      },
+      "file": "42826-17294.png",
+      "width": 368,
+      "height": 190,
+      "render": {
+        "x": -51,
+        "y": -16,
+        "width": 419,
+        "height": 241
+      },
+      "image": {
+        "width": 838,
+        "height": 482
+      }
+    },
+    {
+      "id": "42826:18113",
+      "name": "compact=true, Style=Minimal",
+      "props": {
+        "compact": "true",
+        "style": "minimal"
+      },
+      "file": "42826-18113.png",
+      "width": 368,
+      "height": 138,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 368,
+        "height": 138
+      },
+      "image": {
+        "width": 736,
+        "height": 276
+      }
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import type { PageCrumb } from "../models/page.model";
 import type { DirectusContentMapperContext } from "@/infra/directus";
 import type {
   BlockCardsGridFragment,
@@ -5,7 +6,12 @@ import type {
   BlockSplitBannerFragment,
   BlockTextCardsFragment,
   BlockListImageFragment,
+  BlockHeroWithNumbersFragment,
+  BlockServicesCatalogFragment,
+  BlockCardsGrid2Fragment,
+  BlockCtaFragment,
   PageBlocksQuery,
+  ServicesCatalogQuery,
 } from "@/infra/directus/generated/graphql";
 
 export type DirectusPageBlocksResponse = PageBlocksQuery;
@@ -23,5 +29,16 @@ export type DirectusBlockCardsGrid = BlockCardsGridFragment;
 export type DirectusBlockSplitBanner = BlockSplitBannerFragment;
 export type DirectusBlockTextCards = BlockTextCardsFragment;
 export type DirectusBlockListImage = BlockListImageFragment;
+export type DirectusBlockHeroWithNumbers = BlockHeroWithNumbersFragment;
+export type DirectusBlockCardsGrid2 = BlockCardsGrid2Fragment;
+export type DirectusBlockCta = BlockCtaFragment;
 
-export type DirectusBlockMapper<TItem> = (item: TItem, context: DirectusContentMapperContext) => unknown;
+export type DirectusBlockServicesCatalog = BlockServicesCatalogFragment;
+
+export type DirectusServicesCatalogResponse = ServicesCatalogQuery;
+
+export type DirectusBlockMapperContext = DirectusContentMapperContext & {
+  pageTrail: readonly PageCrumb[];
+};
+
+export type DirectusBlockMapper<TItem> = (item: TItem, context: DirectusBlockMapperContext) => unknown;

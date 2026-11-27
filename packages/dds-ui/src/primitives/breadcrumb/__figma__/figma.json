@@ -1,0 +1,96 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "23:1004",
+    "name": "✅ Breadcrumb"
+  },
+  "component": {
+    "id": "109:947",
+    "name": "Breadcrumb",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-27T14:04:20.494Z",
+  "scale": 2,
+  "properties": {
+    "mobile": {
+      "figma": "Mobile",
+      "options": {
+        "False": "false",
+        "True": "true"
+      }
+    },
+    "mobileStyle": {
+      "figma": "Mobile style",
+      "options": {
+        "Back-only": "back-only",
+        "Collapsed": "collapsed"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "109:946",
+      "name": "Mobile=False, Mobile style=Collapsed",
+      "props": {
+        "mobile": "false",
+        "mobileStyle": "collapsed"
+      },
+      "file": "109-946.png",
+      "width": 508,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 508,
+        "height": 20
+      },
+      "image": {
+        "width": 1016,
+        "height": 40
+      }
+    },
+    {
+      "id": "109:945",
+      "name": "Mobile=True, Mobile style=Back-only",
+      "props": {
+        "mobile": "true",
+        "mobileStyle": "back-only"
+      },
+      "file": "109-945.png",
+      "width": 256,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 256,
+        "height": 20
+      },
+      "image": {
+        "width": 512,
+        "height": 40
+      }
+    },
+    {
+      "id": "32745:48912",
+      "name": "Mobile=True, Mobile style=Collapsed",
+      "props": {
+        "mobile": "true",
+        "mobileStyle": "collapsed"
+      },
+      "file": "32745-48912.png",
+      "width": 256,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 256,
+        "height": 20
+      },
+      "image": {
+        "width": 512,
+        "height": 40
+      }
+    }
+  ]
+}

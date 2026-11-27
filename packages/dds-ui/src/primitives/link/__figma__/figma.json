@@ -1,0 +1,601 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "30333:41436",
+    "name": "✅ Link"
+  },
+  "component": {
+    "id": "30333:43659",
+    "name": "Link",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-27T14:06:36.153Z",
+  "scale": 2,
+  "properties": {
+    "state": {
+      "figma": "State",
+      "options": {
+        "Default": "default",
+        "Hover": "hover",
+        "Focus (keyboard only)": "focus-keyboard-only",
+        "Pressed": "pressed"
+      }
+    },
+    "icon": {
+      "figma": "Icon",
+      "options": {
+        "False": "false",
+        "True": "true"
+      }
+    },
+    "leftIconFront": {
+      "figma": "⬅️ icon front",
+      "options": {
+        "False": "false",
+        "True": "true"
+      }
+    },
+    "size": {
+      "figma": "Size",
+      "options": {
+        "md • 16px": "md-16px",
+        "sm • 14px": "sm-14px"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "30333:43660",
+      "name": "State=Default, Icon=True, ⬅️ icon front=False, Size=md • 16px",
+      "props": {
+        "state": "default",
+        "icon": "true",
+        "leftIconFront": "false",
+        "size": "md-16px"
+      },
+      "file": "30333-43660.png",
+      "width": 57,
+      "height": 24,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 57,
+        "height": 24
+      },
+      "image": {
+        "width": 114,
+        "height": 48
+      }
+    },
+    {
+      "id": "30333:43664",
+      "name": "State=Hover, Icon=True, ⬅️ icon front=False, Size=md • 16px",
+      "props": {
+        "state": "hover",
+        "icon": "true",
+        "leftIconFront": "false",
+        "size": "md-16px"
+      },
+      "file": "30333-43664.png",
+      "width": 57,
+      "height": 24,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 57,
+        "height": 24
+      },
+      "image": {
+        "width": 114,
+        "height": 48
+      }
+    },
+    {
+      "id": "30333:43668",
+      "name": "State=Focus (keyboard only), Icon=True, ⬅️ icon front=False, Size=md • 16px",
+      "props": {
+        "state": "focus-keyboard-only",
+        "icon": "true",
+        "leftIconFront": "false",
+        "size": "md-16px"
+      },
+      "file": "30333-43668.png",
+      "width": 57,
+      "height": 24,
+      "render": {
+        "x": -4,
+        "y": -4,
+        "width": 65,
+        "height": 32
+      },
+      "image": {
+        "width": 130,
+        "height": 64
+      }
+    },
+    {
+      "id": "30333:43676",
+      "name": "State=Default, Icon=False, ⬅️ icon front=False, Size=md • 16px",
+      "props": {
+        "state": "default",
+        "icon": "false",
+        "leftIconFront": "false",
+        "size": "md-16px"
+      },
+      "file": "30333-43676.png",
+      "width": 35,
+      "height": 24,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 35,
+        "height": 24
+      },
+      "image": {
+        "width": 70,
+        "height": 48
+      }
+    },
+    {
+      "id": "30333:43679",
+      "name": "State=Hover, Icon=False, ⬅️ icon front=False, Size=md • 16px",
+      "props": {
+        "state": "hover",
+        "icon": "false",
+        "leftIconFront": "false",
+        "size": "md-16px"
+      },
+      "file": "30333-43679.png",
+      "width": 35,
+      "height": 24,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 35,
+        "height": 24
+      },
+      "image": {
+        "width": 70,
+        "height": 48
+      }
+    },
+    {
+      "id": "30333:43682",
+      "name": "State=Focus (keyboard only), Icon=False, ⬅️ icon front=False, Size=md • 16px",
+      "props": {
+        "state": "focus-keyboard-only",
+        "icon": "false",
+        "leftIconFront": "false",
+        "size": "md-16px"
+      },
+      "file": "30333-43682.png",
+      "width": 35,
+      "height": 24,
+      "render": {
+        "x": -4,
+        "y": -4,
+        "width": 43,
+        "height": 32
+      },
+      "image": {
+        "width": 86,
+        "height": 64
+      }
+    },
+    {
+      "id": "30333:43688",
+      "name": "State=Default, Icon=True, ⬅️ icon front=True, Size=md • 16px",
+      "props": {
+        "state": "default",
+        "icon": "true",
+        "leftIconFront": "true",
+        "size": "md-16px"
+      },
+      "file": "30333-43688.png",
+      "width": 57,
+      "height": 24,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 57,
+        "height": 24
+      },
+      "image": {
+        "width": 114,
+        "height": 48
+      }
+    },
+    {
+      "id": "30333:43692",
+      "name": "State=Hover, Icon=True, ⬅️ icon front=True, Size=md • 16px",
+      "props": {
+        "state": "hover",
+        "icon": "true",
+        "leftIconFront": "true",
+        "size": "md-16px"
+      },
+      "file": "30333-43692.png",
+      "width": 57,
+      "height": 24,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 57,
+        "height": 24
+      },
+      "image": {
+        "width": 114,
+        "height": 48
+      }
+    },
+    {
+      "id": "30333:43696",
+      "name": "State=Focus (keyboard only), Icon=True, ⬅️ icon front=True, Size=md • 16px",
+      "props": {
+        "state": "focus-keyboard-only",
+        "icon": "true",
+        "leftIconFront": "true",
+        "size": "md-16px"
+      },
+      "file": "30333-43696.png",
+      "width": 57,
+      "height": 24,
+      "render": {
+        "x": -4,
+        "y": -4,
+        "width": 65,
+        "height": 32
+      },
+      "image": {
+        "width": 130,
+        "height": 64
+      }
+    },
+    {
+      "id": "30333:43672",
+      "name": "State=Pressed, Icon=True, ⬅️ icon front=False, Size=md • 16px",
+      "props": {
+        "state": "pressed",
+        "icon": "true",
+        "leftIconFront": "false",
+        "size": "md-16px"
+      },
+      "file": "30333-43672.png",
+      "width": 57,
+      "height": 24,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 57,
+        "height": 24
+      },
+      "image": {
+        "width": 114,
+        "height": 48
+      }
+    },
+    {
+      "id": "30333:43700",
+      "name": "State=Pressed, Icon=True, ⬅️ icon front=True, Size=md • 16px",
+      "props": {
+        "state": "pressed",
+        "icon": "true",
+        "leftIconFront": "true",
+        "size": "md-16px"
+      },
+      "file": "30333-43700.png",
+      "width": 57,
+      "height": 24,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 57,
+        "height": 24
+      },
+      "image": {
+        "width": 114,
+        "height": 48
+      }
+    },
+    {
+      "id": "30333:43685",
+      "name": "State=Pressed, Icon=False, ⬅️ icon front=False, Size=md • 16px",
+      "props": {
+        "state": "pressed",
+        "icon": "false",
+        "leftIconFront": "false",
+        "size": "md-16px"
+      },
+      "file": "30333-43685.png",
+      "width": 35,
+      "height": 24,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 35,
+        "height": 24
+      },
+      "image": {
+        "width": 70,
+        "height": 48
+      }
+    },
+    {
+      "id": "30846:23185",
+      "name": "State=Default, Icon=True, ⬅️ icon front=False, Size=sm • 14px",
+      "props": {
+        "state": "default",
+        "icon": "true",
+        "leftIconFront": "false",
+        "size": "sm-14px"
+      },
+      "file": "30846-23185.png",
+      "width": 50,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 50,
+        "height": 20
+      },
+      "image": {
+        "width": 100,
+        "height": 40
+      }
+    },
+    {
+      "id": "30846:23189",
+      "name": "State=Hover, Icon=True, ⬅️ icon front=False, Size=sm • 14px",
+      "props": {
+        "state": "hover",
+        "icon": "true",
+        "leftIconFront": "false",
+        "size": "sm-14px"
+      },
+      "file": "30846-23189.png",
+      "width": 50,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 50,
+        "height": 20
+      },
+      "image": {
+        "width": 100,
+        "height": 40
+      }
+    },
+    {
+      "id": "30846:23193",
+      "name": "State=Focus (keyboard only), Icon=True, ⬅️ icon front=False, Size=sm • 14px",
+      "props": {
+        "state": "focus-keyboard-only",
+        "icon": "true",
+        "leftIconFront": "false",
+        "size": "sm-14px"
+      },
+      "file": "30846-23193.png",
+      "width": 50,
+      "height": 20,
+      "render": {
+        "x": -4,
+        "y": -4,
+        "width": 58,
+        "height": 28
+      },
+      "image": {
+        "width": 116,
+        "height": 56
+      }
+    },
+    {
+      "id": "30846:23197",
+      "name": "State=Default, Icon=False, ⬅️ icon front=False, Size=sm • 14px",
+      "props": {
+        "state": "default",
+        "icon": "false",
+        "leftIconFront": "false",
+        "size": "sm-14px"
+      },
+      "file": "30846-23197.png",
+      "width": 30,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 30,
+        "height": 20
+      },
+      "image": {
+        "width": 60,
+        "height": 40
+      }
+    },
+    {
+      "id": "30846:23200",
+      "name": "State=Hover, Icon=False, ⬅️ icon front=False, Size=sm • 14px",
+      "props": {
+        "state": "hover",
+        "icon": "false",
+        "leftIconFront": "false",
+        "size": "sm-14px"
+      },
+      "file": "30846-23200.png",
+      "width": 30,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 30,
+        "height": 20
+      },
+      "image": {
+        "width": 60,
+        "height": 40
+      }
+    },
+    {
+      "id": "30846:23203",
+      "name": "State=Focus (keyboard only), Icon=False, ⬅️ icon front=False, Size=sm • 14px",
+      "props": {
+        "state": "focus-keyboard-only",
+        "icon": "false",
+        "leftIconFront": "false",
+        "size": "sm-14px"
+      },
+      "file": "30846-23203.png",
+      "width": 30,
+      "height": 20,
+      "render": {
+        "x": -4,
+        "y": -4,
+        "width": 38,
+        "height": 28
+      },
+      "image": {
+        "width": 76,
+        "height": 56
+      }
+    },
+    {
+      "id": "30846:23206",
+      "name": "State=Default, Icon=True, ⬅️ icon front=True, Size=sm • 14px",
+      "props": {
+        "state": "default",
+        "icon": "true",
+        "leftIconFront": "true",
+        "size": "sm-14px"
+      },
+      "file": "30846-23206.png",
+      "width": 50,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 50,
+        "height": 20
+      },
+      "image": {
+        "width": 100,
+        "height": 40
+      }
+    },
+    {
+      "id": "30846:23210",
+      "name": "State=Hover, Icon=True, ⬅️ icon front=True, Size=sm • 14px",
+      "props": {
+        "state": "hover",
+        "icon": "true",
+        "leftIconFront": "true",
+        "size": "sm-14px"
+      },
+      "file": "30846-23210.png",
+      "width": 50,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 50,
+        "height": 20
+      },
+      "image": {
+        "width": 100,
+        "height": 40
+      }
+    },
+    {
+      "id": "30846:23214",
+      "name": "State=Focus (keyboard only), Icon=True, ⬅️ icon front=True, Size=sm • 14px",
+      "props": {
+        "state": "focus-keyboard-only",
+        "icon": "true",
+        "leftIconFront": "true",
+        "size": "sm-14px"
+      },
+      "file": "30846-23214.png",
+      "width": 50,
+      "height": 20,
+      "render": {
+        "x": -4,
+        "y": -4,
+        "width": 58,
+        "height": 28
+      },
+      "image": {
+        "width": 116,
+        "height": 56
+      }
+    },
+    {
+      "id": "30846:23218",
+      "name": "State=Pressed, Icon=True, ⬅️ icon front=False, Size=sm • 14px",
+      "props": {
+        "state": "pressed",
+        "icon": "true",
+        "leftIconFront": "false",
+        "size": "sm-14px"
+      },
+      "file": "30846-23218.png",
+      "width": 50,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 50,
+        "height": 20
+      },
+      "image": {
+        "width": 100,
+        "height": 40
+      }
+    },
+    {
+      "id": "30846:23222",
+      "name": "State=Pressed, Icon=True, ⬅️ icon front=True, Size=sm • 14px",
+      "props": {
+        "state": "pressed",
+        "icon": "true",
+        "leftIconFront": "true",
+        "size": "sm-14px"
+      },
+      "file": "30846-23222.png",
+      "width": 50,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 50,
+        "height": 20
+      },
+      "image": {
+        "width": 100,
+        "height": 40
+      }
+    },
+    {
+      "id": "30846:23226",
+      "name": "State=Pressed, Icon=False, ⬅️ icon front=False, Size=sm • 14px",
+      "props": {
+        "state": "pressed",
+        "icon": "false",
+        "leftIconFront": "false",
+        "size": "sm-14px"
+      },
+      "file": "30846-23226.png",
+      "width": 30,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 30,
+        "height": 20
+      },
+      "image": {
+        "width": 60,
+        "height": 40
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+fragment BlockCardsGrid2 on block_cards_grid2 {
+  title
+  content
+  columns_count
+  items(sort: ["sort"]) {
+    title
+    description
+    link {
+      ...ContentLink
+    }
+  }
+}

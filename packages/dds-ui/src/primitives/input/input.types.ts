@@ -21,6 +21,7 @@ export type InputSearchProps = {
   label?: ReactNode;
   placeholder?: string;
   submitLabel?: string;
+  hideSubmit?: boolean;
   clearLabel?: string;
   value?: string;
   defaultValue?: string;

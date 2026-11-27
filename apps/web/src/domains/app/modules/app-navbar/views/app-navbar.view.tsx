@@ -55,6 +55,7 @@ export const AppNavbarView = ({ logo, directions, topLinks, icons }: AppNavbarVi
               width={logo.width ?? logoHeight}
               height={logo.height ?? logoHeight}
               style={{ width: "auto", height: logoHeight }}
+              preload
               unoptimized
             />
           )}

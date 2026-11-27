@@ -4,7 +4,11 @@ import { expect, within } from "storybook/test";
 import { figmaDesign } from "@eis/storybook-utils";
 import figmaBlockquote from "./__figma__/blockquote/figma.json";
 import figmaBulletedList from "./__figma__/bulleted-list/figma.json";
+import figmaBulletedListGroup from "./__figma__/bulleted-list-group/figma.json";
+import figmaBulletedListItem from "./__figma__/bulleted-list-item/figma.json";
 import figmaLink from "./__figma__/link/figma.json";
+import figmaNumberedListGroup from "./__figma__/numbered-list-group/figma.json";
+import figmaNumberedListItem from "./__figma__/numbered-list-item/figma.json";
 import figmaOrderedList from "./__figma__/ordered-list/figma.json";
 import { RichText } from ".";
 
@@ -20,6 +24,7 @@ const meta = {
   argTypes: {
     preset: { control: "inline-radio", options: ["xl", "lg", "base", "sm"] },
     color: { control: "inline-radio", options: ["main", "muted"] },
+    lists: { control: "inline-radio", options: ["default", "group"] },
   },
 } satisfies Meta<typeof RichText.Root>;
 
@@ -110,6 +115,66 @@ export const OrderedList: Story = {
         <RichText.List component="ol">
           <RichText.ListItem>List item</RichText.ListItem>
           <RichText.ListItem>List item</RichText.ListItem>
+          <RichText.ListItem>List item</RichText.ListItem>
+        </RichText.List>
+      </RichText.Root>
+    </div>
+  ),
+};
+
+export const GroupBulletedList: Story = {
+  args: { lists: "group" },
+  parameters: { ...figmaDesign(figmaBulletedListGroup) },
+  render: (args) => (
+    <div style={frame(555)}>
+      <RichText.Root {...args}>
+        <RichText.List>
+          <RichText.ListItem>List item</RichText.ListItem>
+          <RichText.ListItem>List item</RichText.ListItem>
+          <RichText.ListItem>List item</RichText.ListItem>
+        </RichText.List>
+      </RichText.Root>
+    </div>
+  ),
+};
+
+export const GroupOrderedList: Story = {
+  args: { lists: "group" },
+  parameters: { ...figmaDesign(figmaNumberedListGroup) },
+  render: (args) => (
+    <div style={frame(555)}>
+      <RichText.Root {...args}>
+        <RichText.List component="ol">
+          <RichText.ListItem>List item</RichText.ListItem>
+          <RichText.ListItem>List item</RichText.ListItem>
+          <RichText.ListItem>List item</RichText.ListItem>
+        </RichText.List>
+      </RichText.Root>
+    </div>
+  ),
+};
+
+export const GroupBulletedListItem: Story = {
+  args: { lists: "group" },
+  parameters: { ...figmaDesign(figmaBulletedListItem) },
+  render: (args) => (
+    <div style={frame(522)}>
+      <RichText.Root {...args}>
+        <RichText.List>
+          <RichText.ListItem>List item</RichText.ListItem>
+        </RichText.List>
+      </RichText.Root>
+    </div>
+  ),
+};
+
+export const GroupOrderedListItem: Story = {
+  args: { lists: "group" },
+  parameters: { ...figmaDesign(figmaNumberedListItem) },
+  render: (args) => (
+    <div style={frame(522)}>
+      <RichText.Root {...args}>
+        <RichText.List component="ol">
           <RichText.ListItem>List item</RichText.ListItem>
         </RichText.List>
       </RichText.Root>

@@ -1,0 +1,36 @@
+fragment BlockContent on block_content {
+  title
+  items(sort: ["sort"]) {
+    id
+    item {
+      __typename
+      ... on block_content_item_rich {
+        content
+      }
+      ... on block_content_item_rich_collapsible {
+        title
+        content
+      }
+      ... on block_content_item_alert {
+        type
+        content
+      }
+    }
+  }
+  sidebar_items(sort: ["sort"]) {
+    id
+    item {
+      __typename
+      ... on block_content_sidebar_item_kv {
+        title
+        value
+      }
+      ... on block_content_sidebar_item_btn {
+        description
+        button {
+          ...ContentButton
+        }
+      }
+    }
+  }
+}

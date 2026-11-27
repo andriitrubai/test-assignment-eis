@@ -44,12 +44,16 @@ describe("toContentLink", () => {
     const links = [
       toContentLink({ type: "raw_url", raw_url: " https://eis.ee ", page: null }, context),
       toContentLink({ type: "page", raw_url: null, page: { id: "2" } }, context),
+      toContentLink({ type: "phone", raw_url: " +372 627 9700 ", page: null }, context),
+      toContentLink({ type: "email", raw_url: " info@eis.ee ", page: null }, context),
       toContentLink({ type: "contact_us_popup", raw_url: null, page: null }, context),
     ];
 
     expect(links).toEqual([
       { type: "url", href: "https://eis.ee" },
       { type: "page", href: "/services" },
+      { type: "phone", href: "tel:+3726279700" },
+      { type: "email", href: "mailto:info@eis.ee" },
       { type: "action", action: "contact-popup" },
     ]);
     expect(links.every((link) => contentLinkSchema.safeParse(link).success)).toBe(true);
@@ -70,6 +74,8 @@ describe("toContentLink", () => {
     { type: "raw_url", raw_url: null, page: null },
     { type: "page", raw_url: null, page: { id: "404" } },
     { type: "page", raw_url: "https://eis.ee", page: null },
+    { type: "phone", raw_url: "  ", page: null },
+    { type: "email", raw_url: null, page: null },
     { type: "service", raw_url: null, page: null },
     { type: null, raw_url: "https://eis.ee", page: null },
   ])("gives no link for %j", (link) => {

@@ -1,14 +1,19 @@
+import { accordion } from "./accordion";
+import { accordionIcon } from "./accordion-icon";
+import { alert } from "./alert";
 import { aspectRatio } from "./aspect-ratio";
 import { backgroundPattern } from "./background-pattern";
 import { breadcrumb } from "./breadcrumb";
 import { button } from "./button";
 import { cardActionCue } from "./card-action-cue";
+import { cardFile } from "./card-file";
 import { cardHorizontal } from "./card-horizontal";
 import { cardMinimal } from "./card-minimal";
 import { cardService } from "./card-service";
 import { checkbox } from "./checkbox";
 import { checkboxGroup } from "./checkbox-group";
 import { container } from "./container";
+import { detail } from "./detail";
 import { emptyState } from "./empty-state";
 import { emptyStateFiles } from "./empty-state-files";
 import { filterButton } from "./filter-button";
@@ -20,6 +25,7 @@ import { icon } from "./icon";
 import { input } from "./input";
 import { keywords } from "./keywords";
 import { link } from "./link";
+import { metaDot } from "./meta-dot";
 import { navbar } from "./navbar";
 import { navbarLanguageSelector } from "./navbar-language-selector";
 import { navbarMegamenu } from "./navbar-megamenu";
@@ -36,10 +42,13 @@ import { separator } from "./separator";
 import { sheet } from "./sheet";
 import { skipLink } from "./skip-link";
 import { stack } from "./stack";
+import { tabs } from "./tabs";
 import { tag } from "./tag";
+import { textarea } from "./textarea";
 import { typographyDisplay } from "./typography-display";
 import { typographyHeading } from "./typography-heading";
 import { typographyText } from "./typography-text";
+import { videoPlayer } from "./video-player";
 
 export const recipes = {
   aspectRatio,
@@ -59,14 +68,19 @@ export const recipes = {
 };
 
 export const slotRecipes = {
+  accordion,
+  accordionIcon,
+  alert,
   backgroundPattern,
   breadcrumb,
   button,
+  cardFile,
   cardHorizontal,
   cardMinimal,
   cardService,
   checkbox,
   checkboxGroup,
+  detail,
   emptyState,
   emptyStateFiles,
   filterButton,
@@ -74,6 +88,7 @@ export const slotRecipes = {
   highlight,
   input,
   link,
+  metaDot,
   navbar,
   navbarLanguageSelector,
   navbarMegamenu,
@@ -86,5 +101,8 @@ export const slotRecipes = {
   richText,
   separator,
   sheet,
+  tabs,
   tag,
+  textarea,
+  videoPlayer,
 };

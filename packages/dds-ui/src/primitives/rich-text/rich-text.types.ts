@@ -1,6 +1,6 @@
 import type { RichTextVariantProps } from "@eis/dds-core/recipes";
 
-export type RichTextRootProps = Pick<RichTextVariantProps, "preset" | "color">;
+export type RichTextRootProps = Pick<RichTextVariantProps, "preset" | "color" | "lists">;
 
 export type RichTextParagraphProps = Record<never, never>;
 

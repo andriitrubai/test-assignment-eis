@@ -14,6 +14,10 @@
     "breadcrumbLabel": "Breadcrumb",
     "breadcrumbExpand": "Show all breadcrumbs"
   },
+  "blockHeroService": {
+    "breadcrumbLabel": "Breadcrumb",
+    "breadcrumbExpand": "Show all breadcrumbs"
+  },
   "blockServicesCatalog": {
     "searchLabel": "Search services",
     "searchPlaceholder": "Enter a keyword",
@@ -51,5 +55,29 @@
     "paginationPrevious": "Previous",
     "paginationNext": "Next",
     "paginationPage": "Page {page}"
+  },
+  "blockAttachments": {
+    "showAll": "Show all documents ({count})",
+    "externalLink": "External link"
+  },
+  "blockContactForm": {
+    "name": "Name",
+    "email": "E-mail",
+    "phone": "Mobile phone number",
+    "companyName": "Company name",
+    "message": "Question",
+    "submit": "Send request",
+    "success": "Thank you! Your request has been sent.",
+    "failure": "The request could not be sent. Please try again later.",
+    "errors": {
+      "required": "Fill in this field.",
+      "tooLong": "The text is too long.",
+      "email": "Enter a valid e-mail address."
+    }
+  },
+  "blockTabs": {
+    "videoLink": "Video {index} · Watch on YouTube",
+    "playVideo": "Play video {index}",
+    "play": "Play video: {title}"
   }
 }

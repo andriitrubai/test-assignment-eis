@@ -1,0 +1,66 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "31135:59565",
+    "name": "✅ Accordion"
+  },
+  "component": {
+    "id": "35896:105650",
+    "name": "Expand/Collapse icon",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-27T17:40:52.292Z",
+  "scale": 2,
+  "properties": {
+    "open": {
+      "figma": "Open",
+      "options": {
+        "False": "false",
+        "True": "true"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "35896:105649",
+      "name": "Open=False",
+      "props": {
+        "open": "false"
+      },
+      "file": "35896-105649.png",
+      "width": 24,
+      "height": 24,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 24,
+        "height": 24
+      },
+      "image": {
+        "width": 48,
+        "height": 48
+      }
+    },
+    {
+      "id": "35896:105654",
+      "name": "Open=True",
+      "props": {
+        "open": "true"
+      },
+      "file": "35896-105654.png",
+      "width": 24,
+      "height": 24,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 24,
+        "height": 24
+      },
+      "image": {
+        "width": 48,
+        "height": 48
+      }
+    }
+  ]
+}

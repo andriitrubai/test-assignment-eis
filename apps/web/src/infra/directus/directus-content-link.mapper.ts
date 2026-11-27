@@ -13,6 +13,18 @@ export const toContentLink = (link: DirectusContentLink | null | undefined, cont
     return href === null ? null : { type: "url", href };
   }
 
+  if (link.type === "phone") {
+    const phone = toContentText(link.raw_url)?.replace(/\s+/g, "") ?? "";
+
+    return phone === "" ? null : { type: "phone", href: `tel:${phone}` };
+  }
+
+  if (link.type === "email") {
+    const email = toContentText(link.raw_url);
+
+    return email === null ? null : { type: "email", href: `mailto:${email}` };
+  }
+
   if (link.type === "page") {
     const href = link.page ? context.resolvePagePath(link.page.id, context.locale) : null;
 

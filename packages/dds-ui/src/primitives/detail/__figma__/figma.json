@@ -1,0 +1,108 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "30707:30692",
+    "name": "✅ Detail"
+  },
+  "component": {
+    "id": "30708:32827",
+    "name": "Detail",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-27T17:41:22.402Z",
+  "scale": 2,
+  "properties": {
+    "type": {
+      "figma": "Type",
+      "options": {
+        "Highlight": "highlight",
+        "Link": "link",
+        "Default": "default",
+        "Company": "company"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "30708:32828",
+      "name": "Type=Default",
+      "props": {
+        "type": "default"
+      },
+      "file": "30708-32828.png",
+      "width": 400,
+      "height": 60,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 400,
+        "height": 60
+      },
+      "image": {
+        "width": 800,
+        "height": 120
+      }
+    },
+    {
+      "id": "31304:47547",
+      "name": "Type=Company",
+      "props": {
+        "type": "company"
+      },
+      "file": "31304-47547.png",
+      "width": 400,
+      "height": 102,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 400,
+        "height": 102
+      },
+      "image": {
+        "width": 800,
+        "height": 204
+      }
+    },
+    {
+      "id": "30708:32833",
+      "name": "Type=Link",
+      "props": {
+        "type": "link"
+      },
+      "file": "30708-32833.png",
+      "width": 400,
+      "height": 56,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 400,
+        "height": 56
+      },
+      "image": {
+        "width": 800,
+        "height": 112
+      }
+    },
+    {
+      "id": "30708:32838",
+      "name": "Type=Highlight",
+      "props": {
+        "type": "highlight"
+      },
+      "file": "30708-32838.png",
+      "width": 400,
+      "height": 66,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 400,
+        "height": 66
+      },
+      "image": {
+        "width": 800,
+        "height": 132
+      }
+    }
+  ]
+}

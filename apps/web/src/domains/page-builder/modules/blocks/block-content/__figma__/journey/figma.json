@@ -1,0 +1,66 @@
+{
+  "fileKey": "YEm4hcNara0Z2Lhs0YHAZ2",
+  "fileName": "Directus Tender",
+  "page": {
+    "id": "17:31",
+    "name": "Design"
+  },
+  "component": {
+    "id": "675:37277",
+    "name": "block-content (duplicate with another settings)",
+    "type": "FRAME_GROUP"
+  },
+  "exportedAt": "2026-11-27T17:46:26.192Z",
+  "scale": 2,
+  "properties": {
+    "breakpoint": {
+      "figma": "Breakpoint",
+      "options": {
+        "desktop": "desktop",
+        "mobile": "mobile"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "675:37277",
+      "name": "Breakpoint=desktop",
+      "props": {
+        "breakpoint": "desktop"
+      },
+      "file": "675-37277.png",
+      "width": 1440,
+      "height": 1042,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 1042
+      },
+      "image": {
+        "width": 2880,
+        "height": 2084
+      }
+    },
+    {
+      "id": "675:37616",
+      "name": "Breakpoint=mobile",
+      "props": {
+        "breakpoint": "mobile"
+      },
+      "file": "675-37616.png",
+      "width": 393,
+      "height": 1070,
+      "render": {
+        "x": 1,
+        "y": 0,
+        "width": 390,
+        "height": 1070
+      },
+      "image": {
+        "width": 780,
+        "height": 2140
+      }
+    }
+  ]
+}

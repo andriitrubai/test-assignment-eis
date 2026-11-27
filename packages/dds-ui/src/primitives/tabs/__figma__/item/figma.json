@@ -1,0 +1,118 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "30429:88652",
+    "name": "✅ Tabs"
+  },
+  "component": {
+    "id": "30429:88273",
+    "name": "Tabs - pills - item",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-27T19:12:05.738Z",
+  "scale": 2,
+  "properties": {
+    "active": {
+      "figma": "Active",
+      "options": {
+        "True": "true",
+        "False": "false"
+      }
+    },
+    "state": {
+      "figma": "State",
+      "options": {
+        "Default": "default",
+        "Hover": "hover",
+        "Pressed": "pressed"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "30429:88394",
+      "name": "Active=False, State=Default",
+      "props": {
+        "active": "false",
+        "state": "default"
+      },
+      "file": "30429-88394.png",
+      "width": 73,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 73,
+        "height": 44
+      },
+      "image": {
+        "width": 146,
+        "height": 88
+      }
+    },
+    {
+      "id": "30429:88281",
+      "name": "Active=False, State=Hover",
+      "props": {
+        "active": "false",
+        "state": "hover"
+      },
+      "file": "30429-88281.png",
+      "width": 73,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 73,
+        "height": 44
+      },
+      "image": {
+        "width": 146,
+        "height": 88
+      }
+    },
+    {
+      "id": "30429:88338",
+      "name": "Active=False, State=Pressed",
+      "props": {
+        "active": "false",
+        "state": "pressed"
+      },
+      "file": "30429-88338.png",
+      "width": 73,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 73,
+        "height": 44
+      },
+      "image": {
+        "width": 146,
+        "height": 88
+      }
+    },
+    {
+      "id": "30429:88272",
+      "name": "Active=True, State=Default",
+      "props": {
+        "active": "true",
+        "state": "default"
+      },
+      "file": "30429-88272.png",
+      "width": 73,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 73,
+        "height": 44
+      },
+      "image": {
+        "width": 146,
+        "height": 88
+      }
+    }
+  ]
+}

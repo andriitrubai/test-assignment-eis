@@ -7,6 +7,12 @@ import { toBlockHeroWithNumbersData } from "../modules/blocks/block-hero-with-nu
 import { toBlockServicesCatalogData } from "../modules/blocks/block-services-catalog/directus/directus-block-services-catalog.mapper";
 import { toBlockCardsGrid2Data } from "../modules/blocks/block-cards-grid2/directus/directus-block-cards-grid2.mapper";
 import { toBlockCtaData } from "../modules/blocks/block-cta/directus/directus-block-cta.mapper";
+import { toBlockContentData } from "../modules/blocks/block-content/directus/directus-block-content.mapper";
+import { toBlockSplitContentData } from "../modules/blocks/block-split-content/directus/directus-block-split-content.mapper";
+import { toBlockHeroServiceData } from "../modules/blocks/block-hero-service/directus/directus-block-hero-service.mapper";
+import { toBlockAttachmentsData } from "../modules/blocks/block-attachments/directus/directus-block-attachments.mapper";
+import { toBlockContactFormData } from "../modules/blocks/block-contact-form/directus/directus-block-contact-form.mapper";
+import { toBlockTabsData } from "../modules/blocks/block-tabs/directus/directus-block-tabs.mapper";
 import { toBlockKey } from "../lib/block-key";
 
 import type { Block } from "../models/block.model";
@@ -34,6 +40,12 @@ const directusBlockMappers = {
   block_services_catalog: toBlockServicesCatalogData,
   block_cards_grid2: toBlockCardsGrid2Data,
   block_cta: toBlockCtaData,
+  block_content: toBlockContentData,
+  block_split_content: toBlockSplitContentData,
+  block_hero_service: toBlockHeroServiceData,
+  block_attachments: toBlockAttachmentsData,
+  block_contact_form: toBlockContactFormData,
+  block_tabs: toBlockTabsData,
 } satisfies DirectusBlockMappers;
 
 export const directusBlockCollections = Object.keys(directusBlockMappers);
@@ -50,8 +62,10 @@ const findMapper = (collection: string): DirectusBlockMapper<DirectusBlockItem> 
 
 export const toBlocks = (response: DirectusPageBlocksResponse, context: DirectusBlockMapperContext): Block[] => {
   const blocks: Block[] = [];
+  const translation = response.pages_translations[0];
+  const pageContext = { ...context, serviceDetails: translation?.pages_id?.service_details ?? null };
 
-  for (const junction of response.pages_translations[0]?.blocks ?? []) {
+  for (const junction of translation?.blocks ?? []) {
     const item = junction?.item;
     const mapper = item ? findMapper(item.__typename) : null;
 
@@ -59,7 +73,7 @@ export const toBlocks = (response: DirectusPageBlocksResponse, context: Directus
       continue;
     }
 
-    blocks.push({ id: junction.id, key: toBlockKey(item.__typename), data: mapper(item, context) });
+    blocks.push({ id: junction.id, key: toBlockKey(item.__typename), data: mapper(item, pageContext) });
   }
 
   return blocks;

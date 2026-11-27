@@ -1,5 +1,6 @@
 import "server-only";
 
+import { AppContactPopupProvider } from "../app-contact-popup";
 import { AppFooter } from "../app-footer/index.server";
 import { AppNavbar } from "../app-navbar/index.server";
 
@@ -17,11 +18,13 @@ type AppShellProps = {
 
 export const AppShell = ({ locale, resolvePagePath, children }: AppShellProps) => {
   return (
-    <AppShellView
-      navbar={<AppNavbar locale={locale} resolvePagePath={resolvePagePath} />}
-      footer={<AppFooter locale={locale} resolvePagePath={resolvePagePath} />}
-    >
-      {children}
-    </AppShellView>
+    <AppContactPopupProvider>
+      <AppShellView
+        navbar={<AppNavbar locale={locale} resolvePagePath={resolvePagePath} />}
+        footer={<AppFooter locale={locale} resolvePagePath={resolvePagePath} />}
+      >
+        {children}
+      </AppShellView>
+    </AppContactPopupProvider>
   );
 };

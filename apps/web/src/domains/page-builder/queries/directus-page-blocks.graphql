@@ -6,6 +6,12 @@ query PageBlocks($pageId: GraphQLStringOrFloat!, $language: String!, $collection
     }
     limit: 1
   ) {
+    pages_id {
+      service_details {
+        service_type
+        status
+      }
+    }
     blocks(filter: { collection: { _in: $collections } }, sort: ["sort"]) {
       id
       collection
@@ -37,6 +43,24 @@ query PageBlocks($pageId: GraphQLStringOrFloat!, $language: String!, $collection
         }
         ... on block_cta {
           ...BlockCta
+        }
+        ... on block_content {
+          ...BlockContent
+        }
+        ... on block_split_content {
+          ...BlockSplitContent
+        }
+        ... on block_hero_service {
+          ...BlockHeroService
+        }
+        ... on block_attachments {
+          ...BlockAttachments
+        }
+        ... on block_contact_form {
+          ...BlockContactForm
+        }
+        ... on block_tabs {
+          ...BlockTabs
         }
       }
     }

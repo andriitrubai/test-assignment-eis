@@ -2,13 +2,20 @@ import "server-only";
 
 import { serverEnv } from "@/infra/env/index.server";
 
-import { isDirectusAssetId, toDirectusAssetSearch, toDirectusAssetUrl } from "./directus-assets";
+import {
+  isDirectusAssetDownload,
+  isDirectusAssetId,
+  toDirectusAssetSearch,
+  toDirectusAssetUrl,
+} from "./directus-assets";
 
 const upstreamTimeout = 15_000;
 
 const forwardedRequestHeaders = ["accept", "if-none-match", "if-modified-since"];
 
 const returnedResponseHeaders = ["content-type", "content-length", "cache-control", "etag", "last-modified", "vary"];
+
+const returnedDownloadHeaders = [...returnedResponseHeaders, "content-disposition"];
 
 const copyHeaders = (source: Headers, names: readonly string[]): Headers => {
   const headers = new Headers();
@@ -33,7 +40,9 @@ export const proxyDirectusAsset = async (request: Request, assetId: string): Pro
     return toErrorResponse(400, "The asset id is not valid");
   }
 
-  const search = toDirectusAssetSearch(new URL(request.url).searchParams);
+  const params = new URL(request.url).searchParams;
+  const search = toDirectusAssetSearch(params);
+  const returnedHeaders = isDirectusAssetDownload(params) ? returnedDownloadHeaders : returnedResponseHeaders;
 
   try {
     const upstream = await fetch(toDirectusAssetUrl(serverEnv.directusUrl, assetId, search), {
@@ -44,7 +53,7 @@ export const proxyDirectusAsset = async (request: Request, assetId: string): Pro
 
     return new Response(upstream.body, {
       status: upstream.status,
-      headers: copyHeaders(upstream.headers, returnedResponseHeaders),
+      headers: copyHeaders(upstream.headers, returnedHeaders),
     });
   } catch {
     return toErrorResponse(502, "The CMS did not answer");

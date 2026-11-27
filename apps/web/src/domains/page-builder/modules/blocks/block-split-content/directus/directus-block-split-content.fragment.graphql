@@ -1,0 +1,4 @@
+fragment BlockSplitContent on block_split_content {
+  title
+  content
+}

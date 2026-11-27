@@ -9,6 +9,8 @@ describe("contentLinkSchema", () => {
     { type: "page", href: "/teenused/laenukaendus" },
     { type: "url", href: "https://eis.ee" },
     { type: "url", href: "tel:6279700" },
+    { type: "phone", href: "tel:+3726279700" },
+    { type: "email", href: "mailto:info@eis.ee" },
     { type: "action", action: "contact-popup" },
   ])("accepts %j", (link) => {
     expect(contentLinkSchema.parse(link)).toEqual(link);
@@ -20,6 +22,9 @@ describe("contentLinkSchema", () => {
     { type: "url", href: "" },
     { type: "url" },
     { type: "action", action: "open-chat" },
+    { type: "phone", href: "627 9700" },
+    { type: "phone", href: "tel:627 9700" },
+    { type: "email", href: "info@eis.ee" },
     { type: "service", href: "/x" },
     { href: "/x" },
     null,

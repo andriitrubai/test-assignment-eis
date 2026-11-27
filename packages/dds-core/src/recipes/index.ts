@@ -1,3 +1,4 @@
+import { aspectRatio } from "./aspect-ratio";
 import { backgroundPattern } from "./background-pattern";
 import { button } from "./button";
 import { container } from "./container";
@@ -26,6 +27,7 @@ import { typographyHeading } from "./typography-heading";
 import { typographyText } from "./typography-text";
 
 export const recipes = {
+  aspectRatio,
   container,
   grid,
   gridItem,

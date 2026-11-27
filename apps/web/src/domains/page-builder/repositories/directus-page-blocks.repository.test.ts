@@ -58,6 +58,7 @@ describe("createDirectusPageBlocksRepository", () => {
         "block_services_catalog",
         "block_cards_grid2",
         "block_cta",
+        "block_content",
       ],
     });
   });

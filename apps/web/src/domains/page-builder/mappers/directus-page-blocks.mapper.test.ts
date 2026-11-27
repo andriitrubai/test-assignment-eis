@@ -477,6 +477,120 @@ describe("toBlocks", () => {
     expect(cardsGrid2?.data).toEqual({ title: "Goals", content: null, columnsCount: 3, items: [] });
   });
 
+  it("maps the recorded content block with its items and sidebar", () => {
+    const [content] = toBlocks(
+      toResponse({
+        id: "21",
+        collection: "block_content",
+        item: {
+          __typename: "block_content",
+          title: "Kellele teenus sobib?",
+          items: [
+            {
+              id: "30",
+              item: {
+                __typename: "block_content_item_rich",
+                content: "<ol>\n<li>Eesti &auml;ri&uuml;hing, olenemata ettev&otilde;tte suurusest.</li>\n</ol>",
+              },
+            },
+            {
+              id: "31",
+              item: {
+                __typename: "block_content_item_rich_collapsible",
+                title: "Millistele tegevusaladele teenus ei laiene?",
+                content: null,
+              },
+            },
+            {
+              id: "32",
+              item: {
+                __typename: "block_content_item_alert",
+                type: "info",
+                content: "<p>Infotund toimus <strong>06.10.2025</strong>.</p>",
+              },
+            },
+            { id: "33", item: null },
+            null,
+          ],
+          sidebar_items: [
+            {
+              id: "40",
+              item: { __typename: "block_content_sidebar_item_kv", title: "Suurim toetus", value: "35 000" },
+            },
+            {
+              id: "41",
+              item: {
+                __typename: "block_content_sidebar_item_btn",
+                description: null,
+                button: {
+                  label: "Esita taotlus",
+                  appearance: "primary",
+                  icon_left: null,
+                  icon_right: "Icon.LinkExternal",
+                  link: null,
+                },
+              },
+            },
+            { id: "42", item: { __typename: "block_content_sidebar_item_btn", description: "", button: null } },
+          ],
+        },
+      }),
+      context,
+    );
+
+    expect(content).toEqual({
+      id: "21",
+      key: "block-content",
+      data: {
+        title: "Kellele teenus sobib?",
+        items: [
+          {
+            type: "rich",
+            id: "30",
+            content: "<ol>\n<li>Eesti &auml;ri&uuml;hing, olenemata ettev&otilde;tte suurusest.</li>\n</ol>",
+          },
+          { type: "richCollapsible", id: "31", title: "Millistele tegevusaladele teenus ei laiene?", content: null },
+          {
+            type: "alert",
+            id: "32",
+            alertType: "info",
+            content: "<p>Infotund toimus <strong>06.10.2025</strong>.</p>",
+          },
+        ],
+        sidebarItems: [
+          { type: "keyValue", id: "40", title: "Suurim toetus", value: "35 000" },
+          {
+            type: "button",
+            id: "41",
+            button: {
+              label: "Esita taotlus",
+              appearance: "primary",
+              iconLeft: null,
+              iconRight: "Icon.LinkExternal",
+              link: null,
+            },
+            description: null,
+          },
+          { type: "button", id: "42", button: null, description: null },
+        ],
+      },
+    });
+    expect(parseBlock(siteBlockRegistry, content as NonNullable<typeof content>).key).toBe("block-content");
+  });
+
+  it("maps a content block without items to empty lists", () => {
+    const [content] = toBlocks(
+      toResponse({
+        id: "22",
+        collection: "block_content",
+        item: { __typename: "block_content", title: "Hea teada", items: null, sidebar_items: null },
+      }),
+      context,
+    );
+
+    expect(content?.data).toEqual({ title: "Hea teada", items: [], sidebarItems: [] });
+  });
+
   it("maps a link with no target to no link", () => {
     const [cards] = toBlocks(
       toResponse({

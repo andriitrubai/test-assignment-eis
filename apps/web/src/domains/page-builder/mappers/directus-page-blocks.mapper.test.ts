@@ -55,6 +55,29 @@ const recordedCardsGrid: DirectusPageBlock = {
   },
 };
 
+const recordedSplitBanner: DirectusPageBlock = {
+  id: "3",
+  collection: "block_split_banner",
+  item: {
+    __typename: "block_split_banner",
+    direction: "ltr",
+    split_banner_title: "Leiame koos sinu ettevõttele sobiva toe",
+    content: "<p>V&otilde;ta meie meeskonnaga &uuml;hendust.</p>",
+    image: { id: "eb3fb358-99a4-478d-8cba-9b84d1313942", width: 1122, height: 1402 },
+    buttons: [
+      {
+        button_id: {
+          label: "Võta ühendust",
+          appearance: "secondary",
+          icon_left: "Icon.Phone",
+          icon_right: null,
+          link: { type: "contact_us_popup", raw_url: null, page: null },
+        },
+      },
+    ],
+  },
+};
+
 const toResponse = (...blocks: DirectusPageBlock[]): DirectusPageBlocksResponse => {
   return { pages_translations: [{ blocks }] };
 };
@@ -101,10 +124,38 @@ describe("toBlocks", () => {
     ]);
   });
 
-  it("gives data that the site registry accepts", () => {
-    const blocks = toBlocks(toResponse(recordedHero, recordedCardsGrid), context);
+  it("maps the recorded split banner", () => {
+    const [splitBanner] = toBlocks(toResponse(recordedSplitBanner), context);
 
-    expect(blocks.map((block) => parseBlock(siteBlockRegistry, block).key)).toEqual(["block-hero", "block-cards-grid"]);
+    expect(splitBanner).toEqual({
+      id: "3",
+      key: "block-split-banner",
+      data: {
+        direction: "ltr",
+        title: "Leiame koos sinu ettevõttele sobiva toe",
+        content: "<p>V&otilde;ta meie meeskonnaga &uuml;hendust.</p>",
+        image: { src: "/api/assets/eb3fb358-99a4-478d-8cba-9b84d1313942", width: 1122, height: 1402 },
+        buttons: [
+          {
+            label: "Võta ühendust",
+            appearance: "secondary",
+            iconLeft: "Icon.Phone",
+            iconRight: null,
+            link: { type: "action", action: "contact-popup" },
+          },
+        ],
+      },
+    });
+  });
+
+  it("gives data that the site registry accepts", () => {
+    const blocks = toBlocks(toResponse(recordedHero, recordedCardsGrid, recordedSplitBanner), context);
+
+    expect(blocks.map((block) => parseBlock(siteBlockRegistry, block).key)).toEqual([
+      "block-hero",
+      "block-cards-grid",
+      "block-split-banner",
+    ]);
   });
 
   it("maps buttons, links of each type and missing values", () => {

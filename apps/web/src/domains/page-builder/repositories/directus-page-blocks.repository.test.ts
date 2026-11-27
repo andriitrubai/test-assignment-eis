@@ -64,6 +64,7 @@ describe("createDirectusPageBlocksRepository", () => {
         "block_hero_service",
         "block_attachments",
         "block_contact_form",
+        "block_tabs",
       ],
     });
   });

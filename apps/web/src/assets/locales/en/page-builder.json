@@ -74,5 +74,10 @@
       "tooLong": "The text is too long.",
       "email": "Enter a valid e-mail address."
     }
+  },
+  "blockTabs": {
+    "videoLink": "Video {index} · Watch on YouTube",
+    "playVideo": "Play video {index}",
+    "play": "Play video: {title}"
   }
 }

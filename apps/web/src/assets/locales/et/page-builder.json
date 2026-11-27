@@ -74,5 +74,10 @@
       "tooLong": "Tekst on liiga pikk.",
       "email": "Sisesta korrektne e-posti aadress."
     }
+  },
+  "blockTabs": {
+    "videoLink": "Video {index} · Vaata YouTube’is",
+    "playVideo": "Esita video {index}",
+    "play": "Esita video: {title}"
   }
 }

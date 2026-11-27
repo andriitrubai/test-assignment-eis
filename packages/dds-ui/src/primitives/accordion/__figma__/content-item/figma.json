@@ -1,0 +1,416 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "31135:59565",
+    "name": "✅ Accordion"
+  },
+  "component": {
+    "id": "31135:60989",
+    "name": "Accordion / Content item",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-27T17:57:21.459Z",
+  "scale": 2,
+  "properties": {
+    "open": {
+      "figma": "Open",
+      "options": {
+        "False": "false",
+        "True": "true"
+      }
+    },
+    "state": {
+      "figma": "State",
+      "options": {
+        "Default": "default",
+        "Hover": "hover",
+        "Pressed": "pressed",
+        "Focus (keyboard)": "focus-keyboard"
+      }
+    },
+    "compact": {
+      "figma": "Compact",
+      "options": {
+        "True": "true"
+      }
+    },
+    "mobile": {
+      "figma": "Mobile",
+      "options": {
+        "True": "true",
+        "False": "false"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "31135:60990",
+      "name": "Open=False, State=Default, Compact=True, Mobile=False",
+      "props": {
+        "open": "false",
+        "state": "default",
+        "compact": "true",
+        "mobile": "false"
+      },
+      "file": "31135-60990.png",
+      "width": 477,
+      "height": 70,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 477,
+        "height": 70
+      },
+      "image": {
+        "width": 954,
+        "height": 140
+      }
+    },
+    {
+      "id": "31135:60998",
+      "name": "Open=False, State=Hover, Compact=True, Mobile=False",
+      "props": {
+        "open": "false",
+        "state": "hover",
+        "compact": "true",
+        "mobile": "false"
+      },
+      "file": "31135-60998.png",
+      "width": 477,
+      "height": 70,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 477,
+        "height": 70
+      },
+      "image": {
+        "width": 954,
+        "height": 140
+      }
+    },
+    {
+      "id": "31135:61006",
+      "name": "Open=False, State=Pressed, Compact=True, Mobile=False",
+      "props": {
+        "open": "false",
+        "state": "pressed",
+        "compact": "true",
+        "mobile": "false"
+      },
+      "file": "31135-61006.png",
+      "width": 477,
+      "height": 70,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 477,
+        "height": 70
+      },
+      "image": {
+        "width": 954,
+        "height": 140
+      }
+    },
+    {
+      "id": "31135:61014",
+      "name": "Open=False, State=Focus (keyboard), Compact=True, Mobile=False",
+      "props": {
+        "open": "false",
+        "state": "focus-keyboard",
+        "compact": "true",
+        "mobile": "false"
+      },
+      "file": "31135-61014.png",
+      "width": 477,
+      "height": 70,
+      "render": {
+        "x": -2,
+        "y": -2,
+        "width": 481,
+        "height": 74
+      },
+      "image": {
+        "width": 962,
+        "height": 148
+      }
+    },
+    {
+      "id": "31135:61022",
+      "name": "Open=True, State=Hover, Compact=True, Mobile=False",
+      "props": {
+        "open": "true",
+        "state": "hover",
+        "compact": "true",
+        "mobile": "false"
+      },
+      "file": "31135-61022.png",
+      "width": 477,
+      "height": 246,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 477,
+        "height": 246
+      },
+      "image": {
+        "width": 954,
+        "height": 492
+      }
+    },
+    {
+      "id": "31135:61034",
+      "name": "Open=True, State=Pressed, Compact=True, Mobile=False",
+      "props": {
+        "open": "true",
+        "state": "pressed",
+        "compact": "true",
+        "mobile": "false"
+      },
+      "file": "31135-61034.png",
+      "width": 477,
+      "height": 246,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 477,
+        "height": 246
+      },
+      "image": {
+        "width": 954,
+        "height": 492
+      }
+    },
+    {
+      "id": "31135:61046",
+      "name": "Open=True, State=Focus (keyboard), Compact=True, Mobile=False",
+      "props": {
+        "open": "true",
+        "state": "focus-keyboard",
+        "compact": "true",
+        "mobile": "false"
+      },
+      "file": "31135-61046.png",
+      "width": 477,
+      "height": 246,
+      "render": {
+        "x": -2,
+        "y": -2,
+        "width": 481,
+        "height": 248
+      },
+      "image": {
+        "width": 962,
+        "height": 496
+      }
+    },
+    {
+      "id": "31135:61058",
+      "name": "Open=True, State=Default, Compact=True, Mobile=False",
+      "props": {
+        "open": "true",
+        "state": "default",
+        "compact": "true",
+        "mobile": "false"
+      },
+      "file": "31135-61058.png",
+      "width": 477,
+      "height": 246,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 477,
+        "height": 246
+      },
+      "image": {
+        "width": 954,
+        "height": 492
+      }
+    },
+    {
+      "id": "31135:61069",
+      "name": "Open=False, State=Default, Compact=True, Mobile=True",
+      "props": {
+        "open": "false",
+        "state": "default",
+        "compact": "true",
+        "mobile": "true"
+      },
+      "file": "31135-61069.png",
+      "width": 477,
+      "height": 70,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 477,
+        "height": 70
+      },
+      "image": {
+        "width": 954,
+        "height": 140
+      }
+    },
+    {
+      "id": "31135:61077",
+      "name": "Open=False, State=Hover, Compact=True, Mobile=True",
+      "props": {
+        "open": "false",
+        "state": "hover",
+        "compact": "true",
+        "mobile": "true"
+      },
+      "file": "31135-61077.png",
+      "width": 477,
+      "height": 70,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 477,
+        "height": 70
+      },
+      "image": {
+        "width": 954,
+        "height": 140
+      }
+    },
+    {
+      "id": "31135:61085",
+      "name": "Open=False, State=Pressed, Compact=True, Mobile=True",
+      "props": {
+        "open": "false",
+        "state": "pressed",
+        "compact": "true",
+        "mobile": "true"
+      },
+      "file": "31135-61085.png",
+      "width": 477,
+      "height": 70,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 477,
+        "height": 70
+      },
+      "image": {
+        "width": 954,
+        "height": 140
+      }
+    },
+    {
+      "id": "31135:61093",
+      "name": "Open=False, State=Focus (keyboard), Compact=True, Mobile=True",
+      "props": {
+        "open": "false",
+        "state": "focus-keyboard",
+        "compact": "true",
+        "mobile": "true"
+      },
+      "file": "31135-61093.png",
+      "width": 477,
+      "height": 70,
+      "render": {
+        "x": -2,
+        "y": -2,
+        "width": 481,
+        "height": 74
+      },
+      "image": {
+        "width": 962,
+        "height": 148
+      }
+    },
+    {
+      "id": "31135:61101",
+      "name": "Open=True, State=Hover, Compact=True, Mobile=True",
+      "props": {
+        "open": "true",
+        "state": "hover",
+        "compact": "true",
+        "mobile": "true"
+      },
+      "file": "31135-61101.png",
+      "width": 477,
+      "height": 222,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 477,
+        "height": 222
+      },
+      "image": {
+        "width": 954,
+        "height": 444
+      }
+    },
+    {
+      "id": "31135:61113",
+      "name": "Open=True, State=Pressed, Compact=True, Mobile=True",
+      "props": {
+        "open": "true",
+        "state": "pressed",
+        "compact": "true",
+        "mobile": "true"
+      },
+      "file": "31135-61113.png",
+      "width": 477,
+      "height": 222,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 477,
+        "height": 222
+      },
+      "image": {
+        "width": 954,
+        "height": 444
+      }
+    },
+    {
+      "id": "31135:61125",
+      "name": "Open=True, State=Focus (keyboard), Compact=True, Mobile=True",
+      "props": {
+        "open": "true",
+        "state": "focus-keyboard",
+        "compact": "true",
+        "mobile": "true"
+      },
+      "file": "31135-61125.png",
+      "width": 477,
+      "height": 222,
+      "render": {
+        "x": -2,
+        "y": -2,
+        "width": 481,
+        "height": 224
+      },
+      "image": {
+        "width": 962,
+        "height": 448
+      }
+    },
+    {
+      "id": "31135:61137",
+      "name": "Open=True, State=Default, Compact=True, Mobile=True",
+      "props": {
+        "open": "true",
+        "state": "default",
+        "compact": "true",
+        "mobile": "true"
+      },
+      "file": "31135-61137.png",
+      "width": 477,
+      "height": 222,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 477,
+        "height": 222
+      },
+      "image": {
+        "width": 954,
+        "height": 444
+      }
+    }
+  ]
+}

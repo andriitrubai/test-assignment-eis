@@ -1,3 +1,5 @@
+import { accordion } from "./accordion";
+import { accordionIcon } from "./accordion-icon";
 import { alert } from "./alert";
 import { aspectRatio } from "./aspect-ratio";
 import { backgroundPattern } from "./background-pattern";
@@ -60,6 +62,8 @@ export const recipes = {
 };
 
 export const slotRecipes = {
+  accordion,
+  accordionIcon,
   alert,
   backgroundPattern,
   breadcrumb,

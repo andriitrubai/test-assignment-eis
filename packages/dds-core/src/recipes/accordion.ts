@@ -1,0 +1,133 @@
+import { defineSlotRecipe } from "@pandacss/dev";
+
+export const accordion = defineSlotRecipe({
+  className: "accordion",
+  description:
+    "Accordion / Display and its items: Display item (size display) and Content item (size compact), with the expand icon at the start or, on mobile, at the end",
+  jsx: ["Accordion.Root", "Accordion.Item"],
+  slots: [
+    "root",
+    "item",
+    "separator",
+    "separatorEnd",
+    "dashed",
+    "solid",
+    "heading",
+    "trigger",
+    "iconWrap",
+    "content",
+    "title",
+    "subtext",
+    "panel",
+    "panelContent",
+  ],
+  base: {
+    root: {
+      display: "flex",
+      flexDirection: "column",
+    },
+    item: {
+      position: "relative",
+      display: "flex",
+      flexDirection: "column",
+    },
+    separator: {
+      position: "absolute",
+      top: "0",
+      insetInline: "0",
+    },
+    separatorEnd: {
+      display: "none",
+      position: "absolute",
+      bottom: "0",
+      insetInline: "0",
+      "[data-last-item] > &": { display: "block" },
+    },
+    heading: {
+      margin: "0",
+    },
+    trigger: {
+      display: "flex",
+      flexDirection: "row",
+      width: "100%",
+      paddingInline: "0",
+      margin: "0",
+      border: "none",
+      borderRadius: "xs",
+      bg: "transparent",
+      color: "fg.main",
+      textAlign: "start",
+      font: "inherit",
+      cursor: "pointer",
+      outline: "none",
+      _focusVisible: { boxShadow: "focus" },
+    },
+    iconWrap: {
+      display: "flex",
+      alignItems: "center",
+      flexShrink: "0",
+      height: "[1lh]",
+      color: "ui.brand.main",
+      "[data-pressed] > &": { color: "ui.brand.main-pressed" },
+    },
+    content: {
+      display: "flex",
+      flex: "1",
+      minWidth: "0",
+    },
+    title: {
+      flex: "1",
+      minWidth: "0",
+      maxWidth: "container.4xl",
+      "[data-hovered] &": { textDecoration: "underline" },
+      "[data-pressed] &": { textDecoration: "underline", color: "ui.brand.main-pressed" },
+    },
+    subtext: {
+      flex: "1",
+      minWidth: "0",
+      color: "fg.main",
+    },
+    panelContent: {
+      display: "flex",
+      flexDirection: "column",
+      gap: "2.5",
+    },
+  },
+  variants: {
+    size: {
+      display: {
+        item: { "--accordion-indent": "{spacing.11}" },
+        dashed: { display: "flex" },
+        solid: { display: "none" },
+        trigger: { gap: "4", paddingBlock: "6" },
+        iconWrap: { textStyle: "heading.sm", "& > svg": { boxSize: "7" } },
+        title: { textStyle: "heading.sm" },
+        panelContent: { paddingBottom: "12" },
+      },
+      compact: {
+        item: { "--accordion-indent": "{spacing.9}" },
+        dashed: { display: "none" },
+        solid: { display: "flex" },
+        trigger: { gap: "3", paddingBlock: "5" },
+        iconWrap: { textStyle: "text.lg", height: "[30px]", "& > svg": { boxSize: "6" } },
+        title: { textStyle: "text.lg" },
+        panelContent: { paddingBottom: "8" },
+      },
+    },
+    mobile: {
+      false: {
+        iconWrap: { order: "0" },
+        content: { flexDirection: "row", alignItems: "baseline", gap: "8" },
+        subtext: { textStyle: "text.xl" },
+        panelContent: { paddingInlineStart: "[var(--accordion-indent)]" },
+      },
+      true: {
+        iconWrap: { order: "1" },
+        content: { flexDirection: "column", justifyContent: "center", gap: "2" },
+        subtext: { textStyle: "text.base" },
+        panelContent: { paddingInlineStart: "0" },
+      },
+    },
+  },
+  defaultVariants: { size: "display", mobile: false },
+});

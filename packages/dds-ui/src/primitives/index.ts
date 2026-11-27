@@ -2,6 +2,7 @@ export * from "./button";
 export * from "./card-action-cue";
 export * from "./card-horizontal";
 export * from "./card-minimal";
+export * from "./card-service";
 export * from "./highlight";
 export * from "./input";
 export * from "./keywords";

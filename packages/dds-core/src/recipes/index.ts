@@ -4,6 +4,7 @@ import { button } from "./button";
 import { cardActionCue } from "./card-action-cue";
 import { cardHorizontal } from "./card-horizontal";
 import { cardMinimal } from "./card-minimal";
+import { cardService } from "./card-service";
 import { container } from "./container";
 import { footer } from "./footer";
 import { grid } from "./grid";
@@ -53,6 +54,7 @@ export const slotRecipes = {
   button,
   cardHorizontal,
   cardMinimal,
+  cardService,
   footer,
   highlight,
   input,

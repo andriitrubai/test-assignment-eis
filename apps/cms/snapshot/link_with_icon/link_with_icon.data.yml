@@ -20,7 +20,7 @@ data:
   "4":
     id: 4
     label: About us
-    link: null
+    link: 47
     icon_left: Icon.ArrowRight
     icon_right: null
   "5":
@@ -122,7 +122,7 @@ data:
   "21":
     id: 21
     label: Meist
-    link: null
+    link: 48
     icon_left: Icon.ArrowRight
     icon_right: null
   "22":
@@ -206,13 +206,13 @@ data:
   "35":
     id: 35
     label: Accessibility
-    link: null
+    link: 51
     icon_left: null
     icon_right: null
   "36":
     id: 36
     label: Ligipääsetavus
-    link: null
+    link: 51
     icon_left: null
     icon_right: null
   "37":

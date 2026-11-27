@@ -38,11 +38,11 @@ data:
   "10":
     id: 10
     label: Contacts
-    link: null
+    link: 52
   "11":
     id: 11
     label: What we do
-    link: null
+    link: 45
   "12":
     id: 12
     label: For individuals
@@ -78,7 +78,7 @@ data:
   "20":
     id: 20
     label: Kasvada ettevõttena
-    link: null
+    link: 53
   "21":
     id: 21
     label: Laieneda uutele turgudele
@@ -102,11 +102,11 @@ data:
   "26":
     id: 26
     label: Kontaktid
-    link: null
+    link: 52
   "27":
     id: 27
     label: Millega tegeleme
-    link: null
+    link: 46
   "28":
     id: 28
     label: Toetatud projektid
@@ -154,11 +154,11 @@ data:
   "39":
     id: 39
     label: Kontaktid
-    link: null
+    link: 52
   "40":
     id: 40
     label: Millega tegeleme
-    link: null
+    link: 46
   "41":
     id: 41
     label: Toetatud projektid
@@ -171,3 +171,11 @@ data:
     id: 43
     label: Laenukäenduse taotlusvorm
     link: 44
+  "44":
+    id: 44
+    label: Riigihangete tugi
+    link: 49
+  "45":
+    id: 45
+    label: Digitugi
+    link: 50

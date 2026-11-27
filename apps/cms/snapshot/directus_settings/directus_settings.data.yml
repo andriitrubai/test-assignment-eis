@@ -12,7 +12,49 @@ data:
     auth_password_policy: null
     storage_asset_transform: all
     storage_asset_presets: null
-    custom_css: null
+    custom_css: |
+      .field:has(.m2a-builder) {
+        min-inline-size: 0;
+        max-inline-size: 100%;
+      }
+
+      .m2a-builder {
+        min-inline-size: 0;
+        max-inline-size: 100%;
+      }
+
+      .m2a-builder .btn-matrix {
+        max-inline-size: 100%;
+        min-inline-size: 0;
+        container-type: inline-size;
+      }
+
+      .m2a-builder .btn-matrix .grid {
+        min-inline-size: 0;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      }
+
+      @container (min-width: 720px) {
+        .m2a-builder .btn-matrix .grid {
+          grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+        }
+      }
+
+      .m2a-builder .btn-matrix .roving-button {
+        min-inline-size: 0;
+        max-inline-size: 100%;
+        height: auto;
+        min-height: 88px;
+        padding: 10px 8px;
+      }
+
+      .m2a-builder .btn-matrix .v-text-overflow {
+        white-space: normal !important;
+        overflow: visible !important;
+        text-overflow: unset !important;
+        text-align: center;
+        line-height: 1.25;
+      }
     storage_default_folder: null
     basemaps: null
     mapbox_key: null

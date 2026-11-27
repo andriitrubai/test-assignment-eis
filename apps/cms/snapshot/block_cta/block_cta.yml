@@ -18,7 +18,11 @@ collection:
     singleton: false
     sort: 7
     sort_field: null
-    translations: null
+    translations:
+      - language: en-US
+        plural: CTA
+        singular: CTA
+        translation: CTA
     unarchive_value: null
     versioning: false
   schema:

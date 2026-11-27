@@ -26,15 +26,6 @@ data:
     presets: null
     fields: "*"
     policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
-  "5":
-    id: 5
-    collection: block_faq_item
-    action: read
-    permissions: null
-    validation: null
-    presets: null
-    fields: "*"
-    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
   "6":
     id: 6
     collection: block_hero
@@ -553,6 +544,96 @@ data:
   "63":
     id: 63
     collection: block_content_sidebar_items
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "64":
+    id: 64
+    collection: block_split_content
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "65":
+    id: 65
+    collection: block_tabs
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "66":
+    id: 66
+    collection: block_tabs_group
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "67":
+    id: 67
+    collection: block_tabs_group_blocks
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "68":
+    id: 68
+    collection: block_tabs_text
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "69":
+    id: 69
+    collection: block_tabs_card
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "70":
+    id: 70
+    collection: block_tabs_links
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "71":
+    id: 71
+    collection: block_tabs_links_labeled_link
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "72":
+    id: 72
+    collection: block_tabs_files
+    action: read
+    permissions: null
+    validation: null
+    presets: null
+    fields: "*"
+    policy: abf8a154-5b1c-4a46-ac9c-7300570f4f17
+  "73":
+    id: 73
+    collection: block_tabs_files_files
     action: read
     permissions: null
     validation: null

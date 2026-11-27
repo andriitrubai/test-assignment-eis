@@ -1,0 +1,57 @@
+{
+  "name": "@eis/hook-constraints",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Directus hook that rejects a second home page.",
+  "author": {
+    "name": "Andrii Trubai",
+    "email": "andrii.trubai@zagroza.agency"
+  },
+  "license": "ISC",
+  "directus:extension": {
+    "type": "hook",
+    "path": "../../extensions/hook-constraints/index.js",
+    "source": "src/index.ts",
+    "host": "^11.13.0"
+  },
+  "scripts": {
+    "build": "mkdir -p ../../extensions/hook-constraints && directus-extension build && cp package.json ../../extensions/hook-constraints/",
+    "dev": "mkdir -p ../../extensions/hook-constraints && cp package.json ../../extensions/hook-constraints/ && directus-extension build -w --no-minify"
+  },
+  "nx": {
+    "tags": [
+      "type:cms"
+    ],
+    "targets": {
+      "build": {
+        "command": "mkdir -p ../../extensions/hook-constraints && directus-extension build && cp package.json ../../extensions/hook-constraints/",
+        "options": {
+          "cwd": "{projectRoot}"
+        },
+        "cache": true,
+        "outputs": [
+          "{workspaceRoot}/apps/cms/extensions/hook-constraints"
+        ]
+      },
+      "dev": {
+        "command": "mkdir -p ../../extensions/hook-constraints && cp package.json ../../extensions/hook-constraints/ && directus-extension build -w --no-minify",
+        "options": {
+          "cwd": "{projectRoot}"
+        },
+        "continuous": true
+      }
+    }
+  },
+  "dependencies": {
+    "@eis/cms-common": "workspace:*"
+  },
+  "devDependencies": {
+    "@directus/errors": "2.0.5",
+    "@directus/extensions": "3.0.12",
+    "@directus/extensions-sdk": "17.0.0",
+    "@directus/types": "13.3.0",
+    "@types/node": "catalog:",
+    "knex": "3.1.0"
+  }
+}

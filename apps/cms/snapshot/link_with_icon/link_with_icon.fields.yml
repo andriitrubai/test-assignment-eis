@@ -90,10 +90,11 @@ fields:
       field: link
       group: null
       hidden: false
-      interface: select-dropdown-m2o
+      interface: inline-form-m2o
       note: null
       options:
         enableSelect: false
+        titleDisplayOptions: hide
       readonly: false
       required: false
       searchable: true

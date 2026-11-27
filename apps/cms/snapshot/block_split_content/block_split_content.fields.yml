@@ -1,9 +1,9 @@
 fields:
-  - collection: block_faq_item
+  - collection: block_split_content
     field: id
     type: integer
     meta:
-      collection: block_faq_item
+      collection: block_split_content
       conditions: null
       display: null
       display_options: null
@@ -24,9 +24,9 @@ fields:
       width: full
     schema:
       name: id
-      table: block_faq_item
+      table: block_split_content
       data_type: integer
-      default_value: nextval('block_faq_item_id_seq'::regclass)
+      default_value: nextval('block_split_content_id_seq'::regclass)
       max_length: null
       numeric_precision: 32
       numeric_scale: 0
@@ -39,15 +39,15 @@ fields:
       has_auto_increment: true
       foreign_key_table: null
       foreign_key_column: null
-  - collection: block_faq_item
-    field: question
+  - collection: block_split_content
+    field: title
     type: string
     meta:
-      collection: block_faq_item
+      collection: block_split_content
       conditions: null
       display: null
       display_options: null
-      field: question
+      field: title
       group: null
       hidden: false
       interface: input
@@ -63,14 +63,14 @@ fields:
       validation_message: null
       width: full
     schema:
-      name: question
-      table: block_faq_item
+      name: title
+      table: block_split_content
       data_type: character varying
       default_value: null
       max_length: 255
       numeric_precision: null
       numeric_scale: null
-      is_nullable: true
+      is_nullable: false
       is_unique: false
       is_indexed: false
       is_primary_key: false
@@ -79,34 +79,32 @@ fields:
       has_auto_increment: false
       foreign_key_table: null
       foreign_key_column: null
-  - collection: block_faq_item
-    field: answer
+  - collection: block_split_content
+    field: content
     type: text
     meta:
-      collection: block_faq_item
+      collection: block_split_content
       conditions: null
       display: null
       display_options: null
-      field: answer
+      field: content
       group: null
       hidden: false
       interface: input-rich-text-html
       note: null
       options:
         toolbar:
-          - undo
-          - redo
           - bold
           - italic
           - underline
           - numlist
           - bullist
           - removeformat
-          - blockquote
           - customLink
+          - unlink
           - code
       readonly: false
-      required: true
+      required: false
       searchable: true
       sort: 3
       special: null
@@ -115,53 +113,13 @@ fields:
       validation_message: null
       width: full
     schema:
-      name: answer
-      table: block_faq_item
+      name: content
+      table: block_split_content
       data_type: text
       default_value: null
       max_length: null
       numeric_precision: null
       numeric_scale: null
-      is_nullable: true
-      is_unique: false
-      is_indexed: false
-      is_primary_key: false
-      is_generated: false
-      generation_expression: null
-      has_auto_increment: false
-      foreign_key_table: null
-      foreign_key_column: null
-  - collection: block_faq_item
-    field: sort
-    type: integer
-    meta:
-      collection: block_faq_item
-      conditions: null
-      display: null
-      display_options: null
-      field: sort
-      group: null
-      hidden: true
-      interface: null
-      note: null
-      options: null
-      readonly: false
-      required: false
-      searchable: true
-      sort: 5
-      special: null
-      translations: null
-      validation: null
-      validation_message: null
-      width: full
-    schema:
-      name: sort
-      table: block_faq_item
-      data_type: integer
-      default_value: null
-      max_length: null
-      numeric_precision: 32
-      numeric_scale: 0
       is_nullable: true
       is_unique: false
       is_indexed: false

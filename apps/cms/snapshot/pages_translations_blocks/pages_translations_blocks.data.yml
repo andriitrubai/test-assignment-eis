@@ -129,19 +129,19 @@ data:
     id: 22
     pages_translations_id: 4
     item: "1"
-    sort: 9
+    sort: 10
     collection: block_contact_form
   "23":
     id: 23
     pages_translations_id: 5
     item: "2"
-    sort: 8
+    sort: 9
     collection: block_contact_form
   "24":
     id: 24
     pages_translations_id: 6
     item: "3"
-    sort: 5
+    sort: 6
     collection: block_contact_form
   "25":
     id: 25
@@ -159,13 +159,13 @@ data:
     id: 27
     pages_translations_id: 4
     item: "4"
-    sort: 5
+    sort: 6
     collection: block_cards_grid2
   "28":
     id: 28
     pages_translations_id: 4
     item: "5"
-    sort: 8
+    sort: 9
     collection: block_cards_grid2
   "29":
     id: 29
@@ -177,13 +177,13 @@ data:
     id: 30
     pages_translations_id: 4
     item: "6"
-    sort: 6
+    sort: 7
     collection: block_content
   "31":
     id: 31
     pages_translations_id: 4
     item: "1"
-    sort: 7
+    sort: 8
     collection: block_attachments
   "32":
     id: 32
@@ -237,5 +237,131 @@ data:
     id: 40
     pages_translations_id: 6
     item: "3"
-    sort: 4
+    sort: 5
     collection: block_attachments
+  "41":
+    id: 41
+    pages_translations_id: 11
+    item: "2"
+    sort: 1
+    collection: block_hero_with_numbers
+  "42":
+    id: 42
+    pages_translations_id: 11
+    item: "11"
+    sort: 2
+    collection: block_content
+  "43":
+    id: 43
+    pages_translations_id: 11
+    item: "12"
+    sort: 3
+    collection: block_content
+  "44":
+    id: 44
+    pages_translations_id: 12
+    item: "3"
+    sort: 1
+    collection: block_hero_with_numbers
+  "45":
+    id: 45
+    pages_translations_id: 12
+    item: "13"
+    sort: 7
+    collection: block_content
+  "46":
+    id: 46
+    pages_translations_id: 12
+    item: "18"
+    sort: 2
+    collection: block_content
+  "47":
+    id: 47
+    pages_translations_id: 12
+    item: "14"
+    sort: 3
+    collection: block_content
+  "48":
+    id: 48
+    pages_translations_id: 12
+    item: "15"
+    sort: 4
+    collection: block_content
+  "49":
+    id: 49
+    pages_translations_id: 12
+    item: "16"
+    sort: 5
+    collection: block_content
+  "50":
+    id: 50
+    pages_translations_id: 12
+    item: "17"
+    sort: 6
+    collection: block_content
+  "51":
+    id: 51
+    pages_translations_id: 4
+    item: "1"
+    sort: 5
+    collection: block_split_content
+  "52":
+    id: 52
+    pages_translations_id: 6
+    item: "1"
+    sort: 4
+    collection: block_tabs
+  "53":
+    id: 53
+    pages_translations_id: 5
+    item: "2"
+    sort: 8
+    collection: block_tabs
+  "54":
+    id: 54
+    pages_translations_id: 13
+    item: "19"
+    sort: 1
+    collection: block_content
+  "55":
+    id: 55
+    pages_translations_id: 13
+    item: "3"
+    sort: 2
+    collection: block_tabs
+  "56":
+    id: 56
+    pages_translations_id: 13
+    item: "21"
+    sort: 3
+    collection: block_content
+  "57":
+    id: 57
+    pages_translations_id: 14
+    item: "20"
+    sort: 1
+    collection: block_content
+  "58":
+    id: 58
+    pages_translations_id: 14
+    item: "4"
+    sort: 2
+    collection: block_tabs
+  "59":
+    id: 59
+    pages_translations_id: 14
+    item: "22"
+    sort: 3
+    collection: block_content
+  "60":
+    id: 60
+    pages_translations_id: 15
+    item: "23"
+    sort: 1
+    collection: block_content
+  "61":
+    id: 61
+    pages_translations_id: 16
+    item: "24"
+    sort: 1
+    collection: block_content

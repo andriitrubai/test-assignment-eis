@@ -18,7 +18,11 @@ collection:
     singleton: false
     sort: 11
     sort_field: null
-    translations: null
+    translations:
+      - language: en-US
+        plural: Service hero
+        singular: Service hero
+        translation: Service hero
     unarchive_value: null
     versioning: false
   schema:

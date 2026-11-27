@@ -18,7 +18,9 @@
           {
             "projects": [
               "@eis/bundle-migrator",
-              "@eis/bundle-dds-icons"
+              "@eis/bundle-dds-icons",
+              "@eis/hook-constraints",
+              "@eis/inline-form-interface"
             ],
             "target": "build"
           }

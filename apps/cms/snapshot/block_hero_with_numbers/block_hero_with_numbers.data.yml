@@ -6,3 +6,20 @@ data:
       <p>Sea ambitsioonikaid eesm&auml;rke, &otilde;pi uusi oskusi ja vii oma
       projektid edukalt ellu.</p>
     image: cb70190a-417b-4594-8dcf-a4f10246fc74
+  "2":
+    id: 2
+    title: Enterprise Estonia
+    content: >-
+      <p>Enterprise Estonia develops entrepreneurship and the living
+      environment, helping to increase the international competitiveness of the
+      Estonian economy.</p>
+    image: 8b5a0255-ecbb-496b-a490-385628fbcc3d
+  "3":
+    id: 3
+    title: Ettevõtluse ja Innovatsiooni Sihtasutus
+    content: >-
+      <p>EISi eesmärk on edendada ettevõtlust ja Eesti rahvusvahelist
+      konkurentsivõimet, suurendada atraktiivsust äri-, investeerimis-,
+      turismi-, elu- ja töötamispiirkonnana ning investeeringuid elamufondi
+      kaasajastamisse.</p>
+    image: 8b5a0255-ecbb-496b-a490-385628fbcc3d

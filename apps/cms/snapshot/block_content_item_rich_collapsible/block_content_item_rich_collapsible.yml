@@ -18,7 +18,11 @@ collection:
     singleton: false
     sort: 2
     sort_field: null
-    translations: null
+    translations:
+      - language: en-US
+        plural: Collapsible
+        singular: Collapsible
+        translation: Collapsible
     unarchive_value: null
     versioning: false
   schema:

@@ -1,3 +1,4 @@
+import { alert } from "./alert";
 import { aspectRatio } from "./aspect-ratio";
 import { backgroundPattern } from "./background-pattern";
 import { breadcrumb } from "./breadcrumb";
@@ -59,6 +60,7 @@ export const recipes = {
 };
 
 export const slotRecipes = {
+  alert,
   backgroundPattern,
   breadcrumb,
   button,

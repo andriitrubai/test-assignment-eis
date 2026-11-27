@@ -5,6 +5,9 @@
     "description": "Otsitud lehte ei ole olemas või see on teisaldatud.",
     "homeLink": "Mine avalehele"
   },
+  "shell": {
+    "skipToContent": "Vaata peasisu"
+  },
   "navbar": {
     "main": "Peamenüü",
     "directions": "Suunad",

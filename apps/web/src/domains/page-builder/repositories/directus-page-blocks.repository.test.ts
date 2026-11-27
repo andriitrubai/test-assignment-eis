@@ -48,7 +48,7 @@ describe("createDirectusPageBlocksRepository", () => {
     expect(query).toHaveBeenCalledWith(PageBlocksDocument, {
       pageId: "1",
       language: "en-US",
-      collections: ["block_hero", "block_cards_grid", "block_split_banner"],
+      collections: ["block_hero", "block_cards_grid", "block_split_banner", "block_text_cards"],
     });
   });
 

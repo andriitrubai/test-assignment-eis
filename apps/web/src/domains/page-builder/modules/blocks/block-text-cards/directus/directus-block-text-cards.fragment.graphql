@@ -1,0 +1,16 @@
+fragment BlockTextCards on block_text_cards {
+  text_cards_title: title
+  content
+  items(sort: ["sort"]) {
+    title
+    description
+    link {
+      ...ContentLink
+    }
+  }
+  buttons(sort: ["sort"]) {
+    button_id {
+      ...ContentButton
+    }
+  }
+}

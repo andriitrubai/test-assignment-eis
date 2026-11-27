@@ -1,0 +1,1 @@
+export { CardMinimal } from "./namespace";

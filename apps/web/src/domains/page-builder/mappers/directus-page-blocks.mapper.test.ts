@@ -238,6 +238,61 @@ describe("toBlocks", () => {
     });
   });
 
+  it("maps the recorded text cards block with its items and buttons", () => {
+    const [textCards] = toBlocks(
+      toResponse({
+        id: "6",
+        collection: "block_text_cards",
+        item: {
+          __typename: "block_text_cards",
+          text_cards_title: "Teenused ja toetused",
+          content: "<p>Tutvu rahastusv&otilde;imaluste ja teenustega.</p>",
+          items: [
+            { title: "Laenukäendus", description: "Käenduse summa kuni 25 mln €", link: null },
+            {
+              title: "Tark tellija",
+              description: "Videod ja praktilised juhendid",
+              link: { type: "page", raw_url: null, page: { id: "6" } },
+            },
+            null,
+          ],
+          buttons: [
+            {
+              button_id: {
+                label: "Kõik teenused",
+                appearance: "primary",
+                icon_left: null,
+                icon_right: null,
+                link: null,
+              },
+            },
+            { button_id: null },
+          ],
+        },
+      }),
+      context,
+    );
+
+    expect(textCards).toEqual({
+      id: "6",
+      key: "block-text-cards",
+      data: {
+        title: "Teenused ja toetused",
+        content: "<p>Tutvu rahastusv&otilde;imaluste ja teenustega.</p>",
+        items: [
+          { title: "Laenukäendus", description: "Käenduse summa kuni 25 mln €", link: null },
+          {
+            title: "Tark tellija",
+            description: "Videod ja praktilised juhendid",
+            link: { type: "page", href: "/et-path-of-6" },
+          },
+        ],
+        buttons: [{ label: "Kõik teenused", appearance: "primary", iconLeft: null, iconRight: null, link: null }],
+      },
+    });
+    expect(parseBlock(siteBlockRegistry, textCards as NonNullable<typeof textCards>).key).toBe("block-text-cards");
+  });
+
   it("maps a link with no target to no link", () => {
     const [cards] = toBlocks(
       toResponse({

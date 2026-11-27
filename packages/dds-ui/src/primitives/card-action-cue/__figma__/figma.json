@@ -1,0 +1,216 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "26314:52763",
+    "name": "✅ Cards"
+  },
+  "component": {
+    "id": "26988:33190",
+    "name": "Card action cue",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-27T12:29:39.016Z",
+  "scale": 2,
+  "properties": {
+    "type": {
+      "figma": "Type",
+      "options": {
+        "Default": "default",
+        "Glass": "glass"
+      }
+    },
+    "state": {
+      "figma": "State",
+      "options": {
+        "Default": "default",
+        "Hover": "hover"
+      }
+    },
+    "size": {
+      "figma": "Size",
+      "options": {
+        "Small": "small",
+        "Large": "large"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "26988:32885",
+      "name": "Type=Default, State=Default, Size=Small",
+      "props": {
+        "type": "default",
+        "state": "default",
+        "size": "small"
+      },
+      "file": "26988-32885.png",
+      "width": 36,
+      "height": 36,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 36,
+        "height": 36
+      },
+      "image": {
+        "width": 72,
+        "height": 72
+      }
+    },
+    {
+      "id": "26988:33195",
+      "name": "Type=Default, State=Hover, Size=Small",
+      "props": {
+        "type": "default",
+        "state": "hover",
+        "size": "small"
+      },
+      "file": "26988-33195.png",
+      "width": 36,
+      "height": 36,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 36,
+        "height": 36
+      },
+      "image": {
+        "width": 72,
+        "height": 72
+      }
+    },
+    {
+      "id": "30147:3546",
+      "name": "Type=Default, State=Default, Size=Large",
+      "props": {
+        "type": "default",
+        "state": "default",
+        "size": "large"
+      },
+      "file": "30147-3546.png",
+      "width": 44,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 44,
+        "height": 44
+      },
+      "image": {
+        "width": 88,
+        "height": 88
+      }
+    },
+    {
+      "id": "30147:3549",
+      "name": "Type=Default, State=Hover, Size=Large",
+      "props": {
+        "type": "default",
+        "state": "hover",
+        "size": "large"
+      },
+      "file": "30147-3549.png",
+      "width": 44,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 44,
+        "height": 44
+      },
+      "image": {
+        "width": 88,
+        "height": 88
+      }
+    },
+    {
+      "id": "29322:2853",
+      "name": "Type=Glass, State=Default, Size=Small",
+      "props": {
+        "type": "glass",
+        "state": "default",
+        "size": "small"
+      },
+      "file": "29322-2853.png",
+      "width": 36,
+      "height": 36,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 36,
+        "height": 36
+      },
+      "image": {
+        "width": 72,
+        "height": 72
+      }
+    },
+    {
+      "id": "29322:2856",
+      "name": "Type=Glass, State=Hover, Size=Small",
+      "props": {
+        "type": "glass",
+        "state": "hover",
+        "size": "small"
+      },
+      "file": "29322-2856.png",
+      "width": 36,
+      "height": 36,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 36,
+        "height": 36
+      },
+      "image": {
+        "width": 72,
+        "height": 72
+      }
+    },
+    {
+      "id": "30147:3552",
+      "name": "Type=Glass, State=Default, Size=Large",
+      "props": {
+        "type": "glass",
+        "state": "default",
+        "size": "large"
+      },
+      "file": "30147-3552.png",
+      "width": 44,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 44,
+        "height": 44
+      },
+      "image": {
+        "width": 88,
+        "height": 88
+      }
+    },
+    {
+      "id": "30147:3555",
+      "name": "Type=Glass, State=Hover, Size=Large",
+      "props": {
+        "type": "glass",
+        "state": "hover",
+        "size": "large"
+      },
+      "file": "30147-3555.png",
+      "width": 44,
+      "height": 44,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 44,
+        "height": 44
+      },
+      "image": {
+        "width": 88,
+        "height": 88
+      }
+    }
+  ]
+}

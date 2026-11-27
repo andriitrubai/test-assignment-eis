@@ -20,6 +20,9 @@ query PageBlocks($pageId: GraphQLStringOrFloat!, $language: String!, $collection
         ... on block_split_banner {
           ...BlockSplitBanner
         }
+        ... on block_text_cards {
+          ...BlockTextCards
+        }
       }
     }
   }

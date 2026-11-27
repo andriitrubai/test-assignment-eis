@@ -1,4 +1,6 @@
 import { button } from "./button";
+import { cardActionCue } from "./card-action-cue";
+import { cardMinimal } from "./card-minimal";
 import { container } from "./container";
 import { footer } from "./footer";
 import { grid } from "./grid";
@@ -25,6 +27,7 @@ import { typographyHeading } from "./typography-heading";
 import { typographyText } from "./typography-text";
 
 export const recipes = {
+  cardActionCue,
   container,
   grid,
   gridItem,
@@ -40,6 +43,7 @@ export const recipes = {
 
 export const slotRecipes = {
   button,
+  cardMinimal,
   footer,
   input,
   navbar,

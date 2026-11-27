@@ -113,6 +113,17 @@ const recordedCta: DirectusPageBlock = {
   },
 };
 
+const recordedSplitContent: DirectusPageBlock = {
+  id: "15",
+  collection: "block_split_content",
+  item: {
+    __typename: "block_split_content",
+    title: "Nõuded nõustamis- ja arendustegevusele",
+    content:
+      "<ul>\n<li>H&otilde;lmab n&otilde;ustamist digitaliseerimise, automatiseerimise ja k&uuml;berturvalisuse teemadel.</li>\n</ul>",
+  },
+};
+
 const toResponse = (...blocks: DirectusPageBlock[]): DirectusPageBlocksResponse => {
   return { pages_translations: [{ blocks }] };
 };
@@ -213,14 +224,45 @@ describe("toBlocks", () => {
     });
   });
 
+  it("maps the recorded split content", () => {
+    const [splitContent] = toBlocks(toResponse(recordedSplitContent), context);
+
+    expect(splitContent).toEqual({
+      id: "15",
+      key: "block-split-content",
+      data: {
+        title: "Nõuded nõustamis- ja arendustegevusele",
+        content:
+          "<ul>\n<li>H&otilde;lmab n&otilde;ustamist digitaliseerimise, automatiseerimise ja k&uuml;berturvalisuse teemadel.</li>\n</ul>",
+      },
+    });
+  });
+
+  it("maps an empty split content to null", () => {
+    const [splitContent] = toBlocks(
+      toResponse({
+        id: "16",
+        collection: "block_split_content",
+        item: { __typename: "block_split_content", title: "Title", content: "  " },
+      }),
+      context,
+    );
+
+    expect(splitContent?.data).toEqual({ title: "Title", content: null });
+  });
+
   it("gives data that the site registry accepts", () => {
-    const blocks = toBlocks(toResponse(recordedHero, recordedCardsGrid, recordedSplitBanner, recordedCta), context);
+    const blocks = toBlocks(
+      toResponse(recordedHero, recordedCardsGrid, recordedSplitBanner, recordedCta, recordedSplitContent),
+      context,
+    );
 
     expect(blocks.map((block) => parseBlock(siteBlockRegistry, block).key)).toEqual([
       "block-hero",
       "block-cards-grid",
       "block-split-banner",
       "block-cta",
+      "block-split-content",
     ]);
   });
 

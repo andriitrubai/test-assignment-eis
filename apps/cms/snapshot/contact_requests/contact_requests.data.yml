@@ -1,0 +1,10 @@
+data:
+  "4":
+    id: 4
+    date_created: "2026-11-27T17:29:01.435Z"
+    date_updated: null
+    name: Mari Maasikas
+    email: mari@example.com
+    phone: +372 5555 0101
+    company_name: Näide OÜ
+    message: Soovin infot laenukäenduse kohta.

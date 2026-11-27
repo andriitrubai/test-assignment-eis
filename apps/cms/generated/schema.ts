@@ -382,6 +382,17 @@ export interface ButtonEntity {
   link: number | AbstractLinkEntity | null;
 }
 
+export interface ContactRequestsEntity {
+  company_name: string | null;
+  date_created: string | null;
+  date_updated: string | null;
+  email: string | null;
+  id: number;
+  message: string | null;
+  name: string | null;
+  phone: string | null;
+}
+
 export interface DirectusAccessEntity {
   id: string;
   policy: string | DirectusPoliciesEntity;
@@ -1053,6 +1064,7 @@ export type Schema = {
   block_text_cards_button: BlockTextCardsButtonEntity;
   block_text_cards_item: BlockTextCardsItemEntity;
   button: ButtonEntity;
+  contact_requests: ContactRequestsEntity;
   directus_access: DirectusAccessEntity;
   directus_activity: DirectusActivityEntity;
   directus_collections: DirectusCollectionsEntity;

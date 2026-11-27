@@ -2,6 +2,7 @@ import { createBlockRegistry } from "../lib/block-registry";
 import { blockCardsGrid } from "../modules/blocks/block-cards-grid/index";
 import { blockHero } from "../modules/blocks/block-hero/index";
 import { blockListImage } from "../modules/blocks/block-list-image/index";
+import { blockServicesCatalog } from "../modules/blocks/block-services-catalog/index";
 import { blockSplitBanner } from "../modules/blocks/block-split-banner/index";
 import { blockTextCards } from "../modules/blocks/block-text-cards/index";
 
@@ -11,4 +12,5 @@ export const siteBlockRegistry = createBlockRegistry([
   blockSplitBanner,
   blockTextCards,
   blockListImage,
+  blockServicesCatalog,
 ]);

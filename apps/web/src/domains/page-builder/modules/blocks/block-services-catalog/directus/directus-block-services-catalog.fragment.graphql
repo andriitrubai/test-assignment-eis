@@ -1,0 +1,4 @@
+fragment BlockServicesCatalog on block_services_catalog {
+  title
+  content
+}

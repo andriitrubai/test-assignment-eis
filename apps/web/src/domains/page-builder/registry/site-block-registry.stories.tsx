@@ -4,6 +4,7 @@ import { expect, within } from "storybook/test";
 import { blockCardsGridMocks } from "../modules/blocks/block-cards-grid/index";
 import { blockHeroMocks } from "../modules/blocks/block-hero/index";
 import { blockListImageMocks } from "../modules/blocks/block-list-image/index";
+import { blockServicesCatalogMocks } from "../modules/blocks/block-services-catalog/index";
 import { blockSplitBannerMocks } from "../modules/blocks/block-split-banner/index";
 import { blockTextCardsMocks } from "../modules/blocks/block-text-cards/index";
 import { BlocksRenderer } from "../modules/blocks/blocks-renderer/index";
@@ -18,6 +19,7 @@ const homeBlocks: Block[] = [
   { id: "1", key: "block-text-cards", data: blockTextCardsMocks.full },
   { id: "1", key: "block-list-image", data: blockListImageMocks.full },
   { id: "1", key: "block-split-banner", data: blockSplitBannerMocks.full },
+  { id: "1", key: "block-services-catalog", data: blockServicesCatalogMocks.full },
 ];
 
 const meta = {

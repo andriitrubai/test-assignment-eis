@@ -1,0 +1,21 @@
+query ServicesCatalog($language: String!) {
+  pages(
+    filter: { type: { _eq: "service_page" }, status: { _eq: "published" }, service_details: { id: { _nnull: true } } }
+    sort: ["id"]
+    limit: -1
+  ) {
+    id
+    translations(filter: { languages_code: { code: { _eq: $language } } }, limit: 1) {
+      title
+    }
+    service_details {
+      status
+      service_type
+      target_group
+      icon
+      translations(filter: { languages_code: { code: { _eq: $language } } }, limit: 1) {
+        short_description
+      }
+    }
+  }
+}

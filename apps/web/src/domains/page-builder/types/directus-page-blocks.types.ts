@@ -5,7 +5,9 @@ import type {
   BlockSplitBannerFragment,
   BlockTextCardsFragment,
   BlockListImageFragment,
+  BlockServicesCatalogFragment,
   PageBlocksQuery,
+  ServicesCatalogQuery,
 } from "@/infra/directus/generated/graphql";
 
 export type DirectusPageBlocksResponse = PageBlocksQuery;
@@ -23,5 +25,8 @@ export type DirectusBlockCardsGrid = BlockCardsGridFragment;
 export type DirectusBlockSplitBanner = BlockSplitBannerFragment;
 export type DirectusBlockTextCards = BlockTextCardsFragment;
 export type DirectusBlockListImage = BlockListImageFragment;
+export type DirectusBlockServicesCatalog = BlockServicesCatalogFragment;
+
+export type DirectusServicesCatalogResponse = ServicesCatalogQuery;
 
 export type DirectusBlockMapper<TItem> = (item: TItem, context: DirectusContentMapperContext) => unknown;

@@ -1,14 +1,21 @@
 import { Logo } from "@eis/dds-branding";
 import { Footer } from "@eis/dds-ui";
 
-import { toHtmlParagraphs } from "../../../lib/html-paragraphs";
+import { RichContentInlines, parseRichContentParagraphs } from "@/infra/content/index.server";
 
 import { ContactItemView } from "./contact-item.view";
 import { LegalLinkView } from "./legal-link.view";
 import { MenuEntryView } from "./menu-entry.view";
 import { SocialEntryView } from "./social-entry.view";
 
+import type { RichContentLinkProps } from "@/infra/content/index.server";
 import type { AppFooterData } from "../app-footer.schema";
+
+const FooterRichLink = ({ href, target, rel, children }: RichContentLinkProps) => (
+  <Footer.Link href={href} target={target} rel={rel}>
+    {children}
+  </Footer.Link>
+);
 
 export const AppFooterView = ({ about, columns, socialLinks, copyright, legalLinks }: AppFooterData) => {
   return (
@@ -16,8 +23,10 @@ export const AppFooterView = ({ about, columns, socialLinks, copyright, legalLin
       <Footer.Top>
         <Footer.About>
           <Footer.Title>{about.title}</Footer.Title>
-          {toHtmlParagraphs(about.description).map((html, index) => (
-            <Footer.Description key={index} dangerouslySetInnerHTML={{ __html: html }} />
+          {parseRichContentParagraphs(about.description).map((nodes, index) => (
+            <Footer.Description key={index}>
+              <RichContentInlines nodes={nodes} link={FooterRichLink} />
+            </Footer.Description>
           ))}
           {about.contacts.length > 0 && (
             <Footer.Contacts>
@@ -47,8 +56,10 @@ export const AppFooterView = ({ about, columns, socialLinks, copyright, legalLin
       </Footer.Top>
       <Footer.Bottom>
         <Footer.ManagedBy logo={<Logo.Eis />}>
-          {toHtmlParagraphs(copyright).map((html, index) => (
-            <span key={index} dangerouslySetInnerHTML={{ __html: html }} />
+          {parseRichContentParagraphs(copyright).map((nodes, index) => (
+            <span key={index}>
+              <RichContentInlines nodes={nodes} link={FooterRichLink} />
+            </span>
           ))}
         </Footer.ManagedBy>
         {legalLinks.length > 0 && (

@@ -1,6 +1,8 @@
 import { Container, Section, Typography } from "@eis/dds-ui";
 
-import { splitBlockHeroTitle, toBlockHeroPlainText } from "../lib/block-hero-text";
+import { RichContent } from "@/infra/content/index.server";
+
+import { splitBlockHeroTitle } from "../lib/block-hero-text";
 
 import { BlockHeroSearchView } from "./block-hero-search.view";
 import { BlockHeroVisualView } from "./block-hero-visual.view";
@@ -26,11 +28,7 @@ export const BlockHeroView = ({ supTitle, title, content, image, showSearchBar }
                 {heading.text}
                 {heading.dot && <span className={styles.dot}>.</span>}
               </Typography.Heading>
-              {content && (
-                <Typography.Text size="lg" color="muted" className={styles.lead}>
-                  {toBlockHeroPlainText(content)}
-                </Typography.Text>
-              )}
+              <RichContent html={content} preset="lg" color="muted" className={styles.lead} />
             </div>
             {showSearchBar && <BlockHeroSearchView />}
           </div>

@@ -7,19 +7,25 @@ import { navbarMobileMenuItem } from "@eis/dds-core/recipes";
 import { createComponent } from "@eis/dds-utils";
 import { Typography } from "../../foundations";
 import { useDDSUIContext } from "../../providers";
+import { useNavbarRootContext } from "./navbar-root.context";
 import { NavbarMobileMenuItemFrame } from "./navbar-mobile-menu-item-frame.part";
 import type { NavbarMobileMenuLinkProps } from "./navbar.types";
 
 export const NavbarMobileMenuLink = createComponent<NavbarMobileMenuLinkProps>()({
   element: AriaLink,
   polymorphic: false,
-  Render: (Component, { level = 1, arrow = true, className, children, ...props }) => {
+  Render: (Component, { level = 1, arrow = true, onPress, className, children, ...props }) => {
     const { link: Anchor } = useDDSUIContext("Navbar.MobileMenuLink");
+    const root = useNavbarRootContext("Navbar.MobileMenuLink", { optional: true });
     const styles = navbarMobileMenuItem({ type: level === 2 ? "level2" : "level1" });
 
     return (
       <NavbarMobileMenuItemFrame>
         <Component
+          onPress={(event) => {
+            onPress?.(event);
+            root?.setValue("");
+          }}
           className={composeRenderProps(className, (value) => cx(styles.control, value))}
           render={(domProps) => ("href" in domProps ? <Anchor {...domProps} /> : <span {...domProps} />)}
           {...props}

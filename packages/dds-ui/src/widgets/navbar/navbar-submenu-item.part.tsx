@@ -8,13 +8,15 @@ import { navbarSubmenuItem } from "@eis/dds-core/recipes";
 import { createComponent } from "@eis/dds-utils";
 import { Typography } from "../../foundations";
 import { useDDSUIContext } from "../../providers";
+import { useNavbarRootContext } from "./navbar-root.context";
 import type { NavbarSubmenuItemProps } from "./navbar.types";
 
 export const NavbarSubmenuItem = createComponent<NavbarSubmenuItemProps>()({
   element: AriaLink,
   polymorphic: false,
-  Render: (Component, { description, className, children, ...props }) => {
+  Render: (Component, { description, onPress, className, children, ...props }) => {
     const { link: Anchor } = useDDSUIContext("Navbar.SubmenuItem");
+    const root = useNavbarRootContext("Navbar.SubmenuItem", { optional: true });
     const styles = navbarSubmenuItem();
     const descriptionId = useId();
     const hasDescription = description != null;
@@ -22,6 +24,10 @@ export const NavbarSubmenuItem = createComponent<NavbarSubmenuItemProps>()({
     return (
       <div className={styles.root}>
         <Component
+          onPress={(event) => {
+            onPress?.(event);
+            root?.setValue("");
+          }}
           aria-describedby={hasDescription ? descriptionId : undefined}
           className={composeRenderProps(className, (value) => cx(styles.link, value))}
           render={(domProps) => ("href" in domProps ? <Anchor {...domProps} /> : <span {...domProps} />)}

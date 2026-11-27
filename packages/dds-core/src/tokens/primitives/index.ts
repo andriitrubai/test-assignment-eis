@@ -1,4 +1,5 @@
 import { defineTokens } from "@pandacss/dev";
+import { aspectRatios } from "./aspect-ratios";
 import { blurs } from "./blurs";
 import { borderWidths } from "./border-widths";
 import { colors } from "./colors";
@@ -25,6 +26,7 @@ export const tokens = defineTokens({
   fontSizes,
   fontWeights,
   lineHeights,
+  aspectRatios,
 });
 
 export { breakpoints } from "./breakpoints";

@@ -4,6 +4,7 @@ import { expect, within } from "storybook/test";
 import { blockCardsGridMocks } from "../modules/blocks/block-cards-grid/index";
 import { blockHeroMocks } from "../modules/blocks/block-hero/index";
 import { blockTextCardsMocks } from "../modules/blocks/block-text-cards/index";
+import { blockListImageMocks } from "../modules/blocks/block-list-image/index";
 import { BlocksRenderer } from "../modules/blocks/blocks-renderer/index";
 
 import { siteBlockRegistry } from "./site-block-registry";
@@ -14,6 +15,7 @@ const homeBlocks: Block[] = [
   { id: "1", key: "block-hero", data: blockHeroMocks.full },
   { id: "1", key: "block-cards-grid", data: blockCardsGridMocks.full },
   { id: "1", key: "block-text-cards", data: blockTextCardsMocks.full },
+  { id: "1", key: "block-list-image", data: blockListImageMocks.full },
 ];
 
 const meta = {
@@ -42,5 +44,6 @@ export const Home: Story = {
     await expect(canvas.getByRole("heading", { level: 1 })).toHaveTextContent(blockHeroMocks.full.title);
     await expect(canvas.getByRole("heading", { level: 2, name: "Viime ühiselt sinu eesmärgid ellu" })).toBeVisible();
     await expect(canvas.getByRole("heading", { level: 2, name: blockTextCardsMocks.full.title })).toBeVisible();
+    await expect(canvas.getByRole("heading", { level: 2, name: blockListImageMocks.full.title })).toBeInTheDocument();
   },
 };

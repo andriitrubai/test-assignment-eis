@@ -37,6 +37,7 @@ import { sheet } from "./sheet";
 import { skipLink } from "./skip-link";
 import { stack } from "./stack";
 import { tag } from "./tag";
+import { textarea } from "./textarea";
 import { typographyDisplay } from "./typography-display";
 import { typographyHeading } from "./typography-heading";
 import { typographyText } from "./typography-text";
@@ -87,4 +88,5 @@ export const slotRecipes = {
   separator,
   sheet,
   tag,
+  textarea,
 };

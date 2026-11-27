@@ -19,6 +19,8 @@ const pagePadding = () => {
   return "16px";
 };
 
+const extendedPagePadding = () => (window.matchMedia("(min-width: 40rem)").matches ? "32px" : "16px");
+
 const meta = {
   title: "Foundations/Container",
   component: Container,
@@ -70,6 +72,8 @@ export const Extended: Story = {
     const style = getComputedStyle(within(canvasElement).getByTestId("container"));
 
     await expect(style.maxWidth).toBe("1432px");
+    await expect(style.paddingLeft).toBe(extendedPagePadding());
+    await expect(style.paddingRight).toBe(extendedPagePadding());
   },
 };
 

@@ -7,12 +7,17 @@ export const container = defineRecipe({
     position: "relative",
     boxSizing: "content-box",
     marginInline: "auto",
-    paddingInline: "layout.page-padding-x.default",
   },
   variants: {
     width: {
-      default: { maxWidth: "layout.content-max-width.default" },
-      extended: { maxWidth: "layout.content-max-width.extended" },
+      default: {
+        maxWidth: "layout.content-max-width.default",
+        paddingInline: "layout.page-padding-x.default",
+      },
+      extended: {
+        maxWidth: "layout.content-max-width.extended",
+        paddingInline: "layout.page-padding-x.extended",
+      },
     },
   },
   defaultVariants: { width: "default" },

@@ -13,6 +13,7 @@ import type {
   BlockContentFragment,
   BlockSplitContentFragment,
   BlockHeroServiceFragment,
+  BlockAttachmentsFragment,
   PageBlocksQuery,
   ServicesCatalogQuery,
 } from "@/infra/directus/generated/graphql";
@@ -38,6 +39,7 @@ export type DirectusBlockCta = BlockCtaFragment;
 export type DirectusBlockContent = BlockContentFragment;
 export type DirectusBlockSplitContent = BlockSplitContentFragment;
 export type DirectusBlockHeroService = BlockHeroServiceFragment;
+export type DirectusBlockAttachments = BlockAttachmentsFragment;
 
 export type DirectusBlockServicesCatalog = BlockServicesCatalogFragment;
 

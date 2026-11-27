@@ -11,6 +11,7 @@ import { blockServicesCatalogMocks } from "../modules/blocks/block-services-cata
 import { blockCtaMocks } from "../modules/blocks/block-cta/index";
 import { blockContentMocks } from "../modules/blocks/block-content/index";
 import { blockSplitContentMocks } from "../modules/blocks/block-split-content/index";
+import { blockAttachmentsMocks } from "../modules/blocks/block-attachments/index";
 import { parseBlock } from "../lib/parse-block";
 
 import { siteBlockRegistry } from "./site-block-registry";
@@ -30,6 +31,7 @@ describe("siteBlockRegistry", () => {
       "block-content",
       "block-split-content",
       "block-hero-service",
+      "block-attachments",
     ]);
   });
 
@@ -79,6 +81,11 @@ describe("siteBlockRegistry", () => {
       key: "block-split-content",
       data: blockSplitContentMocks.full,
     });
+    const attachments = parseBlock(siteBlockRegistry, {
+      id: "1",
+      key: "block-attachments",
+      data: blockAttachmentsMocks.withLinks,
+    });
 
     expect(hero.data).toEqual(blockHeroMocks.full);
     expect(cards.data).toEqual(blockCardsGridMocks.full);
@@ -91,5 +98,6 @@ describe("siteBlockRegistry", () => {
     expect(cta.data).toEqual(blockCtaMocks.full);
     expect(content.data).toEqual(blockContentMocks.full);
     expect(splitContent.data).toEqual(blockSplitContentMocks.full);
+    expect(attachments.data).toEqual(blockAttachmentsMocks.withLinks);
   });
 });

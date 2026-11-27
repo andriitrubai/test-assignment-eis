@@ -55,5 +55,9 @@
     "paginationPrevious": "Eelmine",
     "paginationNext": "Järgmine",
     "paginationPage": "Leht {page}"
+  },
+  "blockAttachments": {
+    "showAll": "Kuva kõik dokumendid ({count})",
+    "externalLink": "Väline link"
   }
 }

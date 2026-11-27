@@ -6,6 +6,7 @@ import { backgroundPattern } from "./background-pattern";
 import { breadcrumb } from "./breadcrumb";
 import { button } from "./button";
 import { cardActionCue } from "./card-action-cue";
+import { cardFile } from "./card-file";
 import { cardHorizontal } from "./card-horizontal";
 import { cardMinimal } from "./card-minimal";
 import { cardService } from "./card-service";
@@ -24,6 +25,7 @@ import { icon } from "./icon";
 import { input } from "./input";
 import { keywords } from "./keywords";
 import { link } from "./link";
+import { metaDot } from "./meta-dot";
 import { navbar } from "./navbar";
 import { navbarLanguageSelector } from "./navbar-language-selector";
 import { navbarMegamenu } from "./navbar-megamenu";
@@ -69,6 +71,7 @@ export const slotRecipes = {
   backgroundPattern,
   breadcrumb,
   button,
+  cardFile,
   cardHorizontal,
   cardMinimal,
   cardService,
@@ -82,6 +85,7 @@ export const slotRecipes = {
   highlight,
   input,
   link,
+  metaDot,
   navbar,
   navbarLanguageSelector,
   navbarMegamenu,

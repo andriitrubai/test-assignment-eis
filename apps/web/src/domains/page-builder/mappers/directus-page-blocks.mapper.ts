@@ -10,6 +10,7 @@ import { toBlockCtaData } from "../modules/blocks/block-cta/directus/directus-bl
 import { toBlockContentData } from "../modules/blocks/block-content/directus/directus-block-content.mapper";
 import { toBlockSplitContentData } from "../modules/blocks/block-split-content/directus/directus-block-split-content.mapper";
 import { toBlockHeroServiceData } from "../modules/blocks/block-hero-service/directus/directus-block-hero-service.mapper";
+import { toBlockAttachmentsData } from "../modules/blocks/block-attachments/directus/directus-block-attachments.mapper";
 import { toBlockKey } from "../lib/block-key";
 
 import type { Block } from "../models/block.model";
@@ -40,6 +41,7 @@ const directusBlockMappers = {
   block_content: toBlockContentData,
   block_split_content: toBlockSplitContentData,
   block_hero_service: toBlockHeroServiceData,
+  block_attachments: toBlockAttachmentsData,
 } satisfies DirectusBlockMappers;
 
 export const directusBlockCollections = Object.keys(directusBlockMappers);

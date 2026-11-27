@@ -4,6 +4,8 @@ import { button } from "./button";
 import { cardActionCue } from "./card-action-cue";
 import { cardHorizontal } from "./card-horizontal";
 import { cardMinimal } from "./card-minimal";
+import { checkbox } from "./checkbox";
+import { checkboxGroup } from "./checkbox-group";
 import { container } from "./container";
 import { footer } from "./footer";
 import { grid } from "./grid";
@@ -51,6 +53,8 @@ export const slotRecipes = {
   button,
   cardHorizontal,
   cardMinimal,
+  checkbox,
+  checkboxGroup,
   footer,
   highlight,
   input,

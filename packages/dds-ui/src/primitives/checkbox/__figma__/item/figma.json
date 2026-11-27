@@ -1,0 +1,66 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "29506:26640",
+    "name": "✅ Checkbox, Radio, Switch"
+  },
+  "component": {
+    "id": "29506:26813",
+    "name": "Checkbox item",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-27T14:05:57.265Z",
+  "scale": 2,
+  "properties": {
+    "showDescription": {
+      "figma": "Show description",
+      "options": {
+        "False": "false",
+        "True": "true"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "29506:26814",
+      "name": "Show description=False",
+      "props": {
+        "showDescription": "false"
+      },
+      "file": "29506-26814.png",
+      "width": 320,
+      "height": 24,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 24
+      },
+      "image": {
+        "width": 640,
+        "height": 48
+      }
+    },
+    {
+      "id": "34042:77950",
+      "name": "Show description=True",
+      "props": {
+        "showDescription": "true"
+      },
+      "file": "34042-77950.png",
+      "width": 320,
+      "height": 52,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 52
+      },
+      "image": {
+        "width": 640,
+        "height": 104
+      }
+    }
+  ]
+}

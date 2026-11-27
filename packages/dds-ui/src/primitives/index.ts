@@ -2,6 +2,8 @@ export * from "./button";
 export * from "./card-action-cue";
 export * from "./card-horizontal";
 export * from "./card-minimal";
+export * from "./checkbox";
+export * from "./checkbox-group";
 export * from "./highlight";
 export * from "./input";
 export * from "./rich-text";

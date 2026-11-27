@@ -1,0 +1,306 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "29506:26640",
+    "name": "✅ Checkbox, Radio, Switch"
+  },
+  "component": {
+    "id": "29506:26834",
+    "name": "Checkbox",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-27T14:05:57.320Z",
+  "scale": 2,
+  "properties": {
+    "selected": {
+      "figma": "Selected",
+      "options": {
+        "False": "false",
+        "True": "true"
+      }
+    },
+    "mixed": {
+      "figma": "Mixed",
+      "options": {
+        "False": "false",
+        "True": "true"
+      }
+    },
+    "state": {
+      "figma": "State",
+      "options": {
+        "Default": "default",
+        "Disabled": "disabled",
+        "Hover": "hover",
+        "Pressed": "pressed"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "29506:26835",
+      "name": "Selected=True, Mixed=False, State=Default",
+      "props": {
+        "selected": "true",
+        "mixed": "false",
+        "state": "default"
+      },
+      "file": "29506-26835.png",
+      "width": 20,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 20,
+        "height": 20
+      },
+      "image": {
+        "width": 40,
+        "height": 40
+      }
+    },
+    {
+      "id": "29506:26838",
+      "name": "Selected=True, Mixed=False, State=Hover",
+      "props": {
+        "selected": "true",
+        "mixed": "false",
+        "state": "hover"
+      },
+      "file": "29506-26838.png",
+      "width": 20,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 20,
+        "height": 20
+      },
+      "image": {
+        "width": 40,
+        "height": 40
+      }
+    },
+    {
+      "id": "29506:26841",
+      "name": "Selected=True, Mixed=False, State=Pressed",
+      "props": {
+        "selected": "true",
+        "mixed": "false",
+        "state": "pressed"
+      },
+      "file": "29506-26841.png",
+      "width": 20,
+      "height": 20,
+      "render": {
+        "x": -7,
+        "y": -7,
+        "width": 34,
+        "height": 34
+      },
+      "image": {
+        "width": 68,
+        "height": 68
+      }
+    },
+    {
+      "id": "29506:26844",
+      "name": "Selected=True, Mixed=False, State=Disabled",
+      "props": {
+        "selected": "true",
+        "mixed": "false",
+        "state": "disabled"
+      },
+      "file": "29506-26844.png",
+      "width": 20,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 20,
+        "height": 20
+      },
+      "image": {
+        "width": 40,
+        "height": 40
+      }
+    },
+    {
+      "id": "29506:26847",
+      "name": "Selected=False, Mixed=False, State=Default",
+      "props": {
+        "selected": "false",
+        "mixed": "false",
+        "state": "default"
+      },
+      "file": "29506-26847.png",
+      "width": 20,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 20,
+        "height": 20
+      },
+      "image": {
+        "width": 40,
+        "height": 40
+      }
+    },
+    {
+      "id": "29506:26849",
+      "name": "Selected=False, Mixed=False, State=Hover",
+      "props": {
+        "selected": "false",
+        "mixed": "false",
+        "state": "hover"
+      },
+      "file": "29506-26849.png",
+      "width": 20,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 20,
+        "height": 20
+      },
+      "image": {
+        "width": 40,
+        "height": 40
+      }
+    },
+    {
+      "id": "29506:26851",
+      "name": "Selected=False, Mixed=False, State=Pressed",
+      "props": {
+        "selected": "false",
+        "mixed": "false",
+        "state": "pressed"
+      },
+      "file": "29506-26851.png",
+      "width": 20,
+      "height": 20,
+      "render": {
+        "x": -7,
+        "y": -7,
+        "width": 34,
+        "height": 34
+      },
+      "image": {
+        "width": 68,
+        "height": 68
+      }
+    },
+    {
+      "id": "29506:26853",
+      "name": "Selected=False, Mixed=False, State=Disabled",
+      "props": {
+        "selected": "false",
+        "mixed": "false",
+        "state": "disabled"
+      },
+      "file": "29506-26853.png",
+      "width": 20,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 20,
+        "height": 20
+      },
+      "image": {
+        "width": 40,
+        "height": 40
+      }
+    },
+    {
+      "id": "29506:26855",
+      "name": "Selected=True, Mixed=True, State=Default",
+      "props": {
+        "selected": "true",
+        "mixed": "true",
+        "state": "default"
+      },
+      "file": "29506-26855.png",
+      "width": 20,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 20,
+        "height": 20
+      },
+      "image": {
+        "width": 40,
+        "height": 40
+      }
+    },
+    {
+      "id": "29506:26858",
+      "name": "Selected=True, Mixed=True, State=Hover",
+      "props": {
+        "selected": "true",
+        "mixed": "true",
+        "state": "hover"
+      },
+      "file": "29506-26858.png",
+      "width": 20,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 20,
+        "height": 20
+      },
+      "image": {
+        "width": 40,
+        "height": 40
+      }
+    },
+    {
+      "id": "29506:26861",
+      "name": "Selected=True, Mixed=True, State=Pressed",
+      "props": {
+        "selected": "true",
+        "mixed": "true",
+        "state": "pressed"
+      },
+      "file": "29506-26861.png",
+      "width": 20,
+      "height": 20,
+      "render": {
+        "x": -7,
+        "y": -7,
+        "width": 34,
+        "height": 34
+      },
+      "image": {
+        "width": 68,
+        "height": 68
+      }
+    },
+    {
+      "id": "29506:26864",
+      "name": "Selected=True, Mixed=True, State=Disabled",
+      "props": {
+        "selected": "true",
+        "mixed": "true",
+        "state": "disabled"
+      },
+      "file": "29506-26864.png",
+      "width": 20,
+      "height": 20,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 20,
+        "height": 20
+      },
+      "image": {
+        "width": 40,
+        "height": 40
+      }
+    }
+  ]
+}

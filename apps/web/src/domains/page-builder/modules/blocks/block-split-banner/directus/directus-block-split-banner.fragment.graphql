@@ -1,0 +1,13 @@
+fragment BlockSplitBanner on block_split_banner {
+  direction
+  split_banner_title: title
+  content
+  image {
+    ...ContentImage
+  }
+  buttons(sort: ["sort"]) {
+    button_id {
+      ...ContentButton
+    }
+  }
+}

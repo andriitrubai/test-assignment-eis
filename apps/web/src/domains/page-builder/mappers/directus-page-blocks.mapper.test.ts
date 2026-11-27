@@ -55,6 +55,29 @@ const recordedCardsGrid: DirectusPageBlock = {
   },
 };
 
+const recordedSplitBanner: DirectusPageBlock = {
+  id: "3",
+  collection: "block_split_banner",
+  item: {
+    __typename: "block_split_banner",
+    direction: "ltr",
+    split_banner_title: "Leiame koos sinu ettevõttele sobiva toe",
+    content: "<p>V&otilde;ta meie meeskonnaga &uuml;hendust.</p>",
+    image: { id: "eb3fb358-99a4-478d-8cba-9b84d1313942", width: 1122, height: 1402 },
+    buttons: [
+      {
+        button_id: {
+          label: "Võta ühendust",
+          appearance: "secondary",
+          icon_left: "Icon.Phone",
+          icon_right: null,
+          link: { type: "contact_us_popup", raw_url: null, page: null },
+        },
+      },
+    ],
+  },
+};
+
 const toResponse = (...blocks: DirectusPageBlock[]): DirectusPageBlocksResponse => {
   return { pages_translations: [{ blocks }] };
 };
@@ -84,13 +107,13 @@ describe("toBlocks", () => {
           title: "Viime ühiselt sinu eesmärgid ellu",
           items: [
             {
-              title: "Kasvada\u2028ettevõttena",
+              title: "Kasvada\nettevõttena",
               description: "Leia rahastust, eksperdinõu ja praktilist tuge oma ettevõtte kasvatamiseks.",
               image: { src: "/api/assets/0ef75a68-a3d7-4b92-bfc5-cc859eaabe00", width: 1122, height: 1402 },
               link: null,
             },
             {
-              title: "Laieneda\u2028uutele turgudele",
+              title: "Laieneda\nuutele turgudele",
               description: "Avasta ekspordivõimalusi ja loo kontakte rahvusvahelistel turgudel.",
               image: { src: "/api/assets/9ae5e392-8c7d-4644-a243-6522cffcb8f9", width: 1122, height: 1402 },
               link: null,
@@ -101,10 +124,38 @@ describe("toBlocks", () => {
     ]);
   });
 
-  it("gives data that the site registry accepts", () => {
-    const blocks = toBlocks(toResponse(recordedHero, recordedCardsGrid), context);
+  it("maps the recorded split banner", () => {
+    const [splitBanner] = toBlocks(toResponse(recordedSplitBanner), context);
 
-    expect(blocks.map((block) => parseBlock(siteBlockRegistry, block).key)).toEqual(["block-hero", "block-cards-grid"]);
+    expect(splitBanner).toEqual({
+      id: "3",
+      key: "block-split-banner",
+      data: {
+        direction: "ltr",
+        title: "Leiame koos sinu ettevõttele sobiva toe",
+        content: "<p>V&otilde;ta meie meeskonnaga &uuml;hendust.</p>",
+        image: { src: "/api/assets/eb3fb358-99a4-478d-8cba-9b84d1313942", width: 1122, height: 1402 },
+        buttons: [
+          {
+            label: "Võta ühendust",
+            appearance: "secondary",
+            iconLeft: "Icon.Phone",
+            iconRight: null,
+            link: { type: "action", action: "contact-popup" },
+          },
+        ],
+      },
+    });
+  });
+
+  it("gives data that the site registry accepts", () => {
+    const blocks = toBlocks(toResponse(recordedHero, recordedCardsGrid, recordedSplitBanner), context);
+
+    expect(blocks.map((block) => parseBlock(siteBlockRegistry, block).key)).toEqual([
+      "block-hero",
+      "block-cards-grid",
+      "block-split-banner",
+    ]);
   });
 
   it("maps buttons, links of each type and missing values", () => {
@@ -187,6 +238,61 @@ describe("toBlocks", () => {
     });
   });
 
+  it("maps the recorded text cards block with its items and buttons", () => {
+    const [textCards] = toBlocks(
+      toResponse({
+        id: "6",
+        collection: "block_text_cards",
+        item: {
+          __typename: "block_text_cards",
+          text_cards_title: "Teenused ja toetused",
+          content: "<p>Tutvu rahastusv&otilde;imaluste ja teenustega.</p>",
+          items: [
+            { title: "Laenukäendus", description: "Käenduse summa kuni 25 mln €", link: null },
+            {
+              title: "Tark tellija",
+              description: "Videod ja praktilised juhendid",
+              link: { type: "page", raw_url: null, page: { id: "6" } },
+            },
+            null,
+          ],
+          buttons: [
+            {
+              button_id: {
+                label: "Kõik teenused",
+                appearance: "primary",
+                icon_left: null,
+                icon_right: null,
+                link: null,
+              },
+            },
+            { button_id: null },
+          ],
+        },
+      }),
+      context,
+    );
+
+    expect(textCards).toEqual({
+      id: "6",
+      key: "block-text-cards",
+      data: {
+        title: "Teenused ja toetused",
+        content: "<p>Tutvu rahastusv&otilde;imaluste ja teenustega.</p>",
+        items: [
+          { title: "Laenukäendus", description: "Käenduse summa kuni 25 mln €", link: null },
+          {
+            title: "Tark tellija",
+            description: "Videod ja praktilised juhendid",
+            link: { type: "page", href: "/et-path-of-6" },
+          },
+        ],
+        buttons: [{ label: "Kõik teenused", appearance: "primary", iconLeft: null, iconRight: null, link: null }],
+      },
+    });
+    expect(parseBlock(siteBlockRegistry, textCards as NonNullable<typeof textCards>).key).toBe("block-text-cards");
+  });
+
   it("maps a link with no target to no link", () => {
     const [cards] = toBlocks(
       toResponse({
@@ -216,6 +322,69 @@ describe("toBlocks", () => {
         image: null,
         link: null,
       })),
+    });
+  });
+
+  it("maps the list image block, its direction and missing values", () => {
+    const [listImage, fallback] = toBlocks(
+      toResponse(
+        {
+          id: "6",
+          collection: "block_list_image",
+          item: {
+            __typename: "block_list_image",
+            list_image_title: "Toetame Eesti ettevõtete kasvu",
+            content_1: "<p>EIS aitab ettev&otilde;tetel oma eesm&auml;rke ellu viia.</p>",
+            content_2: " ",
+            direction: "rtl",
+            image: { id: "659f7154-41e5-4641-9e65-305e9157733c", width: 1200, height: 1200 },
+            items: [
+              {
+                title: "2+ mld",
+                description: "Meie teenuste abil loodud lisandväärtust",
+                icon: "Pictogram.Briefcase1",
+              },
+              { title: "147", description: "Riiki, kuhu meie kliendid ekspordivad", icon: null },
+              null,
+            ],
+          },
+        },
+        {
+          id: "7",
+          collection: "block_list_image",
+          item: {
+            __typename: "block_list_image",
+            list_image_title: "Title",
+            content_1: null,
+            content_2: null,
+            direction: null,
+            image: null,
+            items: null,
+          },
+        },
+      ),
+      context,
+    );
+
+    expect(listImage?.key).toBe("block-list-image");
+    expect(listImage?.data).toEqual({
+      title: "Toetame Eesti ettevõtete kasvu",
+      content1: "<p>EIS aitab ettev&otilde;tetel oma eesm&auml;rke ellu viia.</p>",
+      content2: null,
+      direction: "rtl",
+      image: { src: "/api/assets/659f7154-41e5-4641-9e65-305e9157733c", width: 1200, height: 1200 },
+      items: [
+        { title: "2+ mld", description: "Meie teenuste abil loodud lisandväärtust", icon: "Pictogram.Briefcase1" },
+        { title: "147", description: "Riiki, kuhu meie kliendid ekspordivad", icon: null },
+      ],
+    });
+    expect(fallback?.data).toEqual({
+      title: "Title",
+      content1: null,
+      content2: null,
+      direction: "ltr",
+      image: null,
+      items: [],
     });
   });
 

@@ -1,0 +1,14 @@
+fragment BlockListImage on block_list_image {
+  list_image_title: title
+  content_1
+  content_2
+  direction
+  image {
+    ...ContentImage
+  }
+  items(sort: ["sort"]) {
+    title
+    description
+    icon
+  }
+}

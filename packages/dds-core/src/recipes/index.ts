@@ -1,7 +1,13 @@
+import { aspectRatio } from "./aspect-ratio";
+import { backgroundPattern } from "./background-pattern";
 import { button } from "./button";
+import { cardActionCue } from "./card-action-cue";
+import { cardHorizontal } from "./card-horizontal";
+import { cardMinimal } from "./card-minimal";
 import { container } from "./container";
 import { footer } from "./footer";
 import { grid } from "./grid";
+import { highlight } from "./highlight";
 import { gridItem } from "./grid-item";
 import { icon } from "./icon";
 import { input } from "./input";
@@ -25,6 +31,8 @@ import { typographyHeading } from "./typography-heading";
 import { typographyText } from "./typography-text";
 
 export const recipes = {
+  aspectRatio,
+  cardActionCue,
   container,
   grid,
   gridItem,
@@ -39,8 +47,12 @@ export const recipes = {
 };
 
 export const slotRecipes = {
+  backgroundPattern,
   button,
+  cardHorizontal,
+  cardMinimal,
   footer,
+  highlight,
   input,
   navbar,
   navbarLanguageSelector,

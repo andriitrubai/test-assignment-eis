@@ -17,6 +17,15 @@ query PageBlocks($pageId: GraphQLStringOrFloat!, $language: String!, $collection
         ... on block_cards_grid {
           ...BlockCardsGrid
         }
+        ... on block_split_banner {
+          ...BlockSplitBanner
+        }
+        ... on block_text_cards {
+          ...BlockTextCards
+        }
+        ... on block_list_image {
+          ...BlockListImage
+        }
       }
     }
   }

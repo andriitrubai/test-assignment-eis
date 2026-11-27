@@ -1,0 +1,268 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "21:535",
+    "name": "✅ Aspect ratio"
+  },
+  "component": {
+    "id": "28:1540",
+    "name": "Aspect ratio",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-27T12:32:06.731Z",
+  "scale": 2,
+  "properties": {
+    "ratio": {
+      "figma": "Ratio",
+      "options": {
+        "1:1": "1-1",
+        "3:4": "3-4",
+        "4:5": "4-5",
+        "2:3": "2-3",
+        "9:16": "9-16",
+        "1:2": "1-2"
+      }
+    },
+    "portrait": {
+      "figma": "Portrait",
+      "options": {
+        "False": "false",
+        "True": "true"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "28:1669",
+      "name": "Ratio=1:1, Portrait=False",
+      "props": {
+        "ratio": "1-1",
+        "portrait": "false"
+      },
+      "file": "28-1669.png",
+      "width": 240,
+      "height": 240,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 240,
+        "height": 240
+      },
+      "image": {
+        "width": 480,
+        "height": 480
+      }
+    },
+    {
+      "id": "28:1659",
+      "name": "Ratio=4:5, Portrait=False",
+      "props": {
+        "ratio": "4-5",
+        "portrait": "false"
+      },
+      "file": "28-1659.png",
+      "width": 240,
+      "height": 192,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 240,
+        "height": 192
+      },
+      "image": {
+        "width": 480,
+        "height": 384
+      }
+    },
+    {
+      "id": "28:1647",
+      "name": "Ratio=3:4, Portrait=False",
+      "props": {
+        "ratio": "3-4",
+        "portrait": "false"
+      },
+      "file": "28-1647.png",
+      "width": 240,
+      "height": 180,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 240,
+        "height": 180
+      },
+      "image": {
+        "width": 480,
+        "height": 360
+      }
+    },
+    {
+      "id": "28:1637",
+      "name": "Ratio=2:3, Portrait=False",
+      "props": {
+        "ratio": "2-3",
+        "portrait": "false"
+      },
+      "file": "28-1637.png",
+      "width": 240,
+      "height": 160,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 240,
+        "height": 160
+      },
+      "image": {
+        "width": 480,
+        "height": 320
+      }
+    },
+    {
+      "id": "28:1602",
+      "name": "Ratio=9:16, Portrait=False",
+      "props": {
+        "ratio": "9-16",
+        "portrait": "false"
+      },
+      "file": "28-1602.png",
+      "width": 240,
+      "height": 135,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 240,
+        "height": 135
+      },
+      "image": {
+        "width": 480,
+        "height": 270
+      }
+    },
+    {
+      "id": "28:1590",
+      "name": "Ratio=1:2, Portrait=False",
+      "props": {
+        "ratio": "1-2",
+        "portrait": "false"
+      },
+      "file": "28-1590.png",
+      "width": 240,
+      "height": 120,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 240,
+        "height": 120
+      },
+      "image": {
+        "width": 480,
+        "height": 240
+      }
+    },
+    {
+      "id": "28:1653",
+      "name": "Ratio=4:5, Portrait=True",
+      "props": {
+        "ratio": "4-5",
+        "portrait": "true"
+      },
+      "file": "28-1653.png",
+      "width": 240,
+      "height": 300,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 240,
+        "height": 300
+      },
+      "image": {
+        "width": 480,
+        "height": 600
+      }
+    },
+    {
+      "id": "28:1641",
+      "name": "Ratio=3:4, Portrait=True",
+      "props": {
+        "ratio": "3-4",
+        "portrait": "true"
+      },
+      "file": "28-1641.png",
+      "width": 240,
+      "height": 320,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 240,
+        "height": 320
+      },
+      "image": {
+        "width": 480,
+        "height": 640
+      }
+    },
+    {
+      "id": "28:1631",
+      "name": "Ratio=2:3, Portrait=True",
+      "props": {
+        "ratio": "2-3",
+        "portrait": "true"
+      },
+      "file": "28-1631.png",
+      "width": 240,
+      "height": 360,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 240,
+        "height": 360
+      },
+      "image": {
+        "width": 480,
+        "height": 720
+      }
+    },
+    {
+      "id": "28:1595",
+      "name": "Ratio=9:16, Portrait=True",
+      "props": {
+        "ratio": "9-16",
+        "portrait": "true"
+      },
+      "file": "28-1595.png",
+      "width": 240,
+      "height": 426.67,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 240,
+        "height": 426.67
+      },
+      "image": {
+        "width": 480,
+        "height": 854
+      }
+    },
+    {
+      "id": "28:1582",
+      "name": "Ratio=1:2, Portrait=True",
+      "props": {
+        "ratio": "1-2",
+        "portrait": "true"
+      },
+      "file": "28-1582.png",
+      "width": 240,
+      "height": 480,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 240,
+        "height": 480
+      },
+      "image": {
+        "width": 480,
+        "height": 960
+      }
+    }
+  ]
+}

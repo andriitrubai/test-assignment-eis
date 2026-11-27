@@ -206,7 +206,7 @@ describe("toBlocks", () => {
             appearance: "primary",
             iconLeft: "Icon.Phone",
             iconRight: null,
-            link: null,
+            link: { type: "phone", href: "tel:6279700" },
           },
         ],
       },

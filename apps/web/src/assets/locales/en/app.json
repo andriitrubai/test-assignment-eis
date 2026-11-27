@@ -21,5 +21,9 @@
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
     "mobileMenu": "Mobile menu"
+  },
+  "contactPopup": {
+    "title": "Contact us",
+    "close": "Close"
   }
 }

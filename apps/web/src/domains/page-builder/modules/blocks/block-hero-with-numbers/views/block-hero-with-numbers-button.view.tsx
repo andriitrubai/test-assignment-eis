@@ -2,8 +2,7 @@
 
 import { Button } from "@eis/dds-ui";
 
-import { toContentLinkHref } from "@/infra/content";
-import { useRouter } from "@/infra/routing";
+import { useContentLinkPress } from "@/infra/content/index.client";
 
 import type { ReactNode } from "react";
 import type { ContentButton } from "@/infra/content";
@@ -19,9 +18,8 @@ export const BlockHeroWithNumbersButtonView = ({
   iconLeft,
   iconRight,
 }: BlockHeroWithNumbersButtonViewProps) => {
-  const router = useRouter();
-  const href = toContentLinkHref(button.link);
-  const onPress = href === null ? undefined : () => router.push(href);
+  const toPress = useContentLinkPress();
+  const onPress = toPress(button.link);
 
   if (button.appearance === "primary") {
     return (

@@ -79,6 +79,7 @@ export const accordion = defineSlotRecipe({
       flex: "1",
       minWidth: "0",
       maxWidth: "container.4xl",
+      textWrap: "wrap",
       "[data-hovered] &": { textDecoration: "underline" },
       "[data-pressed] &": { textDecoration: "underline", color: "ui.brand.main-pressed" },
     },

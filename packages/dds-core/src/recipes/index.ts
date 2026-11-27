@@ -1,5 +1,6 @@
 import { button } from "./button";
 import { cardActionCue } from "./card-action-cue";
+import { cardHorizontal } from "./card-horizontal";
 import { container } from "./container";
 import { footer } from "./footer";
 import { grid } from "./grid";
@@ -42,6 +43,7 @@ export const recipes = {
 
 export const slotRecipes = {
   button,
+  cardHorizontal,
   footer,
   input,
   navbar,

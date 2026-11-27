@@ -1,7 +1,9 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import { expect, userEvent, within } from "storybook/test";
+import { expect, userEvent, waitFor, within } from "storybook/test";
+import { css } from "@eis/dds-core/css";
 import { figmaDesign } from "@eis/storybook-utils";
 import figmaItem from "./__figma__/item/figma.json";
+import figmaPills from "./__figma__/pills/figma.json";
 import { Tabs } from ".";
 
 type ItemArgs = {
@@ -22,7 +24,7 @@ type Story = StoryObj<ItemArgs>;
 export const Item: Story = {
   render: ({ label, selected }) => (
     <Tabs.Root selectedKey={selected ? "item" : "other"}>
-      <Tabs.List aria-label="Tabs">
+      <Tabs.List aria-label="Tabs" className={css({ padding: "0", bg: "transparent" })}>
         <Tabs.Tab id="item">{label}</Tabs.Tab>
         <Tabs.Tab id="other" hidden>
           Other
@@ -56,5 +58,58 @@ export const Keyboard: Story = {
     await userEvent.keyboard("{ArrowRight}");
     await expect(canvas.getByRole("tab", { name: "People" })).toHaveAttribute("aria-selected", "true");
     await expect(canvas.getByRole("tabpanel")).toHaveTextContent("People topics");
+  },
+};
+
+const topics = ["All", "People", "Sustainability", "E-society", "Nature"];
+
+const processTopics = [
+  "Digitaliseerimise projektijuhtimine",
+  "Protsesside mudeldamine",
+  "Äritarkvarade ülevaade",
+  "Nõuete kirjeldamine",
+  "Hanke ettevalmistus",
+  "Pakkuja valimine",
+  "Muudatuste juhtimine",
+  "Kasulikud lingid",
+];
+
+const renderTabs = (labels: string[], layout: Tabs.List.Props["layout"], defaultSelectedKey?: string) => (
+  <Tabs.Root defaultSelectedKey={defaultSelectedKey}>
+    <Tabs.List aria-label="Topics" layout={layout}>
+      {labels.map((label) => (
+        <Tabs.Tab key={label} id={label}>
+          {label}
+        </Tabs.Tab>
+      ))}
+    </Tabs.List>
+    {labels.map((label) => (
+      <Tabs.Panel key={label} id={label} hidden />
+    ))}
+  </Tabs.Root>
+);
+
+export const Pills: Story = {
+  parameters: { ...figmaDesign(figmaPills) },
+  render: () => renderTabs(topics, "scroll"),
+};
+
+export const Wrap: Story = {
+  parameters: { ...figmaDesign(figmaPills) },
+  render: () => <div style={{ width: 1194, background: "#dfe3ea" }}>{renderTabs(processTopics, "wrap")}</div>,
+};
+
+export const Scroll: Story = {
+  parameters: { ...figmaDesign(figmaPills) },
+  render: () => (
+    <div style={{ width: 345, background: "#dfe3ea" }}>{renderTabs(processTopics, "scroll", processTopics[4])}</div>
+  ),
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    const list = canvas.getByRole("tablist");
+    const selected = canvas.getByRole("tab", { name: processTopics[4] });
+
+    await expect(selected).toHaveAttribute("aria-selected", "true");
+    await waitFor(() => expect(list.scrollLeft).toBeGreaterThan(0));
   },
 };

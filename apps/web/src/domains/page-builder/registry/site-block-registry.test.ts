@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 
 import { blockCardsGridMocks } from "../modules/blocks/block-cards-grid/index";
+import { blockCardsGrid2Mocks } from "../modules/blocks/block-cards-grid2/index";
 import { blockHeroMocks } from "../modules/blocks/block-hero/index";
 import { blockSplitBannerMocks } from "../modules/blocks/block-split-banner/index";
 import { blockTextCardsMocks } from "../modules/blocks/block-text-cards/index";
@@ -21,6 +22,7 @@ describe("siteBlockRegistry", () => {
       "block-list-image",
       "block-hero-with-numbers",
       "block-services-catalog",
+      "block-cards-grid2",
     ]);
   });
 
@@ -47,6 +49,11 @@ describe("siteBlockRegistry", () => {
       key: "block-list-image",
       data: blockListImageMocks.full,
     });
+    const cardsGrid2 = parseBlock(siteBlockRegistry, {
+      id: "1",
+      key: "block-cards-grid2",
+      data: blockCardsGrid2Mocks.full,
+    });
 
     const heroWithNumbers = parseBlock(siteBlockRegistry, {
       id: "1",
@@ -66,5 +73,6 @@ describe("siteBlockRegistry", () => {
     expect(listImage.data).toEqual(blockListImageMocks.full);
     expect(heroWithNumbers.data).toEqual(blockHeroWithNumbersMocks.figma);
     expect(servicesCatalog.data).toEqual(blockServicesCatalogMocks.full);
+    expect(cardsGrid2.data).toEqual(blockCardsGrid2Mocks.full);
   });
 });

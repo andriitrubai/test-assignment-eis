@@ -32,6 +32,9 @@ query PageBlocks($pageId: GraphQLStringOrFloat!, $language: String!, $collection
         ... on block_services_catalog {
           ...BlockServicesCatalog
         }
+        ... on block_cards_grid2 {
+          ...BlockCardsGrid2
+        }
       }
     }
   }

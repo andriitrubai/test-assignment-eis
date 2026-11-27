@@ -1,5 +1,6 @@
 import { createBlockRegistry } from "../lib/block-registry";
 import { blockCardsGrid } from "../modules/blocks/block-cards-grid/index";
+import { blockCardsGrid2 } from "../modules/blocks/block-cards-grid2/index";
 import { blockHero } from "../modules/blocks/block-hero/index";
 import { blockHeroWithNumbers } from "../modules/blocks/block-hero-with-numbers/index";
 import { blockListImage } from "../modules/blocks/block-list-image/index";
@@ -15,4 +16,5 @@ export const siteBlockRegistry = createBlockRegistry([
   blockListImage,
   blockHeroWithNumbers,
   blockServicesCatalog,
+  blockCardsGrid2,
 ]);

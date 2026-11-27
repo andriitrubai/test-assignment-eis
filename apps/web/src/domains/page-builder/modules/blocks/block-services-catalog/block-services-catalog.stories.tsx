@@ -1,13 +1,18 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { expect, userEvent, within } from "storybook/test";
 
+import { figmaDesign } from "@eis/storybook-utils";
+
+import figma from "./__figma__/figma.json";
+import figmaEmpty from "./__figma__/empty/figma.json";
+
 import { blockServicesCatalogMocks } from "./block-services-catalog.mock";
 import { BlockServicesCatalogView } from "./views/block-services-catalog.view";
 
 const meta = {
   title: "Domains/PageBuilder/Blocks/BlockServicesCatalog",
   component: BlockServicesCatalogView,
-  parameters: { layout: "fullscreen" },
+  parameters: { layout: "fullscreen", ...figmaDesign(figma) },
 } satisfies Meta<typeof BlockServicesCatalogView>;
 
 export default meta;
@@ -23,9 +28,18 @@ const manyServices = Array.from({ length: 4 }, (_, round) =>
 
 export const Full: Story = { args: blockServicesCatalogMocks.full };
 
-export const Figma: Story = { args: blockServicesCatalogMocks.figma };
+const figmaPages = 20;
 
-export const Empty: Story = { args: blockServicesCatalogMocks.empty };
+const figmaServices = Array.from({ length: figmaPages }, (_, round) =>
+  blockServicesCatalogMocks.figma.services.map((service) => ({ ...service, id: `${round}-${service.id}` })),
+).flat();
+
+export const Figma: Story = { args: { ...blockServicesCatalogMocks.figma, services: figmaServices } };
+
+export const Empty: Story = {
+  args: blockServicesCatalogMocks.empty,
+  parameters: { ...figmaDesign(figmaEmpty) },
+};
 
 export const ManyServices: Story = { args: { ...blockServicesCatalogMocks.figma, services: manyServices } };
 

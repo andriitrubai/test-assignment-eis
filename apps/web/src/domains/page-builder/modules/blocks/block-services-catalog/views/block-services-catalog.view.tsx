@@ -15,8 +15,8 @@ export const BlockServicesCatalogView = ({ title, content, services }: BlockServ
   return (
     <Section paddingY="md" className={styles.root}>
       <Container>
-        <Stack direction="column" gap="12">
-          <Stack direction="column" gap="6" className={styles.heading}>
+        <Stack direction="column" gap={{ base: "8", lg: "12" }}>
+          <Stack direction="column" gap={{ base: "4", lg: "6" }} className={styles.heading}>
             <Typography.Heading component="h2" size="xl" className={styles.title}>
               {title}
             </Typography.Heading>

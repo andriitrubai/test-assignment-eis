@@ -88,7 +88,6 @@ export const BlockServicesCatalogExplorerView = ({ services, icons }: BlockServi
         </div>
         {vm.total === 0 ? (
           <EmptyState.Root
-            className={styles.empty}
             illustration={<EmptyState.Files />}
             title={t("emptyTitle")}
             description={t("emptyDescription")}

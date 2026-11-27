@@ -74,5 +74,4 @@ export const blockServicesCatalogViewStyles = {
   }),
   cards: css({ width: "[100%]", gap: { base: "3", xs: "4" } }),
   pagination: css({ width: { base: "auto", lg: "[100%]" } }),
-  empty: css({ paddingBlock: "8" }),
 };

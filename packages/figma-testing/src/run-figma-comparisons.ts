@@ -106,7 +106,8 @@ export const runFigmaComparisons = <TStories>({
         const story = composed[storyName];
         if (story === undefined) throw new Error(`No story "${storyName}" for ${reference.component.name}`);
         const width = options.viewport?.(variant.props) ?? (frame ? Math.round(variant.width) : VIEWPORT.width);
-        await page.viewport(width, VIEWPORT.height);
+        const height = frame ? Math.max(VIEWPORT.height, Math.ceil(variant.height)) : VIEWPORT.height;
+        await page.viewport(width, height);
         await story.run({
           args: { ...story.args, ...options.args(variant.props) },
           canvasElement: mount(variant, frame),

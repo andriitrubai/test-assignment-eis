@@ -6,12 +6,7 @@ import { serverEnv } from "@/infra/env/index.server";
 import { routing } from "@/infra/routing";
 import { isSecretEqual } from "@/shared/lib/secret/index.server";
 
-import {
-  isAllPagesRevalidation,
-  isSiteRevalidationRequest,
-  toPageId,
-  toPageRevalidationTarget,
-} from "../lib/page-revalidation";
+import { isSiteRevalidationRequest, toPageId, toPageRevalidationTarget } from "../lib/page-revalidation";
 
 import type {
   PageIdResolver,
@@ -106,7 +101,7 @@ export const createPageRevalidationHandler = (
 
     const body = await readJson(request);
 
-    if (isSiteRevalidationRequest(body) || isAllPagesRevalidation(body)) {
+    if (isSiteRevalidationRequest(body)) {
       const siteFailure = await runCheck(checkSite);
 
       if (siteFailure !== null) {
@@ -115,9 +110,7 @@ export const createPageRevalidationHandler = (
 
       revalidatePath("/", "layout");
 
-      return Response.json(
-        isAllPagesRevalidation(body) ? { revalidated: true, all: true } : { revalidated: true, scope: "site" },
-      );
+      return Response.json({ revalidated: true, scope: "site" });
     }
 
     const id = toPageId(body);
@@ -131,7 +124,7 @@ export const createPageRevalidationHandler = (
     if (target === null) {
       return toErrorResponse(
         400,
-        'The body must be JSON with { "scope": "site" }, { "all": true }, a page "id", or a known "locale" and a "path" that starts with "/"',
+        'The body must be JSON with { "scope": "site" }, a page "id", or a known "locale" and a "path" that starts with "/"',
       );
     }
 

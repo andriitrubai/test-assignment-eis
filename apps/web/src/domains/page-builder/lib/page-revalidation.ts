@@ -21,10 +21,6 @@ const normalizePath = (path: string): string => {
   return path.length > 1 && path.endsWith("/") ? path.slice(0, -1) : path;
 };
 
-export const isAllPagesRevalidation = (input: unknown): boolean => {
-  return typeof input === "object" && input !== null && "all" in input && input.all === true;
-};
-
 export const toPageId = (input: unknown): string | null => {
   if (typeof input !== "object" || input === null || !("id" in input)) {
     return null;

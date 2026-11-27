@@ -1,25 +1,10 @@
 import { describe, expect, it } from "vitest";
 
-import {
-  isAllPagesRevalidation,
-  isSiteRevalidationRequest,
-  toPageId,
-  toPageRevalidationTarget,
-} from "./page-revalidation";
+import { isSiteRevalidationRequest, toPageId, toPageRevalidationTarget } from "./page-revalidation";
 
 import type { Locale } from "next-intl";
 
 const locales: readonly Locale[] = ["et", "en"];
-
-describe("isAllPagesRevalidation", () => {
-  it("accepts only an object with all set to true", () => {
-    expect(isAllPagesRevalidation({ all: true })).toBe(true);
-    expect(isAllPagesRevalidation({ all: true, id: "2" })).toBe(true);
-    expect(isAllPagesRevalidation({ all: false })).toBe(false);
-    expect(isAllPagesRevalidation({ all: "true" })).toBe(false);
-    expect(isAllPagesRevalidation(null)).toBe(false);
-  });
-});
 
 describe("toPageId", () => {
   it("accepts a positive integer id as a string or a number", () => {

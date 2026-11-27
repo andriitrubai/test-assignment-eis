@@ -148,14 +148,6 @@ describe("site revalidation", () => {
     expect(checkSite).not.toHaveBeenCalled();
     expect(revalidatePath).not.toHaveBeenCalled();
   });
-
-  it("accepts all set to true as the same site revalidation", async () => {
-    const response = await handlePageRevalidation(toRequest({ all: true }, "s3cret"));
-
-    expect(response.status).toBe(200);
-    expect(await response.json()).toEqual({ revalidated: true, all: true });
-    expect(revalidatePath).toHaveBeenCalledExactlyOnceWith("/", "layout");
-  });
 });
 
 describe("revalidation by page id", () => {

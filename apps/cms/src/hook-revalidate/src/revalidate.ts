@@ -106,7 +106,7 @@ const createRevalidator = (context: ApiExtensionContext) => {
   };
 
   const callEndpoint = async (
-    body: { id: string } | { all: true },
+    body: { id: string } | { scope: "site" },
     source: Pick<Pending, "sourceCollection" | "sourceItem">,
   ) => {
     const path = "id" in body ? body.id : "*";
@@ -162,7 +162,7 @@ const createRevalidator = (context: ApiExtensionContext) => {
       await prune();
 
       if (batch.settings) {
-        await callEndpoint({ all: true }, batch);
+        await callEndpoint({ scope: "site" }, batch);
         return;
       }
 

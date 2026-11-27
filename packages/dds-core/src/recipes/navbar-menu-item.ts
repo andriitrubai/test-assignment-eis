@@ -43,6 +43,8 @@ export const navbarMenuItem = defineSlotRecipe({
     icon: {
       display: "inline-flex",
       flexShrink: "0",
+      boxSize: "4.5",
+      "& > svg": { boxSize: "4.5" },
     },
     chevron: {
       display: "inline-flex",
@@ -85,7 +87,7 @@ export const navbarMenuItem = defineSlotRecipe({
       },
     },
     iconOnly: {
-      true: {},
+      true: { icon: { boxSize: "5", "& > svg": { boxSize: "5" } } },
       false: {},
     },
   },

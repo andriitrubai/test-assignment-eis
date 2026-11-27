@@ -1,0 +1,13 @@
+{
+  "blockHero": {
+    "searchLabel": "What are you looking for?",
+    "searchSubmit": "Search",
+    "searchClear": "Clear search",
+    "popular": "Popular:",
+    "topics": {
+      "loanGuarantee": "Loan guarantee",
+      "export": "Export",
+      "digitalisation": "Digitalisation"
+    }
+  }
+}

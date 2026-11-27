@@ -28,6 +28,7 @@ export const blockContentViewStyles = {
   panel: css({ maxWidth: "container.2xl" }),
   sidebar: css({
     order: { base: "-1", lg: "0" },
+    alignSelf: { lg: "flex-start" },
     display: "flex",
     flexDirection: "column",
     gap: "12",

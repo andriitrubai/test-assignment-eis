@@ -121,7 +121,10 @@ describe("createDirectusPageBlocksRepository with the services catalog", () => {
     );
     const repository = createDirectusPageBlocksRepository(query as unknown as DirectusServer["query"]);
 
-    const blocks = await repository.findPageBlocks("2", "et", { resolvePagePath: () => "/laenukaeendus", pageTrail: [] });
+    const blocks = await repository.findPageBlocks("2", "et", {
+      resolvePagePath: () => "/laenukaeendus",
+      pageTrail: [],
+    });
 
     expect(query).toHaveBeenCalledTimes(2);
     expect(query).toHaveBeenLastCalledWith(ServicesCatalogDocument, { language: "et-EE" });

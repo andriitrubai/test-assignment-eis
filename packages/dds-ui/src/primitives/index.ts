@@ -6,6 +6,7 @@ export * from "./checkbox";
 export * from "./checkbox-group";
 export * from "./highlight";
 export * from "./input";
+export * from "./pagination";
 export * from "./rich-text";
 export * from "./separator";
 export * from "./skip-link";

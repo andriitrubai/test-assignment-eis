@@ -22,6 +22,7 @@ import { navbarMobileMenuItem } from "./navbar-mobile-menu-item";
 import { navbarSearch } from "./navbar-search";
 import { navbarSubmenuItem } from "./navbar-submenu-item";
 import { pageGrid } from "./page-grid";
+import { pagination } from "./pagination";
 import { richText } from "./rich-text";
 import { section } from "./section";
 import { separator } from "./separator";
@@ -66,6 +67,7 @@ export const slotRecipes = {
   navbarMobileMenuItem,
   navbarSearch,
   navbarSubmenuItem,
+  pagination,
   richText,
   separator,
   tag,

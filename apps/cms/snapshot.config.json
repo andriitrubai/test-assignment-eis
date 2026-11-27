@@ -10,6 +10,6 @@
     ]
   },
   "development": {
-    "ignore_collections": []
+    "ignore_collections": ["revalidation_log"]
   }
 }

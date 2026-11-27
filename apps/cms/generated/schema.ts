@@ -867,6 +867,18 @@ export interface PagesTranslationsBlocksEntity {
   sort: number | null;
 }
 
+export interface RevalidationLogEntity {
+  date_created: string | null;
+  error: string | null;
+  id: number;
+  locale: string | null;
+  path: string | null;
+  response: string | null;
+  source_collection: string | null;
+  source_item: string | null;
+  status_code: number | null;
+}
+
 export interface ServiceDetailsEntity {
   icon: string | null;
   id: number;
@@ -1062,6 +1074,7 @@ export type Schema = {
   pages: PagesEntity;
   pages_translations: PagesTranslationsEntity;
   pages_translations_blocks: PagesTranslationsBlocksEntity;
+  revalidation_log: RevalidationLogEntity;
   service_details: ServiceDetailsEntity;
   service_details_translations: ServiceDetailsTranslationsEntity;
   settings: SettingsEntity;

@@ -6,9 +6,13 @@ import { serverEnv } from "@/infra/env/index.server";
 import { routing } from "@/infra/routing";
 import { isSecretEqual } from "@/shared/lib/secret/index.server";
 
-import { toPageRevalidationTarget } from "../lib/page-revalidation";
+import { isAllPagesRevalidation, toPageId, toRoutePath } from "../lib/page-revalidation";
+import { getPageIndex } from "../services/pages.service.server";
+
+import type { Locale } from "next-intl";
 
 export const pageRevalidationSecretHeader = "x-revalidate-secret";
+export const allPagesRoute = "/[locale]";
 
 const toErrorResponse = (status: number, message: string): Response => {
   return Response.json({ revalidated: false, message }, { status });
@@ -27,13 +31,36 @@ export const handlePageRevalidation = async (request: Request): Promise<Response
     return toErrorResponse(401, "The revalidation secret is missing or wrong");
   }
 
-  const target = toPageRevalidationTarget(await readJson(request), routing.locales);
+  const body = await readJson(request);
 
-  if (target === null) {
-    return toErrorResponse(400, 'The body must be JSON with a known "locale" and a "path" that starts with "/"');
+  if (isAllPagesRevalidation(body)) {
+    revalidatePath(allPagesRoute, "layout");
+
+    return Response.json({ revalidated: true, all: true });
   }
 
-  revalidatePath(target.routePath);
+  const id = toPageId(body);
 
-  return Response.json({ revalidated: true, locale: target.locale, path: target.path });
+  if (id === null) {
+    return toErrorResponse(400, 'The body must be JSON with { "all": true } or a page "id"');
+  }
+
+  const page = (await getPageIndex()).pages.find((candidate) => candidate.id === id);
+
+  if (page === undefined) {
+    return toErrorResponse(404, `No published page has id ${id}`);
+  }
+
+  const paths: Partial<Record<Locale, string>> = {};
+
+  for (const locale of routing.locales) {
+    const path = page.paths[locale];
+
+    if (path === undefined) continue;
+
+    paths[locale] = path;
+    revalidatePath(toRoutePath(locale, path));
+  }
+
+  return Response.json({ revalidated: true, id, paths });
 };

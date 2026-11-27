@@ -9,8 +9,9 @@ import "../src/assets/styles/app.css";
 import "./preview.css";
 
 import app from "../src/assets/locales/et/app.json";
+import pageBuilder from "../src/assets/locales/et/page-builder.json";
 
-const messages: Messages = { app };
+const messages: Messages = { app, pageBuilder };
 
 const toolbar = ddsThemeToolbar<ReactRenderer>(Object.keys(ddsPreset.themes ?? {}));
 

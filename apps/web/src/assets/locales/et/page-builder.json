@@ -1,0 +1,13 @@
+{
+  "blockHero": {
+    "searchLabel": "Mida sa otsid?",
+    "searchSubmit": "Otsi",
+    "searchClear": "Tühjenda otsing",
+    "popular": "Populaarsed:",
+    "topics": {
+      "loanGuarantee": "Laenukäendus",
+      "export": "Eksport",
+      "digitalisation": "Digitaliseerimine"
+    }
+  }
+}

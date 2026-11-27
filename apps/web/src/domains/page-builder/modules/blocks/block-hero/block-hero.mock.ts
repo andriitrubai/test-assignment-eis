@@ -33,4 +33,13 @@ const minimal: BlockHeroData = {
   buttons: [],
 };
 
-export const blockHeroMocks = { full, minimal };
+const figma: BlockHeroData = {
+  supTitle: "ETTEVÕTLUSE JA INNOVATSIOONI SIHTASUTUS",
+  title: "Anname hoogu Eesti majandusele.",
+  content: "<p>Aitame ettevõtetel areneda, laieneda välisturgudele ja kujundada paremat elukeskkonda.</p>",
+  image: { src: "/api/assets/f755613b-9954-4e3a-8580-aadad25713a7", width: 1162, height: 808 },
+  showSearchBar: true,
+  buttons: [],
+};
+
+export const blockHeroMocks = { full, minimal, figma };

@@ -21,20 +21,10 @@ export const BlockCtaButtonsView = ({ buttons, className }: BlockCtaButtonsViewP
         const onPress = toPress(button.link);
         const key = `${index}-${button.label}`;
 
-        return button.appearance === "primary" ? (
+        return (
           <Button
             key={key}
-            variant="primary"
-            iconLeft={button.iconLeftNode}
-            iconRight={button.iconRightNode}
-            onPress={onPress}
-          >
-            {button.label}
-          </Button>
-        ) : (
-          <Button
-            key={key}
-            variant="secondary"
+            variant={button.appearance}
             iconLeft={button.iconLeftNode}
             iconRight={button.iconRightNode}
             onPress={onPress}

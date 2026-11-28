@@ -21,16 +21,8 @@ export const BlockHeroWithNumbersButtonView = ({
   const toPress = useContentLinkPress();
   const onPress = toPress(button.link);
 
-  if (button.appearance === "primary") {
-    return (
-      <Button variant="primary" iconLeft={iconLeft} iconRight={iconRight} onPress={onPress}>
-        {button.label}
-      </Button>
-    );
-  }
-
   return (
-    <Button variant="secondary" iconLeft={iconLeft} iconRight={iconRight} onPress={onPress}>
+    <Button variant={button.appearance} iconLeft={iconLeft} iconRight={iconRight} onPress={onPress}>
       {button.label}
     </Button>
   );

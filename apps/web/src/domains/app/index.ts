@@ -5,3 +5,5 @@ export * from "./modules/app-footer/app-footer.schema";
 export * from "./modules/app-navbar/app-navbar.schema";
 export * from "./schemas/app-link.schema";
 export * from "./schemas/app-settings.schema";
+export type * from "./types/site-files.types";
+export * from "./lib/site-icons";

@@ -70,4 +70,5 @@ export const cardMinimal = defineSlotRecipe({
     },
   },
   defaultVariants: { layout: "vertical" },
+  staticCss: [{ interactive: ["*"] }],
 });

@@ -31,11 +31,11 @@ data:
       küberturvalisuse esmase taseme põhimõtete kohta ja nimetatud valdkondade
       kitsakohtade kõrvaldamiseks vajalike investeeringute ülevaadet, hinnangut
       investeeringute tasuvusele ning digitaliseerimise teekaardi elluviimise
-      tulemusel tehtud muudatuste mõjule ettevõtja
-      majandustulemustes.</p> <p>Teekaardi koostamisel võib lähtuda dokumendist
-      „Digitaliseerimise teekaardi koostamise hea tava“, mis on abimaterjal
-      (best practice) teekaardi koostamiseks ning sobiva metoodika valikuks. Hea
-      tava annab suunised, kuidas analüüsida ettevõtte hetkeolukorda, määratleda
+      tulemusel tehtud muudatuste mõjule ettevõtja majandustulemustes.</p>
+      <p>Teekaardi koostamisel võib lähtuda dokumendist „Digitaliseerimise
+      teekaardi koostamise hea tava“, mis on abimaterjal (best practice)
+      teekaardi koostamiseks ning sobiva metoodika valikuks. Hea tava annab
+      suunised, kuidas analüüsida ettevõtte hetkeolukorda, määratleda
       arenguvajadused ning kavandada digitaliseerimise tegevused süsteemselt ja
       põhjendatult.</p>
   "3":
@@ -45,15 +45,14 @@ data:
       <p>Tegevuse elluviimiseks on vajalik vähemalt üks hinnapakkumus, kui
       teenuse maksumus käibemaksuta on väiksem kui 20 000 eurot.</p> <p>Kui
       teenus maksab 20 000 eurot ja rohkem, siis on vajalik küsida vähemalt kaks
-      võrreldavat hinnapakkumist.</p> <p>Hinnapakkumises peavad olema kirjeldatud
-      vähemalt:</p> <ul> <li>teenuse pakkuja kompetentsid</li>
-      <li>referentsid</li> <li>tööde tegemise ajakava</li> <li>teenuse
-      maht</li> <li>hind</li> </ul>
+      võrreldavat hinnapakkumist.</p> <p>Hinnapakkumises peavad olema
+      kirjeldatud vähemalt:</p> <ul> <li>teenuse pakkuja kompetentsid</li>
+      <li>referentsid</li> <li>tööde tegemise ajakava</li> <li>teenuse maht</li>
+      <li>hind</li> </ul>
   "4":
     id: 4
     title: Hinnapakkumised ja tegevuskava
-    content: >-
-      <p>Saadud hinnepakkumiste alusel saad koostada tegevuskava ja eelarve.</p>
+    content: <p>Saadud hinnepakkumiste alusel saad koostada tegevuskava ja eelarve.</p>
   "5":
     id: 5
     title: Taotluse esitamine
@@ -63,12 +62,12 @@ data:
       järgmised dokumendid:</p> <ul> <li>Digitaliseerimise teekaart</li>
       <li>Valitud ettevõtjavälise teenuseosutaja hinnapakkumine(sed)</li>
       <li>Kui teenus maksab rohkem kui 20 000 eurot, siis vähemalt kaks
-      hinnapakkumist.</li> <li>Tegevuskava ja eelarve vorm (etteantud
-      vorm)</li> <li>Taotleja bilanss ja kasumiaruanne taotluse esitamisele
-      vahetult eelnenud kvartali seisuga</li> <li>Juhul kui taotleja kuulub
-      kontserni, siis kontserni skeem (etteantud vorm)</li>
-      <li>Konsolideeritud majandusaasta aruanne, kui kontserni info ei ole
-      tuvastatav registrist</li> <li>Kui taotluse allkirjastaja ei ole taotleja
+      hinnapakkumist.</li> <li>Tegevuskava ja eelarve vorm (etteantud vorm)</li>
+      <li>Taotleja bilanss ja kasumiaruanne taotluse esitamisele vahetult
+      eelnenud kvartali seisuga</li> <li>Juhul kui taotleja kuulub kontserni,
+      siis kontserni skeem (etteantud vorm)</li> <li>Konsolideeritud
+      majandusaasta aruanne, kui kontserni info ei ole tuvastatav
+      registrist</li> <li>Kui taotluse allkirjastaja ei ole taotleja
       esindusõiguslik isik, siis volikiri: Volikirja näidis</li> </ul>
   "6":
     id: 6
@@ -105,12 +104,13 @@ data:
       kohta.</li> </ul> <p>Aruanne tuleb esitada e-Toetuse keskkonnas koos
       kuludokumendiga. Kindlasummalise makse (kuludokumendi) sisestamiseks ja
       esitamiseks on abiks juhend. Maksetaotluse juurde eraldi tõendusdokumente
-      (arveid ja maksekorraldusi) lisama ei pea, kuna tegemist on kindlasummalise
-      maksega ja lõpptulemuste täitmist tõendab nõustamis ja arendustegevuse
-      protsess, mis on dokumenteeritud kirjalikku taasesitamist võimaldavas
-      vormis.</p> <p>Toetuse summa makstakse välja pärast seda, kui on esitatud
-      aruanne projekti tulemuste saavutamiste kohta.</p> <p>Kui selgub, et töö ei
-      vasta nõutud tingimustele, on meil õigus jätta toetus välja maksmata.</p>
+      (arveid ja maksekorraldusi) lisama ei pea, kuna tegemist on
+      kindlasummalise maksega ja lõpptulemuste täitmist tõendab nõustamis ja
+      arendustegevuse protsess, mis on dokumenteeritud kirjalikku taasesitamist
+      võimaldavas vormis.</p> <p>Toetuse summa makstakse välja pärast seda, kui
+      on esitatud aruanne projekti tulemuste saavutamiste kohta.</p> <p>Kui
+      selgub, et töö ei vasta nõutud tingimustele, on meil õigus jätta toetus
+      välja maksmata.</p>
   "9":
     id: 9
     title: Projekti muutmine
@@ -139,39 +139,38 @@ data:
       töötlemine ja turustamine</li> <li>maanteekaubavedudel kasutatavate
       transpordivahendite ja seadmete soetamine</li> <li>sõidukite ja
       liikurmasinate soetamine juhul, kui käendus väljastatakse volikirja alusel
-      sihtasutuse nimel</li> <li>jae- ja hulgikaubandusettevõtjate käibevahendite
-      rahastamine</li> <li>finants- ja kindlustustegevusega tegelevad
-      ettevõtjad</li> <li>kinnisvaraarendusprojektid müügi ja väljarentimise
-      eesmärgil. Kui kinnisvara arendatakse oma, sh tütar- ja sidusettevõtete
-      kinnisvaraarendusega mitteseotud tegevuse tarbeks, on lubatud rentida osa
-      pindu välja tingimusel, et rendilaekumised, välja arvatud tütar- ja
-      sidusettevõtetelt, ei ületa 30% laenutaotleja aastakäibest</li>
-      <li>ekspordiga seotud tegevus, mis on otseselt seotud eksporditavate
-      koguste, jaotusvõrgu loomise ja toimimise või muude eksportimisest
-      tulenevate jooksvate kuludega, kui käenduse väljastamisega antakse vähese
-      tähtsusega abi</li> <li>seadusest tulenevate maksude tasumisega seotud
-      garantiid</li> <li>tuumajõujaamade tegevuse lõpetamine või nende
-      rajamine</li> <li>investeeringud, et vähendada kasvuhoonegaaside
+      sihtasutuse nimel</li> <li>jae- ja hulgikaubandusettevõtjate
+      käibevahendite rahastamine</li> <li>finants- ja kindlustustegevusega
+      tegelevad ettevõtjad</li> <li>kinnisvaraarendusprojektid müügi ja
+      väljarentimise eesmärgil. Kui kinnisvara arendatakse oma, sh tütar- ja
+      sidusettevõtete kinnisvaraarendusega mitteseotud tegevuse tarbeks, on
+      lubatud rentida osa pindu välja tingimusel, et rendilaekumised, välja
+      arvatud tütar- ja sidusettevõtetelt, ei ületa 30% laenutaotleja
+      aastakäibest</li> <li>ekspordiga seotud tegevus, mis on otseselt seotud
+      eksporditavate koguste, jaotusvõrgu loomise ja toimimise või muude
+      eksportimisest tulenevate jooksvate kuludega, kui käenduse väljastamisega
+      antakse vähese tähtsusega abi</li> <li>seadusest tulenevate maksude
+      tasumisega seotud garantiid</li> <li>tuumajõujaamade tegevuse lõpetamine
+      või nende rajamine</li> <li>investeeringud, et vähendada kasvuhoonegaaside
       heitkoguseid, mis tekivad direktiivi 2003/87/EÜ lisas 1 loetletud
       tegevusaladel</li> <li>investeeringud lennujaamataristusse, välja arvatud
       juhul, kui need on seotud keskkonnakaitsega või kui nendega kaasnevad
-      investeeringud, mis on vajalikud lennujaamataristu ebasoodsa
-      keskkonnamõju leevendamiseks või vähendamiseks</li>
-      <li>hasartmänguvaldkonnas tegutsev ettevõtja</li> <li>rahastamise eesmärk
-      on kasutada importtoodete asemel kodumaiseid tooteid</li> <li>valdkonnad,
-      mis on seotud pornograafiaga, andmete ebaseadusliku allalaadimisega ja
-      ebaseadusliku ligipääsu võimaldamisega andmevõrkudele</li> <li>teadus- ja
-      arendustegevus tervishoiu valdkonnas eesmärgiga teaduslikul või
-      ravieesmärgil kloonida inimesi või arendada geneetiliselt muundatud
-      organisme</li> </ul>
+      investeeringud, mis on vajalikud lennujaamataristu ebasoodsa keskkonnamõju
+      leevendamiseks või vähendamiseks</li> <li>hasartmänguvaldkonnas tegutsev
+      ettevõtja</li> <li>rahastamise eesmärk on kasutada importtoodete asemel
+      kodumaiseid tooteid</li> <li>valdkonnad, mis on seotud pornograafiaga,
+      andmete ebaseadusliku allalaadimisega ja ebaseadusliku ligipääsu
+      võimaldamisega andmevõrkudele</li> <li>teadus- ja arendustegevus
+      tervishoiu valdkonnas eesmärgiga teaduslikul või ravieesmärgil kloonida
+      inimesi või arendada geneetiliselt muundatud organisme</li> </ul>
   "11":
     id: 11
     title: Käenduse suurus
     content: >-
       <p>Väike või keskmise suurusega ettevõtja: kuni 25 mln eurot.</p> <ul>
       <li>Käendussummal üle 10 mln euro suurust krediidiriski ettevõtja kohta
-      saab võtta juhul kui sihtasutus saab kasutada edasikindlustust.</li>
-      </ul> <p>Suurettevõtja: kuni 2,25 mln eurot.</p>
+      saab võtta juhul kui sihtasutus saab kasutada edasikindlustust.</li> </ul>
+      <p>Suurettevõtja: kuni 2,25 mln eurot.</p>
   "12":
     id: 12
     title: Käenduse ulatus
@@ -182,10 +181,10 @@ data:
     id: 13
     title: Käendustasu
     content: >-
-      <ul> <li>Investeerimislaenu, käibelaenu, arvelduskrediidi, korduvkasutusega
-      laenulimiidi (RCL), liisingu ja pangagarantii korral 0,8–3,8% käenduse
-      jäägilt aastas.</li> <li>Pangagarantii limiidi korral 0,5–3,8% käenduse
-      jäägilt aastas.</li> </ul>
+      <ul> <li>Investeerimislaenu, käibelaenu, arvelduskrediidi,
+      korduvkasutusega laenulimiidi (RCL), liisingu ja pangagarantii korral
+      0,8–3,8% käenduse jäägilt aastas.</li> <li>Pangagarantii limiidi korral
+      0,5–3,8% käenduse jäägilt aastas.</li> </ul>
   "14":
     id: 14
     title: Lepingutasu
@@ -208,10 +207,10 @@ data:
       majanduslikku sisu mitteomavate või väheoluliste tingimuste muudatuste
       puhul arvutatakse lepingu muutmise tasu järgmiselt: käenduse summa või
       jääk suurusega</li> <li>kuni 50 000 eurot: lepingu muutmise tavatasu;</li>
-      <li>üle 50 000 euro: 100 eurot + 0,002% käenduse summalt või
-      jäägilt.</li> </ul> <p>Lepingu ennetähtaegsel lõpetamisel tasu 1% käenduse
-      jäägilt, min 30 eurot. Tasu võetakse juhul kui käendatav kohustus jääb
-      edasi kehtima ka pärast sihtasutuse käenduslepingu lõppemist.</p>
+      <li>üle 50 000 euro: 100 eurot + 0,002% käenduse summalt või jäägilt.</li>
+      </ul> <p>Lepingu ennetähtaegsel lõpetamisel tasu 1% käenduse jäägilt, min
+      30 eurot. Tasu võetakse juhul kui käendatav kohustus jääb edasi kehtima ka
+      pärast sihtasutuse käenduslepingu lõppemist.</p>
   "16":
     id: 16
     title: Laenutaotleja soovituslikud finantsnäitajad
@@ -1221,8 +1220,8 @@ data:
       service costs EUR 20,000 or more, at least two comparable price quotes
       must be requested.</p> <p>A price quote must describe at least:</p> <ul>
       <li>the service provider’s competencies</li> <li>references</li> <li>the
-      timetable for the work</li> <li>the scope of the service</li>
-      <li>the price</li> </ul>
+      timetable for the work</li> <li>the scope of the service</li> <li>the
+      price</li> </ul>
   "38":
     id: 38
     title: Price quotes and action plan

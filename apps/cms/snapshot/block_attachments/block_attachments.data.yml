@@ -23,3 +23,7 @@ data:
     id: 5
     title: Documents
     content: <p>Loan guarantee terms and conditions (in Estonian).</p>
+  "6":
+    id: 6
+    title: Documents and materials
+    content: <p>Please review the documents before submitting an application.</p>

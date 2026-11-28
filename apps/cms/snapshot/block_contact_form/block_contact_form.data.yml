@@ -34,3 +34,8 @@ data:
     title: Contact us
     content: null
     form_title: null
+  "6":
+    id: 6
+    title: If you have any questions, please contact us
+    content: null
+    form_title: This form is only for submitting questions.

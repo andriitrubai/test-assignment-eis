@@ -87,49 +87,70 @@ data:
   "18":
     id: 18
     title: Estonian Business and Innovation Agency Strategy 2026-2028
-    content: <p>Read more <a href="/en">here</a></p>
+    content: >-
+      <p>Read more <a
+      href="https://eis.ee/en/eis-strateegia-2026-2028/?context=ettevote-eestis">here</a></p>
   "19":
     id: 19
     title: Defence measures
-    content: <p>You can find an overview of defence measures <a href="/en">here</a></p>
+    content: >-
+      <p>You can find an overview of defence measures <a
+      href="https://estonia.ee/defence/grants">here</a></p>
   "20":
     id: 20
     title: State aid and de minimis aid
     content: >-
       <ul>
 
-      <li><a href="/en">COVID-19 eriolukorrast tuleneva korterelamute
-      rekonstrueerimise toetuse andmise tingimused ja kord</a></li>
+      <li><a
+      href="https://eis.ee/wp-content/uploads/2023/10/covid-19_korterelamus.pdf">COVID-19
+      eriolukorrast tuleneva korterelamute rekonstrueerimise toetuse andmise
+      tingimused ja kord</a></li>
 
-      <li><a href="/en">EstFund riigiabi kava kinnitamine</a></li>
+      <li><a
+      href="https://eis.ee/wp-content/uploads/2023/10/estfund-riigiabi-skeem-ee.pdf">EstFund
+      riigiabi kava kinnitamine</a></li>
 
-      <li><a href="/en">Vähese tähtsusega abi abikavade muutmine</a></li>
+      <li><a
+      href="https://eis.ee/wp-content/uploads/2023/10/abikavade-muutmine_200114-003_8_kk.pdf">Vähese
+      tähtsusega abi abikavade muutmine</a></li>
 
-      <li><a href="/en">Haridustehnoloogiliste idufirmade toetuse kasutamise
-      leping (abikava)</a></li>
+      <li><a
+      href="https://eis.ee/wp-content/uploads/2023/10/haridustehnoloogiliste-idufirmade-toetuse-kasutamise-leping-abikava.pdf">Haridustehnoloogiliste
+      idufirmade toetuse kasutamise leping (abikava)</a></li>
 
-      <li><a href="/en">Ida-Virumaa programmi toetuse kasutamise leping
-      (abikava)</a></li>
+      <li><a
+      href="https://eis.ee/wp-content/uploads/2023/10/toetuse-kasutamise-abikava_-ida-viru-iduettevotlus_-2022_2025.pdf">Ida-Virumaa
+      programmi toetuse kasutamise leping (abikava)</a></li>
 
-      <li><a href="/en">Ida-Virumaa programmi toetuse kasutamise leping
-      (abikava)</a></li>
+      <li><a
+      href="https://eis.ee/wp-content/uploads/2023/10/toetuse-kasutamise-leping-abikava.pdf">Ida-Virumaa
+      programmi toetuse kasutamise leping (abikava)</a></li>
 
-      <li><a href="/en">Erakorralised ettevõtlusmeetmed (abikava)</a></li>
+      <li><a
+      href="https://eis.ee/wp-content/uploads/2023/10/erakorralised-ettevotlusmeetmed-abikava-alates-16.08.2021.pdf">Erakorralised
+      ettevõtlusmeetmed (abikava)</a></li>
 
-      <li><a href="/en">Tingimused ettevõtluslaenu käendamiseks (vähese
-      tähtsusega abi abikava)</a></li>
+      <li><a
+      href="https://eis.ee/wp-content/uploads/2023/10/vta_garantii_2015.pdf">Tingimused
+      ettevõtluslaenu käendamiseks (vähese tähtsusega abi abikava)</a></li>
 
-      <li><a href="/en">Tingimused ettevõtluslaenu väljastamiseks (vähese
-      tähtsusega abi abikava)</a></li>
+      <li><a
+      href="https://eis.ee/wp-content/uploads/2023/10/abikava-laenude-abikava-19.06.2018.pdf">Tingimused
+      ettevõtluslaenu väljastamiseks (vähese tähtsusega abi abikava)</a></li>
 
-      <li><a href="/en">Tingimused ettevõtluslaenu väljastamiseks (vähese
-      tähtsusega abi abikava)</a></li>
+      <li><a
+      href="https://eis.ee/wp-content/uploads/2023/10/vahese-tahtsusega-abikava-kinnitamine-ettevotluslaenudele.pdf">Tingimused
+      ettevõtluslaenu väljastamiseks (vähese tähtsusega abi abikava)</a></li>
 
-      <li><a href="/en">Tingimused ettevõtluslaenu käendamiseks (vähese
-      tähtsusega abi abikava)</a></li>
+      <li><a
+      href="https://eis.ee/wp-content/uploads/2023/10/vahese-tahtsusega-abi-abikava_.pdf">Tingimused
+      ettevõtluslaenu käendamiseks (vähese tähtsusega abi abikava)</a></li>
 
-      <li><a href="/en">Tingimused ettevõtluslaenu portfellipõhiseks
-      käendamiseks (vähese tähtsusega abi abikava)</a></li>
+      <li><a
+      href="https://eis.ee/wp-content/uploads/2026/07/vahese-tahtsusega-abikava-kinnitamine-laenuportfelli-kaendus.pdf">Tingimused
+      ettevõtluslaenu portfellipõhiseks käendamiseks (vähese tähtsusega abi
+      abikava)</a></li>
 
       </ul>
   "21":
@@ -137,10 +158,10 @@ data:
     title: Brand estonia guidelines
     content: >-
       <p>Guidelines: you will find the DNA of the Estonian brand <a
-      href="/en">here</a></p>
+      href="https://brand.estonia.ee/">here</a></p>
 
       <p>Toolbox: a selection of latest assets for fresh ideas and innovative
-      concepts <a href="/en">here</a></p>
+      concepts <a href="https://toolbox.estonia.ee/document/32?">here</a></p>
   "22":
     id: 22
     title: Strateegiad ja kavad
@@ -150,12 +171,13 @@ data:
     title: Ettevõtluse ja Innovatsiooni Sihtasutuse asutaja ootused
     content: >
       <p>Ettevõtluse ja Innovatsiooni Sihtasutuse asjutaja ootused leiad <a
-      href="/">siit</a></p>
+      href="https://eis.ee/wp-content/uploads/2024/12/ettevotluse-ja-innovatsiooni-sihtasutuse-asutaja-ootuste-kinnitamine.pdf">siit</a></p>
 
       <p><strong>Varasemad versioonid (kehtetud)</strong></p>
 
-      <p><a href="/">Ettevõtluse ja Innovatsiooni Sihtasutuse omaniku ootused
-      (al 22.02.2022)</a></p>
+      <p><a
+      href="https://eis.ee/wp-content/uploads/2025/01/eis_asutaja_ootused_22022022.pdf">Ettevõtluse
+      ja Innovatsiooni Sihtasutuse omaniku ootused (al 22.02.2022)</a></p>
 
       <h3 class="accordion-header"
   "24":
@@ -802,15 +824,20 @@ data:
 
       </ul>
 
-      <a href="/">Riigihangetega seonduva info leiate riigihangete registrist.
-      Andmete otsimiseks registrist sisestage lahtrisse “Hankija” juriidiline
-      nimi “Ettevõtluse ja Innovatsiooni Sihtasutus”.</a>
+      <a href="https://riigihanked.riik.ee/rhr-web/#/">Riigihangetega seonduva
+      info leiate riigihangete registrist. Andmete otsimiseks registrist
+      sisestage lahtrisse “Hankija” juriidiline nimi “Ettevõtluse ja
+      Innovatsiooni Sihtasutus”.</a>
 
-      <a href="/">EISi 2026. aasta hankeplaani PDF versioon</a>
+      <a
+      href="https://eis.ee/wp-content/uploads/2026/02/eisi-2026.-a-hankeplaan.pdf">EISi
+      2026. aasta hankeplaani PDF versioon</a>
 
-      <a href="/">Vaata hankekorda siin - PDF</a>
+      <a
+      href="https://eis.ee/wp-content/uploads/2026/11/hankekord-versioon-7.pdf">Vaata
+      hankekorda siin - PDF</a>
 
-      <a href="/">Hankele kuluva aja abiline</a>
+      <a href="https://eis.ee/hankekalkulaator/">Hankele kuluva aja abiline</a>
 
       <h3 class="accordion-header"
   "27":
@@ -820,7 +847,8 @@ data:
       <ul>
 
       <li>Ettevõtluse ja Innovatsiooni Sihtasutus kutsub osalema hangetes <a
-      href="/">uuri lähemalt</a></li>
+      href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Feas.ee%2Fwp-content%2Fuploads%2F2022%2F10%2Fhankeplaani-lisa.docx&wdOrigin=BROWSELINK">uuri
+      lähemalt</a></li>
 
       <li>Riigihanke dokumentide ja täpsema informatsiooni saamiseks palun
       pöörduge aadressile: <a href="mailto:hanked@eis.ee">hanked@eis.ee</a></li>
@@ -861,20 +889,27 @@ data:
 
       </ul>
 
-      <a href="/">ESG põhimõtted</a>
+      <a href="https://eis.ee/wp-content/uploads/2023/06/esg-pohimotted.pdf">ESG
+      põhimõtted</a>
 
-      <a href="/">Teenused ja organisatsioon</a>
+      <a href="https://eis.ee/wp-content/uploads/2023/06/esg.pdf">Teenused ja
+      organisatsioon</a>
 
-      <a href="/">Jätkusuutlikkus</a>
+      <a
+      href="https://eis.ee/wp-content/uploads/2023/07/sdg.pdf">Jätkusuutlikkus</a>
 
-      <a href="/">Organisatsiooni jalajälg</a>
+      <a
+      href="https://eis.ee/wp-content/uploads/2025/05/organisatsiooni-jalajalg-2024-taiendatud.pdf">Organisatsiooni
+      jalajälg</a>
 
       <h3 class="accordion-header"
   "29":
     id: 29
     title: EIS tegevuste rahastus
-    content: |
-      <p>EIS tegevuste rahastuse<a href="/">INFO</a></p>
+    content: >
+      <p>EIS tegevuste rahastuse<a
+      href="https://eis.ee/wp-content/uploads/2024/04/omategevuste-projektide-info-2021-2027-1.pdf">INFO</a></p>
+
       <h3 class="accordion-header"
   "30":
     id: 30
@@ -885,22 +920,28 @@ data:
 
       <ul>
 
-      <li><a href="/"></a>Euroopa ekspordiagentuuride ühendus Trade Promotion
-      Europe Trade Promotion Europe. <a href="/">TPE – Trade Promotion
+      <li><a href="https://tradepromotioneurope.eu/"></a>Euroopa
+      ekspordiagentuuride ühendus Trade Promotion Europe Trade Promotion Europe.
+      <a href="https://tradepromotioneurope.eu/">TPE – Trade Promotion
       Europe</a></li>
 
       <li>Enterprise Europe Network – Sinu ettevõtlustugi Euroopas. <a
-      href="/">Enterprise Europe Network Eesti (enterprise-europe.ee)</a></li>
+      href="https://enterprise-europe.ee/">Enterprise Europe Network Eesti
+      (enterprise-europe.ee)</a></li>
 
       <li>Taftie – The European Network of leading national innovation agencies.
-      <a href="/">Taftie – The European Network of Innovation Agencies</a></li>
+      <a href="https://taftie.eu/">Taftie – The European Network of Innovation
+      Agencies</a></li>
 
       <li>NEFI – Network of European Financial Institutions for SMEs. <a
-      href="/">Network of European Financial Institutions for SMEs:
-      NEFI</a></li>
+      href="https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nefi.eu%2Fnefi%2F&data=05%7C02%7Ckatalin.pussim%40eis.ee%7C560a574ea7094a387be908dd4f530da5%7C3c88e4d00f164fc99c9de75d2f2a6adc%7C0%7C0%7C638753940316383600%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=YJDf%2F82P8HX8JJzbp5MIlUlsBCbHJ2Xn1sRgyvRaZoU%3D&reserved=0">Network
+      of European Financial Institutions for SMEs: NEFI</a></li>
 
-      <li><a href="/"></a>AECM – European Association of Guarantee Institutions.
-      <a href="/">AECM – European Association of Guarantee Institutions</a></li>
+      <li><a
+      href="https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nefi.eu%2Fnefi%2F&data=05%7C02%7Ckatalin.pussim%40eis.ee%7C560a574ea7094a387be908dd4f530da5%7C3c88e4d00f164fc99c9de75d2f2a6adc%7C0%7C0%7C638753940316383600%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=YJDf%2F82P8HX8JJzbp5MIlUlsBCbHJ2Xn1sRgyvRaZoU%3D&reserved=0"></a>AECM
+      – European Association of Guarantee Institutions. <a
+      href="https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Faecm.eu%2F&data=05%7C02%7Ckatalin.pussim%40eis.ee%7C560a574ea7094a387be908dd4f530da5%7C3c88e4d00f164fc99c9de75d2f2a6adc%7C0%7C0%7C638753940316404615%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=XqYdgdxs%2BDSL2lDdmv%2BE%2BcSWCUrqbtd43jE0y8Hui4s%3D&reserved=0">AECM
+      – European Association of Guarantee Institutions</a></li>
 
       </ul>
 
@@ -910,23 +951,33 @@ data:
     title: Ettevõtlustoetuste hindamiskomisjonid
     content: >
       <p>Ettevõtlustoetuste hindamiskomisjonide koosseisud leiad <a
-      href="/">siit</a></p>
+      href="https://eis.ee/eas/hindamiskomisjonid">siit</a></p>
 
       <h3 class="accordion-header"
   "32":
     id: 32
     title: Meetmed kaitsetööstusele
-    content: |
-      <p>Meetmed kaitsetööstusele leiad <a href="/">siit</a></p>
+    content: >
+      <p>Meetmed kaitsetööstusele leiad <a
+      href="https://eis.ee/wp-content/uploads/2025/04/utf-8kaitsetoostuse-meetmed_eesti.pdf">siit</a></p>
+
       <h3 class="accordion-header"
   "33":
     id: 33
     title: Kriisiabi saanud ettevõtjad
-    content: |
+    content: >
       <ul>
-      <li><a href="/">EISi erakorraliste laenude saajad</a></li>
-      <li><a href="/">EISi erakorraliste käenduste saajad</a></li>
+
+      <li><a
+      href="https://eis.ee/wp-content/uploads/2025/09/eisi_erakorraliste_laenude_saajad_06.03.2023.pdf">EISi
+      erakorraliste laenude saajad</a></li>
+
+      <li><a
+      href="https://eis.ee/wp-content/uploads/2025/09/kredex-erakorraliste-kaenduste-saajad-06.03.2023.pdf">EISi
+      erakorraliste käenduste saajad</a></li>
+
       </ul>
+
       <h3 class="accordion-header"
   "34":
     id: 34
@@ -934,38 +985,55 @@ data:
     content: >
       <ul>
 
-      <li><a href="/">COVID-19 eriolukorrast tuleneva korterelamute
-      rekonstrueerimise toetuse andmise tingimused ja kord</a></li>
+      <li><a
+      href="https://eis.ee/wp-content/uploads/2023/10/covid-19_korterelamus.pdf">COVID-19
+      eriolukorrast tuleneva korterelamute rekonstrueerimise toetuse andmise
+      tingimused ja kord</a></li>
 
-      <li><a href="/">EstFund riigiabi kava kinnitamine</a></li>
+      <li><a
+      href="https://eis.ee/wp-content/uploads/2023/10/estfund-riigiabi-skeem-ee.pdf">EstFund
+      riigiabi kava kinnitamine</a></li>
 
-      <li><a href="/">Vähese tähtsusega abi abikavade muutmine</a></li>
+      <li><a
+      href="https://eis.ee/wp-content/uploads/2023/10/abikavade-muutmine_200114-003_8_kk.pdf">Vähese
+      tähtsusega abi abikavade muutmine</a></li>
 
-      <li><a href="/">Haridustehnoloogiliste idufirmade toetuse kasutamise
-      leping (abikava)</a></li>
+      <li><a
+      href="https://eis.ee/wp-content/uploads/2023/10/haridustehnoloogiliste-idufirmade-toetuse-kasutamise-leping-abikava.pdf">Haridustehnoloogiliste
+      idufirmade toetuse kasutamise leping (abikava)</a></li>
 
-      <li><a href="/">Ida-Virumaa programmi toetuse kasutamise leping
-      (abikava)</a></li>
+      <li><a
+      href="https://eis.ee/wp-content/uploads/2023/10/toetuse-kasutamise-abikava_-ida-viru-iduettevotlus_-2022_2025.pdf">Ida-Virumaa
+      programmi toetuse kasutamise leping (abikava)</a></li>
 
-      <li><a href="/">Ida-Virumaa programmi toetuse kasutamise leping
-      (abikava)</a></li>
+      <li><a
+      href="https://eis.ee/wp-content/uploads/2023/10/toetuse-kasutamise-leping-abikava.pdf">Ida-Virumaa
+      programmi toetuse kasutamise leping (abikava)</a></li>
 
-      <li><a href="/">Erakorralised ettevõtlusmeetmed (abikava)</a></li>
+      <li><a
+      href="https://eis.ee/wp-content/uploads/2023/10/erakorralised-ettevotlusmeetmed-abikava-alates-16.08.2021.pdf">Erakorralised
+      ettevõtlusmeetmed (abikava)</a></li>
 
-      <li><a href="/">Tingimused ettevõtluslaenu käendamiseks (vähese tähtsusega
-      abi abikava)</a></li>
+      <li><a
+      href="https://eis.ee/wp-content/uploads/2023/10/vta_garantii_2015.pdf">Tingimused
+      ettevõtluslaenu käendamiseks (vähese tähtsusega abi abikava)</a></li>
 
-      <li><a href="/">Tingimused ettevõtluslaenu väljastamiseks (vähese
-      tähtsusega abi abikava)</a></li>
+      <li><a
+      href="https://eis.ee/wp-content/uploads/2023/10/abikava-laenude-abikava-19.06.2018.pdf">Tingimused
+      ettevõtluslaenu väljastamiseks (vähese tähtsusega abi abikava)</a></li>
 
-      <li><a href="/">Tingimused ettevõtluslaenu väljastamiseks (vähese
-      tähtsusega abi abikava)</a></li>
+      <li><a
+      href="https://eis.ee/wp-content/uploads/2026/05/vahese-tahtsusega-abi-abikava-kinnitamine-ettevotluse-otselaenud.pdf">Tingimused
+      ettevõtluslaenu väljastamiseks (vähese tähtsusega abi abikava)</a></li>
 
-      <li><a href="/">Tingimused ettevõtluslaenu käendamiseks (vähese tähtsusega
-      abi abikava)</a></li>
+      <li><a
+      href="https://eis.ee/wp-content/uploads/2023/10/vahese-tahtsusega-abi-abikava_.pdf">Tingimused
+      ettevõtluslaenu käendamiseks (vähese tähtsusega abi abikava)</a></li>
 
-      <li><a href="/">Tingimused ettevõtluslaenu portfellipõhiseks käendamiseks
-      (vähese tähtsusega abi abikava)</a></li>
+      <li><a
+      href="https://eis.ee/wp-content/uploads/2026/07/vahese-tahtsusega-abikava-kinnitamine-laenuportfelli-kaendus.pdf">Tingimused
+      ettevõtluslaenu portfellipõhiseks käendamiseks (vähese tähtsusega abi
+      abikava)</a></li>
 
       </ul>
 

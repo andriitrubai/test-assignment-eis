@@ -20,9 +20,9 @@ collection:
     sort_field: null
     translations:
       - language: en-US
-        plural: Content
-        singular: Content
-        translation: Content
+        plural: Text content
+        singular: Text content
+        translation: Text content
     unarchive_value: null
     versioning: false
   schema:

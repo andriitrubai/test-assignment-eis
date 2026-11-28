@@ -16,13 +16,13 @@ collection:
     note: null
     preview_url: null
     singleton: false
-    sort: 6
+    sort: 2
     sort_field: null
     translations:
       - language: en-US
-        plural: Hero numbers
-        singular: Hero numbers
-        translation: Hero numbers
+        plural: Hero with numbers
+        singular: Hero with numbers
+        translation: Hero with numbers
     unarchive_value: null
     versioning: false
   schema:

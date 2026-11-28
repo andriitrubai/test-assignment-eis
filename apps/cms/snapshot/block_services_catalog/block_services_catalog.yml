@@ -16,13 +16,13 @@ collection:
     note: null
     preview_url: null
     singleton: false
-    sort: 9
+    sort: 13
     sort_field: null
     translations:
       - language: en-US
-        plural: Services
-        singular: Services
-        translation: Services
+        plural: Services catalog
+        singular: Services catalog
+        translation: Services catalog
     unarchive_value: null
     versioning: false
   schema:

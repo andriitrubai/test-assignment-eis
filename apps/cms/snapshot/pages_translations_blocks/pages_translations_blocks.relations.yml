@@ -8,20 +8,20 @@ relations:
       many_field: item
       one_allowed_collections:
         - block_hero
+        - block_hero_with_numbers
+        - block_hero_service
         - block_cards_grid
+        - block_cards_grid2
         - block_text_cards
         - block_list_image
         - block_split_banner
         - block_split_content
-        - block_hero_with_numbers
-        - block_cta
-        - block_cards_grid2
-        - block_services_catalog
         - block_content
-        - block_hero_service
-        - block_contact_form
-        - block_attachments
+        - block_cta
         - block_tabs
+        - block_services_catalog
+        - block_attachments
+        - block_contact_form
       one_collection: null
       one_collection_field: collection
       one_deselect_action: nullify

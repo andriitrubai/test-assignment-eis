@@ -16,13 +16,13 @@ collection:
     note: null
     preview_url: null
     singleton: false
-    sort: 8
+    sort: 5
     sort_field: null
     translations:
       - language: en-US
-        plural: Cards 2
-        singular: Cards 2
-        translation: Cards 2
+        plural: Icon cards
+        singular: Icon cards
+        translation: Icon cards
     unarchive_value: null
     versioning: false
   schema:

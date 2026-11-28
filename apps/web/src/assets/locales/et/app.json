@@ -1,9 +1,10 @@
 {
   "test": "Rakenduse test",
   "notFound": {
-    "title": "Lehte ei leitud",
-    "description": "Otsitud lehte ei ole olemas või see on teisaldatud.",
-    "homeLink": "Mine avalehele"
+    "code": "404",
+    "title": "Oih! Lehte ei leitud",
+    "description": "Tundub, et otsitud leht on kaduma läinud. Mine tagasi avalehele ja leia endale vajalik info.",
+    "homeLink": "Tagasi avalehele"
   },
   "shell": {
     "skipToContent": "Vaata peasisu"

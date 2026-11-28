@@ -25,6 +25,9 @@ The list covers the main technologies and tools only. The full dependency list i
 - Next.js 16.4.6 (App Router)
 - React 19.3.0
 - React Aria Components 1.22.1
+- GraphQL 17.1.0
+- Apollo Client 4.3.8
+- Apollo Client integration for Next.js 0.14.5
 - Panda CSS 2.6.0
 - Storybook 10.6.8
 

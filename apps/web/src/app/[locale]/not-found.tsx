@@ -1,15 +1,13 @@
 import { getTranslations } from "next-intl/server";
 
-import { Link } from "@/infra/routing";
+import { AppNotFoundView } from "@/domains/app/index.server";
 
 const NotFound = async () => {
   const t = await getTranslations("app.notFound");
 
   return (
     <main>
-      <h1>{t("title")}</h1>
-      <p>{t("description")}</p>
-      <Link href="/">{t("homeLink")}</Link>
+      <AppNotFoundView code={t("code")} title={t("title")} description={t("description")} homeLabel={t("homeLink")} />
     </main>
   );
 };

@@ -1,9 +1,8 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useMemo, useState } from "react";
 
 import {
-  emptyServicesCatalogQuery,
   filterServices,
   hasServicesCatalogFilters,
   paginateServices,
@@ -14,39 +13,32 @@ import {
 import type { BlockServicesCatalogServiceData } from "../block-services-catalog.schema";
 import type { ServicesCatalogFilterKey, ServicesCatalogQuery } from "../lib/services-catalog-query";
 
-const readQuery = (): ServicesCatalogQuery => parseServicesCatalogQuery(new URLSearchParams(window.location.search));
+type ServicesCatalogSearchParams = Pick<URLSearchParams, "get" | "getAll" | "toString">;
 
 const writeQuery = (query: ServicesCatalogQuery) => {
   const params = toServicesCatalogParams(query, new URLSearchParams(window.location.search)).toString();
   const url = `${window.location.pathname}${params === "" ? "" : `?${params}`}${window.location.hash}`;
 
-  window.history.pushState(window.history.state, "", url);
+  window.history.pushState(null, "", url);
 };
 
-export const useServicesCatalogViewModel = (services: readonly BlockServicesCatalogServiceData[]) => {
-  const [query, setQuery] = useState<ServicesCatalogQuery>(emptyServicesCatalogQuery);
-  const [searchDraft, setSearchDraft] = useState("");
+export const useServicesCatalogViewModel = (
+  services: readonly BlockServicesCatalogServiceData[],
+  searchParams: ServicesCatalogSearchParams | null,
+) => {
+  const paramsKey = searchParams?.toString() ?? "";
+  const query = useMemo(() => parseServicesCatalogQuery(new URLSearchParams(paramsKey)), [paramsKey]);
+  const [searchDraft, setSearchDraft] = useState(query.search);
+  const [draftSource, setDraftSource] = useState(query.search);
 
-  useEffect(() => {
-    const sync = () => {
-      const next = readQuery();
-
-      setQuery(next);
-      setSearchDraft(next.search);
-    };
-
-    sync();
-    window.addEventListener("popstate", sync);
-
-    return () => window.removeEventListener("popstate", sync);
-  }, []);
+  if (draftSource !== query.search) {
+    setDraftSource(query.search);
+    setSearchDraft(query.search);
+  }
 
   const update = useCallback(
     (change: Partial<ServicesCatalogQuery>) => {
-      const next = { ...query, page: 1, ...change };
-
-      setQuery(next);
-      writeQuery(next);
+      writeQuery({ ...query, page: 1, ...change });
     },
     [query],
   );

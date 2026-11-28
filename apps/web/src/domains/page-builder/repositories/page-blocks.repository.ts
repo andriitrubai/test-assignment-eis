@@ -8,6 +8,15 @@ export type PageBlocksContext = {
   pageTrail: readonly PageCrumb[];
 };
 
+export type PageBlocksOptions = {
+  includeUnpublished: boolean;
+};
+
 export type PageBlocksRepository = {
-  findPageBlocks: (pageId: string, locale: Locale, context: PageBlocksContext) => Promise<Block[]>;
+  findPageBlocks: (
+    pageId: string,
+    locale: Locale,
+    context: PageBlocksContext,
+    options?: PageBlocksOptions,
+  ) => Promise<Block[]>;
 };

@@ -6,3 +6,6 @@ export * from "./modules/app-navbar/views/app-navbar.view";
 export * from "./modules/app-shell/app-shell.server";
 export * from "./modules/app-shell/views/app-shell.view";
 export * from "./services/app-settings.service.server";
+export * from "./handlers/directus-favicon.handler.server";
+export * from "./handlers/site-files.handler.server";
+export * from "./services/site-files.service.server";

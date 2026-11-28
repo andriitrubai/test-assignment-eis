@@ -73,4 +73,5 @@ export const cardFile = defineSlotRecipe({
     },
   },
   defaultVariants: { size: "md" },
+  staticCss: [{ interactive: ["*"] }],
 });

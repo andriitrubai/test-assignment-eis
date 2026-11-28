@@ -66,7 +66,24 @@ describe("createDirectusPageBlocksRepository", () => {
         "block_contact_form",
         "block_tabs",
       ],
+      statuses: ["published"],
     });
+  });
+
+  it("asks for the blocks of a page in any status when unpublished pages are included", async () => {
+    const { query, repository } = createRepository();
+
+    await repository.findPageBlocks(
+      "1",
+      "en",
+      { resolvePagePath: () => null, pageTrail: [] },
+      { includeUnpublished: true },
+    );
+
+    expect(query).toHaveBeenCalledWith(
+      PageBlocksDocument,
+      expect.objectContaining({ statuses: ["published", "draft", "archived"] }),
+    );
   });
 
   it("maps the answer and resolves page links with the resolver and the locale it was given", async () => {
@@ -116,7 +133,7 @@ const servicesResponse: DirectusServicesCatalogResponse = {
         service_type: "finding_financing",
         target_group: "sme",
         icon: "Icon.Leaf",
-        translations: [{ short_description: "Käendus." }],
+        translations: [{ short_description: "Käendus.", key_info: null }],
       },
     },
   ],

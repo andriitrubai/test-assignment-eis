@@ -93,4 +93,5 @@ export const cardHorizontal = defineSlotRecipe({
     },
   },
   defaultVariants: { layout: "horizontal" },
+  staticCss: [{ interactive: ["*"] }],
 });

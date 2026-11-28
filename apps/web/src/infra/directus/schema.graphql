@@ -1,16 +1,32 @@
 type Query {
-  block_content(filter: block_content_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_content!]!
-  block_content_by_id(id: ID!, version: String): block_content
-  block_content_aggregated(groupBy: [String], filter: block_content_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_content_aggregated!]!
-  block_content_by_version(version: String!, id: ID!): version_block_content
+  block_content_item_alert(filter: block_content_item_alert_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_content_item_alert!]!
+  block_content_item_alert_by_id(id: ID!, version: String): block_content_item_alert
+  block_content_item_alert_aggregated(groupBy: [String], filter: block_content_item_alert_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_content_item_alert_aggregated!]!
+  block_content_item_alert_by_version(version: String!, id: ID!): version_block_content_item_alert
+  block_content_item_rich(filter: block_content_item_rich_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_content_item_rich!]!
+  block_content_item_rich_by_id(id: ID!, version: String): block_content_item_rich
+  block_content_item_rich_aggregated(groupBy: [String], filter: block_content_item_rich_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_content_item_rich_aggregated!]!
+  block_content_item_rich_by_version(version: String!, id: ID!): version_block_content_item_rich
+  block_content_item_rich_collapsible(filter: block_content_item_rich_collapsible_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_content_item_rich_collapsible!]!
+  block_content_item_rich_collapsible_by_id(id: ID!, version: String): block_content_item_rich_collapsible
+  block_content_item_rich_collapsible_aggregated(groupBy: [String], filter: block_content_item_rich_collapsible_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_content_item_rich_collapsible_aggregated!]!
+  block_content_item_rich_collapsible_by_version(version: String!, id: ID!): version_block_content_item_rich_collapsible
+  block_content_sidebar_item_kv(filter: block_content_sidebar_item_kv_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_content_sidebar_item_kv!]!
+  block_content_sidebar_item_kv_by_id(id: ID!, version: String): block_content_sidebar_item_kv
+  block_content_sidebar_item_kv_aggregated(groupBy: [String], filter: block_content_sidebar_item_kv_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_content_sidebar_item_kv_aggregated!]!
+  block_content_sidebar_item_kv_by_version(version: String!, id: ID!): version_block_content_sidebar_item_kv
   block_services_catalog(filter: block_services_catalog_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_services_catalog!]!
   block_services_catalog_by_id(id: ID!, version: String): block_services_catalog
   block_services_catalog_aggregated(groupBy: [String], filter: block_services_catalog_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_services_catalog_aggregated!]!
   block_services_catalog_by_version(version: String!, id: ID!): version_block_services_catalog
-  block_cards_grid2(filter: block_cards_grid2_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_cards_grid2!]!
-  block_cards_grid2_by_id(id: ID!, version: String): block_cards_grid2
-  block_cards_grid2_aggregated(groupBy: [String], filter: block_cards_grid2_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_cards_grid2_aggregated!]!
-  block_cards_grid2_by_version(version: String!, id: ID!): version_block_cards_grid2
+  block_split_content(filter: block_split_content_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_split_content!]!
+  block_split_content_by_id(id: ID!, version: String): block_split_content
+  block_split_content_aggregated(groupBy: [String], filter: block_split_content_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_split_content_aggregated!]!
+  block_split_content_by_version(version: String!, id: ID!): version_block_split_content
+  block_tabs_text(filter: block_tabs_text_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs_text!]!
+  block_tabs_text_by_id(id: ID!, version: String): block_tabs_text
+  block_tabs_text_aggregated(groupBy: [String], filter: block_tabs_text_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_tabs_text_aggregated!]!
+  block_tabs_text_by_version(version: String!, id: ID!): version_block_tabs_text
   pages(filter: pages_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [pages!]!
   pages_by_id(id: ID!, version: String): pages
   pages_aggregated(groupBy: [String], filter: pages_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [pages_aggregated!]!
@@ -19,10 +35,30 @@ type Query {
   abstract_link_by_id(id: ID!, version: String): abstract_link
   abstract_link_aggregated(groupBy: [String], filter: abstract_link_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [abstract_link_aggregated!]!
   abstract_link_by_version(version: String!, id: ID!): version_abstract_link
+  block_attachments_files(filter: block_attachments_files_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_attachments_files!]!
+  block_attachments_files_by_id(id: ID!, version: String): block_attachments_files
+  block_attachments_files_aggregated(groupBy: [String], filter: block_attachments_files_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_attachments_files_aggregated!]!
+  block_attachments_files_by_version(version: String!, id: ID!): version_block_attachments_files
+  block_attachments(filter: block_attachments_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_attachments!]!
+  block_attachments_by_id(id: ID!, version: String): block_attachments
+  block_attachments_aggregated(groupBy: [String], filter: block_attachments_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_attachments_aggregated!]!
+  block_attachments_by_version(version: String!, id: ID!): version_block_attachments
+  labeled_link(filter: labeled_link_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [labeled_link!]!
+  labeled_link_by_id(id: ID!, version: String): labeled_link
+  labeled_link_aggregated(groupBy: [String], filter: labeled_link_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [labeled_link_aggregated!]!
+  labeled_link_by_version(version: String!, id: ID!): version_labeled_link
+  block_attachments_labeled_link(filter: block_attachments_labeled_link_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_attachments_labeled_link!]!
+  block_attachments_labeled_link_by_id(id: ID!, version: String): block_attachments_labeled_link
+  block_attachments_labeled_link_aggregated(groupBy: [String], filter: block_attachments_labeled_link_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_attachments_labeled_link_aggregated!]!
+  block_attachments_labeled_link_by_version(version: String!, id: ID!): version_block_attachments_labeled_link
   block_cards_grid2_item(filter: block_cards_grid2_item_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_cards_grid2_item!]!
   block_cards_grid2_item_by_id(id: ID!, version: String): block_cards_grid2_item
   block_cards_grid2_item_aggregated(groupBy: [String], filter: block_cards_grid2_item_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_cards_grid2_item_aggregated!]!
   block_cards_grid2_item_by_version(version: String!, id: ID!): version_block_cards_grid2_item
+  block_cards_grid2(filter: block_cards_grid2_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_cards_grid2!]!
+  block_cards_grid2_by_id(id: ID!, version: String): block_cards_grid2
+  block_cards_grid2_aggregated(groupBy: [String], filter: block_cards_grid2_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_cards_grid2_aggregated!]!
+  block_cards_grid2_by_version(version: String!, id: ID!): version_block_cards_grid2
   block_cards_grid_item(filter: block_cards_grid_item_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_cards_grid_item!]!
   block_cards_grid_item_by_id(id: ID!, version: String): block_cards_grid_item
   block_cards_grid_item_aggregated(groupBy: [String], filter: block_cards_grid_item_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_cards_grid_item_aggregated!]!
@@ -31,10 +67,42 @@ type Query {
   block_cards_grid_by_id(id: ID!, version: String): block_cards_grid
   block_cards_grid_aggregated(groupBy: [String], filter: block_cards_grid_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_cards_grid_aggregated!]!
   block_cards_grid_by_version(version: String!, id: ID!): version_block_cards_grid
+  block_contact_form(filter: block_contact_form_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_contact_form!]!
+  block_contact_form_by_id(id: ID!, version: String): block_contact_form
+  block_contact_form_aggregated(groupBy: [String], filter: block_contact_form_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_contact_form_aggregated!]!
+  block_contact_form_by_version(version: String!, id: ID!): version_block_contact_form
+  block_contact_form_item(filter: block_contact_form_item_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_contact_form_item!]!
+  block_contact_form_item_by_id(id: ID!, version: String): block_contact_form_item
+  block_contact_form_item_aggregated(groupBy: [String], filter: block_contact_form_item_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_contact_form_item_aggregated!]!
+  block_contact_form_item_by_version(version: String!, id: ID!): version_block_contact_form_item
+  link_with_icon(filter: link_with_icon_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [link_with_icon!]!
+  link_with_icon_by_id(id: ID!, version: String): link_with_icon
+  link_with_icon_aggregated(groupBy: [String], filter: link_with_icon_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [link_with_icon_aggregated!]!
+  link_with_icon_by_version(version: String!, id: ID!): version_link_with_icon
+  block_contact_form_item_link_with_icon(filter: block_contact_form_item_link_with_icon_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_contact_form_item_link_with_icon!]!
+  block_contact_form_item_link_with_icon_by_id(id: ID!, version: String): block_contact_form_item_link_with_icon
+  block_contact_form_item_link_with_icon_aggregated(groupBy: [String], filter: block_contact_form_item_link_with_icon_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_contact_form_item_link_with_icon_aggregated!]!
+  block_contact_form_item_link_with_icon_by_version(version: String!, id: ID!): version_block_contact_form_item_link_with_icon
+  block_content(filter: block_content_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_content!]!
+  block_content_by_id(id: ID!, version: String): block_content
+  block_content_aggregated(groupBy: [String], filter: block_content_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_content_aggregated!]!
+  block_content_by_version(version: String!, id: ID!): version_block_content
+  block_content_items(filter: block_content_items_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_content_items!]!
+  block_content_items_by_id(id: ID!, version: String): block_content_items
+  block_content_items_aggregated(groupBy: [String], filter: block_content_items_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_content_items_aggregated!]!
+  block_content_items_by_version(version: String!, id: ID!): version_block_content_items
   button(filter: button_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [button!]!
   button_by_id(id: ID!, version: String): button
   button_aggregated(groupBy: [String], filter: button_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [button_aggregated!]!
   button_by_version(version: String!, id: ID!): version_button
+  block_content_sidebar_item_btn(filter: block_content_sidebar_item_btn_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_content_sidebar_item_btn!]!
+  block_content_sidebar_item_btn_by_id(id: ID!, version: String): block_content_sidebar_item_btn
+  block_content_sidebar_item_btn_aggregated(groupBy: [String], filter: block_content_sidebar_item_btn_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_content_sidebar_item_btn_aggregated!]!
+  block_content_sidebar_item_btn_by_version(version: String!, id: ID!): version_block_content_sidebar_item_btn
+  block_content_sidebar_items(filter: block_content_sidebar_items_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_content_sidebar_items!]!
+  block_content_sidebar_items_by_id(id: ID!, version: String): block_content_sidebar_items
+  block_content_sidebar_items_aggregated(groupBy: [String], filter: block_content_sidebar_items_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_content_sidebar_items_aggregated!]!
+  block_content_sidebar_items_by_version(version: String!, id: ID!): version_block_content_sidebar_items
   block_cta_button(filter: block_cta_button_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_cta_button!]!
   block_cta_button_by_id(id: ID!, version: String): block_cta_button
   block_cta_button_aggregated(groupBy: [String], filter: block_cta_button_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_cta_button_aggregated!]!
@@ -87,6 +155,38 @@ type Query {
   block_split_banner_button_by_id(id: ID!, version: String): block_split_banner_button
   block_split_banner_button_aggregated(groupBy: [String], filter: block_split_banner_button_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_split_banner_button_aggregated!]!
   block_split_banner_button_by_version(version: String!, id: ID!): version_block_split_banner_button
+  block_tabs_card(filter: block_tabs_card_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs_card!]!
+  block_tabs_card_by_id(id: ID!, version: String): block_tabs_card
+  block_tabs_card_aggregated(groupBy: [String], filter: block_tabs_card_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_tabs_card_aggregated!]!
+  block_tabs_card_by_version(version: String!, id: ID!): version_block_tabs_card
+  block_tabs_files_files(filter: block_tabs_files_files_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs_files_files!]!
+  block_tabs_files_files_by_id(id: ID!, version: String): block_tabs_files_files
+  block_tabs_files_files_aggregated(groupBy: [String], filter: block_tabs_files_files_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_tabs_files_files_aggregated!]!
+  block_tabs_files_files_by_version(version: String!, id: ID!): version_block_tabs_files_files
+  block_tabs_files(filter: block_tabs_files_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs_files!]!
+  block_tabs_files_by_id(id: ID!, version: String): block_tabs_files
+  block_tabs_files_aggregated(groupBy: [String], filter: block_tabs_files_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_tabs_files_aggregated!]!
+  block_tabs_files_by_version(version: String!, id: ID!): version_block_tabs_files
+  block_tabs(filter: block_tabs_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs!]!
+  block_tabs_by_id(id: ID!, version: String): block_tabs
+  block_tabs_aggregated(groupBy: [String], filter: block_tabs_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_tabs_aggregated!]!
+  block_tabs_by_version(version: String!, id: ID!): version_block_tabs
+  block_tabs_group(filter: block_tabs_group_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs_group!]!
+  block_tabs_group_by_id(id: ID!, version: String): block_tabs_group
+  block_tabs_group_aggregated(groupBy: [String], filter: block_tabs_group_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_tabs_group_aggregated!]!
+  block_tabs_group_by_version(version: String!, id: ID!): version_block_tabs_group
+  block_tabs_group_blocks(filter: block_tabs_group_blocks_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs_group_blocks!]!
+  block_tabs_group_blocks_by_id(id: ID!, version: String): block_tabs_group_blocks
+  block_tabs_group_blocks_aggregated(groupBy: [String], filter: block_tabs_group_blocks_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_tabs_group_blocks_aggregated!]!
+  block_tabs_group_blocks_by_version(version: String!, id: ID!): version_block_tabs_group_blocks
+  block_tabs_links_labeled_link(filter: block_tabs_links_labeled_link_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs_links_labeled_link!]!
+  block_tabs_links_labeled_link_by_id(id: ID!, version: String): block_tabs_links_labeled_link
+  block_tabs_links_labeled_link_aggregated(groupBy: [String], filter: block_tabs_links_labeled_link_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_tabs_links_labeled_link_aggregated!]!
+  block_tabs_links_labeled_link_by_version(version: String!, id: ID!): version_block_tabs_links_labeled_link
+  block_tabs_links(filter: block_tabs_links_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs_links!]!
+  block_tabs_links_by_id(id: ID!, version: String): block_tabs_links
+  block_tabs_links_aggregated(groupBy: [String], filter: block_tabs_links_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_tabs_links_aggregated!]!
+  block_tabs_links_by_version(version: String!, id: ID!): version_block_tabs_links
   block_text_cards_button(filter: block_text_cards_button_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_text_cards_button!]!
   block_text_cards_button_by_id(id: ID!, version: String): block_text_cards_button
   block_text_cards_button_aggregated(groupBy: [String], filter: block_text_cards_button_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_text_cards_button_aggregated!]!
@@ -99,14 +199,6 @@ type Query {
   block_text_cards_item_by_id(id: ID!, version: String): block_text_cards_item
   block_text_cards_item_aggregated(groupBy: [String], filter: block_text_cards_item_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_text_cards_item_aggregated!]!
   block_text_cards_item_by_version(version: String!, id: ID!): version_block_text_cards_item
-  labeled_link(filter: labeled_link_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [labeled_link!]!
-  labeled_link_by_id(id: ID!, version: String): labeled_link
-  labeled_link_aggregated(groupBy: [String], filter: labeled_link_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [labeled_link_aggregated!]!
-  labeled_link_by_version(version: String!, id: ID!): version_labeled_link
-  link_with_icon(filter: link_with_icon_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [link_with_icon!]!
-  link_with_icon_by_id(id: ID!, version: String): link_with_icon
-  link_with_icon_aggregated(groupBy: [String], filter: link_with_icon_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [link_with_icon_aggregated!]!
-  link_with_icon_by_version(version: String!, id: ID!): version_link_with_icon
   settings_header_translations(filter: settings_header_translations_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [settings_header_translations!]!
   settings_header_translations_by_id(id: ID!, version: String): settings_header_translations
   settings_header_translations_aggregated(groupBy: [String], filter: settings_header_translations_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [settings_header_translations_aggregated!]!
@@ -147,6 +239,8 @@ type Query {
   service_details_translations_by_id(id: ID!, version: String): service_details_translations
   service_details_translations_aggregated(groupBy: [String], filter: service_details_translations_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [service_details_translations_aggregated!]!
   service_details_translations_by_version(version: String!, id: ID!): version_service_details_translations
+  settings(version: String): settings
+  settings_by_version(version: String!): version_settings
   settings_footer_translations(filter: settings_footer_translations_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [settings_footer_translations!]!
   settings_footer_translations_by_id(id: ID!, version: String): settings_footer_translations
   settings_footer_translations_aggregated(groupBy: [String], filter: settings_footer_translations_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [settings_footer_translations_aggregated!]!
@@ -183,113 +277,36 @@ type Query {
   settings_social_link_by_id(id: ID!, version: String): settings_social_link
   settings_social_link_aggregated(groupBy: [String], filter: settings_social_link_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [settings_social_link_aggregated!]!
   settings_social_link_by_version(version: String!, id: ID!): version_settings_social_link
-  block_content_item_alert(filter: block_content_item_alert_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_content_item_alert!]!
-  block_content_item_alert_by_id(id: ID!, version: String): block_content_item_alert
-  block_content_item_alert_aggregated(groupBy: [String], filter: block_content_item_alert_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_content_item_alert_aggregated!]!
-  block_content_item_alert_by_version(version: String!, id: ID!): version_block_content_item_alert
-  block_content_item_rich(filter: block_content_item_rich_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_content_item_rich!]!
-  block_content_item_rich_by_id(id: ID!, version: String): block_content_item_rich
-  block_content_item_rich_aggregated(groupBy: [String], filter: block_content_item_rich_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_content_item_rich_aggregated!]!
-  block_content_item_rich_by_version(version: String!, id: ID!): version_block_content_item_rich
-  block_content_item_rich_collapsible(filter: block_content_item_rich_collapsible_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_content_item_rich_collapsible!]!
-  block_content_item_rich_collapsible_by_id(id: ID!, version: String): block_content_item_rich_collapsible
-  block_content_item_rich_collapsible_aggregated(groupBy: [String], filter: block_content_item_rich_collapsible_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_content_item_rich_collapsible_aggregated!]!
-  block_content_item_rich_collapsible_by_version(version: String!, id: ID!): version_block_content_item_rich_collapsible
-  block_content_sidebar_item_kv(filter: block_content_sidebar_item_kv_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_content_sidebar_item_kv!]!
-  block_content_sidebar_item_kv_by_id(id: ID!, version: String): block_content_sidebar_item_kv
-  block_content_sidebar_item_kv_aggregated(groupBy: [String], filter: block_content_sidebar_item_kv_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_content_sidebar_item_kv_aggregated!]!
-  block_content_sidebar_item_kv_by_version(version: String!, id: ID!): version_block_content_sidebar_item_kv
-  block_split_content(filter: block_split_content_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_split_content!]!
-  block_split_content_by_id(id: ID!, version: String): block_split_content
-  block_split_content_aggregated(groupBy: [String], filter: block_split_content_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_split_content_aggregated!]!
-  block_split_content_by_version(version: String!, id: ID!): version_block_split_content
-  block_tabs_text(filter: block_tabs_text_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs_text!]!
-  block_tabs_text_by_id(id: ID!, version: String): block_tabs_text
-  block_tabs_text_aggregated(groupBy: [String], filter: block_tabs_text_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_tabs_text_aggregated!]!
-  block_tabs_text_by_version(version: String!, id: ID!): version_block_tabs_text
-  settings(version: String): settings
-  settings_by_version(version: String!): version_settings
-  block_attachments_files(filter: block_attachments_files_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_attachments_files!]!
-  block_attachments_files_by_id(id: ID!, version: String): block_attachments_files
-  block_attachments_files_aggregated(groupBy: [String], filter: block_attachments_files_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_attachments_files_aggregated!]!
-  block_attachments_files_by_version(version: String!, id: ID!): version_block_attachments_files
-  block_attachments(filter: block_attachments_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_attachments!]!
-  block_attachments_by_id(id: ID!, version: String): block_attachments
-  block_attachments_aggregated(groupBy: [String], filter: block_attachments_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_attachments_aggregated!]!
-  block_attachments_by_version(version: String!, id: ID!): version_block_attachments
-  block_attachments_labeled_link(filter: block_attachments_labeled_link_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_attachments_labeled_link!]!
-  block_attachments_labeled_link_by_id(id: ID!, version: String): block_attachments_labeled_link
-  block_attachments_labeled_link_aggregated(groupBy: [String], filter: block_attachments_labeled_link_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_attachments_labeled_link_aggregated!]!
-  block_attachments_labeled_link_by_version(version: String!, id: ID!): version_block_attachments_labeled_link
-  block_contact_form(filter: block_contact_form_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_contact_form!]!
-  block_contact_form_by_id(id: ID!, version: String): block_contact_form
-  block_contact_form_aggregated(groupBy: [String], filter: block_contact_form_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_contact_form_aggregated!]!
-  block_contact_form_by_version(version: String!, id: ID!): version_block_contact_form
-  block_contact_form_item(filter: block_contact_form_item_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_contact_form_item!]!
-  block_contact_form_item_by_id(id: ID!, version: String): block_contact_form_item
-  block_contact_form_item_aggregated(groupBy: [String], filter: block_contact_form_item_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_contact_form_item_aggregated!]!
-  block_contact_form_item_by_version(version: String!, id: ID!): version_block_contact_form_item
-  block_contact_form_item_link_with_icon(filter: block_contact_form_item_link_with_icon_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_contact_form_item_link_with_icon!]!
-  block_contact_form_item_link_with_icon_by_id(id: ID!, version: String): block_contact_form_item_link_with_icon
-  block_contact_form_item_link_with_icon_aggregated(groupBy: [String], filter: block_contact_form_item_link_with_icon_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_contact_form_item_link_with_icon_aggregated!]!
-  block_contact_form_item_link_with_icon_by_version(version: String!, id: ID!): version_block_contact_form_item_link_with_icon
-  block_content_items(filter: block_content_items_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_content_items!]!
-  block_content_items_by_id(id: ID!, version: String): block_content_items
-  block_content_items_aggregated(groupBy: [String], filter: block_content_items_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_content_items_aggregated!]!
-  block_content_items_by_version(version: String!, id: ID!): version_block_content_items
-  block_content_sidebar_item_btn(filter: block_content_sidebar_item_btn_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_content_sidebar_item_btn!]!
-  block_content_sidebar_item_btn_by_id(id: ID!, version: String): block_content_sidebar_item_btn
-  block_content_sidebar_item_btn_aggregated(groupBy: [String], filter: block_content_sidebar_item_btn_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_content_sidebar_item_btn_aggregated!]!
-  block_content_sidebar_item_btn_by_version(version: String!, id: ID!): version_block_content_sidebar_item_btn
-  block_content_sidebar_items(filter: block_content_sidebar_items_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_content_sidebar_items!]!
-  block_content_sidebar_items_by_id(id: ID!, version: String): block_content_sidebar_items
-  block_content_sidebar_items_aggregated(groupBy: [String], filter: block_content_sidebar_items_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_content_sidebar_items_aggregated!]!
-  block_content_sidebar_items_by_version(version: String!, id: ID!): version_block_content_sidebar_items
-  block_tabs_card(filter: block_tabs_card_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs_card!]!
-  block_tabs_card_by_id(id: ID!, version: String): block_tabs_card
-  block_tabs_card_aggregated(groupBy: [String], filter: block_tabs_card_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_tabs_card_aggregated!]!
-  block_tabs_card_by_version(version: String!, id: ID!): version_block_tabs_card
-  block_tabs_files_files(filter: block_tabs_files_files_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs_files_files!]!
-  block_tabs_files_files_by_id(id: ID!, version: String): block_tabs_files_files
-  block_tabs_files_files_aggregated(groupBy: [String], filter: block_tabs_files_files_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_tabs_files_files_aggregated!]!
-  block_tabs_files_files_by_version(version: String!, id: ID!): version_block_tabs_files_files
-  block_tabs_files(filter: block_tabs_files_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs_files!]!
-  block_tabs_files_by_id(id: ID!, version: String): block_tabs_files
-  block_tabs_files_aggregated(groupBy: [String], filter: block_tabs_files_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_tabs_files_aggregated!]!
-  block_tabs_files_by_version(version: String!, id: ID!): version_block_tabs_files
-  block_tabs(filter: block_tabs_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs!]!
-  block_tabs_by_id(id: ID!, version: String): block_tabs
-  block_tabs_aggregated(groupBy: [String], filter: block_tabs_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_tabs_aggregated!]!
-  block_tabs_by_version(version: String!, id: ID!): version_block_tabs
-  block_tabs_group(filter: block_tabs_group_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs_group!]!
-  block_tabs_group_by_id(id: ID!, version: String): block_tabs_group
-  block_tabs_group_aggregated(groupBy: [String], filter: block_tabs_group_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_tabs_group_aggregated!]!
-  block_tabs_group_by_version(version: String!, id: ID!): version_block_tabs_group
-  block_tabs_group_blocks(filter: block_tabs_group_blocks_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs_group_blocks!]!
-  block_tabs_group_blocks_by_id(id: ID!, version: String): block_tabs_group_blocks
-  block_tabs_group_blocks_aggregated(groupBy: [String], filter: block_tabs_group_blocks_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_tabs_group_blocks_aggregated!]!
-  block_tabs_group_blocks_by_version(version: String!, id: ID!): version_block_tabs_group_blocks
-  block_tabs_links_labeled_link(filter: block_tabs_links_labeled_link_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs_links_labeled_link!]!
-  block_tabs_links_labeled_link_by_id(id: ID!, version: String): block_tabs_links_labeled_link
-  block_tabs_links_labeled_link_aggregated(groupBy: [String], filter: block_tabs_links_labeled_link_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_tabs_links_labeled_link_aggregated!]!
-  block_tabs_links_labeled_link_by_version(version: String!, id: ID!): version_block_tabs_links_labeled_link
-  block_tabs_links(filter: block_tabs_links_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [block_tabs_links!]!
-  block_tabs_links_by_id(id: ID!, version: String): block_tabs_links
-  block_tabs_links_aggregated(groupBy: [String], filter: block_tabs_links_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [block_tabs_links_aggregated!]!
-  block_tabs_links_by_version(version: String!, id: ID!): version_block_tabs_links
 }
 
 type Subscription {
   directus_files_mutated(event: EventEnum): directus_files_mutated
-  block_content_mutated(event: EventEnum): block_content_mutated
+  block_content_item_alert_mutated(event: EventEnum): block_content_item_alert_mutated
+  block_content_item_rich_mutated(event: EventEnum): block_content_item_rich_mutated
+  block_content_item_rich_collapsible_mutated(event: EventEnum): block_content_item_rich_collapsible_mutated
+  block_content_sidebar_item_kv_mutated(event: EventEnum): block_content_sidebar_item_kv_mutated
   block_services_catalog_mutated(event: EventEnum): block_services_catalog_mutated
-  block_cards_grid2_mutated(event: EventEnum): block_cards_grid2_mutated
+  block_split_content_mutated(event: EventEnum): block_split_content_mutated
+  block_tabs_text_mutated(event: EventEnum): block_tabs_text_mutated
   pages_mutated(event: EventEnum): pages_mutated
   abstract_link_mutated(event: EventEnum): abstract_link_mutated
+  block_attachments_files_mutated(event: EventEnum): block_attachments_files_mutated
+  block_attachments_mutated(event: EventEnum): block_attachments_mutated
+  labeled_link_mutated(event: EventEnum): labeled_link_mutated
+  block_attachments_labeled_link_mutated(event: EventEnum): block_attachments_labeled_link_mutated
   block_cards_grid2_item_mutated(event: EventEnum): block_cards_grid2_item_mutated
+  block_cards_grid2_mutated(event: EventEnum): block_cards_grid2_mutated
   block_cards_grid_item_mutated(event: EventEnum): block_cards_grid_item_mutated
   block_cards_grid_mutated(event: EventEnum): block_cards_grid_mutated
+  block_contact_form_mutated(event: EventEnum): block_contact_form_mutated
+  block_contact_form_item_mutated(event: EventEnum): block_contact_form_item_mutated
+  link_with_icon_mutated(event: EventEnum): link_with_icon_mutated
+  block_contact_form_item_link_with_icon_mutated(event: EventEnum): block_contact_form_item_link_with_icon_mutated
+  block_content_mutated(event: EventEnum): block_content_mutated
+  block_content_items_mutated(event: EventEnum): block_content_items_mutated
   button_mutated(event: EventEnum): button_mutated
+  block_content_sidebar_item_btn_mutated(event: EventEnum): block_content_sidebar_item_btn_mutated
+  block_content_sidebar_items_mutated(event: EventEnum): block_content_sidebar_items_mutated
   block_cta_button_mutated(event: EventEnum): block_cta_button_mutated
   block_cta_mutated(event: EventEnum): block_cta_mutated
   block_hero_mutated(event: EventEnum): block_hero_mutated
@@ -303,11 +320,17 @@ type Subscription {
   block_list_image_item_mutated(event: EventEnum): block_list_image_item_mutated
   block_split_banner_mutated(event: EventEnum): block_split_banner_mutated
   block_split_banner_button_mutated(event: EventEnum): block_split_banner_button_mutated
+  block_tabs_card_mutated(event: EventEnum): block_tabs_card_mutated
+  block_tabs_files_files_mutated(event: EventEnum): block_tabs_files_files_mutated
+  block_tabs_files_mutated(event: EventEnum): block_tabs_files_mutated
+  block_tabs_mutated(event: EventEnum): block_tabs_mutated
+  block_tabs_group_mutated(event: EventEnum): block_tabs_group_mutated
+  block_tabs_group_blocks_mutated(event: EventEnum): block_tabs_group_blocks_mutated
+  block_tabs_links_labeled_link_mutated(event: EventEnum): block_tabs_links_labeled_link_mutated
+  block_tabs_links_mutated(event: EventEnum): block_tabs_links_mutated
   block_text_cards_button_mutated(event: EventEnum): block_text_cards_button_mutated
   block_text_cards_mutated(event: EventEnum): block_text_cards_mutated
   block_text_cards_item_mutated(event: EventEnum): block_text_cards_item_mutated
-  labeled_link_mutated(event: EventEnum): labeled_link_mutated
-  link_with_icon_mutated(event: EventEnum): link_with_icon_mutated
   settings_header_translations_mutated(event: EventEnum): settings_header_translations_mutated
   navigation_item_level1_mutated(event: EventEnum): navigation_item_level1_mutated
   navigation_item_level2_mutated(event: EventEnum): navigation_item_level2_mutated
@@ -318,6 +341,7 @@ type Subscription {
   pages_translations_mutated(event: EventEnum): pages_translations_mutated
   pages_translations_blocks_mutated(event: EventEnum): pages_translations_blocks_mutated
   service_details_translations_mutated(event: EventEnum): service_details_translations_mutated
+  settings_mutated(event: EventEnum): settings_mutated
   settings_footer_translations_mutated(event: EventEnum): settings_footer_translations_mutated
   settings_footer_translations_link_with_icon_mutated(event: EventEnum): settings_footer_translations_link_with_icon_mutated
   settings_footer_translations_link_with_icon_1_mutated(event: EventEnum): settings_footer_translations_link_with_icon_1_mutated
@@ -327,30 +351,6 @@ type Subscription {
   settings_seo_translations_mutated(event: EventEnum): settings_seo_translations_mutated
   social_link_mutated(event: EventEnum): social_link_mutated
   settings_social_link_mutated(event: EventEnum): settings_social_link_mutated
-  block_content_item_alert_mutated(event: EventEnum): block_content_item_alert_mutated
-  block_content_item_rich_mutated(event: EventEnum): block_content_item_rich_mutated
-  block_content_item_rich_collapsible_mutated(event: EventEnum): block_content_item_rich_collapsible_mutated
-  block_content_sidebar_item_kv_mutated(event: EventEnum): block_content_sidebar_item_kv_mutated
-  block_split_content_mutated(event: EventEnum): block_split_content_mutated
-  block_tabs_text_mutated(event: EventEnum): block_tabs_text_mutated
-  settings_mutated(event: EventEnum): settings_mutated
-  block_attachments_files_mutated(event: EventEnum): block_attachments_files_mutated
-  block_attachments_mutated(event: EventEnum): block_attachments_mutated
-  block_attachments_labeled_link_mutated(event: EventEnum): block_attachments_labeled_link_mutated
-  block_contact_form_mutated(event: EventEnum): block_contact_form_mutated
-  block_contact_form_item_mutated(event: EventEnum): block_contact_form_item_mutated
-  block_contact_form_item_link_with_icon_mutated(event: EventEnum): block_contact_form_item_link_with_icon_mutated
-  block_content_items_mutated(event: EventEnum): block_content_items_mutated
-  block_content_sidebar_item_btn_mutated(event: EventEnum): block_content_sidebar_item_btn_mutated
-  block_content_sidebar_items_mutated(event: EventEnum): block_content_sidebar_items_mutated
-  block_tabs_card_mutated(event: EventEnum): block_tabs_card_mutated
-  block_tabs_files_files_mutated(event: EventEnum): block_tabs_files_files_mutated
-  block_tabs_files_mutated(event: EventEnum): block_tabs_files_mutated
-  block_tabs_mutated(event: EventEnum): block_tabs_mutated
-  block_tabs_group_mutated(event: EventEnum): block_tabs_group_mutated
-  block_tabs_group_blocks_mutated(event: EventEnum): block_tabs_group_blocks_mutated
-  block_tabs_links_labeled_link_mutated(event: EventEnum): block_tabs_links_labeled_link_mutated
-  block_tabs_links_mutated(event: EventEnum): block_tabs_links_mutated
 }
 
 """The `Boolean` scalar type represents `true` or `false`."""
@@ -2774,6 +2774,7 @@ type service_details_translations {
   service_details_id(filter: service_details_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): service_details
   languages_code(filter: languages_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): languages
   short_description: String!
+  key_info: String
 }
 
 type service_details_translations_aggregated {
@@ -2794,6 +2795,7 @@ type service_details_translations_aggregated_count {
   service_details_id: Int
   languages_code: Int
   short_description: Int
+  key_info: Int
 }
 
 type service_details_translations_aggregated_fields {
@@ -2813,6 +2815,7 @@ type settings {
   favicon(filter: directus_files_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): directus_files
   robots_txt: String
   llms_txt: String
+  logo_footer(filter: directus_files_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): directus_files
   header_translations(filter: settings_header_translations_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [settings_header_translations]
   header_translations_func: count_functions
   seo_translations(filter: settings_seo_translations_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [settings_seo_translations]
@@ -3785,6 +3788,7 @@ type version_service_details_translations {
   service_details_id: JSON
   languages_code: JSON
   short_description: String!
+  key_info: String
 }
 
 """"""
@@ -3794,6 +3798,7 @@ type version_settings {
   favicon: JSON
   robots_txt: String
   llms_txt: String
+  logo_footer: JSON
   header_translations: JSON
   header_translations_func: count_functions
   seo_translations: JSON
@@ -4993,6 +4998,7 @@ input service_details_translations_filter {
   service_details_id: service_details_filter
   languages_code: languages_filter
   short_description: string_filter_operators
+  key_info: string_filter_operators
   _and: [service_details_translations_filter]
   _or: [service_details_translations_filter]
 }
@@ -5003,6 +5009,7 @@ input service_details_translations_quantifier_filter {
   service_details_id: service_details_filter
   languages_code: languages_filter
   short_description: string_filter_operators
+  key_info: string_filter_operators
   _and: [service_details_translations_filter]
   _or: [service_details_translations_filter]
   _some: service_details_translations_filter
@@ -5015,6 +5022,7 @@ input settings_filter {
   favicon: directus_files_filter
   robots_txt: string_filter_operators
   llms_txt: string_filter_operators
+  logo_footer: directus_files_filter
   header_translations: settings_header_translations_quantifier_filter
   header_translations_func: count_function_filter_operators
   seo_translations: settings_seo_translations_quantifier_filter

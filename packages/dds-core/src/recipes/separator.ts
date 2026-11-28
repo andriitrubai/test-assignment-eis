@@ -74,4 +74,5 @@ export const separator = defineSlotRecipe({
     },
   },
   defaultVariants: { orientation: "horizontal", variant: "dashed", inline: false },
+  staticCss: [{ orientation: ["*"] }],
 });

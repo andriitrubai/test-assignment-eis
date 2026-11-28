@@ -21,7 +21,12 @@ const details: DirectusServiceDetails = {
   service_type: "finding_financing",
   target_group: "large_company",
   icon: "Icon.Ai",
-  translations: [{ short_description: "Laenukäendus ettevõtetele." }],
+  translations: [
+    {
+      short_description: "Laenukäendus ettevõtetele.",
+      key_info: "Käenduse summa kuni: 25 mln €\nKäenduse ulatus kuni: 80%",
+    },
+  ],
 };
 
 const page: DirectusServicePage = {
@@ -63,10 +68,43 @@ describe("toServicesCatalogServices", () => {
         status: "closed",
         serviceType: "finding_financing",
         targetGroup: "large_company",
-        meta: [],
+        meta: ["Käenduse summa kuni: 25 mln €", "Käenduse ulatus kuni: 80%"],
       },
     ]);
     expect(resolvePagePath).toHaveBeenCalledWith("4", "et");
+  });
+
+  it.each([
+    [
+      "Windows line breaks",
+      "Suurim toetus: 35 000 €\r\nOmafinantseering: 30-50%",
+      ["Suurim toetus: 35 000 €", "Omafinantseering: 30-50%"],
+    ],
+    [
+      "blank and padded lines",
+      "\n  Õppevideod \n\n   \nPraktilised materjalid\n",
+      ["Õppevideod", "Praktilised materjalid"],
+    ],
+    ["a single line", "Õppevideod", ["Õppevideod"]],
+    ["an empty value", "  \n ", []],
+    ["no value", null, []],
+  ])("maps the key info with %s to meta lines", (_case, keyInfo, meta) => {
+    const [service] = toServicesCatalogServices(
+      {
+        pages: [
+          {
+            ...page,
+            service_details: {
+              ...details,
+              translations: [{ short_description: "Laenukäendus ettevõtetele.", key_info: keyInfo }],
+            },
+          },
+        ],
+      },
+      context,
+    );
+
+    expect(service?.meta).toEqual(meta);
   });
 
   it("keeps a service without a description or an icon", () => {
@@ -75,7 +113,7 @@ describe("toServicesCatalogServices", () => {
       context,
     );
 
-    expect(service).toMatchObject({ description: null, icon: null });
+    expect(service).toMatchObject({ description: null, icon: null, meta: [] });
   });
 
   it.each([

@@ -1,5 +1,7 @@
-import type { PagesTreeQuery } from "@/infra/directus/generated/graphql";
+import type { PageNodeFragment, PagePreviewQuery, PagesTreeQuery } from "@/infra/directus/generated/graphql";
 
 export type DirectusPagesResponse = PagesTreeQuery;
 
-export type DirectusPage = PagesTreeQuery["pages"][number];
+export type DirectusPagePreviewResponse = PagePreviewQuery;
+
+export type DirectusPage = PageNodeFragment;

@@ -1,7 +1,9 @@
+import { Suspense } from "react";
 import { Container, Section, Stack, Typography } from "@eis/dds-ui";
 
 import { ContentAsset, RichContent } from "@/infra/content/index.server";
 
+import { BlockServicesCatalogExplorerUrlView } from "./block-services-catalog-explorer-url.view";
 import { BlockServicesCatalogExplorerView } from "./block-services-catalog-explorer.view";
 import { blockServicesCatalogViewStyles as styles } from "./block-services-catalog.view.styles";
 
@@ -22,7 +24,11 @@ export const BlockServicesCatalogView = ({ title, content, services }: BlockServ
             </Typography.Heading>
             <RichContent html={content} preset="lg" className={styles.lead} />
           </Stack>
-          <BlockServicesCatalogExplorerView services={services} icons={icons} />
+          <Suspense
+            fallback={<BlockServicesCatalogExplorerView services={services} icons={icons} searchParams={null} />}
+          >
+            <BlockServicesCatalogExplorerUrlView services={services} icons={icons} />
+          </Suspense>
         </Stack>
       </Container>
     </Section>

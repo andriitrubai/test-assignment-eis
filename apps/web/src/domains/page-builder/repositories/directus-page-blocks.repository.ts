@@ -11,12 +11,22 @@ import {
 import type { PageBlocksRepository } from "./page-blocks.repository";
 import type { DirectusServer } from "@/infra/directus/index.server";
 
+const publishedStatuses = ["published"];
+
+const allStatuses = ["published", "draft", "archived"];
+
 export const createDirectusPageBlocksRepository = (query: DirectusServer["query"]): PageBlocksRepository => {
   return {
-    findPageBlocks: async (pageId, locale, { resolvePagePath, pageTrail }) => {
+    findPageBlocks: async (pageId, locale, { resolvePagePath, pageTrail }, options) => {
       const language = toDirectusLocale(locale);
       const context = { locale, resolvePagePath, pageTrail };
-      const response = await query(PageBlocksDocument, { pageId, language, collections: directusBlockCollections });
+      const statuses = options?.includeUnpublished ? allStatuses : publishedStatuses;
+      const response = await query(PageBlocksDocument, {
+        pageId,
+        language,
+        collections: directusBlockCollections,
+        statuses,
+      });
       const blocks = toBlocks(response, context);
 
       if (!hasServicesCatalog(blocks)) {

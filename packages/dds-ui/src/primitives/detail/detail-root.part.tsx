@@ -17,11 +17,7 @@ export const DetailRoot = createComponent<DetailRootProps>()({
           <Typography.Text size="sm" uppercase>
             {label}
           </Typography.Text>
-          {type === "highlight" ? (
-            <Typography.Text size="2xl">{value}</Typography.Text>
-          ) : (
-            <Typography.Text size="lg">{value}</Typography.Text>
-          )}
+          <Typography.Text size={type === "highlight" ? "2xl" : "lg"}>{value}</Typography.Text>
         </div>
       </Component>
     );

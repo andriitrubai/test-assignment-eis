@@ -24,14 +24,19 @@ import { blockServicesCatalogViewStyles as styles } from "./block-services-catal
 import type { BlockServicesCatalogServiceData } from "../block-services-catalog.schema";
 import type { ReactNode } from "react";
 
-type BlockServicesCatalogExplorerViewProps = {
+export type BlockServicesCatalogExplorerViewProps = {
   services: readonly BlockServicesCatalogServiceData[];
   icons: Readonly<Record<string, ReactNode>>;
+  searchParams: Parameters<typeof useServicesCatalogViewModel>[1];
 };
 
-export const BlockServicesCatalogExplorerView = ({ services, icons }: BlockServicesCatalogExplorerViewProps) => {
+export const BlockServicesCatalogExplorerView = ({
+  services,
+  icons,
+  searchParams,
+}: BlockServicesCatalogExplorerViewProps) => {
   const t = useTranslations("pageBuilder.blockServicesCatalog");
-  const vm = useServicesCatalogViewModel(services);
+  const vm = useServicesCatalogViewModel(services, searchParams);
   const resultsRef = useRef<HTMLDivElement>(null);
 
   const changePage = (page: number) => {

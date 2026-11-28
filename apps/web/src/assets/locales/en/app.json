@@ -1,9 +1,10 @@
 {
   "test": "App test",
   "notFound": {
-    "title": "Page not found",
-    "description": "The page you are looking for does not exist or has been moved.",
-    "homeLink": "Go to the home page"
+    "code": "404",
+    "title": "Oops! Page not found",
+    "description": "It looks like the page you are looking for has gone missing. Go back to the home page to find the information you need.",
+    "homeLink": "Back to the home page"
   },
   "shell": {
     "skipToContent": "Skip to main content"

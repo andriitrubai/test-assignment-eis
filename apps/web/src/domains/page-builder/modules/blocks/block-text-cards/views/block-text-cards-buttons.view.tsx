@@ -20,12 +20,8 @@ export const BlockTextCardsButtonsView = ({ buttons, className }: BlockTextCards
         const onPress = toPress(button.link);
         const key = `${index}-${button.label}`;
 
-        return button.appearance === "primary" ? (
-          <Button key={key} variant="primary" onPress={onPress}>
-            {button.label}
-          </Button>
-        ) : (
-          <Button key={key} variant="secondary" onPress={onPress}>
+        return (
+          <Button key={key} variant={button.appearance} onPress={onPress}>
             {button.label}
           </Button>
         );

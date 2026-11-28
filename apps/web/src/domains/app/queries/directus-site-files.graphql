@@ -1,0 +1,10 @@
+query SiteFiles {
+  settings {
+    favicon {
+      id
+      type
+    }
+    robots_txt
+    llms_txt
+  }
+}

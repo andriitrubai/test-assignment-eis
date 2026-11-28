@@ -20,20 +20,9 @@ export const BlockContentButtonView = ({ button, iconLeft, iconRight, className 
   const href = toContentLinkHref(button.link);
   const onPress = href === null ? undefined : () => router.push(href);
 
-  return button.appearance === "primary" ? (
+  return (
     <Button
-      variant="primary"
-      iconLeft={iconLeft}
-      iconRight={iconRight}
-      isDisabled={href === null}
-      onPress={onPress}
-      className={className}
-    >
-      {button.label}
-    </Button>
-  ) : (
-    <Button
-      variant="secondary"
+      variant={button.appearance}
       iconLeft={iconLeft}
       iconRight={iconRight}
       isDisabled={href === null}

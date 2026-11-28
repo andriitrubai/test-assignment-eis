@@ -6,8 +6,8 @@ import { BlocksRenderer } from "../blocks/blocks-renderer/index";
 
 import type { PageContentProps } from "./page-content.types";
 
-export const PageContent = async ({ page, locale }: PageContentProps) => {
-  const blocks = await getPageBlocks(page.id, locale);
+export const PageContent = async ({ page, locale, includeUnpublished = false }: PageContentProps) => {
+  const blocks = await getPageBlocks(page.id, locale, { includeUnpublished });
 
   return <BlocksRenderer blocks={blocks} registry={siteBlockRegistry} />;
 };

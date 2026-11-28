@@ -64,4 +64,5 @@ export const link = defineSlotRecipe({
     },
   },
   defaultVariants: { size: "md", withIcon: false },
+  staticCss: [{ withIcon: ["*"] }],
 });

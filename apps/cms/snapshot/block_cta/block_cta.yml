@@ -16,13 +16,13 @@ collection:
     note: null
     preview_url: null
     singleton: false
-    sort: 7
+    sort: 11
     sort_field: null
     translations:
       - language: en-US
-        plural: CTA
-        singular: CTA
-        translation: CTA
+        plural: Call to action
+        singular: Call to action
+        translation: Call to action
     unarchive_value: null
     versioning: false
   schema:

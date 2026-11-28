@@ -197,3 +197,15 @@ data:
     item: "15"
     sort: 1
     collection: block_tabs_text
+  "34":
+    id: 34
+    block_tabs_group_id: 18
+    item: "13"
+    sort: 1
+    collection: block_tabs_card
+  "35":
+    id: 35
+    block_tabs_group_id: 18
+    item: "14"
+    sort: 2
+    collection: block_tabs_card

@@ -2,14 +2,14 @@ data:
   "1":
     id: 1
     label: Kõik teenused
-    link: null
+    link: 53
     appearance: primary
     icon_left: null
     icon_right: null
   "2":
     id: 2
     label: Küsi nõu
-    link: null
+    link: 52
     appearance: secondary
     icon_left: null
     icon_right: null
@@ -23,14 +23,14 @@ data:
   "4":
     id: 4
     label: All services
-    link: null
+    link: 53
     appearance: primary
     icon_left: null
     icon_right: null
   "5":
     id: 5
     label: Get advice
-    link: null
+    link: 52
     appearance: secondary
     icon_left: null
     icon_right: null
@@ -72,7 +72,7 @@ data:
   "11":
     id: 11
     label: Leia sobiv teenus
-    link: null
+    link: 53
     appearance: primary
     icon_left: null
     icon_right: Icon.ArrowDown
@@ -93,56 +93,91 @@ data:
   "14":
     id: 14
     label: Esita taotlus
-    link: null
+    link: 56
     appearance: primary
     icon_left: null
     icon_right: Icon.LinkExternal
   "15":
     id: 15
     label: Esita taotlus
-    link: null
+    link: 56
     appearance: primary
     icon_left: null
     icon_right: Icon.ArrowDown
   "16":
     id: 16
     label: Tutvu teenuse lühiülevaatega (PDF)
-    link: null
+    link: 56
     appearance: secondary
     icon_left: null
     icon_right: Icon.ArrowDown
   "17":
     id: 17
     label: Alusta esimesest teemast
-    link: null
+    link: 56
     appearance: primary
     icon_left: null
     icon_right: Icon.ArrowDown
   "18":
     id: 18
     label: Vaata õppematerjale
-    link: null
+    link: 56
     appearance: secondary
     icon_left: null
     icon_right: Icon.ArrowDown
   "19":
     id: 19
     label: Esita taotlus
-    link: null
+    link: 56
     appearance: primary
     icon_left: null
     icon_right: Icon.LinkExternal
   "20":
     id: 20
     label: Esita taotlus
-    link: null
+    link: 56
     appearance: primary
     icon_left: null
     icon_right: Icon.LinkExternal
   "21":
     id: 21
     label: Alusta esimesest teemast
-    link: null
+    link: 56
     appearance: primary
     icon_left: null
     icon_right: Icon.LinkExternal
+  "22":
+    id: 22
+    label: Find a suitable service
+    link: 53
+    appearance: primary
+    icon_left: null
+    icon_right: Icon.ArrowDown
+  "23":
+    id: 23
+    label: +372 627 9700
+    link: 27
+    appearance: primary
+    icon_left: Icon.Phone
+    icon_right: null
+  "24":
+    id: 24
+    label: How to apply?
+    link: 56
+    appearance: primary
+    icon_left: null
+    icon_right: Icon.LinkExternal
+  "25":
+    id: 25
+    label: Contact a bank
+    link: 56
+    appearance: primary
+    icon_left: null
+    icon_right: Icon.ArrowDown
+  "26":
+    id: 26
+    label: Read the service overview (PDF)
+    link: 56
+    appearance: secondary
+    icon_left: null
+    icon_right: Icon.ArrowDown

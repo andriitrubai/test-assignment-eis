@@ -5,3 +5,9 @@ data:
     content: >-
       <p>Infotund toimus <strong>06.10.2025</strong>. Toetuse saamise aluseks on
       ajakohane digitaliseerimise teekaart.</p>
+  "2":
+    id: 2
+    type: info
+    content: >-
+      <p>The application process for the grant has ended. We will process
+      applications in the order in which they are submitted.</p>

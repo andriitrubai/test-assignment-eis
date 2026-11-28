@@ -589,7 +589,7 @@ fields:
           - icon: open_in_new
             label: Open page
             type: primary
-            url: "{{env_web_url}}/preview/pages/{{id}}?redirect=1"
+            url: "{{env_web_url}}/api/preview/pages/{{id}}?redirect=1"
       readonly: false
       required: false
       searchable: false

@@ -4,3 +4,8 @@ data:
     block_hero_with_numbers_id: 1
     button_id: 11
     sort: 1
+  "2":
+    id: 2
+    block_hero_with_numbers_id: 4
+    button_id: 22
+    sort: 1

@@ -93,6 +93,8 @@ pass: admin
 
 Change them with `DIRECTUS_ADMIN_EMAIL` and `DIRECTUS_ADMIN_PASSWORD` in `.env` before the first start.
 
+Two-factor authentication is enabled for admins by default. The current code is at https://shareyourauthenticator.com/get-code.html?t=U2FsdGVkX1%252FPyfowuzvySsMaNr1i0f9p%252F1F3rIJ9c0XIYJG%252F8c4pPJWWeJHQloz1dz3%252B3C37H1xGsGlrtoZR93zfRJ2DDmgBXCKzE0wXwqy9IR4d0MSQIHnaJY1g7Frz.
+
 ### Directus MCP
 
 Connect a client to `${DIRECTUS_PUBLIC_URL}/mcp?access_token=PN5TgdqHzUG7oeWJSXi1Ed3yxiPbB-Ir`. The token belongs to the seeded MCP user.

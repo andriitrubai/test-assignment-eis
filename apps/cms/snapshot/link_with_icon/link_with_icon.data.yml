@@ -26,31 +26,31 @@ data:
   "5":
     id: 5
     label: Overview
-    link: null
+    link: 56
     icon_left: null
     icon_right: Icon.ArrowRight
   "6":
     id: 6
     label: Business
-    link: null
+    link: 56
     icon_left: null
     icon_right: Icon.ArrowRight
   "7":
     id: 7
     label: Work & Study
-    link: null
+    link: 56
     icon_left: null
     icon_right: Icon.ArrowRight
   "8":
     id: 8
     label: Visit
-    link: null
+    link: 56
     icon_left: null
     icon_right: Icon.ArrowRight
   "9":
     id: 9
     label: Stories
-    link: null
+    link: 56
     icon_left: null
     icon_right: Icon.ArrowRight
   "10":
@@ -86,7 +86,7 @@ data:
   "15":
     id: 15
     label: Terms of use
-    link: null
+    link: 54
     icon_left: null
     icon_right: null
   "16":
@@ -128,31 +128,31 @@ data:
   "22":
     id: 22
     label: Ülevaade
-    link: null
+    link: 56
     icon_left: null
     icon_right: Icon.ArrowRight
   "23":
     id: 23
     label: Ettevõtlus
-    link: null
+    link: 56
     icon_left: null
     icon_right: Icon.ArrowRight
   "24":
     id: 24
     label: Töö ja õpingud
-    link: null
+    link: 56
     icon_left: null
     icon_right: Icon.ArrowRight
   "25":
     id: 25
     label: Külasta Eestit
-    link: null
+    link: 56
     icon_left: null
     icon_right: Icon.ArrowRight
   "26":
     id: 26
     label: Lood
-    link: null
+    link: 56
     icon_left: null
     icon_right: Icon.ArrowRight
   "27":
@@ -188,7 +188,7 @@ data:
   "32":
     id: 32
     label: Kasutustingimused
-    link: null
+    link: 55
     icon_left: null
     icon_right: null
   "33":

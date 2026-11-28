@@ -13,12 +13,13 @@ import type { ReactNode } from "react";
 type AppShellProps = {
   locale: Locale;
   resolvePagePath: PagePathResolver;
+  contactForm?: ReactNode;
   children: ReactNode;
 };
 
-export const AppShell = ({ locale, resolvePagePath, children }: AppShellProps) => {
+export const AppShell = ({ locale, resolvePagePath, contactForm, children }: AppShellProps) => {
   return (
-    <AppContactPopupProvider>
+    <AppContactPopupProvider form={contactForm}>
       <AppShellView
         navbar={<AppNavbar locale={locale} resolvePagePath={resolvePagePath} />}
         footer={<AppFooter locale={locale} resolvePagePath={resolvePagePath} />}

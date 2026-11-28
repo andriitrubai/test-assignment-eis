@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { AppRootEntry } from "@/bootstrap/entries/app/app.root.entry";
 import { PublicRootEntry } from "@/bootstrap/entries/public/public.root.entry";
 import { AppShell, getSiteFiles, toSiteIcons } from "@/domains/app/index.server";
-import { getPagePathResolver } from "@/domains/page-builder/index.server";
+import { ContactForm, getPagePathResolver } from "@/domains/page-builder/index.server";
 import { serverEnv } from "@/infra/env/index.server";
 import { routing } from "@/infra/routing";
 
@@ -33,7 +33,7 @@ const Layout: App.Layout<"/api/preview/pages/[id]/[locale]"> = async ({ children
   return (
     <AppRootEntry locale={locale} messages={messages}>
       <PublicRootEntry>
-        <AppShell locale={locale} resolvePagePath={resolvePagePath}>
+        <AppShell locale={locale} resolvePagePath={resolvePagePath} contactForm={<ContactForm />}>
           {children}
         </AppShell>
       </PublicRootEntry>

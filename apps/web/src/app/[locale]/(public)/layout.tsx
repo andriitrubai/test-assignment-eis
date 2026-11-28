@@ -1,7 +1,7 @@
 import { getLocale } from "next-intl/server";
 
 import { PublicRootEntry } from "@/bootstrap/entries/public/public.root.entry";
-import { getPagePathResolver } from "@/domains/page-builder/index.server";
+import { ContactForm, getPagePathResolver } from "@/domains/page-builder/index.server";
 import { AppShell } from "@/domains/app/index.server";
 
 import type { App } from "@/infra/types";
@@ -11,7 +11,7 @@ const Layout: App.Layout<"/[locale]"> = async ({ children }) => {
 
   return (
     <PublicRootEntry>
-      <AppShell locale={locale} resolvePagePath={resolvePagePath}>
+      <AppShell locale={locale} resolvePagePath={resolvePagePath} contactForm={<ContactForm />}>
         {children}
       </AppShell>
     </PublicRootEntry>

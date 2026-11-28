@@ -87,4 +87,5 @@ export const textarea = defineSlotRecipe({
     },
   },
   defaultVariants: { rows: "5", resizable: false, skeleton: false },
+  staticCss: [{ rows: ["*"], resizable: ["*"], skeleton: ["*"] }],
 });

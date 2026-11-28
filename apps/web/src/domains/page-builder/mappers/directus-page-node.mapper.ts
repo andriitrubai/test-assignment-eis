@@ -1,7 +1,7 @@
 import { fromDirectusLocale } from "@/infra/directus";
 
 import type { PageNode, PageTranslation, PageType } from "../models/page-tree.model";
-import type { DirectusPage, DirectusPagesResponse } from "../types/directus-pages.types";
+import type { DirectusPage, DirectusPagePreviewResponse, DirectusPagesResponse } from "../types/directus-pages.types";
 import type { Locale } from "next-intl";
 
 const pageTypes: readonly PageType[] = ["home", "regular_page", "service_page"];
@@ -40,12 +40,20 @@ const toTimestamp = (...values: (string | null)[]): string | null => {
   return value == null ? null : new Date(value).toISOString();
 };
 
+const toPageNode = (page: DirectusPage): PageNode => ({
+  id: page.id,
+  parentId: page.parent?.id ?? null,
+  type: toPageType(page.type),
+  updatedAt: toTimestamp(page.date_updated, page.date_created),
+  translations: toTranslations(page),
+});
+
 export const toPageNodes = (data: DirectusPagesResponse): PageNode[] => {
-  return data.pages.map((page) => ({
-    id: page.id,
-    parentId: page.parent?.id ?? null,
-    type: toPageType(page.type),
-    updatedAt: toTimestamp(page.date_updated, page.date_created),
-    translations: toTranslations(page),
-  }));
+  return data.pages.map(toPageNode);
+};
+
+export const toPreviewPageNode = (data: DirectusPagePreviewResponse): PageNode | null => {
+  const [page] = data.pages;
+
+  return page ? toPageNode(page) : null;
 };

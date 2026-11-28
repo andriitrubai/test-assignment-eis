@@ -9,6 +9,7 @@ import { pagesRepository } from "../repositories/directus-pages.repository.serve
 import { buildPageIndex } from "../lib/page-index";
 import { createPagePathResolver } from "../lib/page-path";
 import { findTranslatedPathIn, resolvePageIn, toRequestPath } from "../lib/page-resolve";
+import { toPageId } from "../lib/page-revalidation";
 import { toPageSitemapEntries } from "../lib/page-sitemap";
 
 import type { PageIndex } from "../models/page-tree.model";
@@ -29,6 +30,23 @@ export const resolvePage = async (
 
 export const findPageByPath = async (locale: Locale, path: string): Promise<ResolvedPage | null> => {
   return resolvePageIn(await getPageIndex(), locale, path);
+};
+
+export const findPreviewPage = async (id: string, locale: Locale): Promise<ResolvedPage | null> => {
+  const pageId = toPageId({ id });
+
+  if (pageId === null) {
+    return null;
+  }
+
+  const [node, index] = await Promise.all([pagesRepository.findNodeById(pageId), getPageIndex()]);
+  const title = node?.translations[locale]?.title;
+
+  if (node === null || title === undefined) {
+    return null;
+  }
+
+  return { id: node.id, title, paths: index.pages.find((page) => page.id === node.id)?.paths ?? {} };
 };
 
 export const findPageRedirect = async (locale: Locale, slug: readonly string[] | undefined): Promise<string | null> => {

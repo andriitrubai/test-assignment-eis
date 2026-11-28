@@ -1,18 +1,28 @@
+fragment PageNode on pages {
+  id
+  type
+  date_created
+  date_updated
+  parent {
+    id
+  }
+  translations {
+    slug
+    title
+    languages_code {
+      code
+    }
+  }
+}
+
 query PagesTree {
   pages(filter: { status: { _eq: "published" } }, sort: ["id"], limit: -1) {
-    id
-    type
-    date_created
-    date_updated
-    parent {
-      id
-    }
-    translations {
-      slug
-      title
-      languages_code {
-        code
-      }
-    }
+    ...PageNode
+  }
+}
+
+query PagePreview($id: GraphQLStringOrFloat!) {
+  pages(filter: { id: { _eq: $id } }, limit: 1) {
+    ...PageNode
   }
 }

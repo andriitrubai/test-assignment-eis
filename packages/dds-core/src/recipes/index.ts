@@ -26,6 +26,7 @@ import { input } from "./input";
 import { keywords } from "./keywords";
 import { link } from "./link";
 import { metaDot } from "./meta-dot";
+import { modal } from "./modal";
 import { navbar } from "./navbar";
 import { navbarLanguageSelector } from "./navbar-language-selector";
 import { navbarMegamenu } from "./navbar-megamenu";
@@ -89,6 +90,7 @@ export const slotRecipes = {
   input,
   link,
   metaDot,
+  modal,
   navbar,
   navbarLanguageSelector,
   navbarMegamenu,

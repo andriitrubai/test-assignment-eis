@@ -12,3 +12,4 @@ export * from "./lib/find-block-error";
 export * from "./lib/parse-block";
 export * from "./registry/site-block-registry";
 export * from "./modules/blocks/blocks-renderer/index";
+export { BlockContactFormFormView as ContactForm } from "./modules/blocks/block-contact-form";

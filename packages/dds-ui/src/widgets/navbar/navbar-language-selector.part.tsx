@@ -31,6 +31,7 @@ export const NavbarLanguageSelector = createComponent<NavbarLanguageSelectorProp
       onOpenChange,
       trigger: triggerType = "menu-item",
       placement,
+      popoverPlacement = "bottom start",
       className,
       children,
       ...props
@@ -72,7 +73,12 @@ export const NavbarLanguageSelector = createComponent<NavbarLanguageSelectorProp
             </span>
           </AriaButton>
         )}
-        <AriaPopover placement="bottom start" offset={16} crossOffset={-2} className={styles.popover}>
+        <AriaPopover
+          placement={popoverPlacement}
+          offset={16}
+          crossOffset={popoverPlacement === "bottom end" ? 2 : -2}
+          className={styles.popover}
+        >
           <AriaListBox className={styles.listbox}>{children}</AriaListBox>
         </AriaPopover>
       </Component>

@@ -23,67 +23,212 @@ data:
   "2":
     id: 2
     title: Nõuded digitaliseerimise teekaardile
-    content: null
+    content: >-
+      <p>Taotlejal peab olema digitaliseerimise teekaart (võib olla varasemalt
+      tehtud, aga peab olema ajakohane).</p> <p>Digitaliseerimise teekaart on
+      ettevõtja kolmeaastase tegevuskavaga strateegiadokument, mis sisaldab
+      hinnangut ettevõtja digitaliseerimise, automatiseerimise ning
+      küberturvalisuse esmase taseme põhimõtete kohta ja nimetatud valdkondade
+      kitsakohtade kõrvaldamiseks vajalike investeeringute ülevaadet, hinnangut
+      investeeringute tasuvusele ning digitaliseerimise teekaardi elluviimise
+      tulemusel tehtud muudatuste mõjule ettevõtja
+      majandustulemustes.</p> <p>Teekaardi koostamisel võib lähtuda dokumendist
+      „Digitaliseerimise teekaardi koostamise hea tava“, mis on abimaterjal
+      (best practice) teekaardi koostamiseks ning sobiva metoodika valikuks. Hea
+      tava annab suunised, kuidas analüüsida ettevõtte hetkeolukorda, määratleda
+      arenguvajadused ning kavandada digitaliseerimise tegevused süsteemselt ja
+      põhjendatult.</p>
   "3":
     id: 3
     title: Hinnapakkumiste küsimine
-    content: null
+    content: >-
+      <p>Tegevuse elluviimiseks on vajalik vähemalt üks hinnapakkumus, kui
+      teenuse maksumus käibemaksuta on väiksem kui 20 000 eurot.</p> <p>Kui
+      teenus maksab 20 000 eurot ja rohkem, siis on vajalik küsida vähemalt kaks
+      võrreldavat hinnapakkumist.</p> <p>Hinnapakkumises peavad olema kirjeldatud
+      vähemalt:</p> <ul> <li>teenuse pakkuja kompetentsid</li>
+      <li>referentsid</li> <li>tööde tegemise ajakava</li> <li>teenuse
+      maht</li> <li>hind</li> </ul>
   "4":
     id: 4
     title: Hinnapakkumised ja tegevuskava
-    content: null
+    content: >-
+      <p>Saadud hinnepakkumiste alusel saad koostada tegevuskava ja eelarve.</p>
   "5":
     id: 5
     title: Taotluse esitamine
-    content: null
+    content: >-
+      <p>Toetuse taotlemine on lõppenud. Taotluse saad koostada ja esitada
+      struktuuritoetuste e-keskkonnas.</p> <p>Lisaks taotlusele tuleb esitada
+      järgmised dokumendid:</p> <ul> <li>Digitaliseerimise teekaart</li>
+      <li>Valitud ettevõtjavälise teenuseosutaja hinnapakkumine(sed)</li>
+      <li>Kui teenus maksab rohkem kui 20 000 eurot, siis vähemalt kaks
+      hinnapakkumist.</li> <li>Tegevuskava ja eelarve vorm (etteantud
+      vorm)</li> <li>Taotleja bilanss ja kasumiaruanne taotluse esitamisele
+      vahetult eelnenud kvartali seisuga</li> <li>Juhul kui taotleja kuulub
+      kontserni, siis kontserni skeem (etteantud vorm)</li>
+      <li>Konsolideeritud majandusaasta aruanne, kui kontserni info ei ole
+      tuvastatav registrist</li> <li>Kui taotluse allkirjastaja ei ole taotleja
+      esindusõiguslik isik, siis volikiri: Volikirja näidis</li> </ul>
   "6":
     id: 6
     title: Taotluse hindamine
-    content: null
+    content: >-
+      <p>Kuni 20 tööpäeva alates taotluse esitamisest.</p> <p>Pärast taotluse
+      esitamist kontrollitakse nii taotluse sisu kui ka taotleja vastavust ja
+      hinnatakse hindamismetoodika alusel.</p> <ul> <li>projekti kooskõla
+      valdkondlike arengukavadega, mõju rakenduskava erieesmärgi ja meetme
+      eesmärkide saavutamisele;</li> <li>projekti põhjendatus;</li> <li>projekti
+      kuluefektiivsus;</li> <li>taotleja suutlikkus projekt ellu viia;</li>
+      <li>projekti kooskõla „Eesti 2035” aluspõhimõtete ja sihtidega</li> </ul>
+      <p>Kui taotluses esineb puudusi, on võimalik kuni 10-tööpäeva jooksul need
+      kõrvaldada. Taotluse menetlemise tähtaeg pikeneb puuduste kõrvaldamiseks
+      antud aja võrra.</p> <p>Projektid, mis vastavad etteantud tingimustele,
+      saavad rahastuse.</p>
   "7":
     id: 7
     title: Nõustamis-ja arendustegevuste läbiviimine
-    content: null
+    content: >-
+      <p>Vajalikeks nõustamis-ja arendustegevuste läbiviimiseks on aega 12
+      kuud.</p> <p>Pane tähele, et projekti tegevustega ei tohi alustada enne
+      taotluse esitamist ja projekti alguskuupäeva.</p>
   "8":
     id: 8
     title: Aruandluse esitamine
-    content: null
+    content: >-
+      <p>Lõpparuande esitamine</p> <p>Projekti kohta tuleb esitada aruanne
+      taotluse rahuldamise otsuses näidatud tähtajal.</p> <p>Aruandes peab
+      olema:</p> <ul> <li>nõustamise ja arendustegevuse protsess ja lõpptulemus
+      on dokumenteeritud kirjalikku taasesitamist võimaldavas vormis;</li>
+      <li>toetuse saaja hinnang projekti tulemuslikkusele ja elluviimisele;</li>
+      <li>kirjeldust „Eesti 2035” aluspõhimõtetesse ja sihtidesse panustamise
+      kohta.</li> </ul> <p>Aruanne tuleb esitada e-Toetuse keskkonnas koos
+      kuludokumendiga. Kindlasummalise makse (kuludokumendi) sisestamiseks ja
+      esitamiseks on abiks juhend. Maksetaotluse juurde eraldi tõendusdokumente
+      (arveid ja maksekorraldusi) lisama ei pea, kuna tegemist on kindlasummalise
+      maksega ja lõpptulemuste täitmist tõendab nõustamis ja arendustegevuse
+      protsess, mis on dokumenteeritud kirjalikku taasesitamist võimaldavas
+      vormis.</p> <p>Toetuse summa makstakse välja pärast seda, kui on esitatud
+      aruanne projekti tulemuste saavutamiste kohta.</p> <p>Kui selgub, et töö ei
+      vasta nõutud tingimustele, on meil õigus jätta toetus välja maksmata.</p>
   "9":
     id: 9
     title: Projekti muutmine
-    content: null
+    content: >-
+      <p>Projekti abikõlblikkuse perioodi pikendamist võib taotleda mõjuval
+      põhjusel ja tingimusel, et saavutatav tulemus seondub endiselt meetme
+      eesmärkidega ja projektiga ning projekti tegevused viiakse ellu hiljemalt
+      31. oktoobril 2029. Abikõlblikkuse perioodi pikendamist võib taotleda kuni
+      projekti lõppemiseni. Pikendamise korral võib abikõlblikkuse periood kesta
+      toetuse määruses sätestatud perioodist kuni kuus kuud kauem. Kuna tegemist
+      on kindlasummalise maksena antava toetusega, saab muutmistaotlust esitada
+      üksnes projekti abikõlblikkuse perioodil. Kui projekti lõpptähtaeg on juba
+      saabunud, ei saa kahjuks enam projekti perioodi pikendada. Muuta saab vaid
+      projekti abikõlblikkuse perioodi. Teenusepakkujat projekti käigus muuta ei
+      saa.</p> <p>Muudatuse taotlemiseks on vajalik esitada muutmistaotlus.
+      Muutmistaotluse vorm</p> <p>Otsuse muutmistaotluse teeme 20 tööpäeva
+      jooksul muutmistaotluse saamistes. Täpsustuste tegemiseks või lisateabe
+      esitamiseks tähtaja andmisel otsustame otsuse muutmine 30 tööpäeva
+      jooksul.</p>
   "10":
     id: 10
     title: Käendust ei anta järgmistele tegevustele ja ettevõtjatele
-    content: <p>some content</p>
+    content: >-
+      <ul> <li>põllumajandustoodete esmatootmine, kalandus ja vesiviljelus ning
+      metsamajandus</li> <li>tubaka (ja sellega seotud toodete) valmistamine,
+      töötlemine ja turustamine</li> <li>maanteekaubavedudel kasutatavate
+      transpordivahendite ja seadmete soetamine</li> <li>sõidukite ja
+      liikurmasinate soetamine juhul, kui käendus väljastatakse volikirja alusel
+      sihtasutuse nimel</li> <li>jae- ja hulgikaubandusettevõtjate käibevahendite
+      rahastamine</li> <li>finants- ja kindlustustegevusega tegelevad
+      ettevõtjad</li> <li>kinnisvaraarendusprojektid müügi ja väljarentimise
+      eesmärgil. Kui kinnisvara arendatakse oma, sh tütar- ja sidusettevõtete
+      kinnisvaraarendusega mitteseotud tegevuse tarbeks, on lubatud rentida osa
+      pindu välja tingimusel, et rendilaekumised, välja arvatud tütar- ja
+      sidusettevõtetelt, ei ületa 30% laenutaotleja aastakäibest</li>
+      <li>ekspordiga seotud tegevus, mis on otseselt seotud eksporditavate
+      koguste, jaotusvõrgu loomise ja toimimise või muude eksportimisest
+      tulenevate jooksvate kuludega, kui käenduse väljastamisega antakse vähese
+      tähtsusega abi</li> <li>seadusest tulenevate maksude tasumisega seotud
+      garantiid</li> <li>tuumajõujaamade tegevuse lõpetamine või nende
+      rajamine</li> <li>investeeringud, et vähendada kasvuhoonegaaside
+      heitkoguseid, mis tekivad direktiivi 2003/87/EÜ lisas 1 loetletud
+      tegevusaladel</li> <li>investeeringud lennujaamataristusse, välja arvatud
+      juhul, kui need on seotud keskkonnakaitsega või kui nendega kaasnevad
+      investeeringud, mis on vajalikud lennujaamataristu ebasoodsa
+      keskkonnamõju leevendamiseks või vähendamiseks</li>
+      <li>hasartmänguvaldkonnas tegutsev ettevõtja</li> <li>rahastamise eesmärk
+      on kasutada importtoodete asemel kodumaiseid tooteid</li> <li>valdkonnad,
+      mis on seotud pornograafiaga, andmete ebaseadusliku allalaadimisega ja
+      ebaseadusliku ligipääsu võimaldamisega andmevõrkudele</li> <li>teadus- ja
+      arendustegevus tervishoiu valdkonnas eesmärgiga teaduslikul või
+      ravieesmärgil kloonida inimesi või arendada geneetiliselt muundatud
+      organisme</li> </ul>
   "11":
     id: 11
     title: Käenduse suurus
-    content: <p>K&auml;enduse suurus</p>
+    content: >-
+      <p>Väike või keskmise suurusega ettevõtja: kuni 25 mln eurot.</p> <ul>
+      <li>Käendussummal üle 10 mln euro suurust krediidiriski ettevõtja kohta
+      saab võtta juhul kui sihtasutus saab kasutada edasikindlustust.</li>
+      </ul> <p>Suurettevõtja: kuni 2,25 mln eurot.</p>
   "12":
     id: 12
     title: Käenduse ulatus
-    content: <p>K&auml;enduse ulatus</p>
+    content: >-
+      <p>Kuni 80% võetavast kohustusest, erandina ehitussektori puhul kuni
+      60%.</p>
   "13":
     id: 13
     title: Käendustasu
-    content: <p>K&auml;endustasu</p>
+    content: >-
+      <ul> <li>Investeerimislaenu, käibelaenu, arvelduskrediidi, korduvkasutusega
+      laenulimiidi (RCL), liisingu ja pangagarantii korral 0,8–3,8% käenduse
+      jäägilt aastas.</li> <li>Pangagarantii limiidi korral 0,5–3,8% käenduse
+      jäägilt aastas.</li> </ul>
   "14":
     id: 14
     title: Lepingutasu
-    content: <p>Lepingutasu</p>
+    content: >-
+      <p>Käenduse andmise otsustab ja käenduslepingu koostab pank:</p> <ul>
+      <li>0,5% käendussummalt, min 30 eurot.</li> </ul> <p>Käenduse andmise
+      otsustab ja käenduslepingu koostab EIS:</p> <ul> <li>Kuni 520 000 eurose
+      käenduse puhul 0,5% käendussummalt, min 30 eurot.</li> <li>Suurema kui 520
+      000 eurose käenduse puhul 1% käendussummalt.</li> </ul>
   "15":
     id: 15
     title: Lepingu muutmise ja ennetähtaegse lõpetamise tasu
-    content: <p>Lepingu muutmise ja ennet&auml;htaegse l&otilde;petamise tasu</p>
+    content: >-
+      <p>Käenduse muudatuse otsustab ja käenduslepingu koostab pank:</p> <ul>
+      <li>0,20% käenduse jäägilt, min 30 eurot, kui lepingu muutmise põhjus on
+      käenduse ja sellega tagatud kohustuse suurendamine.</li> <li>Teistel
+      juhtudel tasu puudub.</li> </ul> <p>Käenduse muudatuse otsustab ja
+      käenduslepingu koostab EIS:</p> <ul> <li>0,20% käenduse jäägilt, min 30
+      eurot.</li> <li>Lepingu riski mittesuurendavate tehniliste tingimuste või
+      majanduslikku sisu mitteomavate või väheoluliste tingimuste muudatuste
+      puhul arvutatakse lepingu muutmise tasu järgmiselt: käenduse summa või
+      jääk suurusega</li> <li>kuni 50 000 eurot: lepingu muutmise tavatasu;</li>
+      <li>üle 50 000 euro: 100 eurot + 0,002% käenduse summalt või
+      jäägilt.</li> </ul> <p>Lepingu ennetähtaegsel lõpetamisel tasu 1% käenduse
+      jäägilt, min 30 eurot. Tasu võetakse juhul kui käendatav kohustus jääb
+      edasi kehtima ka pärast sihtasutuse käenduslepingu lõppemist.</p>
   "16":
     id: 16
     title: Laenutaotleja soovituslikud finantsnäitajad
-    content: <p>Laenutaotleja soovituslikud finantsn&auml;itajad</p>
+    content: >-
+      <ul> <li>Laenuteeninduse kattekordaja (DSCR) on pärast laenu väljastamist
+      konservatiivsel hinnangul vähemalt 1,2.</li> <li>Lühiajaliste kohustuste
+      kattekordaja (ingl current ratio) on vähemalt 1,1.</li> <li>Omakapitali
+      osakaal bilansimahust pärast võetavaid kohustusi on vähemalt 20%.</li>
+      </ul>
   "17":
     id: 17
     title: Pöördu panka
-    content: <p>P&ouml;&ouml;rdu panka</p>
+    content: >-
+      <p>Laenukäenduse kasutamiseks pöördu palun panka või liisinguettevõttesse,
+      kes esitab käenduse saamiseks taotluse EISle. Sõltuvalt käendussumma
+      suurusest ja projekti keerukusest võtab käendusotsuse tegemine aega kuni
+      neli nädalat.</p> <p>Vajaduse korral võtab EIS Sinuga ise ühendust.</p>
   "18":
     id: 18
     title: Estonian Business and Innovation Agency Strategy 2026-2028
@@ -1052,15 +1197,38 @@ data:
   "36":
     id: 36
     title: Requirements for the digitalisation roadmap
-    content: null
+    content: >-
+      <p>The applicant must have a digitalisation roadmap. It may have been
+      prepared earlier, but it must be up to date.</p> <p>A digitalisation
+      roadmap is a strategy document with a three-year action plan. It includes
+      an assessment of the enterprise’s digitalisation, automation and the
+      principles of the primary level of cybersecurity, an overview of the
+      investments needed to eliminate bottlenecks in these areas, an assessment
+      of the return on the investments, and the impact on the enterprise’s
+      economic performance of the changes made as a result of implementing the
+      digitalisation roadmap.</p> <p>When preparing the roadmap, the document
+      “Good practice for preparing a digitalisation roadmap” may be used. It is
+      guidance for preparing the roadmap and for choosing a suitable
+      methodology. It explains how to analyse the enterprise’s current
+      situation, define development needs and plan digitalisation activities in
+      a systematic and justified way.</p>
   "37":
     id: 37
     title: Requesting price quotes
-    content: null
+    content: >-
+      <p>At least one price quote is required to carry out the activity if the
+      cost of the service excluding VAT is less than EUR 20,000.</p> <p>If the
+      service costs EUR 20,000 or more, at least two comparable price quotes
+      must be requested.</p> <p>A price quote must describe at least:</p> <ul>
+      <li>the service provider’s competencies</li> <li>references</li> <li>the
+      timetable for the work</li> <li>the scope of the service</li>
+      <li>the price</li> </ul>
   "38":
     id: 38
     title: Price quotes and action plan
-    content: null
+    content: >-
+      <p>On the basis of the price quotes received, you can draw up an action
+      plan and a budget.</p>
   "39":
     id: 39
     title: Submitting the application
@@ -1079,15 +1247,52 @@ data:
   "41":
     id: 41
     title: Carrying out consultancy and development activities
-    content: null
+    content: >-
+      <p>There are 12 months to carry out the necessary consultancy and
+      development activities.</p> <p>Please note that the project activities
+      must not start before the application is submitted and before the project
+      start date.</p>
   "42":
     id: 42
     title: Submitting the report
-    content: null
+    content: >-
+      <p>Submitting the final report</p> <p>A report on the project must be
+      submitted by the deadline stated in the decision to approve the
+      application.</p> <p>The report must include:</p> <ul> <li>the consultancy
+      and development process and the final result, documented in a form that
+      allows written reproduction;</li> <li>the beneficiary’s assessment of the
+      project’s effectiveness and implementation;</li> <li>a description of the
+      contribution to the fundamental principles and goals of “Estonia
+      2035”.</li> </ul> <p>The report must be submitted in the e-Toetus
+      environment together with the cost document. Guidance is available for
+      entering and submitting a lump-sum payment (cost document). Separate
+      supporting documents, such as invoices and payment orders, do not have to
+      be added to the payment application, because this is a lump-sum payment
+      and fulfilment of the final results is evidenced by the consultancy and
+      development process documented in a form that allows written
+      reproduction.</p> <p>The grant is paid out after a report on the
+      achievement of the project results has been submitted.</p> <p>If the work
+      does not meet the required conditions, we have the right not to pay the
+      grant.</p>
   "43":
     id: 43
     title: Changing the project
-    content: null
+    content: >-
+      <p>An extension of the project eligibility period may be requested for a
+      good reason, provided that the result still relates to the objectives of
+      the measure and to the project, and that the project activities are
+      carried out no later than 31 October 2029. The extension may be requested
+      until the project ends. If it is granted, the eligibility period may last
+      up to six months longer than the period set out in the grant regulation.
+      Because the grant is paid as a lump sum, an amendment application can be
+      submitted only during the eligibility period. If the project end date has
+      already passed, the project period can no longer be extended. Only the
+      eligibility period can be changed. The service provider cannot be changed
+      during the project.</p> <p>To request a change, an amendment application
+      must be submitted. Amendment application form.</p> <p>We decide on the
+      amendment application within 20 working days of receiving it. If a
+      deadline is set for clarifications or additional information, we decide on
+      the amendment within 30 working days.</p>
   "44":
     id: 44
     title: Guarantees are not issued for the following activities or companies

@@ -2,6 +2,7 @@ name: eis
 
 services:
   database:
+    restart: "unless-stopped"
     image: postgres:18.7-alpine
     environment:
       POSTGRES_DB: directus
@@ -17,6 +18,7 @@ services:
       start_period: 10s
 
   cms:
+    restart: "unless-stopped"
     build:
       context: .
       dockerfile: apps/cms/Dockerfile
@@ -52,6 +54,7 @@ services:
       start_period: 30s
 
   web:
+    restart: "unless-stopped"
     build: &web-build
       context: .
       dockerfile: apps/web/Dockerfile
@@ -84,6 +87,7 @@ services:
     restart: "no"
 
   storybook:
+    restart: "unless-stopped"
     build:
       context: .
       dockerfile: apps/storybook/Dockerfile

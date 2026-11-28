@@ -22,21 +22,10 @@ export const BlockHeroServiceButtonsView = ({ buttons }: BlockHeroServiceButtons
         const onPress = href === null ? undefined : () => router.push(href);
         const key = `${index}-${button.label}`;
 
-        return button.appearance === "primary" ? (
+        return (
           <Button
             key={key}
-            variant="primary"
-            iconLeft={button.iconLeftNode}
-            iconRight={button.iconRightNode}
-            isDisabled={href === null}
-            onPress={onPress}
-          >
-            {button.label}
-          </Button>
-        ) : (
-          <Button
-            key={key}
-            variant="secondary"
+            variant={button.appearance}
             iconLeft={button.iconLeftNode}
             iconRight={button.iconRightNode}
             isDisabled={href === null}

@@ -109,4 +109,5 @@ export const input = defineSlotRecipe({
     },
   },
   defaultVariants: { size: "md", skeleton: false },
+  staticCss: [{ skeleton: ["*"] }],
 });

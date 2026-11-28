@@ -104,4 +104,5 @@ export const cardService = defineSlotRecipe({
       },
     },
   },
+  staticCss: [{ interactive: ["*"] }],
 });

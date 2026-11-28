@@ -99,4 +99,5 @@ export const navbarMenuItem = defineSlotRecipe({
     },
   ],
   defaultVariants: { placement: "default", iconOnly: false },
+  staticCss: [{ placement: ["*"], iconOnly: ["*"] }],
 });

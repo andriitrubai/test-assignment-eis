@@ -81,4 +81,5 @@ export const backgroundPattern = defineSlotRecipe({
     },
   },
   defaultVariants: { pattern: "3", layout: "auto" },
+  staticCss: [{ layout: ["*"] }],
 });

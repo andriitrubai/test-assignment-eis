@@ -140,4 +140,5 @@ export const button = defineSlotRecipe({
     { iconOnly: true, size: "lg", css: { root: { width: "16", paddingInline: "0" } } },
   ],
   defaultVariants: { variant: "primary", size: "md", iconOnly: false, tone: "default" },
+  staticCss: [{ variant: ["*"], size: ["*"], tone: ["*"] }],
 });

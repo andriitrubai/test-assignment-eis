@@ -15,6 +15,10 @@ const blockKey = "block-services-catalog";
 
 type DirectusServicePage = DirectusServicesCatalogResponse["pages"][number];
 
+const toKeyInfoLines = (value: string | null | undefined): string[] => {
+  return (value ?? "").split(/\r?\n/).flatMap((line) => toContentText(line) ?? []);
+};
+
 export const toBlockServicesCatalogData: DirectusBlockMapper<DirectusBlockServicesCatalog> = (item) => {
   return {
     title: toContentText(item.title),
@@ -36,6 +40,7 @@ const toService = (
   }
 
   const { status, service_type: serviceType, target_group: targetGroup } = details;
+  const translation = details.translations?.[0];
 
   if (!isServiceStatus(status) || !isServiceType(serviceType) || !isServiceTargetGroup(targetGroup)) {
     return null;
@@ -44,13 +49,13 @@ const toService = (
   return {
     id: page.id,
     title,
-    description: toContentText(details.translations?.[0]?.short_description),
+    description: toContentText(translation?.short_description),
     href,
     icon: toContentText(details.icon),
     status,
     serviceType,
     targetGroup,
-    meta: [],
+    meta: toKeyInfoLines(translation?.key_info),
   };
 };
 

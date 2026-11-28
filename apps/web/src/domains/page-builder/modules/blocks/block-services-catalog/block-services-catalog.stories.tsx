@@ -1,4 +1,6 @@
+import { useSyncExternalStore } from "react";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
+import { ReadonlyURLSearchParams, useSearchParams } from "@storybook/nextjs-vite/navigation.mock";
 import { expect, userEvent, within } from "storybook/test";
 
 import { figmaDesign } from "@eis/storybook-utils";
@@ -9,10 +11,43 @@ import figmaEmpty from "./__figma__/empty/figma.json";
 import { blockServicesCatalogMocks } from "./block-services-catalog.mock";
 import { BlockServicesCatalogView } from "./views/block-services-catalog.view";
 
+const urlListeners = new Set<() => void>();
+
+const subscribeToUrl = (listener: () => void) => {
+  urlListeners.add(listener);
+  window.addEventListener("popstate", listener);
+
+  return () => {
+    urlListeners.delete(listener);
+    window.removeEventListener("popstate", listener);
+  };
+};
+
+const useWindowSearchParams = () => {
+  const search = useSyncExternalStore(subscribeToUrl, () => window.location.search);
+
+  return new ReadonlyURLSearchParams(search);
+};
+
 const meta = {
   title: "Domains/PageBuilder/Blocks/BlockServicesCatalog",
   component: BlockServicesCatalogView,
   parameters: { layout: "fullscreen", ...figmaDesign(figma) },
+  beforeEach: () => {
+    const initialUrl = window.location.href;
+    const { pushState } = window.history;
+
+    window.history.pushState = (...args: Parameters<History["pushState"]>) => {
+      pushState.apply(window.history, args);
+      urlListeners.forEach((listener) => listener());
+    };
+    useSearchParams.mockImplementation(useWindowSearchParams);
+
+    return () => {
+      window.history.pushState = pushState;
+      window.history.replaceState(window.history.state, "", initialUrl);
+    };
+  },
 } satisfies Meta<typeof BlockServicesCatalogView>;
 
 export default meta;

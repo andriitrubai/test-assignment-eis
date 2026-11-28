@@ -108,4 +108,5 @@ export const breadcrumb = defineSlotRecipe({
     },
   },
   defaultVariants: { variant: "default" },
+  staticCss: [{ variant: ["*"] }],
 });

@@ -116,8 +116,8 @@ data:
     mcp_prompts_collection: ai_prompts
     mcp_system_prompt_enabled: true
     mcp_system_prompt: null
-    project_owner: null
-    project_usage: null
+    project_owner: admin@example.com
+    project_usage: community
     org_name: null
     product_updates: null
     project_status: null

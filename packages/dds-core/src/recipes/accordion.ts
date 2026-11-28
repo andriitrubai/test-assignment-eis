@@ -88,6 +88,14 @@ export const accordion = defineSlotRecipe({
       minWidth: "0",
       color: "fg.main",
     },
+    panel: {
+      height: "[var(--disclosure-panel-height)]",
+      overflow: "clip",
+      transitionProperty: "height",
+      transitionDuration: "200ms",
+      transitionTimingFunction: "ease-out",
+      _motionReduce: { transitionProperty: "none" },
+    },
     panelContent: {
       display: "flex",
       flexDirection: "column",

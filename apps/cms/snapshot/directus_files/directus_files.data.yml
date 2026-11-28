@@ -111,16 +111,16 @@ data:
     id: 0bb96fac-0997-43e1-b9ce-7aadddec6091
     storage: local
     filename_disk: 0bb96fac-0997-43e1-b9ce-7aadddec6091.svg
-    filename_download: favicon (1).svg
+    filename_download: icon (2).svg
     title: Favicon
     type: image/svg+xml
     folder: null
     uploaded_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
     created_on: "2026-11-24T23:29:23.438Z"
     modified_by: 9f06573a-802c-4efb-aaa1-d46b44ca8e66
-    modified_on: "2026-11-24T23:29:34.824Z"
+    modified_on: "2026-11-28T10:14:54.124Z"
     charset: null
-    filesize: "112"
+    filesize: "5409"
     width: null
     height: null
     duration: null
@@ -133,7 +133,7 @@ data:
     focal_point_y: null
     tus_id: null
     tus_data: null
-    uploaded_on: "2026-11-24T23:29:23.449Z"
+    uploaded_on: "2026-11-28T10:14:54.120Z"
   0c7d1ace-e02c-442b-9c64-9397fda28dcd:
     id: 0c7d1ace-e02c-442b-9c64-9397fda28dcd
     storage: local

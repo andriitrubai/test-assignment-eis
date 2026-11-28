@@ -887,7 +887,7 @@ export interface PagesTranslationsEntity {
 export interface PagesTranslationsBlocksEntity {
   collection: string | null;
   id: number;
-  item: string | BlockHeroEntity | BlockCardsGridEntity | BlockTextCardsEntity | BlockListImageEntity | BlockSplitBannerEntity | BlockSplitContentEntity | BlockHeroWithNumbersEntity | BlockCtaEntity | BlockCardsGrid2Entity | BlockServicesCatalogEntity | BlockContentEntity | BlockHeroServiceEntity | BlockContactFormEntity | BlockAttachmentsEntity | BlockTabsEntity | null;
+  item: string | BlockHeroEntity | BlockHeroWithNumbersEntity | BlockHeroServiceEntity | BlockCardsGridEntity | BlockCardsGrid2Entity | BlockTextCardsEntity | BlockListImageEntity | BlockSplitBannerEntity | BlockSplitContentEntity | BlockContentEntity | BlockCtaEntity | BlockTabsEntity | BlockServicesCatalogEntity | BlockAttachmentsEntity | BlockContactFormEntity | null;
   pages_translations_id: number | PagesTranslationsEntity | null;
   sort: number | null;
 }

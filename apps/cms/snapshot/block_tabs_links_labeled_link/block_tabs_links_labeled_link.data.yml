@@ -9,3 +9,13 @@ data:
     block_tabs_links_id: 1
     labeled_link_id: 45
     sort: 2
+  "3":
+    id: 3
+    block_tabs_links_id: 2
+    labeled_link_id: 47
+    sort: 1
+  "4":
+    id: 4
+    block_tabs_links_id: 2
+    labeled_link_id: 48
+    sort: 2

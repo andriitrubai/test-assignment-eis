@@ -341,3 +341,23 @@ data:
       no_index: false
       no_follow: false
       additional_fields: {}
+  "22":
+    id: 22
+    pages_id: 5
+    languages_code: en-US
+    slug: it-procurement-guidance
+    title: IT procurement guidance
+    seo:
+      title: IT procurement guidance / Tark tellija
+      meta_description: >-
+        Tark tellija is a toolbox of practical training videos and materials
+        that helps companies and organisations make informed decisions when
+        commissioning IT solutions.
+      focus_keyphrase: ""
+      og_image: ""
+      sitemap:
+        priority: "0.5"
+        change_frequency: weekly
+      no_index: false
+      no_follow: false
+      additional_fields: {}

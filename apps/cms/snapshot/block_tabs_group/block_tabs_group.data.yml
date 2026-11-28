@@ -89,3 +89,43 @@ data:
     label: null
     block_tabs_id: 5
     sort: 1
+  "19":
+    id: 19
+    label: Digitalisation project management
+    block_tabs_id: 6
+    sort: 1
+  "20":
+    id: 20
+    label: Process modelling
+    block_tabs_id: 6
+    sort: 2
+  "21":
+    id: 21
+    label: Overview of business software
+    block_tabs_id: 6
+    sort: 3
+  "22":
+    id: 22
+    label: Describing requirements
+    block_tabs_id: 6
+    sort: 4
+  "23":
+    id: 23
+    label: Preparing the procurement
+    block_tabs_id: 6
+    sort: 5
+  "24":
+    id: 24
+    label: Selecting a supplier
+    block_tabs_id: 6
+    sort: 6
+  "25":
+    id: 25
+    label: Change management
+    block_tabs_id: 6
+    sort: 7
+  "26":
+    id: 26
+    label: Useful links
+    block_tabs_id: 6
+    sort: 8

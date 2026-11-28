@@ -343,3 +343,31 @@ data:
     link: 56
     block_cards_grid2_id: 15
     sort: 2
+  "40":
+    id: 40
+    title: Strategy and feasibility
+    description: >-
+      Sets clear goals and requirements, knows the market, and assesses
+      technical options.
+    icon: null
+    link: 56
+    block_cards_grid2_id: 16
+    sort: 1
+  "41":
+    id: 41
+    title: People and timing
+    description: Involves the right people at the right time.
+    icon: null
+    link: 56
+    block_cards_grid2_id: 16
+    sort: 2
+  "42":
+    id: 42
+    title: Economics and risk management
+    description: >-
+      Takes total cost and ROI into account, maps risks, and works to prevent
+      them.
+    icon: null
+    link: 56
+    block_cards_grid2_id: 16
+    sort: 3

@@ -209,3 +209,141 @@ data:
     item: "14"
     sort: 2
     collection: block_tabs_card
+  "36":
+    id: 36
+    block_tabs_group_id: 19
+    item: "16"
+    sort: 1
+    collection: block_tabs_text
+  "37":
+    id: 37
+    block_tabs_group_id: 19
+    item: "1"
+    sort: 2
+    collection: block_tabs_card
+  "38":
+    id: 38
+    block_tabs_group_id: 19
+    item: "2"
+    sort: 3
+    collection: block_tabs_card
+  "39":
+    id: 39
+    block_tabs_group_id: 19
+    item: "3"
+    sort: 4
+    collection: block_tabs_card
+  "40":
+    id: 40
+    block_tabs_group_id: 19
+    item: "4"
+    sort: 5
+    collection: block_tabs_card
+  "41":
+    id: 41
+    block_tabs_group_id: 19
+    item: "1"
+    sort: 6
+    collection: block_tabs_files
+  "42":
+    id: 42
+    block_tabs_group_id: 20
+    item: "17"
+    sort: 1
+    collection: block_tabs_text
+  "43":
+    id: 43
+    block_tabs_group_id: 20
+    item: "5"
+    sort: 2
+    collection: block_tabs_card
+  "44":
+    id: 44
+    block_tabs_group_id: 21
+    item: "18"
+    sort: 1
+    collection: block_tabs_text
+  "45":
+    id: 45
+    block_tabs_group_id: 21
+    item: "6"
+    sort: 2
+    collection: block_tabs_card
+  "46":
+    id: 46
+    block_tabs_group_id: 21
+    item: "2"
+    sort: 3
+    collection: block_tabs_files
+  "47":
+    id: 47
+    block_tabs_group_id: 22
+    item: "19"
+    sort: 1
+    collection: block_tabs_text
+  "48":
+    id: 48
+    block_tabs_group_id: 22
+    item: "7"
+    sort: 2
+    collection: block_tabs_card
+  "49":
+    id: 49
+    block_tabs_group_id: 22
+    item: "3"
+    sort: 3
+    collection: block_tabs_files
+  "50":
+    id: 50
+    block_tabs_group_id: 23
+    item: "20"
+    sort: 1
+    collection: block_tabs_text
+  "51":
+    id: 51
+    block_tabs_group_id: 23
+    item: "8"
+    sort: 2
+    collection: block_tabs_card
+  "52":
+    id: 52
+    block_tabs_group_id: 23
+    item: "4"
+    sort: 3
+    collection: block_tabs_files
+  "53":
+    id: 53
+    block_tabs_group_id: 24
+    item: "21"
+    sort: 1
+    collection: block_tabs_text
+  "54":
+    id: 54
+    block_tabs_group_id: 24
+    item: "9"
+    sort: 2
+    collection: block_tabs_card
+  "55":
+    id: 55
+    block_tabs_group_id: 25
+    item: "22"
+    sort: 1
+    collection: block_tabs_text
+  "56":
+    id: 56
+    block_tabs_group_id: 25
+    item: "10"
+    sort: 2
+    collection: block_tabs_card
+  "57":
+    id: 57
+    block_tabs_group_id: 25
+    item: "5"
+    sort: 3
+    collection: block_tabs_files
+  "58":
+    id: 58
+    block_tabs_group_id: 26
+    item: "2"
+    sort: 1
+    collection: block_tabs_links

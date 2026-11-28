@@ -515,3 +515,39 @@ data:
     item: "31"
     sort: 1
     collection: block_content
+  "87":
+    id: 87
+    pages_translations_id: 22
+    item: "6"
+    sort: 1
+    collection: block_hero_service
+  "88":
+    id: 88
+    pages_translations_id: 22
+    item: "32"
+    sort: 2
+    collection: block_content
+  "89":
+    id: 89
+    pages_translations_id: 22
+    item: "16"
+    sort: 3
+    collection: block_cards_grid2
+  "90":
+    id: 90
+    pages_translations_id: 22
+    item: "6"
+    sort: 4
+    collection: block_tabs
+  "91":
+    id: 91
+    pages_translations_id: 22
+    item: "6"
+    sort: 5
+    collection: block_attachments
+  "92":
+    id: 92
+    pages_translations_id: 22
+    item: "6"
+    sort: 6
+    collection: block_contact_form

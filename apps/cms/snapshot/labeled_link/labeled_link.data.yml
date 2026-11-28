@@ -183,3 +183,11 @@ data:
     id: 46
     label: Loan guarantee application form
     link: 44
+  "47":
+    id: 47
+    label: Public procurement support
+    link: 49
+  "48":
+    id: 48
+    label: Digitugi
+    link: 50

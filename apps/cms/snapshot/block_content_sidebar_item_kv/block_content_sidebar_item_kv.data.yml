@@ -59,3 +59,23 @@ data:
     id: 15
     title: Staatus
     value: Avatud
+  "16":
+    id: 16
+    title: Format
+    value: Videos and templates
+  "17":
+    id: 17
+    title: Topics
+    value: 7 video topics + useful links
+  "18":
+    id: 18
+    title: Materials
+    value: XLSX,  DOCX
+  "19":
+    id: 19
+    title: For
+    value: Companies and organisations
+  "20":
+    id: 20
+    title: Status
+    value: Open

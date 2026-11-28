@@ -107,3 +107,39 @@ data:
     item: "3"
     sort: 6
     collection: block_content_sidebar_item_btn
+  "19":
+    id: 19
+    block_content_id: 32
+    item: "16"
+    sort: 1
+    collection: block_content_sidebar_item_kv
+  "20":
+    id: 20
+    block_content_id: 32
+    item: "17"
+    sort: 2
+    collection: block_content_sidebar_item_kv
+  "21":
+    id: 21
+    block_content_id: 32
+    item: "18"
+    sort: 3
+    collection: block_content_sidebar_item_kv
+  "22":
+    id: 22
+    block_content_id: 32
+    item: "19"
+    sort: 4
+    collection: block_content_sidebar_item_kv
+  "23":
+    id: 23
+    block_content_id: 32
+    item: "20"
+    sort: 5
+    collection: block_content_sidebar_item_kv
+  "24":
+    id: 24
+    block_content_id: 32
+    item: "3"
+    sort: 6
+    collection: block_content_sidebar_item_btn

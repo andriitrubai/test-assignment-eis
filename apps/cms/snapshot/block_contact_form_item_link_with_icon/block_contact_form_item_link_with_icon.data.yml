@@ -59,3 +59,63 @@ data:
     block_contact_form_item_id: 6
     link_with_icon_id: 48
     sort: 2
+  "13":
+    id: 13
+    block_contact_form_item_id: 7
+    link_with_icon_id: 37
+    sort: 1
+  "14":
+    id: 14
+    block_contact_form_item_id: 7
+    link_with_icon_id: 38
+    sort: 2
+  "15":
+    id: 15
+    block_contact_form_item_id: 8
+    link_with_icon_id: 39
+    sort: 1
+  "16":
+    id: 16
+    block_contact_form_item_id: 8
+    link_with_icon_id: 40
+    sort: 2
+  "17":
+    id: 17
+    block_contact_form_item_id: 9
+    link_with_icon_id: 41
+    sort: 1
+  "18":
+    id: 18
+    block_contact_form_item_id: 9
+    link_with_icon_id: 42
+    sort: 2
+  "19":
+    id: 19
+    block_contact_form_item_id: 10
+    link_with_icon_id: 43
+    sort: 1
+  "20":
+    id: 20
+    block_contact_form_item_id: 10
+    link_with_icon_id: 44
+    sort: 2
+  "21":
+    id: 21
+    block_contact_form_item_id: 11
+    link_with_icon_id: 45
+    sort: 1
+  "22":
+    id: 22
+    block_contact_form_item_id: 11
+    link_with_icon_id: 46
+    sort: 2
+  "23":
+    id: 23
+    block_contact_form_item_id: 12
+    link_with_icon_id: 47
+    sort: 1
+  "24":
+    id: 24
+    block_contact_form_item_id: 12
+    link_with_icon_id: 48
+    sort: 2

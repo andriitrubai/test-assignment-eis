@@ -189,3 +189,73 @@ data:
     block_attachments_id: 5
     directus_files_id: e2b28c20-edb9-48f7-b0c7-23b34efec762
     sort: 2
+  "39":
+    id: 39
+    block_attachments_id: 6
+    directus_files_id: e6a89b82-640d-43a8-a091-74e204248a72
+    sort: 1
+  "40":
+    id: 40
+    block_attachments_id: 6
+    directus_files_id: 0c7d1ace-e02c-442b-9c64-9397fda28dcd
+    sort: 2
+  "41":
+    id: 41
+    block_attachments_id: 6
+    directus_files_id: 35e7539c-e841-491d-8971-48707855cd0a
+    sort: 3
+  "42":
+    id: 42
+    block_attachments_id: 6
+    directus_files_id: dacf3c01-94a3-4e79-8879-97122a712c48
+    sort: 4
+  "43":
+    id: 43
+    block_attachments_id: 6
+    directus_files_id: 1c6193fe-7cea-4817-8d50-8a541eb6df46
+    sort: 5
+  "44":
+    id: 44
+    block_attachments_id: 6
+    directus_files_id: 00dce87d-814c-4bca-b58a-24165096dbdd
+    sort: 6
+  "45":
+    id: 45
+    block_attachments_id: 6
+    directus_files_id: 08771c2a-ec46-4620-8110-30f8091426e7
+    sort: 7
+  "46":
+    id: 46
+    block_attachments_id: 6
+    directus_files_id: e81f99f4-0a26-44e5-98d4-000e253bffce
+    sort: 8
+  "47":
+    id: 47
+    block_attachments_id: 6
+    directus_files_id: 08df3839-5337-4d75-836c-7b51bee4d22c
+    sort: 9
+  "48":
+    id: 48
+    block_attachments_id: 6
+    directus_files_id: 3b10ba21-e5e2-451d-958d-43bfca02d202
+    sort: 10
+  "49":
+    id: 49
+    block_attachments_id: 6
+    directus_files_id: a01f6f30-1dd4-408d-aab6-7ecd28ebd3ee
+    sort: 11
+  "50":
+    id: 50
+    block_attachments_id: 6
+    directus_files_id: 94b35a55-e233-4a1c-b8e3-514fe836fb19
+    sort: 12
+  "51":
+    id: 51
+    block_attachments_id: 6
+    directus_files_id: 5df11f2b-f0aa-41e1-90f3-f9aaad2e280e
+    sort: 13
+  "52":
+    id: 52
+    block_attachments_id: 6
+    directus_files_id: fe3fef1a-299b-456c-87f5-bf7c1716e6a3
+    sort: 14

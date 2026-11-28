@@ -120,3 +120,8 @@ data:
       <p>NB! EIS surety can only serve as an additional guarantee for a new
       obligation (bank loan, lease transaction or bank guarantee).</p>
     columns_count: 2
+  "16":
+    id: 16
+    title: Tark tellija principles
+    content: null
+    columns_count: 3

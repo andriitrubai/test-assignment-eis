@@ -1,10 +1,12 @@
 "use client";
 
+import { useRouter as useNextRouter } from "next/navigation";
 import { Navbar } from "@eis/dds-ui";
 import { useLocale, useTranslations } from "next-intl";
 
 import { routing, usePathname, useRouter } from "@/infra/routing";
 
+import { findAlternatePath } from "../lib/app-navbar-alternate";
 import { toLanguageName } from "../lib/app-navbar-language";
 
 import type { Locale } from "next-intl";
@@ -20,6 +22,7 @@ export const LanguageView = ({ placement, popoverPlacement, trigger }: LanguageV
   const locale = useLocale();
   const pathname = usePathname();
   const router = useRouter();
+  const nextRouter = useNextRouter();
 
   return (
     <Navbar.LanguageSelector
@@ -29,8 +32,14 @@ export const LanguageView = ({ placement, popoverPlacement, trigger }: LanguageV
       trigger={trigger}
       value={locale}
       onValueChange={(value) => {
-        if (isLocale(value) && value !== locale) {
+        if (!isLocale(value) || value === locale) return;
+
+        const alternate = findAlternatePath(document.head, value);
+
+        if (alternate === null) {
           router.replace(pathname, { locale: value });
+        } else {
+          nextRouter.replace(alternate);
         }
       }}
     >

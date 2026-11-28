@@ -16,19 +16,19 @@ data:
     page: null
   "4":
     id: 4
-    type: page
-    raw_url: null
-    page: 1
+    type: raw_url
+    raw_url: https://www.linkedin.com/company/enterprise-estonia/
+    page: null
   "5":
     id: 5
-    type: page
-    raw_url: null
-    page: 1
+    type: raw_url
+    raw_url: https://www.facebook.com/EnterpriseEstonia/
+    page: null
   "6":
     id: 6
-    type: page
-    raw_url: null
-    page: 1
+    type: raw_url
+    raw_url: https://www.youtube.com/user/EnterpriseEstonia
+    page: null
   "7":
     id: 7
     type: page

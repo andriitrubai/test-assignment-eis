@@ -8,9 +8,12 @@ export const appShellViewStyles = {
     minHeight: "[100dvh]",
   }),
   navbar: css({
+    position: "sticky",
+    top: "0",
     zIndex: 1,
   }),
   main: css({
+    isolation: "isolate",
     outline: "none",
   }),
 };

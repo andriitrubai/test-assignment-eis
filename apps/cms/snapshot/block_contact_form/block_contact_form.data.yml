@@ -18,3 +18,19 @@ data:
     title: Kui teil on küsimusi, võtke meiega ühendust
     content: null
     form_title: Vorm on mõeldud ainult küsimuste esitamiseks.
+  "4":
+    id: 4
+    title: Contact us
+    content: >-
+      <p>Please include the company name, planned activities, investment needs,
+      and a short overview of your idea when contacting us. This helps us assist
+      you more effectively.</p>
+    form_title: >-
+      Before reaching out, please review the support conditions. For quick
+      communication, you can find the chatbot in the bottom right corner of the
+      page.
+  "5":
+    id: 5
+    title: Contact us
+    content: null
+    form_title: null

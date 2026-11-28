@@ -117,3 +117,31 @@ data:
       kogemust pikkadeks aastateks ja seda alates hetkest, kui klient esimest
       korda salongi astub.</p>
     link: null
+  "13":
+    id: 13
+    type: youtube
+    url: https://www.youtube.com/watch?v=2cqir4WMvz0
+    file: null
+    cover: 2485788e-d943-4ce9-81d8-dedcbacec29c
+    title: Coffee People
+    description: >-
+      <p>Coffee People is a great example of total dedication: to their passion,
+      their company, their suppliers and the most perfect coffee experience
+      possible for the end consumer. Ensuring sustainable production and supply
+      chains is no longer the exception but is becoming the norm, and Coffee
+      People is undoubtedly a big step ahead of its competitors.</p>
+    link: null
+  "14":
+    id: 14
+    type: youtube
+    url: https://www.youtube.com/watch?v=7jaqov557Sc
+    file: null
+    cover: 6850b3ce-f59c-462c-9762-0484f368bc2b
+    title: Softrend
+    description: >-
+      <p>Softrend is a furniture maker that has clearly thought through its
+      customer experience and positioned itself on the market accordingly. They
+      do not just sell the customer a sofa: Softrend aims to offer a good
+      experience for many years, starting from the moment the customer first
+      steps into the showroom.</p>
+    link: null

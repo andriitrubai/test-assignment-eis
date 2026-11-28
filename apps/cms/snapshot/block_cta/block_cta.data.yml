@@ -5,3 +5,7 @@ data:
     content: >-
       <p>Ei leidnud sobivat teenust? V&otilde;ta meiega &uuml;hendust ja aitame
       leida sinu ettev&otilde;tte vajadustele sobiva lahenduse.</p>
+  "2":
+    id: 2
+    title: Customer Service
+    content: <p>klienditeenindus@eis.ee</p>

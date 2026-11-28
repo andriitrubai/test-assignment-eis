@@ -87,70 +87,49 @@ data:
   "18":
     id: 18
     title: Estonian Business and Innovation Agency Strategy 2026-2028
-    content: >-
-      <p>Read more <a
-      href="https://eis.ee/en/eis-strateegia-2026-2028/?context=ettevote-eestis">here</a></p>
+    content: <p>Read more <a href="/en">here</a></p>
   "19":
     id: 19
     title: Defence measures
-    content: >-
-      <p>You can find an overview of defence measures <a
-      href="https://estonia.ee/defence/grants">here</a></p>
+    content: <p>You can find an overview of defence measures <a href="/en">here</a></p>
   "20":
     id: 20
     title: State aid and de minimis aid
     content: >-
       <ul>
 
-      <li><a
-      href="https://eis.ee/wp-content/uploads/2023/10/covid-19_korterelamus.pdf">COVID-19
-      eriolukorrast tuleneva korterelamute rekonstrueerimise toetuse andmise
-      tingimused ja kord</a></li>
+      <li><a href="/en">COVID-19 eriolukorrast tuleneva korterelamute
+      rekonstrueerimise toetuse andmise tingimused ja kord</a></li>
 
-      <li><a
-      href="https://eis.ee/wp-content/uploads/2023/10/estfund-riigiabi-skeem-ee.pdf">EstFund
-      riigiabi kava kinnitamine</a></li>
+      <li><a href="/en">EstFund riigiabi kava kinnitamine</a></li>
 
-      <li><a
-      href="https://eis.ee/wp-content/uploads/2023/10/abikavade-muutmine_200114-003_8_kk.pdf">Vähese
-      tähtsusega abi abikavade muutmine</a></li>
+      <li><a href="/en">Vähese tähtsusega abi abikavade muutmine</a></li>
 
-      <li><a
-      href="https://eis.ee/wp-content/uploads/2023/10/haridustehnoloogiliste-idufirmade-toetuse-kasutamise-leping-abikava.pdf">Haridustehnoloogiliste
-      idufirmade toetuse kasutamise leping (abikava)</a></li>
+      <li><a href="/en">Haridustehnoloogiliste idufirmade toetuse kasutamise
+      leping (abikava)</a></li>
 
-      <li><a
-      href="https://eis.ee/wp-content/uploads/2023/10/toetuse-kasutamise-abikava_-ida-viru-iduettevotlus_-2022_2025.pdf">Ida-Virumaa
-      programmi toetuse kasutamise leping (abikava)</a></li>
+      <li><a href="/en">Ida-Virumaa programmi toetuse kasutamise leping
+      (abikava)</a></li>
 
-      <li><a
-      href="https://eis.ee/wp-content/uploads/2023/10/toetuse-kasutamise-leping-abikava.pdf">Ida-Virumaa
-      programmi toetuse kasutamise leping (abikava)</a></li>
+      <li><a href="/en">Ida-Virumaa programmi toetuse kasutamise leping
+      (abikava)</a></li>
 
-      <li><a
-      href="https://eis.ee/wp-content/uploads/2023/10/erakorralised-ettevotlusmeetmed-abikava-alates-16.08.2021.pdf">Erakorralised
-      ettevõtlusmeetmed (abikava)</a></li>
+      <li><a href="/en">Erakorralised ettevõtlusmeetmed (abikava)</a></li>
 
-      <li><a
-      href="https://eis.ee/wp-content/uploads/2023/10/vta_garantii_2015.pdf">Tingimused
-      ettevõtluslaenu käendamiseks (vähese tähtsusega abi abikava)</a></li>
+      <li><a href="/en">Tingimused ettevõtluslaenu käendamiseks (vähese
+      tähtsusega abi abikava)</a></li>
 
-      <li><a
-      href="https://eis.ee/wp-content/uploads/2023/10/abikava-laenude-abikava-19.06.2018.pdf">Tingimused
-      ettevõtluslaenu väljastamiseks (vähese tähtsusega abi abikava)</a></li>
+      <li><a href="/en">Tingimused ettevõtluslaenu väljastamiseks (vähese
+      tähtsusega abi abikava)</a></li>
 
-      <li><a
-      href="https://eis.ee/wp-content/uploads/2023/10/vahese-tahtsusega-abikava-kinnitamine-ettevotluslaenudele.pdf">Tingimused
-      ettevõtluslaenu väljastamiseks (vähese tähtsusega abi abikava)</a></li>
+      <li><a href="/en">Tingimused ettevõtluslaenu väljastamiseks (vähese
+      tähtsusega abi abikava)</a></li>
 
-      <li><a
-      href="https://eis.ee/wp-content/uploads/2023/10/vahese-tahtsusega-abi-abikava_.pdf">Tingimused
-      ettevõtluslaenu käendamiseks (vähese tähtsusega abi abikava)</a></li>
+      <li><a href="/en">Tingimused ettevõtluslaenu käendamiseks (vähese
+      tähtsusega abi abikava)</a></li>
 
-      <li><a
-      href="https://eis.ee/wp-content/uploads/2026/07/vahese-tahtsusega-abikava-kinnitamine-laenuportfelli-kaendus.pdf">Tingimused
-      ettevõtluslaenu portfellipõhiseks käendamiseks (vähese tähtsusega abi
-      abikava)</a></li>
+      <li><a href="/en">Tingimused ettevõtluslaenu portfellipõhiseks
+      käendamiseks (vähese tähtsusega abi abikava)</a></li>
 
       </ul>
   "21":
@@ -158,10 +137,10 @@ data:
     title: Brand estonia guidelines
     content: >-
       <p>Guidelines: you will find the DNA of the Estonian brand <a
-      href="https://brand.estonia.ee/">here</a></p>
+      href="/en">here</a></p>
 
       <p>Toolbox: a selection of latest assets for fresh ideas and innovative
-      concepts <a href="https://toolbox.estonia.ee/document/32?">here</a></p>
+      concepts <a href="/en">here</a></p>
   "22":
     id: 22
     title: Strateegiad ja kavad
@@ -171,13 +150,12 @@ data:
     title: Ettevõtluse ja Innovatsiooni Sihtasutuse asutaja ootused
     content: >
       <p>Ettevõtluse ja Innovatsiooni Sihtasutuse asjutaja ootused leiad <a
-      href="https://eis.ee/wp-content/uploads/2024/12/ettevotluse-ja-innovatsiooni-sihtasutuse-asutaja-ootuste-kinnitamine.pdf">siit</a></p>
+      href="/">siit</a></p>
 
       <p><strong>Varasemad versioonid (kehtetud)</strong></p>
 
-      <p><a
-      href="https://eis.ee/wp-content/uploads/2025/01/eis_asutaja_ootused_22022022.pdf">Ettevõtluse
-      ja Innovatsiooni Sihtasutuse omaniku ootused (al 22.02.2022)</a></p>
+      <p><a href="/">Ettevõtluse ja Innovatsiooni Sihtasutuse omaniku ootused
+      (al 22.02.2022)</a></p>
 
       <h3 class="accordion-header"
   "24":
@@ -824,20 +802,15 @@ data:
 
       </ul>
 
-      <a href="https://riigihanked.riik.ee/rhr-web/#/">Riigihangetega seonduva
-      info leiate riigihangete registrist. Andmete otsimiseks registrist
-      sisestage lahtrisse “Hankija” juriidiline nimi “Ettevõtluse ja
-      Innovatsiooni Sihtasutus”.</a>
+      <a href="/">Riigihangetega seonduva info leiate riigihangete registrist.
+      Andmete otsimiseks registrist sisestage lahtrisse “Hankija” juriidiline
+      nimi “Ettevõtluse ja Innovatsiooni Sihtasutus”.</a>
 
-      <a
-      href="https://eis.ee/wp-content/uploads/2026/02/eisi-2026.-a-hankeplaan.pdf">EISi
-      2026. aasta hankeplaani PDF versioon</a>
+      <a href="/">EISi 2026. aasta hankeplaani PDF versioon</a>
 
-      <a
-      href="https://eis.ee/wp-content/uploads/2026/11/hankekord-versioon-7.pdf">Vaata
-      hankekorda siin - PDF</a>
+      <a href="/">Vaata hankekorda siin - PDF</a>
 
-      <a href="https://eis.ee/hankekalkulaator/">Hankele kuluva aja abiline</a>
+      <a href="/">Hankele kuluva aja abiline</a>
 
       <h3 class="accordion-header"
   "27":
@@ -847,8 +820,7 @@ data:
       <ul>
 
       <li>Ettevõtluse ja Innovatsiooni Sihtasutus kutsub osalema hangetes <a
-      href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Feas.ee%2Fwp-content%2Fuploads%2F2022%2F10%2Fhankeplaani-lisa.docx&wdOrigin=BROWSELINK">uuri
-      lähemalt</a></li>
+      href="/">uuri lähemalt</a></li>
 
       <li>Riigihanke dokumentide ja täpsema informatsiooni saamiseks palun
       pöörduge aadressile: <a href="mailto:hanked@eis.ee">hanked@eis.ee</a></li>
@@ -889,27 +861,20 @@ data:
 
       </ul>
 
-      <a href="https://eis.ee/wp-content/uploads/2023/06/esg-pohimotted.pdf">ESG
-      põhimõtted</a>
+      <a href="/">ESG põhimõtted</a>
 
-      <a href="https://eis.ee/wp-content/uploads/2023/06/esg.pdf">Teenused ja
-      organisatsioon</a>
+      <a href="/">Teenused ja organisatsioon</a>
 
-      <a
-      href="https://eis.ee/wp-content/uploads/2023/07/sdg.pdf">Jätkusuutlikkus</a>
+      <a href="/">Jätkusuutlikkus</a>
 
-      <a
-      href="https://eis.ee/wp-content/uploads/2025/05/organisatsiooni-jalajalg-2024-taiendatud.pdf">Organisatsiooni
-      jalajälg</a>
+      <a href="/">Organisatsiooni jalajälg</a>
 
       <h3 class="accordion-header"
   "29":
     id: 29
     title: EIS tegevuste rahastus
-    content: >
-      <p>EIS tegevuste rahastuse<a
-      href="https://eis.ee/wp-content/uploads/2024/04/omategevuste-projektide-info-2021-2027-1.pdf">INFO</a></p>
-
+    content: |
+      <p>EIS tegevuste rahastuse<a href="/">INFO</a></p>
       <h3 class="accordion-header"
   "30":
     id: 30
@@ -920,28 +885,22 @@ data:
 
       <ul>
 
-      <li><a href="https://tradepromotioneurope.eu/"></a>Euroopa
-      ekspordiagentuuride ühendus Trade Promotion Europe Trade Promotion Europe.
-      <a href="https://tradepromotioneurope.eu/">TPE – Trade Promotion
+      <li><a href="/"></a>Euroopa ekspordiagentuuride ühendus Trade Promotion
+      Europe Trade Promotion Europe. <a href="/">TPE – Trade Promotion
       Europe</a></li>
 
       <li>Enterprise Europe Network – Sinu ettevõtlustugi Euroopas. <a
-      href="https://enterprise-europe.ee/">Enterprise Europe Network Eesti
-      (enterprise-europe.ee)</a></li>
+      href="/">Enterprise Europe Network Eesti (enterprise-europe.ee)</a></li>
 
       <li>Taftie – The European Network of leading national innovation agencies.
-      <a href="https://taftie.eu/">Taftie – The European Network of Innovation
-      Agencies</a></li>
+      <a href="/">Taftie – The European Network of Innovation Agencies</a></li>
 
       <li>NEFI – Network of European Financial Institutions for SMEs. <a
-      href="https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nefi.eu%2Fnefi%2F&data=05%7C02%7Ckatalin.pussim%40eis.ee%7C560a574ea7094a387be908dd4f530da5%7C3c88e4d00f164fc99c9de75d2f2a6adc%7C0%7C0%7C638753940316383600%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=YJDf%2F82P8HX8JJzbp5MIlUlsBCbHJ2Xn1sRgyvRaZoU%3D&reserved=0">Network
-      of European Financial Institutions for SMEs: NEFI</a></li>
+      href="/">Network of European Financial Institutions for SMEs:
+      NEFI</a></li>
 
-      <li><a
-      href="https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nefi.eu%2Fnefi%2F&data=05%7C02%7Ckatalin.pussim%40eis.ee%7C560a574ea7094a387be908dd4f530da5%7C3c88e4d00f164fc99c9de75d2f2a6adc%7C0%7C0%7C638753940316383600%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=YJDf%2F82P8HX8JJzbp5MIlUlsBCbHJ2Xn1sRgyvRaZoU%3D&reserved=0"></a>AECM
-      – European Association of Guarantee Institutions. <a
-      href="https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Faecm.eu%2F&data=05%7C02%7Ckatalin.pussim%40eis.ee%7C560a574ea7094a387be908dd4f530da5%7C3c88e4d00f164fc99c9de75d2f2a6adc%7C0%7C0%7C638753940316404615%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=XqYdgdxs%2BDSL2lDdmv%2BE%2BcSWCUrqbtd43jE0y8Hui4s%3D&reserved=0">AECM
-      – European Association of Guarantee Institutions</a></li>
+      <li><a href="/"></a>AECM – European Association of Guarantee Institutions.
+      <a href="/">AECM – European Association of Guarantee Institutions</a></li>
 
       </ul>
 
@@ -951,33 +910,23 @@ data:
     title: Ettevõtlustoetuste hindamiskomisjonid
     content: >
       <p>Ettevõtlustoetuste hindamiskomisjonide koosseisud leiad <a
-      href="https://eis.ee/eas/hindamiskomisjonid">siit</a></p>
+      href="/">siit</a></p>
 
       <h3 class="accordion-header"
   "32":
     id: 32
     title: Meetmed kaitsetööstusele
-    content: >
-      <p>Meetmed kaitsetööstusele leiad <a
-      href="https://eis.ee/wp-content/uploads/2025/04/utf-8kaitsetoostuse-meetmed_eesti.pdf">siit</a></p>
-
+    content: |
+      <p>Meetmed kaitsetööstusele leiad <a href="/">siit</a></p>
       <h3 class="accordion-header"
   "33":
     id: 33
     title: Kriisiabi saanud ettevõtjad
-    content: >
+    content: |
       <ul>
-
-      <li><a
-      href="https://eis.ee/wp-content/uploads/2025/09/eisi_erakorraliste_laenude_saajad_06.03.2023.pdf">EISi
-      erakorraliste laenude saajad</a></li>
-
-      <li><a
-      href="https://eis.ee/wp-content/uploads/2025/09/kredex-erakorraliste-kaenduste-saajad-06.03.2023.pdf">EISi
-      erakorraliste käenduste saajad</a></li>
-
+      <li><a href="/">EISi erakorraliste laenude saajad</a></li>
+      <li><a href="/">EISi erakorraliste käenduste saajad</a></li>
       </ul>
-
       <h3 class="accordion-header"
   "34":
     id: 34
@@ -985,56 +934,187 @@ data:
     content: >
       <ul>
 
-      <li><a
-      href="https://eis.ee/wp-content/uploads/2023/10/covid-19_korterelamus.pdf">COVID-19
-      eriolukorrast tuleneva korterelamute rekonstrueerimise toetuse andmise
-      tingimused ja kord</a></li>
+      <li><a href="/">COVID-19 eriolukorrast tuleneva korterelamute
+      rekonstrueerimise toetuse andmise tingimused ja kord</a></li>
 
-      <li><a
-      href="https://eis.ee/wp-content/uploads/2023/10/estfund-riigiabi-skeem-ee.pdf">EstFund
-      riigiabi kava kinnitamine</a></li>
+      <li><a href="/">EstFund riigiabi kava kinnitamine</a></li>
 
-      <li><a
-      href="https://eis.ee/wp-content/uploads/2023/10/abikavade-muutmine_200114-003_8_kk.pdf">Vähese
-      tähtsusega abi abikavade muutmine</a></li>
+      <li><a href="/">Vähese tähtsusega abi abikavade muutmine</a></li>
 
-      <li><a
-      href="https://eis.ee/wp-content/uploads/2023/10/haridustehnoloogiliste-idufirmade-toetuse-kasutamise-leping-abikava.pdf">Haridustehnoloogiliste
-      idufirmade toetuse kasutamise leping (abikava)</a></li>
+      <li><a href="/">Haridustehnoloogiliste idufirmade toetuse kasutamise
+      leping (abikava)</a></li>
 
-      <li><a
-      href="https://eis.ee/wp-content/uploads/2023/10/toetuse-kasutamise-abikava_-ida-viru-iduettevotlus_-2022_2025.pdf">Ida-Virumaa
-      programmi toetuse kasutamise leping (abikava)</a></li>
+      <li><a href="/">Ida-Virumaa programmi toetuse kasutamise leping
+      (abikava)</a></li>
 
-      <li><a
-      href="https://eis.ee/wp-content/uploads/2023/10/toetuse-kasutamise-leping-abikava.pdf">Ida-Virumaa
-      programmi toetuse kasutamise leping (abikava)</a></li>
+      <li><a href="/">Ida-Virumaa programmi toetuse kasutamise leping
+      (abikava)</a></li>
 
-      <li><a
-      href="https://eis.ee/wp-content/uploads/2023/10/erakorralised-ettevotlusmeetmed-abikava-alates-16.08.2021.pdf">Erakorralised
-      ettevõtlusmeetmed (abikava)</a></li>
+      <li><a href="/">Erakorralised ettevõtlusmeetmed (abikava)</a></li>
 
-      <li><a
-      href="https://eis.ee/wp-content/uploads/2023/10/vta_garantii_2015.pdf">Tingimused
-      ettevõtluslaenu käendamiseks (vähese tähtsusega abi abikava)</a></li>
+      <li><a href="/">Tingimused ettevõtluslaenu käendamiseks (vähese tähtsusega
+      abi abikava)</a></li>
 
-      <li><a
-      href="https://eis.ee/wp-content/uploads/2023/10/abikava-laenude-abikava-19.06.2018.pdf">Tingimused
-      ettevõtluslaenu väljastamiseks (vähese tähtsusega abi abikava)</a></li>
+      <li><a href="/">Tingimused ettevõtluslaenu väljastamiseks (vähese
+      tähtsusega abi abikava)</a></li>
 
-      <li><a
-      href="https://eis.ee/wp-content/uploads/2026/05/vahese-tahtsusega-abi-abikava-kinnitamine-ettevotluse-otselaenud.pdf">Tingimused
-      ettevõtluslaenu väljastamiseks (vähese tähtsusega abi abikava)</a></li>
+      <li><a href="/">Tingimused ettevõtluslaenu väljastamiseks (vähese
+      tähtsusega abi abikava)</a></li>
 
-      <li><a
-      href="https://eis.ee/wp-content/uploads/2023/10/vahese-tahtsusega-abi-abikava_.pdf">Tingimused
-      ettevõtluslaenu käendamiseks (vähese tähtsusega abi abikava)</a></li>
+      <li><a href="/">Tingimused ettevõtluslaenu käendamiseks (vähese tähtsusega
+      abi abikava)</a></li>
 
-      <li><a
-      href="https://eis.ee/wp-content/uploads/2026/07/vahese-tahtsusega-abikava-kinnitamine-laenuportfelli-kaendus.pdf">Tingimused
-      ettevõtluslaenu portfellipõhiseks käendamiseks (vähese tähtsusega abi
-      abikava)</a></li>
+      <li><a href="/">Tingimused ettevõtluslaenu portfellipõhiseks käendamiseks
+      (vähese tähtsusega abi abikava)</a></li>
 
       </ul>
 
       </main>
+  "35":
+    id: 35
+    title: Sectors to which the grant does not apply
+    content: >-
+      <ul> <li>agriculture, forestry and fishery, and the processing and
+      preserving of fish, crustaceans and molluscs</li> <li>mining of coal and
+      lignite, extraction of crude petroleum and natural gas, and manufacture of
+      tobacco products</li> <li>real estate activities, and gambling and betting
+      activities</li> <li>legal and accounting activities, management
+      consultancy, advertising and market research</li> <li>rental and leasing
+      activities, and temporary employment agency activities</li> </ul>
+  "36":
+    id: 36
+    title: Requirements for the digitalisation roadmap
+    content: null
+  "37":
+    id: 37
+    title: Requesting price quotes
+    content: null
+  "38":
+    id: 38
+    title: Price quotes and action plan
+    content: null
+  "39":
+    id: 39
+    title: Submitting the application
+    content: >-
+      <p>The application can be compiled and submitted in the online E-toetus
+      environment. The grant can be applied for only in Estonian.</p>
+  "40":
+    id: 40
+    title: Processing of applications
+    content: >-
+      <p>We will process applications in the order in which they are submitted.
+      Please note that not all applications submitted by 04.11.26 at 16:00 may
+      be processed. Applications for which there is no financial cover will not
+      be accepted for processing. Processing of applications will continue when
+      financial resources become available.</p>
+  "41":
+    id: 41
+    title: Carrying out consultancy and development activities
+    content: null
+  "42":
+    id: 42
+    title: Submitting the report
+    content: null
+  "43":
+    id: 43
+    title: Changing the project
+    content: null
+  "44":
+    id: 44
+    title: Guarantees are not issued for the following activities or companies
+    content: >-
+      <ul> <li>Primary production of agricultural products, fishing and
+      aquaculture and forest management;</li> <li>Manufacture, processing and
+      marketing of tobacco (and related products);</li> <li>Acquisition of
+      vehicles and equipment for road freight transport;</li> <li>Acquisition of
+      vehicles and self-propelled machinery on the basis of an authorization for
+      issuing a guarantee on behalf of EIS;</li> <li>Financing of circulating
+      capital for retail and wholesale companies;</li> <li>Enterprises engaged
+      in financial and insurance activities;</li> <li>real estate development
+      projects for sale and rental purposes. If the real estate is developed for
+      the purpose of activities unrelated to the real estate development,
+      including that of subsidiaries and affiliates, it is permitted to rent out
+      part of the premises, provided that the rental income, except from
+      subsidiaries and affiliates, does not exceed 30% of the loan applicant’s
+      annual turnover;</li> <li>Export-related activities that are directly
+      related to quantities to be exported, establishing and operating a
+      distribution network or other current costs stemming from export activity
+      if the issuing of the guarantee constitutes de minimis aid;</li>
+      <li>Guarantees related to payment of taxes arising from legislation;</li>
+      <li>Decommissioning or establishing nuclear power plants;</li>
+      <li>Investments for reducing greenhouse gas emissions generated in the
+      fields listed in Annex 1 of directive 2003/87/EC;</li> <li>Investments
+      into airport infrastructure other than in a case where the investments are
+      related to environmental protection or investments related thereto are
+      necessary for alleviating or reducing the unfavourable environmental
+      impact of airport infrastructure;</li> <li>Companies operating in the
+      field of gambling;</li> <li>The objective of financing is to use domestic
+      products instead of imported products;</li> <li>Fields related to
+      pornography, illegal data downloading and illegal access to data
+      networks;</li> <li>Research and development in the field of healthcare
+      with the aim of cloning humans or developing genetically modified
+      organisms for scientific or medical purposes.</li> </ul>
+  "45":
+    id: 45
+    title: Amount of guarantee
+    content: >-
+      <ul> <li>Small or medium-sized enterprise: up to €25,000,000. A credit
+      risk of more than €10,000,000 per enterprise can be taken if the
+      foundation can use reinsurance.</li> <li>Large enterprise: up to
+      €2,250,000.</li> </ul>
+  "46":
+    id: 46
+    title: Extent of guarantee
+    content: >-
+      <p>Up to 80% of the obligation, with the exception of up to 60% for the
+      construction sector.</p>
+  "47":
+    id: 47
+    title: Guarantee fee
+    content: >-
+      <ul> <li>For an investment loan, working capital loan, overdraft,
+      revolving credit limit (RCL), leasing and bank guarantee 0.8 to 3.8% of
+      the guarantee balance per year.</li> <li>For a bank guarantee limit 0.5%
+      to 3.8% of the guarantee balance per year.</li> </ul>
+  "48":
+    id: 48
+    title: Contract fee
+    content: >-
+      <p>The fee depends on who draws up the decision to grant the guarantee and
+      the guarantee contracts.</p> <ul> <li>Bank: 0.5% of the amount of the
+      guarantee, minimum EUR 30.</li> <li>EIS: 0.5% of the amount of the
+      guarantee, minimum €30 for guarantees of up to €520,000.</li> <li>EIS: 1%
+      of the amount of the guarantee for guarantees over €520,000.</li> </ul>
+  "49":
+    id: 49
+    title: Fee of contract change and early termination
+    content: >-
+      <p>The bank decides on the amendment of the guarantee and drafts the
+      guarantee contract:</p> <ul> <li>0.20% of the balance of the guarantee,
+      minimum €30, if the reason for changing the contract is to increase the
+      guarantee and the obligation secured by it.</li> <li>In other cases, there
+      is no fee.</li> </ul> <p>The foundation decides on the amendment of the
+      guarantee and drafts the guarantee contract:</p> <ul> <li>0.20% of the
+      balance of the guarantee, minimum €30.</li> </ul> <p>In case of early
+      termination of the contract, the fee is 1% of the balance of the
+      guarantee, minimum €30. The fee is charged if the guaranteed obligation
+      remains valid even after the end of the foundation’s guarantee
+      contract.</p>
+  "50":
+    id: 50
+    title: The loan applicant’s recommended financial indicators
+    content: >-
+      <ul> <li>The debt-service coverage ratio (DSCR) should be at least 1.2
+      after the issue of the loan, according to conservative estimates.</li>
+      <li>Current ratio of at least 1.1.</li> <li>Equity capital makes up at
+      least 20% of the balance sheet volume after the obligations to be
+      assumed.</li> </ul>
+  "51":
+    id: 51
+    title: Contact a bank
+    content: >-
+      <p>To use the loan guarantee, please contact a bank or leasing company,
+      which will submit the guarantee application to EIS. Depending on the
+      guarantee amount and the complexity of the project, the guarantee decision
+      may take up to four weeks.</p> <p>If necessary, EIS will contact you.</p>

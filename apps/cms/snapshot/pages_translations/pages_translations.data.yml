@@ -239,3 +239,105 @@ data:
       no_index: false
       no_follow: false
       additional_fields: {}
+  "17":
+    id: 17
+    pages_id: 2
+    languages_code: en-US
+    slug: grow-as-a-business
+    title: Grow as a business
+    seo:
+      title: Grow as a business | EIS
+      meta_description: >-
+        Set ambitious goals, learn new skills, and successfully deliver your
+        projects.
+      focus_keyphrase: ""
+      og_image: ""
+      sitemap:
+        priority: "0.5"
+        change_frequency: weekly
+      no_index: false
+      no_follow: false
+      additional_fields: {}
+  "18":
+    id: 18
+    pages_id: 3
+    languages_code: en-US
+    slug: support-for-digitalisation-roadmap-advisory-and-development-activities
+    title: Grant for digitalisation roadmap advisory and development activities
+    seo:
+      title: Grant for digitalisation roadmap advisory and development activities
+      meta_description: >-
+        We support advisory and development activities following the company’s
+        digitalisation roadmap in order to create the prerequisites for the
+        adoption of e-government solutions, enhance the efficiency of processes,
+        and thereby increase the enterprise’s competitiveness and capacity to
+        raise the added value of its products and services through
+        digitalisation.
+      focus_keyphrase: ""
+      og_image: ""
+      sitemap:
+        priority: "0.5"
+        change_frequency: weekly
+      no_index: false
+      no_follow: false
+      additional_fields: {}
+  "19":
+    id: 19
+    pages_id: 4
+    languages_code: en-US
+    slug: loan-guarantee
+    title: Loan guarantee
+    seo:
+      title: Loan guarantee
+      meta_description: >-
+        A loan guarantee is useful if a company wishes to use a bank loan, a
+        lease or bank guarantee but lacks sufficient collateral or operating
+        history to be issued a loan.
+      focus_keyphrase: ""
+      og_image: ""
+      sitemap:
+        priority: "0.5"
+        change_frequency: weekly
+      no_index: false
+      no_follow: false
+      additional_fields: {}
+  "20":
+    id: 20
+    pages_id: 11
+    languages_code: en-US
+    slug: terms-of-use
+    title: Terms of use
+    seo:
+      title: Terms of use - EIS
+      meta_description: >-
+        Estonian Business and Innovation Agency provides guidelines and assets
+        for introducing Estonia via the websites brand.estonia.ee and
+        toolbox.estonia.ee.
+      focus_keyphrase: ""
+      og_image: ""
+      sitemap:
+        priority: "0.5"
+        change_frequency: weekly
+      no_index: false
+      no_follow: false
+      additional_fields: {}
+  "21":
+    id: 21
+    pages_id: 11
+    languages_code: et-EE
+    slug: kasutustingimused
+    title: Kasutustingimused
+    seo:
+      title: Kasutustingimused - EIS
+      meta_description: >-
+        Ettevõtluse ja Innovatsiooni Sihtasutus pakub veebilehe brand.estonia.ee
+        ja toolbox.estonia.ee kaudu Eesti tutvustamise jaoks mõeldud juhendeid
+        ja materjale.
+      focus_keyphrase: ""
+      og_image: ""
+      sitemap:
+        priority: "0.5"
+        change_frequency: weekly
+      no_index: false
+      no_follow: false
+      additional_fields: {}

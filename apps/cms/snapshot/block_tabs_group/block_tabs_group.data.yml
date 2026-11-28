@@ -84,3 +84,8 @@ data:
     label: Pärnu
     block_tabs_id: 4
     sort: 4
+  "18":
+    id: 18
+    label: null
+    block_tabs_id: 5
+    sort: 1

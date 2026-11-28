@@ -35,3 +35,23 @@ data:
     description: välisesindust, millega oleme ettevõtete ühenduspunkt maailmaga
     block_hero_with_numbers_id: 3
     sort: 3
+  "10":
+    id: 10
+    title: "215"
+    description: >-
+      New products launched to the market with the help of our development
+      programme.
+    block_hero_with_numbers_id: 4
+    sort: 1
+  "11":
+    id: 11
+    title: "37"
+    description: Companies enhanced their capabilities with our support.
+    block_hero_with_numbers_id: 4
+    sort: 2
+  "12":
+    id: 12
+    title: 52m
+    description: Total amount of grants awarded.
+    block_hero_with_numbers_id: 4
+    sort: 3

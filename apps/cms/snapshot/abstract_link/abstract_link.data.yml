@@ -1,9 +1,9 @@
 data:
   "1":
     id: 1
-    type: raw_url
-    raw_url: https://maps.app.goo.gl/djHTwVXTWZ3VCUBM7
-    page: null
+    type: page
+    raw_url: null
+    page: 1
   "2":
     id: 2
     type: phone
@@ -16,24 +16,24 @@ data:
     page: null
   "4":
     id: 4
-    type: raw_url
-    raw_url: https://www.linkedin.com/company/enterprise-estonia/
-    page: null
+    type: page
+    raw_url: null
+    page: 1
   "5":
     id: 5
-    type: raw_url
-    raw_url: https://www.facebook.com/EnterpriseEstonia/
-    page: null
+    type: page
+    raw_url: null
+    page: 1
   "6":
     id: 6
-    type: raw_url
-    raw_url: https://www.youtube.com/user/EnterpriseEstonia
-    page: null
+    type: page
+    raw_url: null
+    page: 1
   "7":
     id: 7
-    type: raw_url
-    raw_url: https://maps.app.goo.gl/mkRudAtKuFujHdYMA
-    page: null
+    type: page
+    raw_url: null
+    page: 1
   "8":
     id: 8
     type: phone
@@ -46,54 +46,54 @@ data:
     page: null
   "10":
     id: 10
-    type: raw_url
-    raw_url: https://e-estonia.com/
-    page: null
+    type: page
+    raw_url: null
+    page: 1
   "11":
     id: 11
-    type: raw_url
-    raw_url: https://www.e-resident.gov.ee/
-    page: null
+    type: page
+    raw_url: null
+    page: 1
   "12":
     id: 12
-    type: raw_url
-    raw_url: https://visitestonia.com/en
-    page: null
+    type: page
+    raw_url: null
+    page: 1
   "13":
     id: 13
-    type: raw_url
-    raw_url: https://workinestonia.com/
-    page: null
+    type: page
+    raw_url: null
+    page: 1
   "14":
     id: 14
-    type: raw_url
-    raw_url: https://tradewithestonia.com/
-    page: null
+    type: page
+    raw_url: null
+    page: 1
   "15":
     id: 15
-    type: raw_url
-    raw_url: https://e-estonia.com/
-    page: null
+    type: page
+    raw_url: null
+    page: 1
   "16":
     id: 16
-    type: raw_url
-    raw_url: https://www.e-resident.gov.ee/
-    page: null
+    type: page
+    raw_url: null
+    page: 1
   "17":
     id: 17
-    type: raw_url
-    raw_url: https://visitestonia.com
-    page: null
+    type: page
+    raw_url: null
+    page: 1
   "18":
     id: 18
-    type: raw_url
-    raw_url: https://workinestonia.com/
-    page: null
+    type: page
+    raw_url: null
+    page: 1
   "19":
     id: 19
-    type: raw_url
-    raw_url: https://tradewithestonia.com/
-    page: null
+    type: page
+    raw_url: null
+    page: 1
   "20":
     id: 20
     type: contact_us_popup
@@ -216,10 +216,9 @@ data:
     page: null
   "44":
     id: 44
-    type: raw_url
-    raw_url: >-
-      https://tara.ria.ee/auth/init?login_challenge=485421bc4a9d4daa984463ad92ac092d
-    page: null
+    type: page
+    raw_url: null
+    page: 1
   "45":
     id: 45
     type: page
@@ -242,14 +241,14 @@ data:
     page: 8
   "49":
     id: 49
-    type: raw_url
-    raw_url: https://itl.ee/lepingud/
-    page: null
+    type: page
+    raw_url: null
+    page: 1
   "50":
     id: 50
-    type: raw_url
-    raw_url: https://itl.ee/digitugi/
-    page: null
+    type: page
+    raw_url: null
+    page: 1
   "51":
     id: 51
     type: page
@@ -265,3 +264,53 @@ data:
     type: page
     raw_url: null
     page: 2
+  "54":
+    id: 54
+    type: page
+    raw_url: null
+    page: 11
+  "55":
+    id: 55
+    type: page
+    raw_url: null
+    page: 11
+  "56":
+    id: 56
+    type: page
+    raw_url: null
+    page: 1
+  "57":
+    id: 57
+    type: page
+    raw_url: null
+    page: 3
+  "58":
+    id: 58
+    type: raw_url
+    raw_url: /grow-as-a-business?type=knowledge_development
+    page: null
+  "59":
+    id: 59
+    type: raw_url
+    raw_url: /grow-as-a-business?type=skills_enhancement
+    page: null
+  "60":
+    id: 60
+    type: raw_url
+    raw_url: /grow-as-a-business?type=finding_financing
+    page: null
+  "61":
+    id: 61
+    type: raw_url
+    raw_url: /teenused?type=knowledge_development
+    page: null
+  "62":
+    id: 62
+    type: raw_url
+    raw_url: /teenused?type=skills_enhancement
+    page: null
+  "63":
+    id: 63
+    type: raw_url
+    raw_url: /teenused?type=finding_financing
+    page: null

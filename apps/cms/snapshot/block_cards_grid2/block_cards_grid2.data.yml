@@ -64,3 +64,59 @@ data:
       Abik&otilde;lblikud on teekaardiga seotud n&otilde;ustamis- ning
       arendustegevused.</p>
     columns_count: 3
+  "9":
+    id: 9
+    title: With you on your business journey
+    content: null
+    columns_count: 4
+  "10":
+    id: 10
+    title: For what purposes can the support be used?
+    content: >-
+      <p>The support can be used for advisory services and development
+      activities necessary to address the bottlenecks identified in the
+      digitalisation roadmap and to implement development opportunities.</p>
+    columns_count: 2
+  "11":
+    id: 11
+    title: Support rate
+    content: >-
+      <p>The percentage of the grant in eligible costs is 50. The percentage of
+      the grant in the eligible costs of an undertaking receiving the grant in
+      accordance with the De Minimis Regulation and registered outside Harju
+      County and Tartu City is 70.</p>
+    columns_count: 3
+  "12":
+    id: 12
+    title: What will change in the enterprise?
+    content: >-
+      <p>The purpose of the grant is to increase the entrepreneur’s awareness of
+      the current state of digitalisation and automation in their company and
+      the primary level of cybersecurity and to create preconditions for the
+      implementation of digital state solutions, to develop the effectiveness of
+      processes and thereby increase the entrepreneur’s capability to increase
+      the added value of their products and services by digitalisation.</p>
+    columns_count: 3
+  "13":
+    id: 13
+    title: Contact us
+    content: >-
+      <p>Please include the company name, planned activities, investment needs,
+      and a short overview of your idea when contacting us. This helps us assist
+      you more effectively. Before reaching out, please review the support
+      conditions.</p>
+    columns_count: 2
+  "14":
+    id: 14
+    title: Benefits
+    content: >-
+      <p>NB! EIS surety can only serve as an additional guarantee for a new
+      obligation (bank loan, lease transaction or bank guarantee).</p>
+    columns_count: 2
+  "15":
+    id: 15
+    title: Benefits
+    content: >-
+      <p>NB! EIS surety can only serve as an additional guarantee for a new
+      obligation (bank loan, lease transaction or bank guarantee).</p>
+    columns_count: 2

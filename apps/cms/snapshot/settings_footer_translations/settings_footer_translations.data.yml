@@ -11,7 +11,9 @@ data:
       consciousness, and independent thinking.</p>
     column2_title: Explore
     column3_title: Discover Estonia
-    copyright: <p>Managed by Estonian <a href="/">Business and Innovation Agency</a>.</p>
+    copyright: >-
+      <p>Managed by Estonian <a href="/en">Business and Innovation
+      Agency</a>.</p>
   "2":
     id: 2
     settings_id: 1

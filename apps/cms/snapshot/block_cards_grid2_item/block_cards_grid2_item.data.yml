@@ -4,7 +4,7 @@ data:
     title: Juhtimise ja strateegia arendamine
     description: Arenda ettevõtte juhtimist ja strateegiat.
     icon: Icon.LinkExternal
-    link: null
+    link: 56
     block_cards_grid2_id: 1
     sort: 1
   "2":
@@ -12,7 +12,7 @@ data:
     title: Digitaliseerimine
     description: Muuda oma ettevõte digitaalsemaks.
     icon: Icon.LinkExternal
-    link: null
+    link: 57
     block_cards_grid2_id: 1
     sort: 2
   "3":
@@ -20,7 +20,7 @@ data:
     title: Välistalendi kaasamine
     description: Kaasa rahvusvahelisi spetsialiste.
     icon: Icon.LinkExternal
-    link: null
+    link: 56
     block_cards_grid2_id: 1
     sort: 3
   "4":
@@ -28,7 +28,7 @@ data:
     title: Finantseerimine
     description: Leia ettevõttele sobiv rahastus.
     icon: Icon.LinkExternal
-    link: null
+    link: 56
     block_cards_grid2_id: 1
     sort: 4
   "5":
@@ -38,7 +38,7 @@ data:
       Digitaliseerimise, automatiseerimise ja küberturvalisuse teemaline
       nõustamine.
     icon: null
-    link: null
+    link: 56
     block_cards_grid2_id: 2
     sort: 1
   "6":
@@ -46,7 +46,7 @@ data:
     title: Arendustegevus
     description: Teekaardis kavandatud lahenduste väljatöötamine ja kasutusele võtmine.
     icon: null
-    link: null
+    link: 56
     block_cards_grid2_id: 2
     sort: 2
   "7":
@@ -54,7 +54,7 @@ data:
     title: 50%
     description: Harjumaa ja Tartu linn, vähese tähtsusega abi
     icon: null
-    link: null
+    link: 56
     block_cards_grid2_id: 3
     sort: 1
   "8":
@@ -62,7 +62,7 @@ data:
     title: 70%
     description: Väljaspool Harjumaad ja Tartu linna, vähese tähtsusega abi
     icon: null
-    link: null
+    link: 56
     block_cards_grid2_id: 3
     sort: 2
   "9":
@@ -70,7 +70,7 @@ data:
     title: 50%
     description: VKE nõustamisele grupierandi art 18 või arendusele art 29 alusel
     icon: null
-    link: null
+    link: 56
     block_cards_grid2_id: 3
     sort: 3
   "10":
@@ -78,7 +78,7 @@ data:
     title: Teadlikkus
     description: Teadlikkus digitaliseerituse hetkeolukorrast.
     icon: null
-    link: null
+    link: 56
     block_cards_grid2_id: 4
     sort: 1
   "11":
@@ -86,7 +86,7 @@ data:
     title: Uued lahendused
     description: Lahendused innovaatiliseks ärimudeliks.
     icon: null
-    link: null
+    link: 56
     block_cards_grid2_id: 4
     sort: 2
   "12":
@@ -94,7 +94,7 @@ data:
     title: Lisandväärtus
     description: Tõhusamad protsessid ning suurem toodete ja teenuste väärtus.
     icon: null
-    link: null
+    link: 56
     block_cards_grid2_id: 4
     sort: 3
   "13":
@@ -104,7 +104,7 @@ data:
       Digitaliseerimise, automatiseerimise ja küberturvalisuse teemaline
       nõustamine.
     icon: null
-    link: null
+    link: 56
     block_cards_grid2_id: 5
     sort: 1
   "14":
@@ -112,7 +112,7 @@ data:
     title: Arendustegevus
     description: Teekaardis kavandatud lahenduste väljatöötamine ja kasutusele võtmine.
     icon: null
-    link: null
+    link: 56
     block_cards_grid2_id: 5
     sort: 2
   "15":
@@ -120,7 +120,7 @@ data:
     title: Täiendav tagatis
     description: Aitab katta panga või liisinguandja jaoks puudu jääva tagatise.
     icon: null
-    link: null
+    link: 56
     block_cards_grid2_id: 6
     sort: 1
   "16":
@@ -130,7 +130,7 @@ data:
       Võimaldab ettevõttel taotleda rahastust ka siis, kui tagatisi või
       tegutsemisajalugu napib.
     icon: null
-    link: null
+    link: 56
     block_cards_grid2_id: 6
     sort: 2
   "17":
@@ -138,7 +138,7 @@ data:
     title: Täiendav tagatis
     description: Aitab katta panga või liisinguandja jaoks puudu jääva tagatise.
     icon: null
-    link: null
+    link: 56
     block_cards_grid2_id: 7
     sort: 1
   "18":
@@ -148,7 +148,7 @@ data:
       Võimaldab ettevõttel taotleda rahastust ka siis, kui tagatisi või
       tegutsemisajalugu napib.
     icon: null
-    link: null
+    link: 56
     block_cards_grid2_id: 7
     sort: 2
   "19":
@@ -158,7 +158,7 @@ data:
       Seab selged eesmärgid ja nõuded, tunneb turgu ning hindab tehnilisi
       võimalusi.
     icon: null
-    link: null
+    link: 56
     block_cards_grid2_id: 8
     sort: 1
   "20":
@@ -166,7 +166,7 @@ data:
     title: Inimesed ja ajastus
     description: Kaasab õiged inimesed õigel ajal.
     icon: null
-    link: null
+    link: 56
     block_cards_grid2_id: 8
     sort: 2
   "21":
@@ -174,6 +174,172 @@ data:
     title: Majandus ja riskijuhtimine
     description: Arvestab kogukulude ja ROI-ga, kaardistab riskid ning ennetab neid.
     icon: null
-    link: null
+    link: 56
     block_cards_grid2_id: 8
     sort: 3
+  "22":
+    id: 22
+    title: Management and strategy development
+    description: >-
+      Build a sustainable strategy for your company and find the support you
+      need as a leader.
+    icon: Icon.LinkExternal
+    link: 56
+    block_cards_grid2_id: 9
+    sort: 1
+  "23":
+    id: 23
+    title: Digitalisation
+    description: Digitalisation is one of the key factors in gaining a competitive edge.
+    icon: Icon.LinkExternal
+    link: 56
+    block_cards_grid2_id: 9
+    sort: 2
+  "24":
+    id: 24
+    title: Talent engagement
+    description: Your go-to partner for attracting international talent.
+    icon: Icon.LinkExternal
+    link: 57
+    block_cards_grid2_id: 9
+    sort: 3
+  "25":
+    id: 25
+    title: Funding
+    description: Funding that supports your business growth.
+    icon: Icon.LinkExternal
+    link: 56
+    block_cards_grid2_id: 9
+    sort: 4
+  "26":
+    id: 26
+    title: Advisory service
+    description: Consultancy on digitalisation, automation and cybersecurity.
+    icon: null
+    link: 56
+    block_cards_grid2_id: 10
+    sort: 1
+  "27":
+    id: 27
+    title: Development activity
+    description: >-
+      Development activities related to the digitalisation, automation and
+      cybersecurity solutions planned in the roadmap and aimed at their
+      implementation.
+    icon: null
+    link: 56
+    block_cards_grid2_id: 10
+    sort: 2
+  "28":
+    id: 28
+    title: 50%
+    description: Harju County and Tartu City, de minimis aid
+    icon: null
+    link: 56
+    block_cards_grid2_id: 11
+    sort: 1
+  "29":
+    id: 29
+    title: 70%
+    description: Outside Harju County and Tartu City, de minimis aid
+    icon: null
+    link: 56
+    block_cards_grid2_id: 11
+    sort: 2
+  "30":
+    id: 30
+    title: 50%
+    description: >-
+      SME consultancy under Article 18 of the General Block Exemption
+      Regulation, or process and organisational innovation under Article 29
+    icon: null
+    link: 56
+    block_cards_grid2_id: 11
+    sort: 3
+  "31":
+    id: 31
+    title: Awareness
+    description: >-
+      Awareness of the current state of digitalisation and automation and of the
+      primary level of cybersecurity.
+    icon: null
+    link: 56
+    block_cards_grid2_id: 12
+    sort: 1
+  "32":
+    id: 32
+    title: New solutions
+    description: Preconditions for the implementation of digital state solutions.
+    icon: null
+    link: 56
+    block_cards_grid2_id: 12
+    sort: 2
+  "33":
+    id: 33
+    title: Added value
+    description: >-
+      More effective processes and a greater added value of products and
+      services.
+    icon: null
+    link: 56
+    block_cards_grid2_id: 12
+    sort: 3
+  "34":
+    id: 34
+    title: Advisory service
+    description: Consultancy on digitalisation, automation and cybersecurity.
+    icon: null
+    link: 56
+    block_cards_grid2_id: 13
+    sort: 1
+  "35":
+    id: 35
+    title: Development activity
+    description: >-
+      Development activities related to the digitalisation, automation and
+      cybersecurity solutions planned in the roadmap and aimed at their
+      implementation.
+    icon: null
+    link: 56
+    block_cards_grid2_id: 13
+    sort: 2
+  "36":
+    id: 36
+    title: Additional guarantee
+    description: >-
+      EIS surety can only serve as an additional guarantee for a new obligation
+      (bank loan, lease transaction or bank guarantee).
+    icon: null
+    link: 56
+    block_cards_grid2_id: 14
+    sort: 1
+  "37":
+    id: 37
+    title: Access to financing
+    description: >-
+      A loan guarantee is useful if a company wishes to use a bank loan, a lease
+      or bank guarantee but lacks sufficient collateral or operating history.
+    icon: null
+    link: 56
+    block_cards_grid2_id: 14
+    sort: 2
+  "38":
+    id: 38
+    title: Additional guarantee
+    description: >-
+      EIS surety can only serve as an additional guarantee for a new obligation
+      (bank loan, lease transaction or bank guarantee).
+    icon: null
+    link: 56
+    block_cards_grid2_id: 15
+    sort: 1
+  "39":
+    id: 39
+    title: Access to financing
+    description: >-
+      A loan guarantee is useful if a company wishes to use a bank loan, a lease
+      or bank guarantee but lacks sufficient collateral or operating history.
+    icon: null
+    link: 56
+    block_cards_grid2_id: 15
+    sort: 2

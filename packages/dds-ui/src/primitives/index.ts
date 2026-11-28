@@ -17,6 +17,7 @@ export * from "./input";
 export * from "./keywords";
 export * from "./link";
 export * from "./meta-dot";
+export * from "./modal";
 export * from "./pagination";
 export * from "./rich-text";
 export * from "./separator";

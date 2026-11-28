@@ -1,0 +1,74 @@
+{
+  "fileKey": "qPPV0QO3yQ92fBMUvfuFja",
+  "fileName": "💎 DDS 2.0 (Copy)",
+  "page": {
+    "id": "31327:47961",
+    "name": "✅ Modal"
+  },
+  "component": {
+    "id": "31327:49454",
+    "name": "Modal",
+    "type": "COMPONENT_SET"
+  },
+  "exportedAt": "2026-11-28T09:58:41.872Z",
+  "scale": 2,
+  "properties": {
+    "mediaLeft": {
+      "figma": "Media left",
+      "options": {
+        "True": "true"
+      }
+    },
+    "mobile": {
+      "figma": "Mobile",
+      "options": {
+        "False": "false",
+        "True": "true"
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "31327:49455",
+      "name": "Media left=True, Mobile=False",
+      "props": {
+        "mediaLeft": "true",
+        "mobile": "false"
+      },
+      "file": "31327-49455.png",
+      "width": 820,
+      "height": 260,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 820,
+        "height": 260
+      },
+      "image": {
+        "width": 1640,
+        "height": 520
+      }
+    },
+    {
+      "id": "31327:49470",
+      "name": "Media left=True, Mobile=True",
+      "props": {
+        "mediaLeft": "true",
+        "mobile": "true"
+      },
+      "file": "31327-49470.png",
+      "width": 397,
+      "height": 260,
+      "render": {
+        "x": 0,
+        "y": 0,
+        "width": 397,
+        "height": 260
+      },
+      "image": {
+        "width": 794,
+        "height": 520
+      }
+    }
+  ]
+}

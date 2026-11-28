@@ -9,13 +9,13 @@ import { toLanguageName } from "../lib/app-navbar-language";
 
 import type { Locale } from "next-intl";
 
-type LanguageViewProps = Pick<Navbar.LanguageSelector.Props, "placement" | "trigger">;
+type LanguageViewProps = Pick<Navbar.LanguageSelector.Props, "placement" | "popoverPlacement" | "trigger">;
 
 const isLocale = (value: string): value is Locale => {
   return (routing.locales as readonly string[]).includes(value);
 };
 
-export const LanguageView = ({ placement, trigger }: LanguageViewProps) => {
+export const LanguageView = ({ placement, popoverPlacement, trigger }: LanguageViewProps) => {
   const t = useTranslations("app.navbar");
   const locale = useLocale();
   const pathname = usePathname();
@@ -25,6 +25,7 @@ export const LanguageView = ({ placement, trigger }: LanguageViewProps) => {
     <Navbar.LanguageSelector
       aria-label={t("language")}
       placement={placement}
+      popoverPlacement={popoverPlacement}
       trigger={trigger}
       value={locale}
       onValueChange={(value) => {

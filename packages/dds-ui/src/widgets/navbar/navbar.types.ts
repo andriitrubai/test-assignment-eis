@@ -53,6 +53,7 @@ export type NavbarLanguageSelectorProps = {
   onOpenChange?: (open: boolean) => void;
   trigger?: "menu-item" | "button";
   placement?: NavbarMenuItemVariantProps["placement"];
+  popoverPlacement?: "bottom start" | "bottom end";
 };
 
 export type NavbarLanguageOptionProps = {

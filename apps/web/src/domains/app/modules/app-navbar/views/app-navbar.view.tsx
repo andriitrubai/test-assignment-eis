@@ -41,7 +41,7 @@ export const AppNavbarView = ({ logo, directions, topLinks, icons }: AppNavbarVi
           {topLinks.map((link, index) => (
             <TopLinkView key={index} link={link} icons={icons} />
           ))}
-          <LanguageView placement="top-menu-bar" />
+          <LanguageView placement="top-menu-bar" popoverPlacement="bottom end" />
         </Navbar.TopBarGroup>
       </Navbar.TopBar>
       <Navbar.Bar>

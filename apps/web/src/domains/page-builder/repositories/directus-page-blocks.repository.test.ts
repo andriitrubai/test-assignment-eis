@@ -133,7 +133,7 @@ const servicesResponse: DirectusServicesCatalogResponse = {
         service_type: "finding_financing",
         target_group: "sme",
         icon: "Icon.Leaf",
-        translations: [{ short_description: "Käendus." }],
+        translations: [{ short_description: "Käendus.", key_info: null }],
       },
     },
   ],

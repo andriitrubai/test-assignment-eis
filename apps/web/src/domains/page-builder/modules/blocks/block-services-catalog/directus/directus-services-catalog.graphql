@@ -15,6 +15,7 @@ query ServicesCatalog($language: String!) {
       icon
       translations(filter: { languages_code: { code: { _eq: $language } } }, limit: 1) {
         short_description
+        key_info
       }
     }
   }

@@ -11,7 +11,7 @@ export const blockHeroWithNumbersViewStyles = {
     display: "flex",
     flexDirection: { base: "column", lg: "row" },
     justifyContent: "center",
-    alignItems: { base: "stretch", lg: "flex-start" },
+    alignItems: "stretch",
     gap: { base: "4", lg: "0" },
   }),
   card: css({
@@ -57,12 +57,15 @@ export const blockHeroWithNumbersViewStyles = {
     rowGap: "3",
   }),
   media: css({
+    display: { lg: "flex" },
+    flexDirection: { lg: "column" },
     flexShrink: "0",
     width: { base: "[100%]", lg: "[558px]" },
     bg: { base: "bg.main", lg: "ds.transparent" },
   }),
   image: css({
     position: "relative",
+    flexGrow: { lg: "1" },
     aspectRatio: "3-2",
     borderRadius: "lg",
     overflow: "clip",

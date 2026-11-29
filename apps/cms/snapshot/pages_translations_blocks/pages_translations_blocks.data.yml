@@ -215,12 +215,6 @@ data:
     item: "2"
     sort: 6
     collection: block_attachments
-  "37":
-    id: 37
-    pages_translations_id: 5
-    item: "7"
-    sort: 7
-    collection: block_cards_grid2
   "38":
     id: 38
     pages_translations_id: 6
@@ -485,12 +479,6 @@ data:
     item: "5"
     sort: 6
     collection: block_attachments
-  "82":
-    id: 82
-    pages_translations_id: 19
-    item: "15"
-    sort: 7
-    collection: block_cards_grid2
   "83":
     id: 83
     pages_translations_id: 19

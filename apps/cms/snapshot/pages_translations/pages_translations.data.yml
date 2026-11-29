@@ -7,7 +7,9 @@ data:
     title: Company in Estonia
     seo:
       title: Company in Estonia | EIS
-      meta_description: ""
+      meta_description: >-
+        We help companies grow, expand into foreign markets, and shape a better
+        living environment.
       focus_keyphrase: ""
       og_image: ""
       sitemap:
@@ -24,7 +26,9 @@ data:
     title: Ettevõte Eestis
     seo:
       title: Ettevõte Eestis | EIS
-      meta_description: ""
+      meta_description: >-
+        Aitame ettevõtetel areneda, laieneda välisturgudele ja kujundada
+        paremat elukeskkonda.
       focus_keyphrase: ""
       og_image: ""
       sitemap:
@@ -79,7 +83,19 @@ data:
     languages_code: et-EE
     slug: laenukaeendus
     title: Laenukäendus
-    seo: null
+    seo:
+      title: Laenukäendus
+      meta_description: >-
+        Laenukäendus ettevõtetele, kellel puuduvad piisavad tagatised või
+        tegutsemisajalugu.
+      focus_keyphrase: ""
+      og_image: ""
+      sitemap:
+        priority: "0.5"
+        change_frequency: weekly
+      no_index: false
+      no_follow: false
+      additional_fields: {}
   "6":
     id: 6
     pages_id: 5
@@ -88,7 +104,9 @@ data:
     title: Tark tellija
     seo:
       title: Tark tellija
-      meta_description: ""
+      meta_description: >-
+        Praktiline tööriistakast IT-lahenduste teadlikuks ja efektiivseks
+        tellimiseks.
       focus_keyphrase: ""
       og_image: ""
       sitemap:
@@ -103,28 +121,78 @@ data:
     languages_code: en-US
     slug: personal-data-processing
     title: Personal data processing
-    seo: null
+    seo:
+      title: Personal data processing - EIS
+      meta_description: >-
+        The Estonian Business and Innovation Agency complies with the
+        requirements and principles established by legislation and the
+        Foundation's privacy policy when processing personal data.
+      focus_keyphrase: ""
+      og_image: ""
+      sitemap:
+        priority: "0.5"
+        change_frequency: weekly
+      no_index: false
+      no_follow: false
+      additional_fields: {}
   "8":
     id: 8
     pages_id: 6
     languages_code: et-EE
     slug: isikuandmete-tootlemine
     title: Isikuandmete töötlemine
-    seo: null
+    seo:
+      title: Isikuandmete töötlemine - EIS
+      meta_description: >-
+        Ettevõtluse ja Innovatsiooni Sihtasutus järgib isikuandmete töötlemisel
+        õigusaktides ning asutuse andmekaitsetingimustes toodud nõudeid ja
+        põhimõtteid.
+      focus_keyphrase: ""
+      og_image: ""
+      sitemap:
+        priority: "0.5"
+        change_frequency: weekly
+      no_index: false
+      no_follow: false
+      additional_fields: {}
   "9":
     id: 9
     pages_id: 7
     languages_code: et-EE
     slug: kuepsiste-poliitika
     title: Küpsiste poliitika
-    seo: null
+    seo:
+      title: Küpsiste poliitika - EIS
+      meta_description: >-
+        Küpsis on väike tekstifail, mis salvestatakse Sinu arvutisse,
+        nutitelefoni või muusse seadmesse, millega meie veebilehte külastad.
+      focus_keyphrase: ""
+      og_image: ""
+      sitemap:
+        priority: "0.5"
+        change_frequency: weekly
+      no_index: false
+      no_follow: false
+      additional_fields: {}
   "10":
     id: 10
     pages_id: 7
     languages_code: en-US
     slug: cookie-policy
     title: Cookie Policy
-    seo: null
+    seo:
+      title: Cookie Policy - EIS
+      meta_description: >-
+        A cookie is a small text file stored on your computer, smartphone or
+        other device that you use to visit our website.
+      focus_keyphrase: ""
+      og_image: ""
+      sitemap:
+        priority: "0.5"
+        change_frequency: weekly
+      no_index: false
+      no_follow: false
+      additional_fields: {}
   "11":
     id: 11
     pages_id: 8
@@ -174,7 +242,9 @@ data:
     title: Contacts
     seo:
       title: Contacts - EIS
-      meta_description: ""
+      meta_description: >-
+        Questions related to services and customer support. 6279 700 (Mon–Fri
+        9:00–17:00), klienditeenindus@eis.ee.
       focus_keyphrase: ""
       og_image: ""
       sitemap:
@@ -191,7 +261,9 @@ data:
     title: Kontaktid
     seo:
       title: Kontaktid - EIS
-      meta_description: ""
+      meta_description: >-
+        Teenuste ja teenindusega seotud küsimused. 6279 700 (E-R 9.00–17.00),
+        klienditeenindus@eis.ee.
       focus_keyphrase: ""
       og_image: ""
       sitemap:

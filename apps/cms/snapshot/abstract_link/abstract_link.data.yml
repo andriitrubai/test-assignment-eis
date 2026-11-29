@@ -46,54 +46,54 @@ data:
     page: null
   "10":
     id: 10
-    type: page
-    raw_url: null
-    page: 1
+    type: raw_url
+    raw_url: https://e-estonia.com/
+    page: null
   "11":
     id: 11
-    type: page
-    raw_url: null
-    page: 1
+    type: raw_url
+    raw_url: https://www.e-resident.gov.ee/
+    page: null
   "12":
     id: 12
-    type: page
-    raw_url: null
-    page: 1
+    type: raw_url
+    raw_url: https://visitestonia.com/en
+    page: null
   "13":
     id: 13
-    type: page
-    raw_url: null
-    page: 1
+    type: raw_url
+    raw_url: https://workinestonia.com/
+    page: null
   "14":
     id: 14
-    type: page
-    raw_url: null
-    page: 1
+    type: raw_url
+    raw_url: https://tradewithestonia.com/
+    page: null
   "15":
     id: 15
-    type: page
-    raw_url: null
-    page: 1
+    type: raw_url
+    raw_url: https://e-estonia.com/
+    page: null
   "16":
     id: 16
-    type: page
-    raw_url: null
-    page: 1
+    type: raw_url
+    raw_url: https://www.e-resident.gov.ee/
+    page: null
   "17":
     id: 17
-    type: page
-    raw_url: null
-    page: 1
+    type: raw_url
+    raw_url: https://visitestonia.com
+    page: null
   "18":
     id: 18
-    type: page
-    raw_url: null
-    page: 1
+    type: raw_url
+    raw_url: https://workinestonia.com/
+    page: null
   "19":
     id: 19
-    type: page
-    raw_url: null
-    page: 1
+    type: raw_url
+    raw_url: https://tradewithestonia.com/
+    page: null
   "20":
     id: 20
     type: contact_us_popup
@@ -202,7 +202,7 @@ data:
   "41":
     id: 41
     type: email
-    raw_url: tiina.kalme@eis.ee
+    raw_url: jaak.tikko@eis.ee
     page: null
   "42":
     id: 42

@@ -161,12 +161,6 @@ data:
     item: "9"
     sort: 1
     collection: block_content_item_rich
-  "28":
-    id: 28
-    block_content_id: 9
-    item: "10"
-    sort: 2
-    collection: block_content_item_rich
   "29":
     id: 29
     block_content_id: 10
@@ -484,12 +478,6 @@ data:
     block_content_id: 29
     item: "28"
     sort: 1
-    collection: block_content_item_rich
-  "82":
-    id: 82
-    block_content_id: 29
-    item: "29"
-    sort: 2
     collection: block_content_item_rich
   "83":
     id: 83

@@ -1509,13 +1509,8 @@ data:
     content: >-
       <p>EISi poolt pakutavad teenused v&otilde;ivad sisaldada riigiabi, sh
       v&auml;hese t&auml;htsusega abi. T&auml;psem info on k&auml;ttesaadav
-      lehel &bdquo;Riigiabi ja v&auml;hese t&auml;htsusega abi&ldquo;.</p>
-  "10":
-    id: 10
-    content: >-
-      <p>Stub for link: <a href="https://eis.ee/teenused/laenukaendus-2/"
-      target="_blank" rel="noopener" data-fpl-component="primitive">Riigiabi ja
-      v&auml;hese t&auml;htsusega abi </a></p>
+      lehel &bdquo;<a href="https://eis.ee/meist/#row-7-13">Riigiabi ja
+      v&auml;hese t&auml;htsusega abi</a>&ldquo;.</p>
   "11":
     id: 11
     content: >-
@@ -1837,11 +1832,9 @@ data:
     id: 28
     content: >-
       <p>Services offered by EIS may include state aid, including de minimis
-      aid. More information is available on the “State aid and de minimis aid”
-      page.</p>
-  "29":
-    id: 29
-    content: <p>State aid and de minimis aid</p>
+      aid. More information is available on the “<a
+      href="https://eis.ee/en/about-the-organisation/">State aid and de minimis
+      aid</a>” page.</p>
   "30":
     id: 30
     content: >-

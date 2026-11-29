@@ -73,7 +73,8 @@
     "errors": {
       "required": "Täida see väli.",
       "tooLong": "Tekst on liiga pikk.",
-      "email": "Sisesta korrektne e-posti aadress."
+      "email": "Sisesta korrektne e-posti aadress.",
+      "phone": "Sisesta korrektne telefoninumber."
     }
   },
   "blockTabs": {

@@ -73,7 +73,8 @@
     "errors": {
       "required": "Fill in this field.",
       "tooLong": "The text is too long.",
-      "email": "Enter a valid e-mail address."
+      "email": "Enter a valid e-mail address.",
+      "phone": "Enter a valid phone number."
     }
   },
   "blockTabs": {

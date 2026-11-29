@@ -2,10 +2,6 @@
 
 import { createContext, useCallback, useContext } from "react";
 
-import { useRouter } from "@/infra/routing";
-
-import { toContentLinkHref } from "./content-link-href";
-
 import type { ReactNode } from "react";
 import type { ContentLink } from "./content-link.schema";
 
@@ -23,19 +19,11 @@ export const ContentLinkActionsProvider = ({ actions, children }: ContentLinkAct
 };
 
 export const useContentLinkPress = () => {
-  const router = useRouter();
   const actions = useContext(ContentLinkActionsContext);
 
   return useCallback(
-    (link: ContentLink | null): (() => void) | undefined => {
-      if (link?.type === "action") {
-        return actions[link.action];
-      }
-
-      const href = toContentLinkHref(link);
-
-      return href === null ? undefined : () => router.push(href);
-    },
-    [actions, router],
+    (link: ContentLink | null): (() => void) | undefined =>
+      link?.type === "action" ? actions[link.action] : undefined,
+    [actions],
   );
 };

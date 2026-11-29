@@ -7,8 +7,8 @@ type BlocksRendererViewProps = {
 export const BlocksRendererView = ({ blocks }: BlocksRendererViewProps) => {
   return (
     <>
-      {blocks.map(({ id, key, View, data }) => (
-        <View key={`${key}:${id}`} {...data} />
+      {blocks.map(({ id, key, View, data }, index) => (
+        <View key={`${key}:${id}`} {...data} sectionHeadingLevel={index === 0 ? 1 : 2} />
       ))}
     </>
   );

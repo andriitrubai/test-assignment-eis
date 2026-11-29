@@ -9,3 +9,4 @@ export * from "./services/app-settings.service.server";
 export * from "./handlers/directus-favicon.handler.server";
 export * from "./handlers/site-files.handler.server";
 export * from "./services/site-files.service.server";
+export * from "./services/site-seo.service.server";

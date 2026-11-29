@@ -70,9 +70,19 @@ export const Toggle: Story = {
     const canvas = within(canvasElement);
     const trigger = canvas.getByRole("button", { name: /Heading/ });
 
+    const verifyReferences = async () => {
+      const panelId = trigger.getAttribute("aria-controls");
+      const panel = panelId ? canvasElement.ownerDocument.getElementById(panelId) : null;
+
+      await expect(panel).not.toBeNull();
+      await expect(panel).toHaveAttribute("aria-labelledby", trigger.id);
+    };
+
     await expect(trigger).toHaveAttribute("aria-expanded", "false");
+    await verifyReferences();
     await userEvent.click(trigger);
     await expect(trigger).toHaveAttribute("aria-expanded", "true");
+    await verifyReferences();
     await expect(canvas.getByText(/Defence has always been/)).toBeVisible();
     await expect(canvas.getByRole("heading", { level: 3 })).toContainElement(trigger);
   },

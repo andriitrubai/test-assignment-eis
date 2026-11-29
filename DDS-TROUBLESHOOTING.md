@@ -313,13 +313,12 @@ CSS after adding a token with a new breakpoint.
 
 - `7- Device` references `font-weight.headline` 16 times, and the export does not contain that
   variable. Figma resolved it to `400` in every text style that uses it, so we defined
-  `fontWeights.headline` as `400`. Ask the designer before you change it.
+  `fontWeights.headline` as `400`. Open question: [Open design questions](#open-design-questions).
 - `height.h-4,5` uses a comma where every other key uses a dash. We read it as `4.5`.
 - `stroke-0` and `border-width.border-0` hold the same `0px`. Code has one token,
   `borderWidths.0`.
 - In `EIS (old)` and `E-residency`, `highlight-20` has alpha `0.4`, the same as
-  `highlight-40`. The other six themes use `0.2`. We copied the Figma values. Ask the designer
-  whether `0.4` is intended.
+  `highlight-40`. The other six themes use `0.2`. We copied the Figma values. Open question: [Open design questions](#open-design-questions).
 - The `Waterfall` theme takes its colors from the `brand.islands` group. No `waterfalls` group
   exists.
 - The Figma descriptions of `highlight-40`, `highlight-20` and `dark-focus-alpha` say
@@ -327,32 +326,60 @@ CSS after adding a token with a new breakpoint.
   says "thumbnail".
 - In the `Bold` mode, `Illustrations.accent` points to `brand.bays.narva` (`brand.bays.accent`)
   instead of a theme role. It stays the Bay accent under every brand theme. We copied the Figma
-  value. Ask the designer whether it should follow the theme.
+  value. Open question: [Open design questions](#open-design-questions).
 - `application-layout.page-page-padding-with-sidebar` and `-without-sidebar` repeat `page`.
   Code drops the duplicate: `spacing.application-layout.page-padding-with-sidebar`.
 - `Text-2xl.italic`, `Text-xl.italic` and `Text-xs.italic` have `fontStyle: normal`, so they
   render the same as `text.2xl`, `text.xl` and `text.xs`. The `lg`, `base` and `sm` italic
-  styles have `italic`. We copied the Figma values. Ask the designer whether the three styles
-  should be italic.
+  styles have `italic`. We copied the Figma values. Open question: [Open design questions](#open-design-questions).
 - Text styles store letter spacing in three forms: device tokens in px (`-0.5px`), `%`
   (`0%`, `0.5%`, `1%`) and a px float (`0.20000000298023224px` in `Text-sm.UPPERCASE`). CSS
   `letter-spacing` rejects `%`, so code converts it to `em` (`0.5%` → `0.005em`) and rounds the
-  float to `0.2px`. Ask the designer to pick one unit for letter spacing in Figma.
+  float to `0.2px`. Open question: [Open design questions](#open-design-questions).
 - `Heading.heading-max`, `heading-xxl`, `Display.display-max` and `display-md` store the literal
   weight `400`, while their device tokens point to `font-weight.headline`. Code uses the device
   token (`fontWeights.heading-max` and so on), which resolves to `400`.
 - `Display.display-sm` takes its font family from `display-md` and its weight from
   `font-weight.normal`. Code points `display-md` to Aino Headline, so the text style
-  `display.sm` uses `fonts.display-sm` (Aino) instead. That matches the `normal` weight. Ask the
-  designer whether `display-sm` should use Aino Headline.
+  `display.sm` uses `fonts.display-sm` (Aino) instead. That matches the `normal` weight. Open question: [Open design questions](#open-design-questions).
 - `Text-2xl.*` styles use `text.3xl` (24px / 34px), not `text.2xl` (22px / 32px). Every other
   `Text-<size>` style uses the `text.<size>` scale step of its own name. Only `heading-sm` on
   Mobile (`7- Device`) uses `text.2xl`. Code copies Figma: `text.2xl` takes `fontSizes.3xl`.
-  Ask the designer whether the style should use `text.2xl` or be renamed `Text-3xl`.
+  Open question: [Open design questions](#open-design-questions).
 - `Content-overflow.top` has spread `-16px`, its mirror `Content-overflow.bottom` has `16px`.
-  We copied the Figma values. Ask the designer whether `bottom` should be `-16px`.
+  We copied the Figma values. Open question: [Open design questions](#open-design-questions).
 - `Desktop wide • Preset : 1920px` defines one column of 1432px with no gutter and no margin.
   Taken literally, a 12-column layout would stack into one column from 1920px. We read the
   preset as the content width: `pageGrid` keeps 12 columns with the 32px gutter and caps the
-  width at 1432px. Between 1440px and 1919px the grid has no cap, as in Figma. Confirm the
-  reading with the designer.
+  width at 1432px. Between 1440px and 1919px the grid has no cap, as in Figma. Open question: [Open design questions](#open-design-questions).
+
+## Open design questions
+
+Values that were copied from Figma and need a designer decision. Until the designer answers,
+the code keeps the Figma value, listed here as a known limitation with its current behavior.
+
+| #   | Question                                                                                 | Current behavior                                     |
+| --- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------- |
+| 1   | `font-weight.headline` is missing from the export (16 references in `7- Device`).        | Defined as `400`.                                    |
+| 2   | `highlight-20` has alpha `0.4` in `EIS (old)` and `E-residency`.                         | `0.4`, same as `highlight-40`.                       |
+| 3   | `Illustrations.accent` in `Bold` mode points to `brand.bays.narva`.                      | Stays the Bay accent under every brand theme.        |
+| 4   | `Text-2xl.italic`, `Text-xl.italic` and `Text-xs.italic` have `fontStyle: normal`.       | Render like the non-italic styles.                   |
+| 5   | Letter spacing is stored as px, `%` and a px float.                                      | `%` converted to `em`, the float rounded to `0.2px`. |
+| 6   | `Display.display-sm` takes its font family from `display-md`.                            | Uses Aino Headline with weight `normal`.             |
+| 7   | `Text-2xl.*` uses `text.3xl` (24px / 34px), not `text.2xl` (22px / 32px).                | `text.2xl` takes `fontSizes.3xl`.                    |
+| 8   | `Content-overflow.bottom` has spread `16px`, its mirror `top` has `-16px`.               | `16px`.                                              |
+| 9   | `Desktop wide • Preset : 1920px` defines one 1432px column with no gutter and no margin. | 12 columns, 32px gutter, width capped at 1432px.     |
+
+## Pixel values in hero blocks
+
+The three hero blocks (`block-hero`, `block-hero-service`, `block-hero-with-numbers`) keep 21
+values in the `[…px]` form. They are the geometry of decorative illustrations and blurred shapes,
+copied from Figma: positions with fractional or negative offsets (`-179px`, `-165.71px`,
+`calc(50% - 180.5px)`), shape sizes (`240px × 147px`, `736px × 507px`, `1162px × 808px`) and the
+visual heights (`415.38px`, `588px`). None of them sits on the DDS size scale (a 4px step up to
+`96`), and a rounded token would shift the artwork against the Figma frame. The lead width
+`693px` and the pattern box `377px / 389px × 160px` follow the same rule.
+
+Four values were close to a token and now use it: the hero search field gap `11px` → `3` (12px),
+the numbers topics minimum height `114px` → `28` (112px) and the secondary boulder `96px × 58px`
+→ `24 × 14` (96px × 56px).

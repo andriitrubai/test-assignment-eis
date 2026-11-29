@@ -25,16 +25,11 @@ export const AppNavbarView = ({ logo, directions, topLinks, icons }: AppNavbarVi
   return (
     <Navbar.Root value={panel} onValueChange={setPanel}>
       <Navbar.TopBar>
-        <Navbar.TopBarGroup aria-label={t("directions")}>
+        <Navbar.TopBarGroup role="group" aria-label={t("directions")}>
           {directions.map(({ id, label }) => (
-            <Navbar.MenuLink
-              key={id}
-              placement="top-menu-bar"
-              selected={id === directionId}
-              onPress={() => selectDirection(id)}
-            >
+            <Navbar.TopBarToggle key={id} isSelected={id === directionId} onChange={() => selectDirection(id)}>
               {label}
-            </Navbar.MenuLink>
+            </Navbar.TopBarToggle>
           ))}
         </Navbar.TopBarGroup>
         <Navbar.TopBarGroup>

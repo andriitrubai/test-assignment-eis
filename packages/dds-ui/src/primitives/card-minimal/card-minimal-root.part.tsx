@@ -22,17 +22,11 @@ export const CardMinimalRoot = createComponent<CardMinimalProps>()({
       <>
         <CardActionCue className={styles.cue} isHovered={isHovered} icon={<Icon.LinkExternal size="20" />} />
         <div className={styles.text}>
-          <Typography.Heading
-            component={headlineLevel}
-            size="sm"
-            color="main"
-            lineClamp="3"
-            className={styles.headline}
-          >
+          <Typography.Heading component={headlineLevel} size="sm" color="main" className={styles.headline}>
             {headline}
           </Typography.Heading>
           {description && (
-            <Typography.Text size="base" color="muted" lineClamp="3" className={styles.description}>
+            <Typography.Text size="base" color="muted" className={styles.description}>
               {description}
             </Typography.Text>
           )}

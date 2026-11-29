@@ -10,9 +10,10 @@ export const button = defineSlotRecipe({
       display: "inline-flex",
       alignItems: "center",
       justifyContent: "center",
-      flexShrink: "0",
+      flexShrink: "1",
       gap: "0",
       maxWidth: "container.md",
+      whiteSpace: "normal",
       borderRadius: "full",
       cursor: "pointer",
       userSelect: "none",
@@ -32,6 +33,7 @@ export const button = defineSlotRecipe({
     },
     label: {
       minWidth: "0",
+      textAlign: "center",
     },
     icon: {
       display: "inline-flex",
@@ -83,32 +85,32 @@ export const button = defineSlotRecipe({
     },
     size: {
       xs: {
-        root: { height: "7", paddingInline: "1.5" },
+        root: { minHeight: "7", paddingBlock: "1", paddingInline: "1.5" },
         label: { paddingInline: "1" },
         icon: { boxSize: "4", "& > svg": { boxSize: "4" } },
         spinner: { boxSize: "4" },
       },
       sm: {
-        root: { height: "9", paddingInline: "3.5" },
+        root: { minHeight: "9", paddingBlock: "1", paddingInline: "3.5" },
         label: { paddingInline: "1.5" },
         icon: { boxSize: "5", "& > svg": { boxSize: "5" } },
         spinner: { boxSize: "4" },
       },
       md: {
-        root: { height: "11", paddingInline: "4" },
+        root: { minHeight: "11", paddingBlock: "1", paddingInline: "4" },
         label: { paddingInline: "1.5" },
         icon: { boxSize: "5", "& > svg": { boxSize: "5" } },
         spinner: { boxSize: "5" },
       },
       lg: {
-        root: { height: "16", paddingInline: "8" },
+        root: { minHeight: "16", paddingBlock: "1", paddingInline: "8" },
         label: { paddingInline: "2.5" },
         icon: { boxSize: "6", "& > svg": { boxSize: "6" } },
         spinner: { boxSize: "6" },
       },
     },
     iconOnly: {
-      true: {},
+      true: { root: { flexShrink: "0" } },
       false: {},
     },
     tone: {

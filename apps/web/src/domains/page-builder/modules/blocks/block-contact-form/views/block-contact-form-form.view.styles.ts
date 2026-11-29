@@ -7,5 +7,6 @@ export const blockContactFormFormViewStyles = {
   submit: css({ alignSelf: "stretch", maxWidth: "none" }),
   message: css({ paddingTop: "4" }),
   srOnly: css({ srOnly: true }),
+  trap: css({ srOnly: true }),
   error: css({ paddingTop: "4", color: "error.main" }),
 };

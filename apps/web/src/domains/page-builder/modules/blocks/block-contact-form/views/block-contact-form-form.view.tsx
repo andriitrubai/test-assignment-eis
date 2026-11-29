@@ -5,7 +5,7 @@ import { useTranslations } from "next-intl";
 import { Icon } from "@eis/dds-assets";
 import { Button, Input, Textarea, Typography } from "@eis/dds-ui";
 
-import { useContactFormViewModel } from "../view-models/use-contact-form.vm";
+import { contactFormTrapField, useContactFormViewModel } from "../view-models/use-contact-form.vm";
 import { blockContactFormFormViewStyles as styles } from "./block-contact-form-form.view.styles";
 
 import type { ContactRequestField } from "../lib/contact-request";
@@ -43,6 +43,12 @@ export const BlockContactFormFormView = () => {
           placeholder={t("companyName")}
         />
         <Textarea {...field("message")} label={t("message")} placeholder={t("message")} />
+        <div aria-hidden="true" className={styles.trap}>
+          <label>
+            Website
+            <input type="text" name={contactFormTrapField} tabIndex={-1} autoComplete="off" defaultValue="" />
+          </label>
+        </div>
       </div>
       <div className={styles.actions}>
         <Button type="submit" className={styles.submit} iconRight={<Icon.ArrowDown />} isPending={status === "pending"}>

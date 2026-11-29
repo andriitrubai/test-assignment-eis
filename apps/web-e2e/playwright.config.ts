@@ -2,6 +2,8 @@ import { workspaceRoot } from "@nx/devkit";
 import { nxE2EPreset } from "@nx/playwright/preset";
 import { defineConfig, devices } from "@playwright/test";
 
+const desktopOnlySpecs = ["**/app.spec.ts", "**/keyboard.spec.ts", "**/search.spec.ts"];
+
 const baseURL = process.env["BASE_URL"] ?? "http://localhost:3000";
 
 export default defineConfig({
@@ -18,5 +20,15 @@ export default defineConfig({
     timeout: 600_000,
     gracefulShutdown: { signal: "SIGINT", timeout: 60_000 },
   },
-  projects: [{ name: "chromium", use: { ...devices["Desktop Chrome"] } }],
+  projects: [
+    {
+      name: "desktop",
+      use: { ...devices["Desktop Chrome"], viewport: { width: 1440, height: 900 } },
+    },
+    {
+      name: "mobile",
+      use: { ...devices["Pixel 7"], viewport: { width: 375, height: 812 } },
+      testIgnore: desktopOnlySpecs,
+    },
+  ],
 });

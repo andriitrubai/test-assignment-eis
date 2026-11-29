@@ -31,7 +31,7 @@ export const navbarSearch = defineSlotRecipe({
       flex: "1",
       minWidth: "0",
       borderRadius: "sm",
-      "&:has(input:focus-visible)": {
+      "&:has(input[data-focus-visible])": {
         outlineStyle: "solid",
         outlineWidth: "2",
         outlineColor: "accessibility.focus-ring",

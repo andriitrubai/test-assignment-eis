@@ -356,3 +356,17 @@ CSS after adding a token with a new breakpoint.
   preset as the content width: `pageGrid` keeps 12 columns with the 32px gutter and caps the
   width at 1432px. Between 1440px and 1919px the grid has no cap, as in Figma. Confirm the
   reading with the designer.
+
+## Pixel values in hero blocks
+
+The three hero blocks (`block-hero`, `block-hero-service`, `block-hero-with-numbers`) keep 21
+values in the `[…px]` form. They are the geometry of decorative illustrations and blurred shapes,
+copied from Figma: positions with fractional or negative offsets (`-179px`, `-165.71px`,
+`calc(50% - 180.5px)`), shape sizes (`240px × 147px`, `736px × 507px`, `1162px × 808px`) and the
+visual heights (`415.38px`, `588px`). None of them sits on the DDS size scale (a 4px step up to
+`96`), and a rounded token would shift the artwork against the Figma frame. The lead width
+`693px` and the pattern box `377px / 389px × 160px` follow the same rule.
+
+Four values were close to a token and now use it: the hero search field gap `11px` → `3` (12px),
+the numbers topics minimum height `114px` → `28` (112px) and the secondary boulder `96px × 58px`
+→ `24 × 14` (96px × 56px).

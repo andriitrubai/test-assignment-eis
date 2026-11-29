@@ -10,7 +10,7 @@
   "scripts": {
     "lint": "nx run-many -t lint",
     "typecheck": "nx run-many -t typecheck",
-    "test": "nx run-many -t test",
+    "test": "nx run-many -t test --parallel=2",
     "e2e": "nx run-many -t e2e",
     "format": "prettier . --write",
     "format:check": "prettier . --check",

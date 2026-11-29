@@ -274,6 +274,24 @@ inserts, updates, and deletes those rows to match the snapshot.
 Later, if the same queries are repeated often or the index outgrows Postgres, cache repeated queries for
 a short time or move the index to an external search engine.
 
+#### Revalidation
+
+When page content or the site settings change, the CMS posts to `${WEB_PUBLIC_URL}/api/revalidate`.
+The website then calls `revalidatePath` for the affected routes. Public pages also set
+`revalidate = 60`, so a page refreshes on its own within a minute.
+
+`revalidatePath` clears the cache of the Next.js process that handled the request. The CMS calls one
+site URL. With more than one web replica, only the replica that received the call drops its cache.
+The others keep the previous page until their own 60-second revalidation runs. This stack runs a
+single web instance, so that is enough here.
+
+##### Solution for more than one web replica
+
+Store the page cache in Redis through Next.js `cacheHandler`, and set `cacheMaxMemorySize` to `0` so
+a replica does not keep a private copy. `revalidatePath` then records the invalidation in Redis.
+Every replica reads that store on the next request and rebuilds the page. The CMS keeps posting once
+to `WEB_PUBLIC_URL`. The 60-second `revalidate` remains the fallback when Redis cannot be reached.
+
 #### Public access and preview
 
 The public policy can read the website content collections. Those

@@ -17,6 +17,10 @@ export const serverEnv = {
     return ssrEnv.directusUrl;
   },
 
+  get turnstileSiteKey(): string | undefined {
+    return envReader.optional(process.env.TURNSTILE_SITE_KEY);
+  },
+
   get revalidateSecret(): string {
     return envReader.required(process.env.REVALIDATE_SECRET, "REVALIDATE_SECRET");
   },

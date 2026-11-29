@@ -72,6 +72,7 @@
     "submit": "Saada päring",
     "success": "Täname! Sinu päring on saadetud.",
     "failure": "Päringu saatmine ebaõnnestus. Proovi hiljem uuesti.",
+    "captchaFailure": "Kontroll ebaõnnestus. Proovi uuesti.",
     "errorCount": "{count, plural, one {Vormis on # viga.} other {Vormis on # viga.}}",
     "errors": {
       "required": "Täida see väli.",

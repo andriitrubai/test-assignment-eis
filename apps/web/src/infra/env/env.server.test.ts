@@ -50,4 +50,12 @@ describe("serverEnv", () => {
 
     expect(() => serverEnv.revalidateSecret).toThrow("REVALIDATE_SECRET is required but not set");
   });
+
+  it("reads the optional Turnstile site key", () => {
+    vi.stubEnv("TURNSTILE_SITE_KEY", "");
+    expect(serverEnv.turnstileSiteKey).toBeUndefined();
+
+    vi.stubEnv("TURNSTILE_SITE_KEY", "site-key");
+    expect(serverEnv.turnstileSiteKey).toBe("site-key");
+  });
 });

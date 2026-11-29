@@ -59,16 +59,38 @@ export const parseContactRequest = (
   return { request: null, errors };
 };
 
-export const sendContactRequest = async (request: ContactRequest, trap: ContactRequestTrap): Promise<boolean> => {
+export type ContactRequestResult = "success" | "captcha" | "failure";
+
+export const captchaErrorCode = "CAPTCHA_VALIDATION_ERROR";
+
+const isCaptchaError = async (response: Response): Promise<boolean> => {
+  if (response.status !== 400) return false;
+
+  try {
+    const body = (await response.json()) as { errors?: { extensions?: { code?: unknown } }[] };
+
+    return body.errors?.some((error) => error.extensions?.code === captchaErrorCode) === true;
+  } catch {
+    return false;
+  }
+};
+
+export const sendContactRequest = async (
+  request: ContactRequest,
+  trap: ContactRequestTrap,
+  turnstileToken: string | null = null,
+): Promise<ContactRequestResult> => {
   try {
     const response = await fetch(contactRequestPath, {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ ...request, ...trap }),
+      body: JSON.stringify({ ...request, ...trap, ...(turnstileToken ? { turnstile_token: turnstileToken } : {}) }),
     });
 
-    return response.ok;
+    if (response.ok) return "success";
+
+    return (await isCaptchaError(response)) ? "captcha" : "failure";
   } catch {
-    return false;
+    return "failure";
   }
 };

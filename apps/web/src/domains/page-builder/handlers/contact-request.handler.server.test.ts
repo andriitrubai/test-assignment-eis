@@ -207,4 +207,32 @@ describe("forwardContactRequest", () => {
     expect(Number(limited.headers.get("retry-after"))).toBeGreaterThan(0);
     expect((await send("198.51.100.2")).status).toBe(201);
   });
+
+  it("forwards a trimmed Turnstile token and passes a captcha error through", async () => {
+    const captcha =
+      '{"errors":[{"message":"The challenge was not accepted","extensions":{"code":"CAPTCHA_VALIDATION_ERROR"}}]}';
+    const fetchMock = vi.fn<typeof fetch>(() => Promise.resolve(new Response(captcha, { status: 400 })));
+    vi.stubGlobal("fetch", fetchMock);
+
+    const response = await forwardContactRequest(
+      toRequest(JSON.stringify({ ...submitted, turnstile_token: " token-1 " })),
+    );
+
+    expect(JSON.parse(String(fetchMock.mock.calls[0]?.[1]?.body))).toEqual({
+      ...valid,
+      name: "Mari Maasikas",
+      turnstile_token: "token-1",
+    });
+    expect(response.status).toBe(400);
+    expect(await response.text()).toBe(captcha);
+  });
+
+  it("does not send an empty Turnstile token", async () => {
+    const fetchMock = vi.fn<typeof fetch>(() => Promise.resolve(new Response("{}", { status: 201 })));
+    vi.stubGlobal("fetch", fetchMock);
+
+    await forwardContactRequest(toRequest(JSON.stringify({ ...submitted, turnstile_token: " " })));
+
+    expect(JSON.parse(String(fetchMock.mock.calls[0]?.[1]?.body))).not.toHaveProperty("turnstile_token");
+  });
 });

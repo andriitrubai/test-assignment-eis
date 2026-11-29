@@ -12,11 +12,12 @@ describe("buildContentSecurityPolicy", () => {
     expect(buildContentSecurityPolicy(production)).toBe(
       [
         "default-src 'self'",
-        "script-src 'self' 'unsafe-inline'",
+        "script-src 'self' 'unsafe-inline' https://challenges.cloudflare.com",
         "style-src 'self' 'unsafe-inline'",
         "img-src 'self' data: blob:",
         "font-src 'self'",
         "connect-src 'self'",
+        "frame-src 'self' https://challenges.cloudflare.com",
         "object-src 'none'",
         "base-uri 'self'",
         "form-action 'self'",
@@ -28,7 +29,7 @@ describe("buildContentSecurityPolicy", () => {
 
   it("allows eval only in development", () => {
     expect(buildContentSecurityPolicy({ ...production, development: true })).toContain(
-      "script-src 'self' 'unsafe-inline' 'unsafe-eval'",
+      "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://challenges.cloudflare.com",
     );
     expect(buildContentSecurityPolicy(production)).not.toContain("'unsafe-eval'");
   });

@@ -8,5 +8,6 @@ export const blockContactFormFormViewStyles = {
   message: css({ paddingTop: "4" }),
   srOnly: css({ srOnly: true }),
   trap: css({ srOnly: true }),
+  captcha: css({ minHeight: "[65px]" }),
   error: css({ paddingTop: "4", color: "error.main" }),
 };

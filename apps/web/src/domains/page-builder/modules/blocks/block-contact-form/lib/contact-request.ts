@@ -10,13 +10,14 @@ export const contactRequestSchema = z.strictObject({
   phone: text(255).regex(phonePattern),
   company_name: text(255),
   message: text(5000),
+  consent: z.literal(true),
 });
 
 export type ContactRequest = z.infer<typeof contactRequestSchema>;
 
 export type ContactRequestField = keyof ContactRequest;
 
-export type ContactRequestError = "required" | "tooLong" | "email" | "phone";
+export type ContactRequestError = "required" | "tooLong" | "email" | "phone" | "consent";
 
 export type ContactRequestErrors = Partial<Record<ContactRequestField, ContactRequestError>>;
 
@@ -30,6 +31,7 @@ export type ContactRequestTrap = {
 };
 
 const toContactRequestError = (field: ContactRequestField, issue: z.core.$ZodIssue): ContactRequestError => {
+  if (field === "consent") return "consent";
   if (issue.code === "too_big") return "tooLong";
   if (issue.code === "invalid_format") return field === "phone" ? "phone" : "email";
   return "required";

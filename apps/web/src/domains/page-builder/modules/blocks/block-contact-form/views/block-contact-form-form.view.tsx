@@ -3,7 +3,7 @@
 import { useTranslations } from "next-intl";
 
 import { Icon } from "@eis/dds-assets";
-import { Button, Input, Textarea, Typography } from "@eis/dds-ui";
+import { Button, Checkbox, Input, Link, Textarea, Typography } from "@eis/dds-ui";
 
 import { contactFormTrapField, useContactFormViewModel } from "../view-models/use-contact-form.vm";
 import { blockContactFormFormViewStyles as styles } from "./block-contact-form-form.view.styles";
@@ -40,6 +40,17 @@ export const BlockContactFormFormView = () => {
           placeholder={t("companyName")}
         />
         <Textarea {...field("message")} label={t("message")} placeholder={t("message")} />
+        <Checkbox
+          {...field("consent")}
+          value="true"
+          description={
+            <Link size="sm" href={t("consentLinkHref")}>
+              {t("consentLinkLabel")}
+            </Link>
+          }
+        >
+          {t("consent")}
+        </Checkbox>
         <div aria-hidden="true" className={styles.trap}>
           <label>
             Website

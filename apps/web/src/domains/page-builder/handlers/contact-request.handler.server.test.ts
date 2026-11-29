@@ -13,6 +13,7 @@ const valid = {
   phone: "+372 5555 5555",
   company_name: "Maasikas OÜ",
   message: "Soovin infot.",
+  consent: true,
 };
 
 const trap = { website: "", elapsed_ms: 5_000 };
@@ -53,13 +54,31 @@ describe("forwardContactRequest", () => {
     expect(await response.json()).toEqual({});
   });
 
-  it("does not forward request headers", async () => {
+  it("forwards only the client address and the user agent, not other request headers", async () => {
     const fetchMock = vi.fn<typeof fetch>(() => Promise.resolve(new Response("{}", { status: 200 })));
     vi.stubGlobal("fetch", fetchMock);
 
     await forwardContactRequest(
-      toRequest(JSON.stringify(submitted), { cookie: "session=1", authorization: "Bearer x" }),
+      toRequest(JSON.stringify(submitted), {
+        cookie: "session=1",
+        authorization: "Bearer x",
+        "x-forwarded-for": "203.0.113.9, 198.51.100.7",
+        "user-agent": "Browser/1.0",
+      }),
     );
+
+    expect(fetchMock.mock.calls[0]?.[1]?.headers).toEqual({
+      "content-type": "application/json",
+      "x-forwarded-for": "198.51.100.7",
+      "user-agent": "Browser/1.0",
+    });
+  });
+
+  it("does not send an address when the client is unknown", async () => {
+    const fetchMock = vi.fn<typeof fetch>(() => Promise.resolve(new Response("{}", { status: 200 })));
+    vi.stubGlobal("fetch", fetchMock);
+
+    await forwardContactRequest(toRequest(JSON.stringify(submitted)));
 
     expect(fetchMock.mock.calls[0]?.[1]?.headers).toEqual({ "content-type": "application/json" });
   });
@@ -69,6 +88,8 @@ describe("forwardContactRequest", () => {
     ["a missing field", JSON.stringify({ ...submitted, message: undefined })],
     ["an unknown field", JSON.stringify({ ...submitted, extra: "x" })],
     ["a wrong e-mail", JSON.stringify({ ...submitted, email: "mari" })],
+    ["no consent", JSON.stringify({ ...submitted, consent: false })],
+    ["a missing consent", JSON.stringify({ ...submitted, consent: undefined })],
   ])("answers 400 without calling the backend for %s", async (_, body) => {
     const fetchMock = vi.fn<typeof fetch>();
     vi.stubGlobal("fetch", fetchMock);

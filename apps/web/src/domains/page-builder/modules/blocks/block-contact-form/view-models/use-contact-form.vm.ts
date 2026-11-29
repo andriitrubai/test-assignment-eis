@@ -14,10 +14,9 @@ export type ContactFormStatus = "idle" | "invalid" | "pending" | "success" | "er
 const readValues = (form: HTMLFormElement): Record<ContactRequestField, unknown> => {
   const data = new FormData(form);
 
-  return Object.fromEntries(contactRequestFields.map((field) => [field, data.get(field) ?? ""])) as Record<
-    ContactRequestField,
-    unknown
-  >;
+  return Object.fromEntries(
+    contactRequestFields.map((field) => [field, field === "consent" ? data.has(field) : (data.get(field) ?? "")]),
+  ) as Record<ContactRequestField, unknown>;
 };
 
 const readTrap = (form: HTMLFormElement, startedAt: number) => {

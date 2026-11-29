@@ -8,6 +8,7 @@ const valid = {
   phone: "+372 5555 5555",
   company_name: "Maasikas OÜ",
   message: "Soovin infot digitaliseerimise toetuse kohta.",
+  consent: true as const,
 };
 
 afterEach(() => {
@@ -23,9 +24,18 @@ describe("parseContactRequest", () => {
   });
 
   it("marks every empty field as required", () => {
-    expect(parseContactRequest({ name: " ", email: "", phone: "", company_name: "", message: "" })).toEqual({
+    expect(
+      parseContactRequest({ name: " ", email: "", phone: "", company_name: "", message: "", consent: false }),
+    ).toEqual({
       request: null,
-      errors: { name: "required", email: "required", phone: "required", company_name: "required", message: "required" },
+      errors: {
+        name: "required",
+        email: "required",
+        phone: "required",
+        company_name: "required",
+        message: "required",
+        consent: "consent",
+      },
     });
   });
 

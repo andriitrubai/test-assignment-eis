@@ -258,6 +258,21 @@ export const LanguageSelectorSelection: LanguageSelectorStory = {
   },
 };
 
+export const LanguageSelectorTriggerLabel: LanguageSelectorStory = {
+  args: { "aria-label": "Language", defaultValue: "en", triggerLabel: "Language: English, EN" },
+  render: (args) => (
+    <div style={{ display: "flex", gap: 24 }}>
+      {LanguageSelector.render?.(args, {} as never)}
+      {LanguageSelector.render?.({ ...args, trigger: "button" }, {} as never)}
+    </div>
+  ),
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+
+    await expect(canvas.getAllByRole("button", { name: "Language: English, EN" })).toHaveLength(2);
+  },
+};
+
 type LanguageOptionStory = StoryObj<typeof Navbar.LanguageOption>;
 
 export const LanguageOption: LanguageOptionStory = {

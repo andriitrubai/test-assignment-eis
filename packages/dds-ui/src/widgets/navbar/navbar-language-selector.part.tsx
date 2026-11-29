@@ -1,5 +1,6 @@
 "use client";
 
+import { useId } from "react";
 import {
   Button as AriaButton,
   ListBox as AriaListBox,
@@ -32,6 +33,7 @@ export const NavbarLanguageSelector = createComponent<NavbarLanguageSelectorProp
       trigger: triggerType = "menu-item",
       placement,
       popoverPlacement = "bottom start",
+      triggerLabel,
       className,
       children,
       ...props
@@ -44,6 +46,8 @@ export const NavbarLanguageSelector = createComponent<NavbarLanguageSelectorProp
     });
     const styles = navbarLanguageSelector();
     const trigger = navbarMenuItem({ placement });
+    const triggerLabelId = useId();
+    const labelledBy = triggerLabel ? triggerLabelId : undefined;
 
     return (
       <Component
@@ -55,12 +59,17 @@ export const NavbarLanguageSelector = createComponent<NavbarLanguageSelectorProp
         className={composeRenderProps(className, (current) => cx(styles.root, current))}
         {...props}
       >
+        {triggerLabel && (
+          <span id={triggerLabelId} hidden>
+            {triggerLabel}
+          </span>
+        )}
         {triggerType === "button" ? (
-          <Button variant="tertiary" iconRight={<Icon.ChevronDown />}>
+          <Button variant="tertiary" iconRight={<Icon.ChevronDown />} aria-labelledby={labelledBy}>
             <AriaSelectValue>{() => value.toUpperCase()}</AriaSelectValue>
           </Button>
         ) : (
-          <AriaButton className={cx(trigger.root, styles.trigger)}>
+          <AriaButton className={cx(trigger.root, styles.trigger)} aria-labelledby={labelledBy}>
             <AriaSelectValue className={trigger.label}>
               {() => (
                 <Typography.Text component="span" size="sm">

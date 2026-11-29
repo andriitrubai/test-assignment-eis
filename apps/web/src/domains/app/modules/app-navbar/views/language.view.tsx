@@ -27,6 +27,7 @@ export const LanguageView = ({ placement, popoverPlacement, trigger }: LanguageV
   return (
     <Navbar.LanguageSelector
       aria-label={t("language")}
+      triggerLabel={t("languageCurrent", { language: toLanguageName(locale), code: locale.toUpperCase() })}
       placement={placement}
       popoverPlacement={popoverPlacement}
       trigger={trigger}

@@ -888,6 +888,23 @@ export interface PagesTranslationsEntity {
   title: string | null;
 }
 
+export interface PageSearchEntity {
+  body: string | null;
+  description: string | null;
+  id: number;
+  language: string;
+  page: number | PagesEntity | null;
+  page_type: string | null;
+  title: string | null;
+}
+
+export interface PopularSearchesEntity {
+  id: number;
+  language: string;
+  query: string;
+  sort: number | null;
+}
+
 export interface PagesTranslationsBlocksEntity {
   collection: string | null;
   id: number;
@@ -1103,9 +1120,11 @@ export type Schema = {
   navigation_item_level2: NavigationItemLevel2Entity;
   navigation_item_level3: NavigationItemLevel3Entity;
   navigation_item_level3_labeled_link: NavigationItemLevel3LabeledLinkEntity;
+  page_search: PageSearchEntity;
   pages: PagesEntity;
   pages_translations: PagesTranslationsEntity;
   pages_translations_blocks: PagesTranslationsBlocksEntity;
+  popular_searches: PopularSearchesEntity;
   revalidation_log: RevalidationLogEntity;
   service_details: ServiceDetailsEntity;
   service_details_translations: ServiceDetailsTranslationsEntity;

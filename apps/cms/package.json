@@ -22,6 +22,7 @@
               "@eis/hook-constraints",
               "@eis/hook-revalidate",
               "@eis/bundle-contact",
+              "@eis/bundle-search",
               "@eis/inline-form-interface"
             ],
             "target": "build"

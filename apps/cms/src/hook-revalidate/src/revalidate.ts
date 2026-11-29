@@ -1,9 +1,14 @@
 import type { ApiExtensionContext, RegisterFunctions } from "@directus/extensions";
 import type { SchemaOverview } from "@directus/types";
 
-import { itemsServiceFactory, type PlainFields, type RevalidationLogEntity } from "@eis/cms-common";
+import {
+  findAffectedPages,
+  itemsServiceFactory,
+  type PageEffect,
+  type PlainFields,
+  type RevalidationLogEntity,
+} from "@eis/cms-common";
 
-import { findAffectedPages, type PageEffect } from "./find-pages";
 import { descendantIds, toPageParents } from "./page-descendants";
 
 const retentionMs = 24 * 60 * 60 * 1000;

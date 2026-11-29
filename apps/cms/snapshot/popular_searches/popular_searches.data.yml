@@ -1,0 +1,31 @@
+data:
+  "1":
+    id: 1
+    language: et
+    query: Laenukäendus
+    sort: 1
+  "2":
+    id: 2
+    language: et
+    query: Tark tellija
+    sort: 2
+  "3":
+    id: 3
+    language: et
+    query: Digitaliseerimine
+    sort: 3
+  "4":
+    id: 4
+    language: en
+    query: Loan guarantee
+    sort: 1
+  "5":
+    id: 5
+    language: en
+    query: Export
+    sort: 2
+  "6":
+    id: 6
+    language: en
+    query: Digitalisation
+    sort: 3

@@ -1,0 +1,29 @@
+collection:
+  collection: popular_searches
+  meta:
+    accountability: all
+    archive_app_filter: true
+    archive_field: null
+    archive_value: null
+    collapse: open
+    collection: popular_searches
+    color: null
+    display_template: "{{language}} {{query}}"
+    group: null
+    hidden: false
+    icon: star
+    item_duplication_fields: null
+    note: Suggested queries shown for a site language. language is et or en.
+    preview_url: null
+    singleton: false
+    sort: 22
+    sort_field: sort
+    translations:
+      - language: en-US
+        plural: Popular searches
+        singular: Popular search
+        translation: Popular search
+    unarchive_value: null
+    versioning: false
+  schema:
+    name: popular_searches

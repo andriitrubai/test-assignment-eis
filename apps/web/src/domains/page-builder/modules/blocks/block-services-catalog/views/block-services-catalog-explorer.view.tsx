@@ -20,7 +20,9 @@ import { useServicesCatalogViewModel } from "../view-models/use-services-catalog
 import { BlockServicesCatalogFiltersView } from "./block-services-catalog-filters.view";
 import { BlockServicesCatalogSheetView } from "./block-services-catalog-sheet.view";
 import { blockServicesCatalogViewStyles as styles } from "./block-services-catalog.view.styles";
+import { toHeadingTag } from "../../../../lib/heading-level";
 
+import type { BlockHeadingLevel } from "../../../../models/block-definition.model";
 import type { BlockServicesCatalogServiceData } from "../block-services-catalog.schema";
 import type { ReactNode } from "react";
 
@@ -28,12 +30,14 @@ export type BlockServicesCatalogExplorerViewProps = {
   services: readonly BlockServicesCatalogServiceData[];
   icons: Readonly<Record<string, ReactNode>>;
   searchParams: Parameters<typeof useServicesCatalogViewModel>[1];
+  sectionHeadingLevel?: BlockHeadingLevel;
 };
 
 export const BlockServicesCatalogExplorerView = ({
   services,
   icons,
   searchParams,
+  sectionHeadingLevel = 2,
 }: BlockServicesCatalogExplorerViewProps) => {
   const t = useTranslations("pageBuilder.blockServicesCatalog");
   const vm = useServicesCatalogViewModel(services, searchParams);
@@ -65,7 +69,7 @@ export const BlockServicesCatalogExplorerView = ({
       <aside className={styles.sidebar} aria-label={t("filtersTitle")} data-testid="catalog-filters">
         <div className={styles.sidebarHeader}>
           <div className={styles.sidebarTitleRow}>
-            <Typography.Heading component="h3" size="md" color="main">
+            <Typography.Heading component={toHeadingTag(3, sectionHeadingLevel)} size="md" color="main">
               {t("filtersTitle")}
             </Typography.Heading>
             <Link isDisabled={!vm.hasFilters} onPress={vm.clearFilters}>

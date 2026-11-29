@@ -4,7 +4,13 @@ import type * as z from "zod";
 
 export type BlockSchema = z.ZodType<object>;
 
-export type BlockView<TData> = (data: TData) => ReactNode;
+export type BlockHeadingLevel = 1 | 2;
+
+export type BlockViewProps = {
+  sectionHeadingLevel?: BlockHeadingLevel;
+};
+
+export type BlockView<TData> = (data: TData & BlockViewProps) => ReactNode;
 
 export type BlockDefinition<TKey extends BlockKey = BlockKey, TSchema extends BlockSchema = BlockSchema> = {
   key: TKey;

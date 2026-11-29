@@ -4,16 +4,23 @@ import { ContentAsset, RichContent } from "@/infra/content/index.server";
 
 import { BlockCtaButtonsView } from "./block-cta-buttons.view";
 import { blockCtaViewStyles as styles } from "./block-cta.view.styles";
+import { defaultBlockHeadingLevel, toHeadingTag } from "../../../../lib/heading-level";
 
 import type { BlockCtaData } from "../block-cta.schema";
+import type { BlockViewProps } from "../../../../models/block-definition.model";
 
-export const BlockCtaView = ({ title, content, buttons }: BlockCtaData) => {
+export const BlockCtaView = ({
+  title,
+  content,
+  buttons,
+  sectionHeadingLevel = defaultBlockHeadingLevel,
+}: BlockCtaData & BlockViewProps) => {
   return (
     <Section paddingY="md">
       <Container width="extended">
         <div className={styles.card} data-color-mode="bold">
           <div className={styles.heading}>
-            <Typography.Heading component="h2" size="xxl" className={styles.title}>
+            <Typography.Heading component={toHeadingTag(2, sectionHeadingLevel)} size="xxl" className={styles.title}>
               {title}
             </Typography.Heading>
           </div>

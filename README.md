@@ -217,12 +217,56 @@ Static build of the composed Storybook into `apps/storybook/dist`:
 pnpm storybook:build
 ```
 
+#### SEO metadata
+
+`generateMetadata` in `apps/web/src/app/[locale]/(public)/[[...slug]]/page.tsx` builds the page `<head>`
+from the `seo` JSON of `pages_translations`. `settings_seo_translations.seo` supplies the site-wide
+defaults.
+
+| Directus field     | Rendered as                                            |
+| ------------------ | ------------------------------------------------------ |
+| `title`            | `<title>` (used as is), `og:title`, `twitter:title`    |
+| `meta_description` | `description`, `og:description`, `twitter:description` |
+| `og_image`         | `og:image` and `twitter:image` via `/api/assets/<id>`  |
+| `no_index`         | `robots` `noindex`; `no_follow` gives `nofollow`       |
+
+Without a page value the page falls back to the site value, then to the page title. A page without a
+CMS title gets the title template `%s | EIS`. The default title of the root layout is the site SEO
+title.
+
+The canonical URL is not stored in the CMS. `getPageAlternates` computes it from the page path in the
+current locale (`/` for the Estonian home page, `/en/...` for English pages). `metadataBase` is
+`WEB_PUBLIC_URL`, so the rendered canonical, `og:url` and `og:image` are absolute. The `hreflang`
+alternates come from the paths of all locales of the page.
+
 #### Design system packages
 
 | Command                               | Result                                              |
 | ------------------------------------- | --------------------------------------------------- |
 | `pnpm nx run @eis/dds-core:lib:watch` | Rebuilds tokens, recipes and themes on every change |
 | `pnpm nx run @eis/dds-ui:lib:watch`   | Rebuilds the component styles on every change       |
+
+#### Images
+
+Images are Directus files served through the asset proxy `/api/assets/<id>`
+(`apps/web/src/app/api/assets/[id]/route.ts`). Components render them with `next/image` and a
+`sizes` value, so the default Next.js loader (`/_next/image`) resizes each image to the widths the
+layout needs and converts it to WebP or AVIF. No custom loader and no Directus transform presets are
+used.
+
+Caching works through HTTP headers. Directus answers with `Cache-Control: public, max-age=2592000`
+(`ASSETS_CACHE_TTL`, 30 days by default), and the proxy passes the header on. The browser caches the
+original file, and `/_next/image` caches every resized variant for the same time. The proxy fetches
+Directus with `cache: "no-store"`. That option turns off only the Next.js data cache for the binary
+body, so Directus receives a request only on a cache miss.
+
+A file replaced in Directus under the same id stays cached until the TTL expires. An uploaded new
+file gets a new id and a new URL. To show replaced files sooner, lower `ASSETS_CACHE_TTL` in the CMS
+environment.
+
+UI icons and pictograms are React components from the DDS icon set (`@eis/dds-assets`). They follow
+`currentColor` and the theme. Editors choose an icon by name in Directus, so content does not need
+icon files.
 
 ### Backend
 
@@ -279,6 +323,13 @@ environment applies that snapshot on its next start. The generate also writes Ty
 
 `GET /migrator-api/diff` shows the pending diff. `GET /migrator-api/apply` applies the snapshot
 again without a restart. Outside development those routes require an admin session.
+
+#### Blocks
+
+A page translation is an ordered list of blocks. A block reflects appearance: how a region looks and
+which pieces an editor fills in. It is not bound to the content. The same block can hold different
+subjects, and the same set of blocks can build any page. An editor chooses a block for the look the
+page needs.
 
 #### Search
 

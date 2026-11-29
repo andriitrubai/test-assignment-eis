@@ -256,6 +256,24 @@ environment applies that snapshot on its next start. The generate also writes Ty
 `GET /migrator-api/diff` shows the pending diff. `GET /migrator-api/apply` applies the snapshot
 again without a restart. Outside development those routes require an admin session.
 
+#### Search
+
+`GET /search?lang=et&q=laen` searches the published pages of that site language. `lang` is `et` or `en`
+(the Directus codes `et-EE` and `en-US` are accepted too). A query shorter than two characters returns
+no pages. The response has `popular` (the suggested queries for that language) and `results`: page id,
+title, short description, and page type.
+
+The `page_search` collection holds one plain-text row per published page and language. Postgres keeps a
+generated `search_vector` for that row, using the `english` or `estonian` text search configuration, and
+ranks a title match above the description and the body. The search hook rebuilds a page when its content
+changes, using the same affected-page lookup as revalidation, and rebuilds every published page when the
+CMS starts. `page_search` is derived, so snapshot generation skips its rows. Suggested queries are the
+`popular_searches` rows in the snapshot. Production applies that collection on start, so the migrator
+inserts, updates, and deletes those rows to match the snapshot.
+
+Later, if the same queries are repeated often or the index outgrows Postgres, cache repeated queries for
+a short time or move the index to an external search engine.
+
 ### Testing
 
 #### Setup

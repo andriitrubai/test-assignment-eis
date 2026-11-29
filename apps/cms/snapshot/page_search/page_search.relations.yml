@@ -1,0 +1,22 @@
+relations:
+  - collection: page_search
+    field: page
+    related_collection: pages
+    meta:
+      junction_field: null
+      many_collection: page_search
+      many_field: page
+      one_allowed_collections: null
+      one_collection: pages
+      one_collection_field: null
+      one_deselect_action: nullify
+      one_field: null
+      sort_field: null
+    schema:
+      table: page_search
+      column: page
+      foreign_key_table: pages
+      foreign_key_column: id
+      constraint_name: page_search_page_foreign
+      on_update: NO ACTION
+      on_delete: CASCADE

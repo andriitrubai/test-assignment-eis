@@ -1,0 +1,71 @@
+{
+  "name": "@eis/bundle-search",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Directus bundle that indexes published pages and searches them by language.",
+  "author": {
+    "name": "Andrii Trubai",
+    "email": "andrii.trubai@zagroza.agency"
+  },
+  "license": "ISC",
+  "directus:extension": {
+    "type": "bundle",
+    "path": {
+      "app": "../../extensions/bundle-search/app.js",
+      "api": "../../extensions/bundle-search/api.js"
+    },
+    "host": "^11.13.0",
+    "entries": [
+      {
+        "type": "hook",
+        "name": "search-hook",
+        "source": "src/hook/index.ts"
+      },
+      {
+        "type": "endpoint",
+        "name": "search",
+        "source": "src/endpoint/index.ts"
+      }
+    ]
+  },
+  "scripts": {
+    "build": "mkdir -p ../../extensions/bundle-search && directus-extension build && cp package.json ../../extensions/bundle-search/",
+    "dev": "mkdir -p ../../extensions/bundle-search && cp package.json ../../extensions/bundle-search/ && directus-extension build -w --no-minify"
+  },
+  "nx": {
+    "tags": [
+      "type:cms"
+    ],
+    "targets": {
+      "build": {
+        "command": "mkdir -p ../../extensions/bundle-search && directus-extension build && cp package.json ../../extensions/bundle-search/",
+        "options": {
+          "cwd": "{projectRoot}"
+        },
+        "cache": true,
+        "outputs": [
+          "{workspaceRoot}/apps/cms/extensions/bundle-search"
+        ]
+      },
+      "dev": {
+        "command": "mkdir -p ../../extensions/bundle-search && cp package.json ../../extensions/bundle-search/ && directus-extension build -w --no-minify",
+        "options": {
+          "cwd": "{projectRoot}"
+        },
+        "continuous": true
+      }
+    }
+  },
+  "dependencies": {
+    "@eis/cms-common": "workspace:*"
+  },
+  "devDependencies": {
+    "@directus/errors": "2.0.5",
+    "@directus/extensions": "3.0.12",
+    "@directus/extensions-sdk": "17.0.0",
+    "@directus/types": "13.3.0",
+    "@types/node": "catalog:",
+    "knex": "3.1.0"
+  }
+}

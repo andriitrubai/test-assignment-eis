@@ -1,7 +1,7 @@
-import type { ApiExtensionContext } from "@directus/extensions";
-import type { Relation, SchemaOverview } from "@directus/types";
+import type { ApiExtensionContext, Relation, SchemaOverview } from "@directus/types";
 
-import { itemsServiceFactory, type Schema } from "@eis/cms-common";
+import { itemsServiceFactory } from "./items-service-factory";
+import type { Schema } from "./schema";
 
 type Database = ApiExtensionContext["database"];
 
@@ -26,7 +26,13 @@ export type PageEffect = {
 };
 
 const isSkippedCollection = (collection: string): boolean => {
-  return collection.startsWith("directus_") || collection === "languages" || collection === "revalidation_log";
+  return (
+    collection.startsWith("directus_") ||
+    collection === "languages" ||
+    collection === "revalidation_log" ||
+    collection === "page_search" ||
+    collection === "popular_searches"
+  );
 };
 
 const primaryKey = (schema: SchemaOverview, collection: string): string | null => {

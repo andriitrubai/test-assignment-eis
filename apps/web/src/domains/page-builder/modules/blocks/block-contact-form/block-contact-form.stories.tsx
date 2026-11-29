@@ -141,8 +141,6 @@ export const RequiredFields: Story = {
     for (const name of ["Nimi", "E-post", "Mobiiltelefoni nr", "Ettevõtte nimi", "Küsimus"]) {
       await expect(canvas.getByRole("textbox", { name })).toBeRequired();
     }
-
-    await expect(canvas.getByText("* kohustuslik väli")).toBeVisible();
   },
 };
 

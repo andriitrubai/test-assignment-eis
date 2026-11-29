@@ -66,7 +66,6 @@
     "phone": "Mobiiltelefoni nr",
     "companyName": "Ettevõtte nimi",
     "message": "Küsimus",
-    "requiredLegend": "* kohustuslik väli",
     "submit": "Saada päring",
     "success": "Täname! Sinu päring on saadetud.",
     "failure": "Päringu saatmine ebaõnnestus. Proovi hiljem uuesti.",

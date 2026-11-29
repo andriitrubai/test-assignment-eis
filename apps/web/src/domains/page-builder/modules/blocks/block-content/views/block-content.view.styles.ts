@@ -21,8 +21,8 @@ export const blockContentViewStyles = {
   }),
   title: css({ textWrap: "wrap" }),
   rich: css({
-    "[data-sidebar] &": { maxWidth: "container.3xl" },
-    "& [data-rich-text-list]": { maxWidth: "container.lg", textStyle: "text.xl" },
+    "[data-sidebar] &": { maxWidth: "container.3xl", "& [data-rich-text-list]": { maxWidth: "container.lg" } },
+    "& [data-rich-text-list]": { textStyle: "text.xl" },
     "& [data-rich-text-marker]": { textStyle: "text.lg" },
   }),
   panel: css({ "[data-sidebar] &": { maxWidth: "container.2xl" } }),

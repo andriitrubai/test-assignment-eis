@@ -33,6 +33,18 @@ describe("serverEnv", () => {
     expect(() => serverEnv.webPublicUrl).toThrow("WEB_PUBLIC_URL must be an absolute URL");
   });
 
+  it("reads the public CMS URL", () => {
+    vi.stubEnv("DIRECTUS_PUBLIC_URL", "http://localhost:8055");
+
+    expect(serverEnv.directusPublicUrl.origin).toBe("http://localhost:8055");
+  });
+
+  it("requires DIRECTUS_PUBLIC_URL", () => {
+    vi.stubEnv("DIRECTUS_PUBLIC_URL", "");
+
+    expect(() => serverEnv.directusPublicUrl).toThrow("DIRECTUS_PUBLIC_URL is required but not set");
+  });
+
   it("requires the revalidation secret", () => {
     vi.stubEnv("REVALIDATE_SECRET", "");
 

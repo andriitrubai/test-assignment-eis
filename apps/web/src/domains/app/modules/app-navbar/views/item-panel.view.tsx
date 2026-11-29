@@ -18,14 +18,18 @@ type ItemPanelViewProps = {
 
 export const ItemPanelView = ({ item, action, icons }: ItemPanelViewProps) => {
   return (
-    <Navbar.Panel value={toAppNavbarPanelValue(item)}>
-      <Navbar.Megamenu>
+    <Navbar.Panel value={toAppNavbarPanelValue(item)} data-testid="navbar-panel">
+      <Navbar.Megamenu data-testid="navbar-megamenu">
         <Navbar.MegamenuIntro
           title={item.label}
-          action={action === null ? undefined : <ActionButtonView action={action} icons={icons} />}
+          action={
+            action === null ? undefined : (
+              <ActionButtonView action={action} icons={icons} testId="navbar-megamenu-action" />
+            )
+          }
         />
         {item.groups.map((group, groupIndex) => (
-          <Navbar.MegamenuColumn key={groupIndex}>
+          <Navbar.MegamenuColumn key={groupIndex} data-testid="navbar-megamenu-column">
             {group.label !== null && (
               <Typography.Text size="sm" color="muted" weight="bold">
                 {group.label}
@@ -39,7 +43,7 @@ export const ItemPanelView = ({ item, action, icons }: ItemPanelViewProps) => {
                   {label}
                 </Navbar.SubmenuItem>
               ) : (
-                <Navbar.SubmenuItem key={linkIndex} href={href}>
+                <Navbar.SubmenuItem key={linkIndex} href={href} data-testid="navbar-megamenu-link">
                   {label}
                 </Navbar.SubmenuItem>
               );

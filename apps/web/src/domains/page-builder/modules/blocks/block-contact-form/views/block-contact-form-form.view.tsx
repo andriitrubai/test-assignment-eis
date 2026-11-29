@@ -34,7 +34,7 @@ export const BlockContactFormFormView = ({ turnstileSiteKey }: BlockContactFormF
   };
 
   return (
-    <form className={styles.form} noValidate onSubmit={submit}>
+    <form className={styles.form} noValidate onSubmit={submit} data-testid="contact-form">
       <div className={styles.fields}>
         <Input.Root {...field("name")} autoComplete="name" label={t("name")} placeholder={t("name")} />
         <Input.Root {...field("email")} type="email" autoComplete="email" label={t("email")} placeholder={t("email")} />
@@ -49,6 +49,7 @@ export const BlockContactFormFormView = ({ turnstileSiteKey }: BlockContactFormF
         <Checkbox
           {...field("consent")}
           value="true"
+          data-testid="contact-form-consent"
           description={
             <Link size="sm" href={t("consentLinkHref")}>
               {t("consentLinkLabel")}
@@ -66,10 +67,16 @@ export const BlockContactFormFormView = ({ turnstileSiteKey }: BlockContactFormF
         </div>
       </div>
       <div className={styles.actions}>
-        <Button type="submit" className={styles.submit} iconRight={<Icon.ArrowDown />} isPending={status === "pending"}>
+        <Button
+          type="submit"
+          data-testid="contact-form-submit"
+          className={styles.submit}
+          iconRight={<Icon.ArrowDown />}
+          isPending={status === "pending"}
+        >
           {t("submit")}
         </Button>
-        <div role="status">
+        <div role="status" data-testid="contact-form-status">
           {status === "invalid" && (
             <span key={attempt} className={styles.srOnly}>
               {t("errorCount", { count: errorCount })}

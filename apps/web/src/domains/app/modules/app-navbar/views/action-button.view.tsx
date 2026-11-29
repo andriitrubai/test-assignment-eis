@@ -10,12 +10,14 @@ type ActionButtonViewProps = {
   action: ContentButton;
   icons: AppNavbarIcons;
   size?: Button.Props["size"];
+  testId?: string;
 };
 
-export const ActionButtonView = ({ action, icons, size }: ActionButtonViewProps) => (
+export const ActionButtonView = ({ action, icons, size, testId }: ActionButtonViewProps) => (
   <ContentButtonView
     button={action}
     size={size}
+    testId={testId}
     iconLeft={toAppNavbarIcon(icons, action.iconLeft)}
     iconRight={toAppNavbarIcon(icons, action.iconRight)}
   />

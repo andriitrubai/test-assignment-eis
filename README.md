@@ -110,6 +110,30 @@ Authorization: Bearer <MCP_TOKEN>
 
 The endpoint is `${DIRECTUS_PUBLIC_URL}/mcp`. Directus also accepts the token as the `access_token` query parameter, for example `${DIRECTUS_PUBLIC_URL}/mcp?access_token=<MCP_TOKEN>`. That puts the token in URLs, logs and browser history, so it is not a secure way to pass it.
 
+## What to look at
+
+Follow this order. It is the path from the presentation.
+
+1. Start the stack with `docker compose up`. The first run builds the images. In the console the database becomes healthy, then the CMS, then the website. Storybook starts beside them. When the website is healthy, `web-warmup` runs once: it reads `/sitemap.xml` and requests every published page, so the frontend generates those pages.
+
+2. Open http://localhost:8055 and sign in with the admin email and password above.
+
+3. Open **Settings**. This one item is the shared content of the site: the header logo, the footer logo, the favicon, the header with its navigation, the footer, the social links, `robots.txt`, `llms.txt`, and SEO fields for each language. The website serves `/robots.txt` and `/llms.txt` from this item.
+
+4. Open **Pages** and open one page. Each language has its own translation. The translation is built from blocks in the block builder, and their order is the order on the page. The SEO fields for that translation are below the blocks.
+
+5. Open **Contact Requests**. Each row is a message sent from the contact form.
+
+6. Open **Revalidation Log**. Each row is one call from the CMS to the website cache.
+
+7. Open **AI Prompts**. Each row is a sample prompt template an MCP client can load by name. The client can also send prompts of its own.
+
+8. Open **Settings → AI → Model Context Protocol**. This is the MCP server, at http://localhost:8055/mcp.
+
+9. Go back to a page and open its preview. The address is `http://localhost:3000/api/preview/pages/<id>`. It renders that page, including blocks that are not published. Save a change and reload the preview to see it. **Open page** sends a published page to its public address. From there, move through the site.
+
+10. Open http://localhost:6006. Storybook shows the components of the design system and the website.
+
 ## Repository structure
 
 The tree shows the key parts of the system only.

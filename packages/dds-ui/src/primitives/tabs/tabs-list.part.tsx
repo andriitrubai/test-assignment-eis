@@ -18,12 +18,24 @@ const markRows = (list: HTMLElement) => {
   });
 };
 
+const selectedTab = (list: HTMLElement) => list.querySelector<HTMLElement>(":scope > [data-selected]");
+
+const fullyVisible = (list: HTMLElement, tab: HTMLElement) => {
+  const listBox = list.getBoundingClientRect();
+  const tabBox = tab.getBoundingClientRect();
+
+  return tabBox.left >= listBox.left - 1 && tabBox.right <= listBox.right + 1;
+};
+
 const scrollToSelected = (list: HTMLElement, behavior: ScrollBehavior) => {
-  const selected = list.querySelector<HTMLElement>(":scope > [data-selected]");
-  if (!selected || list.scrollWidth <= list.clientWidth) return;
+  const selected = selectedTab(list);
+  if (!selected || list.clientWidth === 0 || selected.offsetWidth === 0) return false;
+  if (list.scrollWidth <= list.clientWidth || fullyVisible(list, selected)) return true;
 
   const left = selected.offsetLeft - (list.clientWidth - selected.offsetWidth) / 2;
-  list.scrollTo({ left, behavior });
+  list.scrollTo({ left: Math.max(0, left), behavior });
+
+  return behavior !== "smooth" && (selected.offsetWidth >= list.clientWidth || fullyVisible(list, selected));
 };
 
 const assignRef = <T,>(ref: Ref<T> | undefined, value: T | null) => {
@@ -48,7 +60,7 @@ export const TabsList = createComponent<TabsListProps>()({
     useEffect(() => {
       if (!list) return;
 
-      let scrolled = false;
+      let aligned = false;
       let frame = 0;
 
       const observeTabs = () => {
@@ -58,10 +70,7 @@ export const TabsList = createComponent<TabsListProps>()({
       };
       const update = () => {
         markRows(list);
-        if (!scrolled && list.childElementCount > 0) {
-          scrollToSelected(list, "instant");
-          scrolled = true;
-        }
+        if (!aligned) aligned = scrollToSelected(list, "instant");
       };
       const resizeObserver = new ResizeObserver(update);
       const mutationObserver = new MutationObserver((records) => {
@@ -71,7 +80,9 @@ export const TabsList = createComponent<TabsListProps>()({
         }
         if (records.some((record) => record.type === "attributes")) {
           cancelAnimationFrame(frame);
-          frame = requestAnimationFrame(() => scrollToSelected(list, "smooth"));
+          frame = requestAnimationFrame(() => {
+            if (aligned) scrollToSelected(list, "smooth");
+          });
         }
       });
 

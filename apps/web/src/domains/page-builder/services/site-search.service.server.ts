@@ -11,9 +11,15 @@ import type { Locale } from "next-intl";
 
 const upstreamTimeout = 10_000;
 
+const popularRevalidate = 60;
+
 export type SiteSearchOutcome = { ok: true; data: SiteSearchResponse } | { ok: false; status: number; body: unknown };
 
-export const searchSite = async (locale: Locale, query: string): Promise<SiteSearchOutcome> => {
+export const searchSite = async (
+  locale: Locale,
+  query: string,
+  cache: Pick<RequestInit, "cache" | "next"> = { cache: "no-store" },
+): Promise<SiteSearchOutcome> => {
   const url = new URL("/search", serverEnv.directusUrl);
 
   url.searchParams.set("lang", locale);
@@ -22,7 +28,7 @@ export const searchSite = async (locale: Locale, query: string): Promise<SiteSea
     url.searchParams.set("q", query);
   }
 
-  const response = await fetch(url, { signal: AbortSignal.timeout(upstreamTimeout), cache: "no-store" });
+  const response = await fetch(url, { signal: AbortSignal.timeout(upstreamTimeout), ...cache });
   const body: unknown = await response.json().catch(() => null);
 
   if (!response.ok) {
@@ -34,7 +40,7 @@ export const searchSite = async (locale: Locale, query: string): Promise<SiteSea
 
 export const getSearchPopular = async (locale: Locale): Promise<string[]> => {
   try {
-    const outcome = await searchSite(locale, "");
+    const outcome = await searchSite(locale, "", { next: { revalidate: popularRevalidate } });
 
     return outcome.ok ? outcome.data.popular : [];
   } catch {

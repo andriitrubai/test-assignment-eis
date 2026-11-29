@@ -21,17 +21,3 @@ export const retentionUntil = (now = new Date()): string => {
   expires.setUTCFullYear(expires.getUTCFullYear() + correspondenceRetentionYears);
   return expires.toISOString();
 };
-
-export const firstForwardedAddress = (forwarded: string | undefined): string | null => {
-  const address = forwarded?.split(",")[0]?.trim();
-  if (!address) return null;
-
-  return address.slice(0, 64);
-};
-
-export const clipUserAgent = (userAgent: string | undefined): string | null => {
-  const value = userAgent?.trim();
-  if (!value) return null;
-
-  return value.slice(0, 512);
-};

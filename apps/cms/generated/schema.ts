@@ -389,12 +389,10 @@ export interface ContactRequestsEntity {
   date_updated: string | null;
   email: string | null;
   id: number;
-  ip: string | null;
   message: string | null;
   name: string | null;
   phone: string | null;
   retention_until: string | null;
-  user_agent: string | null;
 }
 
 export interface DirectusAccessEntity {

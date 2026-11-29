@@ -54,7 +54,7 @@ describe("forwardContactRequest", () => {
     expect(await response.json()).toEqual({});
   });
 
-  it("forwards only the client address and the user agent, not other request headers", async () => {
+  it("forwards only the client address, not other request headers", async () => {
     const fetchMock = vi.fn<typeof fetch>(() => Promise.resolve(new Response("{}", { status: 200 })));
     vi.stubGlobal("fetch", fetchMock);
 
@@ -70,7 +70,6 @@ describe("forwardContactRequest", () => {
     expect(fetchMock.mock.calls[0]?.[1]?.headers).toEqual({
       "content-type": "application/json",
       "x-forwarded-for": "198.51.100.7",
-      "user-agent": "Browser/1.0",
     });
   });
 

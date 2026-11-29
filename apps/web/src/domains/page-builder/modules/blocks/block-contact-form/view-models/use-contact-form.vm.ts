@@ -6,10 +6,11 @@ import { contactRequestFields, parseContactRequest, sendContactRequest } from ".
 
 import type { FormEvent } from "react";
 import type { ContactRequestErrors, ContactRequestField } from "../lib/contact-request";
+import type { ContactFormTurnstile } from "./use-contact-form-turnstile.vm";
 
 export const contactFormTrapField = "website";
 
-export type ContactFormStatus = "idle" | "invalid" | "pending" | "success" | "error";
+export type ContactFormStatus = "idle" | "invalid" | "pending" | "success" | "error" | "captcha";
 
 const readValues = (form: HTMLFormElement): Record<ContactRequestField, unknown> => {
   const data = new FormData(form);
@@ -33,7 +34,9 @@ const focusField = (form: HTMLFormElement, field: ContactRequestField) => {
   }
 };
 
-export const useContactFormViewModel = () => {
+const noTurnstile: ContactFormTurnstile = { isEnabled: false, token: null, reset: () => undefined };
+
+export const useContactFormViewModel = (turnstile: ContactFormTurnstile = noTurnstile) => {
   const [errors, setErrors] = useState<ContactRequestErrors>({});
   const [status, setStatus] = useState<ContactFormStatus>("idle");
   const [errorCount, setErrorCount] = useState(0);
@@ -56,39 +59,50 @@ export const useContactFormViewModel = () => {
     });
   }, []);
 
-  const submit = useCallback(async (event: FormEvent<HTMLFormElement>) => {
-    event.preventDefault();
+  const submit = useCallback(
+    async (event: FormEvent<HTMLFormElement>) => {
+      event.preventDefault();
 
-    const form = event.currentTarget;
-    const { request, errors: found } = parseContactRequest(readValues(form));
+      const form = event.currentTarget;
+      const { request, errors: found } = parseContactRequest(readValues(form));
 
-    setAttempt((current) => current + 1);
+      setAttempt((current) => current + 1);
 
-    if (request === null) {
-      setErrors(found);
-      setErrorCount(Object.keys(found).length);
-      setStatus("invalid");
+      if (request === null) {
+        setErrors(found);
+        setErrorCount(Object.keys(found).length);
+        setStatus("invalid");
 
-      const first = contactRequestFields.find((field) => found[field] !== undefined);
+        const first = contactRequestFields.find((field) => found[field] !== undefined);
 
-      if (first) focusField(form, first);
+        if (first) focusField(form, first);
 
-      return;
-    }
+        return;
+      }
 
-    setErrors({});
-    setErrorCount(0);
-    setStatus("pending");
+      setErrors({});
+      setErrorCount(0);
 
-    const sent = await sendContactRequest(request, readTrap(form, startedAt.current));
+      if (turnstile.isEnabled && turnstile.token === null) {
+        setStatus("captcha");
+        return;
+      }
 
-    if (sent) {
-      form.reset();
-      startedAt.current = Date.now();
-    }
+      setStatus("pending");
 
-    setStatus(sent ? "success" : "error");
-  }, []);
+      const result = await sendContactRequest(request, readTrap(form, startedAt.current), turnstile.token);
+
+      if (result === "success") {
+        form.reset();
+        startedAt.current = Date.now();
+      }
+
+      if (turnstile.isEnabled) turnstile.reset();
+
+      setStatus(result === "success" ? "success" : result === "captcha" ? "captcha" : "error");
+    },
+    [turnstile],
+  );
 
   return { errors, errorCount, attempt, status, clearError, submit };
 };

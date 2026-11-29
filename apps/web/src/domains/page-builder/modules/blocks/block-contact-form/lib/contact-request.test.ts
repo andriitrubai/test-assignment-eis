@@ -75,7 +75,7 @@ describe("sendContactRequest", () => {
     const fetchMock = vi.fn<typeof fetch>(() => Promise.resolve(new Response(null, { status: 204 })));
     vi.stubGlobal("fetch", fetchMock);
 
-    await expect(sendContactRequest(request, trap)).resolves.toBe(true);
+    await expect(sendContactRequest(request, trap)).resolves.toBe("success");
     expect(fetchMock).toHaveBeenCalledExactlyOnceWith("/api/contact", {
       method: "POST",
       headers: { "content-type": "application/json" },
@@ -88,12 +88,41 @@ describe("sendContactRequest", () => {
       "fetch",
       vi.fn<typeof fetch>(() => Promise.resolve(new Response("{}", { status: 502 }))),
     );
-    await expect(sendContactRequest(request, trap)).resolves.toBe(false);
+    await expect(sendContactRequest(request, trap)).resolves.toBe("failure");
 
     vi.stubGlobal(
       "fetch",
       vi.fn<typeof fetch>(() => Promise.reject(new TypeError("offline"))),
     );
-    await expect(sendContactRequest(request, trap)).resolves.toBe(false);
+    await expect(sendContactRequest(request, trap)).resolves.toBe("failure");
+  });
+
+  it("adds the Turnstile token when there is one", async () => {
+    const fetchMock = vi.fn<typeof fetch>(() => Promise.resolve(new Response("{}", { status: 201 })));
+    vi.stubGlobal("fetch", fetchMock);
+
+    await sendContactRequest(request, trap, "token-1");
+
+    expect(JSON.parse(String(fetchMock.mock.calls[0]?.[1]?.body))).toEqual({
+      ...request,
+      ...trap,
+      turnstile_token: "token-1",
+    });
+  });
+
+  it("reports a captcha error only for a 400 with the captcha code", async () => {
+    const captcha = { errors: [{ message: "x", extensions: { code: "CAPTCHA_VALIDATION_ERROR" } }] };
+
+    vi.stubGlobal(
+      "fetch",
+      vi.fn<typeof fetch>(() => Promise.resolve(Response.json(captcha, { status: 400 }))),
+    );
+    await expect(sendContactRequest(request, trap, "token-1")).resolves.toBe("captcha");
+
+    vi.stubGlobal(
+      "fetch",
+      vi.fn<typeof fetch>(() => Promise.resolve(Response.json({ errors: [{ message: "x" }] }, { status: 400 }))),
+    );
+    await expect(sendContactRequest(request, trap, "token-1")).resolves.toBe("failure");
   });
 });

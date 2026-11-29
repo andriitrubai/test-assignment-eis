@@ -72,6 +72,7 @@
     "submit": "Send request",
     "success": "Thank you! Your request has been sent.",
     "failure": "The request could not be sent. Please try again later.",
+    "captchaFailure": "The check failed. Please try again.",
     "errorCount": "{count, plural, one {The form has # error.} other {The form has # errors.}}",
     "errors": {
       "required": "Fill in this field.",

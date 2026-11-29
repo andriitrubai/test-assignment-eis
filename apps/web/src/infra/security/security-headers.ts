@@ -11,6 +11,8 @@ export type SecurityHeadersOptions = {
 
 export const denyFraming: readonly string[] = ["'none'"];
 
+export const turnstileOrigin = "https://challenges.cloudflare.com";
+
 const isFramingDenied = (frameAncestors: readonly string[]): boolean =>
   frameAncestors.length === 0 || frameAncestors.includes("'none'");
 
@@ -19,7 +21,7 @@ export const buildContentSecurityPolicy = ({
   development,
   upgradeInsecureRequests,
 }: SecurityHeadersOptions): string => {
-  const scriptSources = ["'self'", "'unsafe-inline'", ...(development ? ["'unsafe-eval'"] : [])];
+  const scriptSources = ["'self'", "'unsafe-inline'", ...(development ? ["'unsafe-eval'"] : []), turnstileOrigin];
   const ancestors = isFramingDenied(frameAncestors) ? denyFraming : frameAncestors;
 
   const directives = [
@@ -29,6 +31,7 @@ export const buildContentSecurityPolicy = ({
     "img-src 'self' data: blob:",
     "font-src 'self'",
     "connect-src 'self'",
+    `frame-src 'self' ${turnstileOrigin}`,
     "object-src 'none'",
     "base-uri 'self'",
     "form-action 'self'",

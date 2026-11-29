@@ -13,13 +13,19 @@ import type { BlockViewProps } from "../../../../models/block-definition.model";
 
 const linkIconSize = { base: "16", lg: "18" } as const;
 
+type BlockContactFormViewProps = BlockContactFormData &
+  BlockViewProps & {
+    turnstileSiteKey?: string;
+  };
+
 export const BlockContactFormView = ({
   title,
   content,
   formTitle,
   items,
   sectionHeadingLevel = defaultBlockHeadingLevel,
-}: BlockContactFormData & BlockViewProps) => {
+  turnstileSiteKey,
+}: BlockContactFormViewProps) => {
   return (
     <Section paddingY="md">
       <Container>
@@ -75,7 +81,7 @@ export const BlockContactFormView = ({
                   {formTitle}
                 </Typography.Heading>
               )}
-              <BlockContactFormFormView />
+              <BlockContactFormFormView turnstileSiteKey={turnstileSiteKey} />
             </div>
           </div>
         </Stack>

@@ -228,3 +228,114 @@ export const ConsentRequired: Story = {
     await expect(consent).not.toHaveAttribute("aria-invalid");
   },
 };
+
+const turnstileSiteKey = "test-site-key";
+
+const mockTurnstile = (token: string | null) => () => {
+  const original = window.turnstile;
+
+  window.turnstile = {
+    render: fn((_container: HTMLElement, options: { callback: (value: string) => void }) => {
+      if (token) options.callback(token);
+      return "widget-1";
+    }),
+    reset: fn(),
+    remove: fn(),
+  } as unknown as typeof window.turnstile;
+
+  return () => {
+    window.turnstile = original;
+  };
+};
+
+const requestBody = () => {
+  const [, init] = (globalThis.fetch as unknown as ReturnType<typeof fn<typeof fetch>>).mock.calls[0] ?? [];
+
+  return JSON.parse(String(init?.body)) as Record<string, unknown>;
+};
+
+export const CaptchaSuccess: Story = {
+  args: { ...blockContactFormMocks.minimal, turnstileSiteKey },
+  parameters: submitParameters,
+  beforeEach: () => {
+    const restoreFetch = mockFetch(() => Promise.resolve(new Response("{}", { status: 201 })))();
+    const restoreTurnstile = mockTurnstile("token-1")();
+
+    return () => {
+      restoreFetch();
+      restoreTurnstile();
+    };
+  },
+  play: async ({ canvasElement, userEvent }) => {
+    const canvas = within(canvasElement);
+
+    await expect(window.turnstile?.render).toHaveBeenCalledWith(
+      expect.any(HTMLElement),
+      expect.objectContaining({ sitekey: turnstileSiteKey, theme: "auto", size: "flexible" }),
+    );
+
+    await fillForm(canvas, userEvent);
+    await userEvent.click(canvas.getByRole("button", { name: "Saada päring" }));
+
+    await expect(await canvas.findByText("Täname! Sinu päring on saadetud.")).toBeVisible();
+    await expect(requestBody()).toMatchObject({ turnstile_token: "token-1", consent: true });
+    await expect(window.turnstile?.reset).toHaveBeenCalledWith("widget-1");
+  },
+};
+
+export const CaptchaRejected: Story = {
+  args: { ...blockContactFormMocks.minimal, turnstileSiteKey },
+  parameters: submitParameters,
+  beforeEach: () => {
+    const body = { errors: [{ message: "x", extensions: { code: "CAPTCHA_VALIDATION_ERROR" } }] };
+    const restoreFetch = mockFetch(() => Promise.resolve(Response.json(body, { status: 400 })))();
+    const restoreTurnstile = mockTurnstile("tampered")();
+
+    return () => {
+      restoreFetch();
+      restoreTurnstile();
+    };
+  },
+  play: async ({ canvasElement, userEvent }) => {
+    const canvas = within(canvasElement);
+
+    await fillForm(canvas, userEvent);
+    await userEvent.click(canvas.getByRole("button", { name: "Saada päring" }));
+
+    await expect(within(canvas.getByRole("status")).getByText("Kontroll ebaõnnestus. Proovi uuesti.")).toBeVisible();
+    await expect(window.turnstile?.reset).toHaveBeenCalledWith("widget-1");
+    await expect(canvas.getByRole("textbox", { name: "Nimi" })).toHaveValue("Mari Maasikas");
+  },
+};
+
+export const CaptchaWithoutToken: Story = {
+  args: { ...blockContactFormMocks.minimal, turnstileSiteKey },
+  parameters: submitParameters,
+  beforeEach: () => {
+    const restoreFetch = mockFetch(() => Promise.resolve(new Response("{}", { status: 201 })))();
+    const restoreTurnstile = mockTurnstile(null)();
+
+    return () => {
+      restoreFetch();
+      restoreTurnstile();
+    };
+  },
+  play: async ({ canvasElement, userEvent }) => {
+    const canvas = within(canvasElement);
+
+    await fillForm(canvas, userEvent);
+    await userEvent.click(canvas.getByRole("button", { name: "Saada päring" }));
+
+    await expect(within(canvas.getByRole("status")).getByText("Kontroll ebaõnnestus. Proovi uuesti.")).toBeVisible();
+    await expect(globalThis.fetch).not.toHaveBeenCalled();
+  },
+};
+
+export const WithoutCaptcha: Story = {
+  args: blockContactFormMocks.minimal,
+  parameters: submitParameters,
+  beforeEach: mockTurnstile("token-1"),
+  play: async () => {
+    await expect(window.turnstile?.render).not.toHaveBeenCalled();
+  },
+};

@@ -6,13 +6,19 @@ import { Icon } from "@eis/dds-assets";
 import { Button, Checkbox, Input, Link, Textarea, Typography } from "@eis/dds-ui";
 
 import { contactFormTrapField, useContactFormViewModel } from "../view-models/use-contact-form.vm";
+import { useContactFormTurnstile } from "../view-models/use-contact-form-turnstile.vm";
 import { blockContactFormFormViewStyles as styles } from "./block-contact-form-form.view.styles";
 
 import type { ContactRequestField } from "../lib/contact-request";
 
-export const BlockContactFormFormView = () => {
+type BlockContactFormFormViewProps = {
+  turnstileSiteKey?: string;
+};
+
+export const BlockContactFormFormView = ({ turnstileSiteKey }: BlockContactFormFormViewProps) => {
   const t = useTranslations("pageBuilder.blockContactForm");
-  const { errors, errorCount, attempt, status, clearError, submit } = useContactFormViewModel();
+  const { containerRef, turnstile } = useContactFormTurnstile(turnstileSiteKey);
+  const { errors, errorCount, attempt, status, clearError, submit } = useContactFormViewModel(turnstile);
 
   const field = (name: ContactRequestField) => {
     const error = errors[name];
@@ -51,6 +57,7 @@ export const BlockContactFormFormView = () => {
         >
           {t("consent")}
         </Checkbox>
+        {turnstile.isEnabled && <div ref={containerRef} className={styles.captcha} />}
         <div aria-hidden="true" className={styles.trap}>
           <label>
             Website
@@ -71,6 +78,11 @@ export const BlockContactFormFormView = () => {
           {status === "success" && (
             <Typography.Text size="base" className={styles.message}>
               {t("success")}
+            </Typography.Text>
+          )}
+          {status === "captcha" && (
+            <Typography.Text key={attempt} size="base" className={styles.error}>
+              {t("captchaFailure")}
             </Typography.Text>
           )}
           {status === "error" && (

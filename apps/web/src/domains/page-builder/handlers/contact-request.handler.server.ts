@@ -80,6 +80,19 @@ const splitTrap = (body: unknown): { isTrapped: boolean; fields: unknown } => {
   return { isTrapped: isFilled || isTooFast, fields };
 };
 
+export const turnstileTokenLimit = 2048;
+
+const splitTurnstileToken = (fields: unknown): { token: string | null; fields: unknown } => {
+  if (typeof fields !== "object" || fields === null || Array.isArray(fields)) {
+    return { token: null, fields };
+  }
+
+  const { turnstile_token: value, ...rest } = fields as Record<string, unknown>;
+  const token = typeof value === "string" ? value.trim().slice(0, turnstileTokenLimit) : "";
+
+  return { token: token || null, fields: rest };
+};
+
 const toUpstreamHeaders = (request: Request, clientKey: string): Record<string, string> => {
   const userAgent = request.headers.get("user-agent")?.trim().slice(0, 512);
 
@@ -111,7 +124,8 @@ export const createContactRequestHandler = (limiter: RateLimiter) => {
       return toAcceptedResponse();
     }
 
-    const parsed = contactRequestSchema.safeParse(fields);
+    const { token, fields: requestFields } = splitTurnstileToken(fields);
+    const parsed = contactRequestSchema.safeParse(requestFields);
 
     if (!parsed.success) {
       return toErrorResponse(400, "The contact request is invalid");
@@ -121,7 +135,7 @@ export const createContactRequestHandler = (limiter: RateLimiter) => {
       const upstream = await fetch(new URL(contactRequestUpstreamPath, serverEnv.directusUrl).href, {
         method: "POST",
         headers: toUpstreamHeaders(request, clientKey),
-        body: JSON.stringify(parsed.data),
+        body: JSON.stringify(token ? { ...parsed.data, turnstile_token: token } : parsed.data),
         cache: "no-store",
         signal: AbortSignal.timeout(upstreamTimeout),
       });

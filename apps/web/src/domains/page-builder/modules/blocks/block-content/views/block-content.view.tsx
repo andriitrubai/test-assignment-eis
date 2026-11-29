@@ -22,7 +22,7 @@ export const BlockContentView = ({
   return (
     <Section paddingY="md" className={styles.section}>
       <Container width={{ base: "extended", lg: "default" }}>
-        <div className={styles.layout}>
+        <div className={styles.layout} data-sidebar={sidebarItems.length > 0 || undefined}>
           <div className={styles.main}>
             <Typography.Heading component={toHeadingTag(2, sectionHeadingLevel)} size="xl" className={styles.title}>
               {title}

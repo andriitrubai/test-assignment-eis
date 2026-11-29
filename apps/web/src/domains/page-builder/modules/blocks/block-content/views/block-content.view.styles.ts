@@ -21,11 +21,11 @@ export const blockContentViewStyles = {
   }),
   title: css({ textWrap: "wrap" }),
   rich: css({
-    maxWidth: "container.3xl",
+    "[data-sidebar] &": { maxWidth: "container.3xl" },
     "& [data-rich-text-list]": { maxWidth: "container.lg", textStyle: "text.xl" },
     "& [data-rich-text-marker]": { textStyle: "text.lg" },
   }),
-  panel: css({ maxWidth: "container.2xl" }),
+  panel: css({ "[data-sidebar] &": { maxWidth: "container.2xl" } }),
   sidebar: css({
     order: { base: "-1", lg: "0" },
     alignSelf: { lg: "flex-start" },

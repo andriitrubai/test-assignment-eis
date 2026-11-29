@@ -217,6 +217,28 @@ Static build of the composed Storybook into `apps/storybook/dist`:
 pnpm storybook:build
 ```
 
+#### SEO metadata
+
+`generateMetadata` in `apps/web/src/app/[locale]/(public)/[[...slug]]/page.tsx` builds the page `<head>`
+from the `seo` JSON of `pages_translations`. `settings_seo_translations.seo` supplies the site-wide
+defaults.
+
+| Directus field     | Rendered as                                            |
+| ------------------ | ------------------------------------------------------ |
+| `title`            | `<title>` (used as is), `og:title`, `twitter:title`    |
+| `meta_description` | `description`, `og:description`, `twitter:description` |
+| `og_image`         | `og:image` and `twitter:image` via `/api/assets/<id>`  |
+| `no_index`         | `robots` `noindex`; `no_follow` gives `nofollow`       |
+
+Without a page value the page falls back to the site value, then to the page title. A page without a
+CMS title gets the title template `%s | EIS`. The default title of the root layout is the site SEO
+title.
+
+The canonical URL is not stored in the CMS. `getPageAlternates` computes it from the page path in the
+current locale (`/` for the Estonian home page, `/en/...` for English pages). `metadataBase` is
+`WEB_PUBLIC_URL`, so the rendered canonical, `og:url` and `og:image` are absolute. The `hreflang`
+alternates come from the paths of all locales of the page.
+
 #### Design system packages
 
 | Command                               | Result                                              |

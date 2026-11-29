@@ -1,12 +1,15 @@
 import { notFound } from "next/navigation";
 import { getLocale } from "next-intl/server";
 
+import { getSiteSeo } from "@/domains/app/index.server";
 import {
   findPageRedirect,
   findTranslatedPath,
   getPageAlternates,
+  getPageSeo,
   PageContent,
   resolvePage,
+  toPageMetadata,
 } from "@/domains/page-builder/index.server";
 import { redirect } from "@/infra/routing";
 
@@ -28,7 +31,13 @@ const loadPage = async ({ params }: Props) => {
 export const generateMetadata = async (props: Props): Promise<App.Metadata> => {
   const { locale, page } = await loadPage(props);
 
-  return page ? { title: page.title, alternates: getPageAlternates(page, locale) } : {};
+  if (!page) {
+    return {};
+  }
+
+  const [pageSeo, siteSeo] = await Promise.all([getPageSeo(page.id, locale), getSiteSeo(locale)]);
+
+  return toPageMetadata({ page, locale, alternates: getPageAlternates(page, locale), pageSeo, siteSeo });
 };
 
 const Page: App.Page<"/[locale]/[[...slug]]"> = async (props) => {

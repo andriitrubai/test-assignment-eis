@@ -10,7 +10,7 @@ collection:
     color: null
     display_template: "{{language}} {{title}}"
     group: null
-    hidden: false
+    hidden: true
     icon: search
     item_duplication_fields: null
     note: >-

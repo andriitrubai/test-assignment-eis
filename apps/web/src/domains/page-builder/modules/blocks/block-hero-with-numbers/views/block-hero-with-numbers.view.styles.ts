@@ -91,7 +91,7 @@ export const blockHeroWithNumbersViewStyles = {
     gap: "2",
     flex: { lg: "1" },
     minWidth: "0",
-    "&:not(:first-child)": { minHeight: { base: "[114px]", lg: "auto" } },
+    "&:not(:first-child)": { minHeight: { base: "28", lg: "auto" } },
   }),
   value: css({
     textStyle: "display.md",

@@ -3,20 +3,28 @@ import { Container, Section, Typography } from "@eis/dds-ui";
 import { BlockContentItemsView } from "./block-content-items.view";
 import { BlockContentSidebarView } from "./block-content-sidebar.view";
 import { blockContentViewStyles as styles } from "./block-content.view.styles";
+import { defaultBlockHeadingLevel, toHeadingTag } from "../../../../lib/heading-level";
 
 import type { BlockContentData } from "../block-content.schema";
+import type { BlockViewProps } from "../../../../models/block-definition.model";
 
 type BlockContentViewProps = BlockContentData & {
   defaultExpandedIds?: string[];
 };
 
-export const BlockContentView = ({ title, items, sidebarItems, defaultExpandedIds }: BlockContentViewProps) => {
+export const BlockContentView = ({
+  title,
+  items,
+  sidebarItems,
+  defaultExpandedIds,
+  sectionHeadingLevel = defaultBlockHeadingLevel,
+}: BlockContentViewProps & BlockViewProps) => {
   return (
     <Section paddingY="md" className={styles.section}>
       <Container width={{ base: "extended", lg: "default" }}>
         <div className={styles.layout}>
           <div className={styles.main}>
-            <Typography.Heading component="h2" size="xl" className={styles.title}>
+            <Typography.Heading component={toHeadingTag(2, sectionHeadingLevel)} size="xl" className={styles.title}>
               {title}
             </Typography.Heading>
             <BlockContentItemsView items={items} defaultExpandedIds={defaultExpandedIds} />

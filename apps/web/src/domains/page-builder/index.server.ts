@@ -5,3 +5,5 @@ export * from "./lib/page-alternates";
 export * from "./modules/page-content/index.server";
 export * from "./services/page-blocks.service.server";
 export * from "./services/pages.service.server";
+export * from "./services/page-seo.service.server";
+export * from "./lib/page-metadata";

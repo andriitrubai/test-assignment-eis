@@ -6,18 +6,26 @@ import { ContentAsset, RichContent } from "@/infra/content/index.server";
 import { BlockContactFormFormView } from "./block-contact-form-form.view";
 import { BlockContactFormLinksView } from "./block-contact-form-links.view";
 import { blockContactFormViewStyles as styles } from "./block-contact-form.view.styles";
+import { defaultBlockHeadingLevel, toHeadingTag } from "../../../../lib/heading-level";
 
 import type { BlockContactFormData } from "../block-contact-form.schema";
+import type { BlockViewProps } from "../../../../models/block-definition.model";
 
 const linkIconSize = { base: "16", lg: "18" } as const;
 
-export const BlockContactFormView = ({ title, content, formTitle, items }: BlockContactFormData) => {
+export const BlockContactFormView = ({
+  title,
+  content,
+  formTitle,
+  items,
+  sectionHeadingLevel = defaultBlockHeadingLevel,
+}: BlockContactFormData & BlockViewProps) => {
   return (
     <Section paddingY="md">
       <Container>
         <Stack direction="column" gap={{ base: "8", lg: "12" }}>
           <Stack direction="column" gap={{ base: "4", xs: "6" }}>
-            <Typography.Heading component="h2" size="xl" className={styles.title}>
+            <Typography.Heading component={toHeadingTag(2, sectionHeadingLevel)} size="xl" className={styles.title}>
               {title}
             </Typography.Heading>
             <RichContent html={content} preset="lg" className={styles.lead} />
@@ -29,7 +37,11 @@ export const BlockContactFormView = ({ title, content, formTitle, items }: Block
                   <div key={`${index}-${item.title}`} className={styles.card}>
                     <div className={styles.itemContent}>
                       <div className={styles.itemText}>
-                        <Typography.Heading component="h3" size="lg" className={styles.itemTitle}>
+                        <Typography.Heading
+                          component={toHeadingTag(3, sectionHeadingLevel)}
+                          size="lg"
+                          className={styles.itemTitle}
+                        >
                           {item.title}
                         </Typography.Heading>
                         <Typography.Text size="base">{item.description}</Typography.Text>
@@ -55,7 +67,11 @@ export const BlockContactFormView = ({ title, content, formTitle, items }: Block
             )}
             <div className={cx(styles.card, styles.formCard)}>
               {formTitle && (
-                <Typography.Heading component="h3" size="sm" className={styles.formTitle}>
+                <Typography.Heading
+                  component={toHeadingTag(3, sectionHeadingLevel)}
+                  size="sm"
+                  className={styles.formTitle}
+                >
                   {formTitle}
                 </Typography.Heading>
               )}

@@ -6,6 +6,7 @@ export type TextareaRootProps = {
   rows?: TextareaRows;
   isResizable?: boolean;
   label?: ReactNode;
+  optionalLabel?: string;
   description?: ReactNode;
   errorMessage?: ReactNode;
   placeholder?: string;

@@ -1,16 +1,23 @@
-import { getLocale, getMessages, getTranslations } from "next-intl/server";
+import { getLocale, getMessages } from "next-intl/server";
 
 import { AppRootEntry } from "@/bootstrap/entries/app/app.root.entry";
-import { getSiteFiles, toSiteIcons } from "@/domains/app/index.server";
+import { getSiteFiles, getSiteSeo, toSiteIcons } from "@/domains/app/index.server";
+import { defaultSiteName } from "@/domains/page-builder/index.server";
 import { serverEnv } from "@/infra/env/index.server";
 import { routing } from "@/infra/routing";
 
 import type { App } from "@/infra/types";
 
 export const generateMetadata = async (): Promise<App.Metadata> => {
-  const [t, { favicon }] = await Promise.all([getTranslations("app"), getSiteFiles()]);
+  const locale = await getLocale();
+  const [siteSeo, { favicon }] = await Promise.all([getSiteSeo(locale), getSiteFiles()]);
 
-  return { metadataBase: serverEnv.webPublicUrl, title: t("test"), icons: toSiteIcons(favicon) };
+  return {
+    metadataBase: serverEnv.webPublicUrl,
+    title: { default: siteSeo.title ?? defaultSiteName, template: `%s | ${defaultSiteName}` },
+    description: siteSeo.description ?? undefined,
+    icons: toSiteIcons(favicon),
+  };
 };
 
 export const generateStaticParams = () => routing.locales.map((locale) => ({ locale }));

@@ -18,7 +18,9 @@ export const AppShellView = ({ navbar, footer, children }: AppShellViewProps) =>
 
   return (
     <div className={appShellViewStyles.root}>
-      <SkipLink href={`#${mainContentId}`}>{t("skipToContent")}</SkipLink>
+      <SkipLink href={`#${mainContentId}`} data-testid="skip-link">
+        {t("skipToContent")}
+      </SkipLink>
       <div className={appShellViewStyles.navbar}>{navbar}</div>
       <main id={mainContentId} tabIndex={-1} className={appShellViewStyles.main}>
         {children}

@@ -29,7 +29,7 @@ export const BlockContentItemsView = ({ items, defaultExpandedIds = [] }: BlockC
   return toGroups(items).map((group) => {
     if (group.kind === "accordion") {
       return (
-        <div key={`accordion-${group.items[0]?.id}`} data-kind="accordion">
+        <div key={`accordion-${group.items[0]?.id}`} data-kind="accordion" data-testid="content-accordion">
           <Accordion.Root
             allowsMultipleExpanded
             defaultExpandedKeys={group.items

@@ -40,7 +40,7 @@ const BlockServicesCatalogFilterGroupView = ({
         onChange={(selected) => onChange(group.name, selected)}
       >
         {group.values.map((value) => (
-          <Checkbox key={value} value={value}>
+          <Checkbox key={value} value={value} data-testid={`catalog-filter-${group.name}-${value}`}>
             {t(`${group.name}.${value}` as Parameters<typeof t>[0])}
           </Checkbox>
         ))}

@@ -14,12 +14,13 @@ type ContentButtonViewProps = {
   iconRight?: ReactNode;
   size?: Button.Props["size"];
   className?: string;
+  testId?: string;
 };
 
-export const ContentButtonView = ({ button, iconLeft, iconRight, size, className }: ContentButtonViewProps) => {
+export const ContentButtonView = ({ button, iconLeft, iconRight, size, className, testId }: ContentButtonViewProps) => {
   const toPress = useContentLinkPress();
   const href = toContentLinkHref(button.link);
-  const common = { variant: button.appearance, size, iconLeft, iconRight, className };
+  const common = { variant: button.appearance, size, iconLeft, iconRight, className, "data-testid": testId };
 
   if (href !== null) {
     return (

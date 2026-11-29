@@ -36,7 +36,7 @@ export const AppNavbarView = ({ logo, directions, topLinks, icons }: AppNavbarVi
           {topLinks.map((link, index) => (
             <TopLinkView key={index} link={link} icons={icons} />
           ))}
-          <LanguageView placement="top-menu-bar" popoverPlacement="bottom end" />
+          <LanguageView placement="top-menu-bar" popoverPlacement="bottom end" testId="navbar-language" />
         </Navbar.TopBarGroup>
       </Navbar.TopBar>
       <Navbar.Bar>
@@ -55,16 +55,16 @@ export const AppNavbarView = ({ logo, directions, topLinks, icons }: AppNavbarVi
             />
           )}
         </Navbar.Logo>
-        <Navbar.Menu aria-label={t("main")}>
+        <Navbar.Menu aria-label={t("main")} data-testid="navbar-menu">
           {items.map((item) => (
-            <Navbar.MenuTrigger key={item.id} value={toAppNavbarPanelValue(item)}>
+            <Navbar.MenuTrigger key={item.id} value={toAppNavbarPanelValue(item)} data-testid="navbar-menu-trigger">
               {item.label}
             </Navbar.MenuTrigger>
           ))}
         </Navbar.Menu>
-        <Navbar.SearchTrigger aria-label={t("search")} />
+        <Navbar.SearchTrigger aria-label={t("search")} data-testid="navbar-search-trigger" />
         <Navbar.Actions>
-          {action !== null && <ActionButtonView action={action} icons={icons} size="sm" />}
+          {action !== null && <ActionButtonView action={action} icons={icons} size="sm" testId="navbar-action" />}
         </Navbar.Actions>
         <Navbar.MobileToggle openLabel={t("openMenu")} closeLabel={t("closeMenu")} />
       </Navbar.Bar>
@@ -78,6 +78,7 @@ export const AppNavbarView = ({ logo, directions, topLinks, icons }: AppNavbarVi
           submitLabel={t("searchSubmit")}
           clearLabel={t("searchClear")}
           autoFocus
+          data-testid="navbar-search"
         />
       </Navbar.Panel>
       <Navbar.Panel value="mobile">

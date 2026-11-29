@@ -55,14 +55,14 @@ export const BlockServicesCatalogExplorerView = ({
   };
 
   const count = (
-    <Typography.Text size="sm" weight="bold" color="muted" role="status">
+    <Typography.Text size="sm" weight="bold" color="muted" role="status" data-testid="catalog-count">
       {t("count", { count: vm.total })}
     </Typography.Text>
   );
 
   return (
     <div className={styles.layout}>
-      <aside className={styles.sidebar} aria-label={t("filtersTitle")}>
+      <aside className={styles.sidebar} aria-label={t("filtersTitle")} data-testid="catalog-filters">
         <div className={styles.sidebarHeader}>
           <div className={styles.sidebarTitleRow}>
             <Typography.Heading component="h3" size="md" color="main">
@@ -103,6 +103,7 @@ export const BlockServicesCatalogExplorerView = ({
               {vm.items.map((service) => (
                 <CardService
                   key={service.id}
+                  data-testid="catalog-service-card"
                   href={service.href}
                   headline={service.title}
                   description={service.description}

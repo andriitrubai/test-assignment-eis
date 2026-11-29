@@ -1,0 +1,21 @@
+title = "EIS secret scan"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Figma file keys exported for design comparison. They identify a file, not a credential."
+paths = ['''__figma__/.*figma\.json$''']
+
+[[allowlists]]
+description = "A design token name that sits next to the word token."
+stopwords = ['''borderWidths.0''']
+
+[[allowlists]]
+description = "The original MCP token published in the snapshot and README. Retired before submission."
+condition = "AND"
+commits = ["da92b47e19de5a8950d436697cfb64f929b74e54"]
+paths = [
+  '''^README\.md$''',
+  '''^apps/cms/snapshot/directus_users/directus_users\.data\.yml$''',
+]

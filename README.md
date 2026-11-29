@@ -94,13 +94,21 @@ login: admin@example.com
 pass: admin
 ```
 
-Change them with `DIRECTUS_ADMIN_EMAIL` and `DIRECTUS_ADMIN_PASSWORD` in `.env` before the first start.
+`DIRECTUS_ADMIN_EMAIL` and `DIRECTUS_ADMIN_PASSWORD` in `.env` are applied on every CMS start. The demo administrator does not use two-factor authentication.
 
-Two-factor authentication is enabled for admins by default. The current code is at https://shareyourauthenticator.com/get-code.html?t=U2FsdGVkX1%252FPyfowuzvySsMaNr1i0f9p%252F1F3rIJ9c0XIYJG%252F8c4pPJWWeJHQloz1dz3%252B3C37H1xGsGlrtoZR93zfRJ2DDmgBXCKzE0wXwqy9IR4d0MSQIHnaJY1g7Frz.
+The MCP token that used to be published in this README and in the CMS snapshot has been retired. It is no longer applied to a new database.
 
 ### Directus MCP
 
-Connect a client to `${DIRECTUS_PUBLIC_URL}/mcp?access_token=PN5TgdqHzUG7oeWJSXi1Ed3yxiPbB-Ir`. The token belongs to the seeded MCP user.
+The seeded MCP user has no token in the snapshot. Set `MCP_TOKEN` in `.env` to choose one. When `MCP_TOKEN` is empty, the CMS generates a token the first time that user has none and prints it once in the CMS log. A later change of `MCP_TOKEN` replaces the stored token on the next CMS start.
+
+Send the token as a header:
+
+```
+Authorization: Bearer <MCP_TOKEN>
+```
+
+The endpoint is `${DIRECTUS_PUBLIC_URL}/mcp`. Directus also accepts the token as the `access_token` query parameter, for example `${DIRECTUS_PUBLIC_URL}/mcp?access_token=<MCP_TOKEN>`. That puts the token in URLs, logs and browser history, so it is not a secure way to pass it.
 
 ## Repository structure
 

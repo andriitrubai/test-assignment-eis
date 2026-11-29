@@ -10,6 +10,7 @@ import getPhase from "../functions/get-phase";
 import isCleanDatabase from "../functions/is-clean-database";
 import loadFromDisk from "../functions/load-from-disk";
 import saveToDisk from "../functions/save-to-disk";
+import syncDemoCredentials from "../functions/sync-demo-credentials";
 import { configSchema } from "../schemas/config-schema";
 import { FullSnapshot } from "../types";
 import { addNonProdUI } from "./add-non-prod-ui";
@@ -110,6 +111,8 @@ export default defineHook((registerFunctions, context) => {
         console.log("Snapshot applying: ", `${new Date().getTime() - time}ms`);
         console.log("Snapshot applied");
       }
+
+      await syncDemoCredentials(context);
     } catch (e) {
       console.log("Snapshot applying error:");
       console.log(e);

@@ -16,4 +16,6 @@ const Page: App.Page<"/[locale]/otsing"> = async ({ searchParams }) => {
   return <SiteSearchPage locale={locale} query={query} />;
 };
 
+export const dynamic = "force-dynamic";
+
 export default Page;

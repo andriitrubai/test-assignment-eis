@@ -43,3 +43,37 @@ jobs:
         run: pnpm test
         env:
           NX_DAEMON: "false"
+
+  check:
+    name: Lint and types
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    # A pull request from this repository already runs on its push. Forks have no push event.
+    if: github.event_name == 'push' || github.event.pull_request.head.repo.full_name != github.repository
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+        env:
+          HUSKY: "0"
+
+      - name: Lint
+        run: pnpm lint
+        env:
+          NX_DAEMON: "false"
+
+      - name: Typecheck
+        run: pnpm typecheck
+        env:
+          NX_DAEMON: "false"

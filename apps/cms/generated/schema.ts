@@ -384,13 +384,17 @@ export interface ButtonEntity {
 
 export interface ContactRequestsEntity {
   company_name: string | null;
+  consent: boolean | null;
   date_created: string | null;
   date_updated: string | null;
   email: string | null;
   id: number;
+  ip: string | null;
   message: string | null;
   name: string | null;
   phone: string | null;
+  retention_until: string | null;
+  user_agent: string | null;
 }
 
 export interface DirectusAccessEntity {

@@ -30,6 +30,7 @@ services:
     environment:
       SECRET: ${DIRECTUS_SECRET:-local-development-secret-change-me}
       PUBLIC_URL: ${DIRECTUS_PUBLIC_URL:-http://localhost:8055}
+      MAX_PAYLOAD_SIZE: ${MAX_PAYLOAD_SIZE:-2mb}
       DB_CLIENT: pg
       DB_HOST: database
       DB_PORT: "5432"
@@ -38,11 +39,15 @@ services:
       DB_PASSWORD: ${DB_PASSWORD:-directus}
       ADMIN_EMAIL: ${DIRECTUS_ADMIN_EMAIL:-admin@example.com}
       ADMIN_PASSWORD: ${DIRECTUS_ADMIN_PASSWORD:-admin}
+      MCP_TOKEN: ${MCP_TOKEN:-}
       MCP_ENABLED: "true"
       PHASE: ${PHASE:-production}
       WEB_PUBLIC_URL: ${WEB_PUBLIC_URL:-http://localhost:3000}
       WEB_INTERNAL_URL: ${WEB_INTERNAL_URL:-http://web:3000}
       REVALIDATE_SECRET: ${REVALIDATE_SECRET:-local-development-revalidate-secret}
+      CORS_ENABLED: "true"
+      CORS_ORIGIN: ${WEB_PUBLIC_URL:-http://localhost:3000}
+      TURNSTILE_SECRET_KEY: ${TURNSTILE_SECRET_KEY:-}
       CONTENT_SECURITY_POLICY_DIRECTIVES__FRAME_SRC: "'self',${WEB_PUBLIC_URL:-http://localhost:3000}"
     volumes:
       - ./apps/cms/uploads:/directus/uploads
@@ -50,8 +55,8 @@ services:
       test: ["CMD-SHELL", "wget --spider -q http://127.0.0.1:8055/server/ping || exit 1"]
       interval: 10s
       timeout: 5s
-      retries: 10
-      start_period: 30s
+      retries: ${CMS_HEALTH_RETRIES:-10}
+      start_period: ${CMS_HEALTH_START_PERIOD:-30s}
 
   web:
     restart: "unless-stopped"
@@ -68,6 +73,7 @@ services:
     environment:
       DIRECTUS_URL: http://cms:8055
       WEB_PUBLIC_URL: ${WEB_PUBLIC_URL:-http://localhost:3000}
+      TURNSTILE_SITE_KEY: ${TURNSTILE_SITE_KEY:-}
       REVALIDATE_SECRET: ${REVALIDATE_SECRET:-local-development-revalidate-secret}
     healthcheck:
       test: ["CMD-SHELL", "wget --spider -q http://127.0.0.1:3000/ || exit 1"]

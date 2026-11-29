@@ -46,7 +46,7 @@
       "path": "./apps/cms/src/hook-revalidate"
     },
     {
-      "path": "./apps/cms/src/endpoint-contact"
+      "path": "./apps/cms/src/bundle-contact"
     },
     {
       "path": "./apps/cms/src/inline-form-interface"

@@ -7,8 +7,10 @@ import { defaultSnapshotConfig, includeCollectionsDataOnProd, snapshotConfigPath
 import apply from "../functions/apply";
 import diff from "../functions/diff";
 import getPhase from "../functions/get-phase";
+import isCleanDatabase from "../functions/is-clean-database";
 import loadFromDisk from "../functions/load-from-disk";
 import saveToDisk from "../functions/save-to-disk";
+import syncDemoCredentials from "../functions/sync-demo-credentials";
 import { configSchema } from "../schemas/config-schema";
 import { FullSnapshot } from "../types";
 import { addNonProdUI } from "./add-non-prod-ui";
@@ -81,10 +83,16 @@ export default defineHook((registerFunctions, context) => {
         let includeCollections: string[] | null = null;
 
         if (phase === "production") {
-          includeCollections = [
-            ...includeCollectionsDataOnProd,
-            ...(app.locals.snapshotConfig[phase]?.apply_data_for || []),
-          ];
+          const cleanDatabase = await isCleanDatabase(context.database, snapshot);
+
+          if (cleanDatabase) {
+            console.log("Clean production database. Applying snapshot data once.");
+          } else {
+            includeCollections = [
+              ...includeCollectionsDataOnProd,
+              ...(app.locals.snapshotConfig[phase]?.apply_data_for || []),
+            ];
+          }
         }
 
         time = new Date().getTime();
@@ -103,6 +111,8 @@ export default defineHook((registerFunctions, context) => {
         console.log("Snapshot applying: ", `${new Date().getTime() - time}ms`);
         console.log("Snapshot applied");
       }
+
+      await syncDemoCredentials(context);
     } catch (e) {
       console.log("Snapshot applying error:");
       console.log(e);

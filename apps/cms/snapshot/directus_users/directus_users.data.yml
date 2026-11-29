@@ -4,20 +4,19 @@ data:
     first_name: Admin
     last_name: User
     email: admin@example.com
-    password: >-
-      $argon2id$v=19$m=65536,t=3,p=4$CgSEvRlFMY0qc5HbvxvuNw$mnt8GLiYXjN7zcV25glQgnLUl8dYOt5mM+j3EQR6Jc0
+    password: null
     location: null
     title: null
     description: null
     tags: null
     avatar: null
     language: null
-    tfa_secret: FRAFOZSQAYQUY4CH
+    tfa_secret: null
     status: active
     role: fceb9eba-1bbd-4240-b137-50c7881501a3
     token: null
-    last_access: "2026-11-28T16:06:34.116Z"
-    last_page: /content/pages/5?bookmark=7
+    last_access: null
+    last_page: null
     provider: default
     external_identifier: null
     auth_data: null
@@ -43,7 +42,6 @@ data:
     tfa_secret: null
     status: active
     role: 3b0cb174-119f-4f04-9dd5-eb93a5a92688
-    token: PN5TgdqHzUG7oeWJSXi1Ed3yxiPbB-Ir
     last_access: null
     last_page: null
     provider: default

@@ -1,0 +1,57 @@
+name: CMS production
+
+on:
+  push:
+    paths:
+      - "apps/cms/**"
+      - "compose.yaml"
+      - ".github/workflows/cms-production.yml"
+  pull_request:
+    paths:
+      - "apps/cms/**"
+      - "compose.yaml"
+      - ".github/workflows/cms-production.yml"
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  first-boot:
+    name: Production first boot
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    # A pull request from this repository already runs on its push. Forks have no push event.
+    if: github.event_name == 'push' || github.event.pull_request.head.repo.full_name != github.repository
+    env:
+      PHASE: production
+      CMS_HEALTH_RETRIES: "30"
+      CMS_HEALTH_START_PERIOD: 180s
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Start CMS on an empty database
+        run: docker compose -f compose.yaml up --build --wait --wait-timeout 600 database cms
+
+      - name: Check the seed
+        run: |
+          logs="$(docker compose -f compose.yaml logs --no-color cms)"
+          printf '%s\n' "$logs" | grep -F "Clean production database. Applying snapshot data once."
+          if printf '%s\n' "$logs" | grep -F "Snapshot applying error"; then
+            exit 1
+          fi
+
+      - name: Restart CMS
+        run: |
+          docker compose -f compose.yaml restart cms
+          docker compose -f compose.yaml up --wait --wait-timeout 600 --no-build cms
+          count="$(docker compose -f compose.yaml logs --no-color cms | grep -c -F "Clean production database. Applying snapshot data once." || true)"
+          test "$count" = "1"
+
+      - name: Show CMS logs
+        if: failure()
+        run: docker compose -f compose.yaml logs --no-color --tail 300 cms

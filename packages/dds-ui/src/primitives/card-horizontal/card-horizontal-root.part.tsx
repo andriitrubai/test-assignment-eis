@@ -23,17 +23,11 @@ export const CardHorizontalRoot = createComponent<CardHorizontalRootProps>()({
         <div className={styles.content}>
           <CardActionCue isHovered={isHovered} />
           <div className={styles.text}>
-            <Typography.Heading
-              component={headlineLevel}
-              size="sm"
-              color="main"
-              lineClamp="2"
-              className={styles.headline}
-            >
+            <Typography.Heading component={headlineLevel} size="sm" color="main" className={styles.headline}>
               {headline}
             </Typography.Heading>
             {description && (
-              <Typography.Text size="base" color="muted" lineClamp="3" className={styles.description}>
+              <Typography.Text size="base" color="muted" className={styles.description}>
                 {description}
               </Typography.Text>
             )}

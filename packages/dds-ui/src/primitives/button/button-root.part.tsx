@@ -31,13 +31,7 @@ export const ButtonRoot = createComponent<ButtonRootProps>()({
               leading && <span className={styles.icon}>{leading}</span>
             )}
             {!iconOnly && (
-              <Typography.Text
-                component="span"
-                size={labelSizes[scale]}
-                weight="bold"
-                lineClamp="1"
-                className={styles.label}
-              >
+              <Typography.Text component="span" size={labelSizes[scale]} weight="bold" className={styles.label}>
                 {children}
               </Typography.Text>
             )}

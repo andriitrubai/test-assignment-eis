@@ -25,13 +25,7 @@ export const CardServiceRoot = createComponent<CardServiceProps>()({
           {icon && <div className={styles.icon}>{icon}</div>}
           <div className={styles.text}>
             {keywords}
-            <Typography.Heading
-              component={headlineLevel}
-              size="xxs"
-              color="main"
-              lineClamp="2"
-              className={styles.headline}
-            >
+            <Typography.Heading component={headlineLevel} size="xxs" color="main" className={styles.headline}>
               {headline}
             </Typography.Heading>
             {description && (
@@ -45,7 +39,7 @@ export const CardServiceRoot = createComponent<CardServiceProps>()({
           {meta && meta.length > 0 && (
             <div className={styles.meta}>
               {meta.map((item, index) => (
-                <Typography.Text key={index} size="sm" color="muted" lineClamp="1">
+                <Typography.Text key={index} size="sm" color="muted">
                   {item}
                 </Typography.Text>
               ))}

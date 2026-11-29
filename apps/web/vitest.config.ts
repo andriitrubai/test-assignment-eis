@@ -33,6 +33,7 @@ export default defineConfig({
         plugins: [storybookTest({ configDir: join(projectRoot, ".storybook") })],
         test: {
           name: "storybook",
+          fileParallelism: false,
           setupFiles: [join(projectRoot, "test/viewport.setup.ts")],
           browser: {
             enabled: true,

@@ -14,6 +14,7 @@ export default defineConfig({
         plugins: [storybookTest({ configDir: join(projectRoot, ".storybook") })],
         test: {
           name: "storybook",
+          fileParallelism: false,
           browser: {
             enabled: true,
             provider: playwright(),

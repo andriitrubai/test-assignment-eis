@@ -110,6 +110,30 @@ Authorization: Bearer <MCP_TOKEN>
 
 The endpoint is `${DIRECTUS_PUBLIC_URL}/mcp`. Directus also accepts the token as the `access_token` query parameter, for example `${DIRECTUS_PUBLIC_URL}/mcp?access_token=<MCP_TOKEN>`. That puts the token in URLs, logs and browser history, so it is not a secure way to pass it.
 
+## What to look at
+
+Follow this order. It is the path from the presentation.
+
+1. Start the stack with `docker compose up`. The first run builds the images. In the console the database becomes healthy, then the CMS, then the website. Storybook starts beside them. When the website is healthy, `web-warmup` runs once: it reads `/sitemap.xml` and requests every published page, so the frontend generates those pages.
+
+2. Open http://localhost:8055 and sign in with the admin email and password above.
+
+3. Open **Settings**. This one item is the shared content of the site: the header logo, the footer logo, the favicon, the header with its navigation, the footer, the social links, `robots.txt`, `llms.txt`, and SEO fields for each language. The website serves `/robots.txt` and `/llms.txt` from this item.
+
+4. Open **Pages** and open one page. Each language has its own translation. The translation is built from blocks in the block builder, and their order is the order on the page. The SEO fields for that translation are below the blocks.
+
+5. Open **Contact Requests**. Each row is a message sent from the contact form.
+
+6. Open **Revalidation Log**. Each row is one call from the CMS to the website cache.
+
+7. Open **AI Prompts**. Each row is a sample prompt template an MCP client can load by name. The client can also send prompts of its own.
+
+8. Open **Settings → AI → Model Context Protocol**. This is the MCP server, at http://localhost:8055/mcp.
+
+9. Go back to a page and open its preview. The address is `http://localhost:3000/api/preview/pages/<id>`. It renders that page, including blocks that are not published. Save a change and reload the preview to see it. **Open page** sends a published page to its public address. From there, move through the site.
+
+10. Open http://localhost:6006. Storybook shows the components of the design system and the website.
+
 ## Repository structure
 
 The tree shows the key parts of the system only.
@@ -274,6 +298,50 @@ inserts, updates, and deletes those rows to match the snapshot.
 Later, if the same queries are repeated often or the index outgrows Postgres, cache repeated queries for
 a short time or move the index to an external search engine.
 
+#### Revalidation
+
+When page content or the site settings change, the CMS posts to `${WEB_PUBLIC_URL}/api/revalidate`.
+The website then calls `revalidatePath` for the affected routes. Public pages also set
+`revalidate = 60`, so a page refreshes on its own within a minute.
+
+`revalidatePath` clears the cache of the Next.js process that handled the request. The CMS calls one
+site URL. With more than one web replica, only the replica that received the call drops its cache.
+The others keep the previous page until their own 60-second revalidation runs. This stack runs a
+single web instance, so that is enough here.
+
+##### Solution for more than one web replica
+
+Store the page cache in Redis through Next.js `cacheHandler`, and set `cacheMaxMemorySize` to `0` so
+a replica does not keep a private copy. `revalidatePath` then records the invalidation in Redis.
+Every replica reads that store on the next request and rebuilds the page. The CMS keeps posting once
+to `WEB_PUBLIC_URL`. The 60-second `revalidate` remains the fallback when Redis cannot be reached.
+
+#### Public access and preview
+
+The public policy can read the website content collections. Those
+permissions have no filter, so unpublished rows are readable without a token. `contact_requests`,
+`page_search` and `popular_searches` are not on that policy.
+
+The Directus preview URL for a page is `{{env_web_url}}/api/preview/pages/{{id}}`. It carries no
+token. The website renders that page, including unpublished blocks, for anyone who knows the id.
+`?redirect=1` sends a published page to its public path.
+
+The pages collection is not expected to hold secret information. On the website, a page whose status
+is not `published` is left out of the sitemap and has no public route, so it is not available for
+indexing. Preview URLs are not in the sitemap either. Their response sets `X-Robots-Tag: noindex, nofollow` and the page metadata sets `robots` to `noindex, nofollow`.
+
+##### Proposed solution for production
+
+Limit the public policy to published rows. Unpublished preview uses one dynamic token. The website
+creates it when an editor opens preview, for one page, with a short lifetime, and discards it after
+use or expiry. It is bound to the request that created it: the client IP, the browser User-Agent, and
+the Directus session. The preview request has to match. A link opened from another machine, another
+browser, or after logout fails.
+
+The token is sent in a POST body, not in the query string. Access logs, proxy logs, browser history
+and the Referer header store the request URL, so a token that stays out of that URL is not written
+there.
+
 ### Testing
 
 #### Setup
@@ -398,15 +466,15 @@ The config, [`eslint.config.ts`](eslint.config.ts), extends the Nx base, TypeScr
 React presets, `eslint-config-prettier` and the Storybook recommended rules. The project adds these
 rules:
 
-| Rule                                    | Enforces                                            |
-| --------------------------------------- | --------------------------------------------------- |
-| `check-file/filename-naming-convention` | kebab-case file names                               |
-| `check-file/folder-naming-convention`   | kebab-case folders, App Router syntax in `app/`     |
-| `@typescript-eslint/naming-convention`  | the case rules from [Names in code](#names-in-code) |
-| `func-style` (`expression`)             | no `function` declarations                          |
-| `prefer-arrow-callback`                 | arrow functions as callbacks                        |
-| `react/function-component-definition`   | arrow-function components                           |
-| `@nx/enforce-module-boundaries`         | allowed dependencies between projects by tag        |
+| Rule                                    | Enforces                                           |
+| --------------------------------------- | -------------------------------------------------- |
+| `check-file/filename-naming-convention` | kebab-case file names                              |
+| `check-file/folder-naming-convention`   | kebab-case folders, App Router syntax in`app/`     |
+| `@typescript-eslint/naming-convention`  | the case rules from[Names in code](#names-in-code) |
+| `func-style` (`expression`)             | no`function` declarations                          |
+| `prefer-arrow-callback`                 | arrow functions as callbacks                       |
+| `react/function-component-definition`   | arrow-function components                          |
+| `@nx/enforce-module-boundaries`         | allowed dependencies between projects by tag       |
 
 `check-file` comes from [eslint-plugin-check-file](https://github.com/dukeluo/eslint-plugin-check-file).
 ESLint runs with `--max-warnings=0`: a warning fails the run like an error.

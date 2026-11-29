@@ -10,7 +10,7 @@ collection:
     color: null
     display_template: "{{language}} {{query}}"
     group: null
-    hidden: false
+    hidden: true
     icon: star
     item_duplication_fields: null
     note: Suggested queries shown for a site language. language is et or en.

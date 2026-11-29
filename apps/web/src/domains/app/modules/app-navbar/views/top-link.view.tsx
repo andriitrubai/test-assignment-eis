@@ -16,11 +16,9 @@ export const TopLinkView = ({ link, icons }: TopLinkViewProps) => {
   const href = toContentLinkHref(link.link);
   const icon = toAppNavbarIcon(icons, link.iconLeft ?? link.iconRight);
 
-  return href === null ? (
-    <Navbar.MenuLink placement="top-menu-bar" icon={icon} isDisabled>
-      {link.label}
-    </Navbar.MenuLink>
-  ) : icon === undefined ? (
+  if (href === null) return null;
+
+  return icon === undefined ? (
     <Navbar.MenuLink placement="top-menu-bar" href={href} external={isExternalContentLink(link.link)}>
       {link.label}
     </Navbar.MenuLink>

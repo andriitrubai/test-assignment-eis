@@ -7,8 +7,8 @@ const disabled = `${control}[data-disabled]:not([data-group-disabled])`;
 export const checkbox = defineSlotRecipe({
   className: "checkbox",
   description:
-    "Checkbox: a 20px box with check and mixed marks, an optional label and description. Without a label it renders the box only.",
-  slots: ["root", "control", "align", "box", "fill", "icon", "content", "description"],
+    "Checkbox: a 20px box with check and mixed marks, an optional label, description and error message. Without a label it renders the box only.",
+  slots: ["root", "control", "align", "box", "fill", "icon", "content", "description", "error", "errorIcon"],
   base: {
     root: {
       display: "flex",
@@ -53,6 +53,7 @@ export const checkbox = defineSlotRecipe({
         boxShadow: "focus.forms-strong",
         transitionDuration: "50ms",
       },
+      [`${control}[data-invalid] &`]: { borderColor: "custom.form-element-border-error" },
       [`${filled} &`]: { bg: "ui.brand.main", borderColor: "ui.brand.main" },
       [`${filled}[data-hovered] &`]: { bg: "ui.brand.main-active", borderColor: "ui.brand.main-active" },
       [`${filled}[data-pressed] &`]: { bg: "ui.brand.main-pressed", borderColor: "ui.brand.main-pressed" },
@@ -71,6 +72,18 @@ export const checkbox = defineSlotRecipe({
     description: {
       display: "flex",
       paddingInlineStart: "8",
+    },
+    error: {
+      display: "flex",
+      flexDirection: "row",
+      gap: "2",
+      paddingInlineStart: "8",
+      color: "error.main",
+    },
+    errorIcon: {
+      display: "flex",
+      alignItems: "center",
+      paddingBlock: "0.5",
     },
   },
   variants: {

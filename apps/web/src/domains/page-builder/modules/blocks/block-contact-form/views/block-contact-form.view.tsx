@@ -11,7 +11,17 @@ import type { BlockContactFormData } from "../block-contact-form.schema";
 
 const linkIconSize = { base: "16", lg: "18" } as const;
 
-export const BlockContactFormView = ({ title, content, formTitle, items }: BlockContactFormData) => {
+type BlockContactFormViewProps = BlockContactFormData & {
+  turnstileSiteKey?: string;
+};
+
+export const BlockContactFormView = ({
+  title,
+  content,
+  formTitle,
+  items,
+  turnstileSiteKey,
+}: BlockContactFormViewProps) => {
   return (
     <Section paddingY="md">
       <Container>
@@ -59,7 +69,7 @@ export const BlockContactFormView = ({ title, content, formTitle, items }: Block
                   {formTitle}
                 </Typography.Heading>
               )}
-              <BlockContactFormFormView />
+              <BlockContactFormFormView turnstileSiteKey={turnstileSiteKey} />
             </div>
           </div>
         </Stack>

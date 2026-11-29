@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import type { ComponentProps, ReactNode } from "react";
+import { useState } from "react";
 import { ListBox } from "react-aria-components";
 import { expect, fn, userEvent, waitFor, within } from "storybook/test";
 import { Icon } from "@eis/dds-assets";
@@ -257,6 +258,21 @@ export const LanguageSelectorSelection: LanguageSelectorStory = {
   },
 };
 
+export const LanguageSelectorTriggerLabel: LanguageSelectorStory = {
+  args: { "aria-label": "Language", defaultValue: "en", triggerLabel: "Language: English, EN" },
+  render: (args) => (
+    <div style={{ display: "flex", gap: 24 }}>
+      {LanguageSelector.render?.(args, {} as never)}
+      {LanguageSelector.render?.({ ...args, trigger: "button" }, {} as never)}
+    </div>
+  ),
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+
+    await expect(canvas.getAllByRole("button", { name: "Language: English, EN" })).toHaveLength(2);
+  },
+};
+
 type LanguageOptionStory = StoryObj<typeof Navbar.LanguageOption>;
 
 export const LanguageOption: LanguageOptionStory = {
@@ -278,6 +294,43 @@ export const LanguageOptionSelected: LanguageOptionStory = {
   ),
 };
 
+const topBarToggleItems = ["Business", "Housing"] as const;
+
+const TopBarToggleDemo = () => {
+  const [selected, setSelected] = useState<(typeof topBarToggleItems)[number]>("Business");
+
+  return (
+    <Navbar.TopBarGroup role="group" aria-label="Directions">
+      {topBarToggleItems.map((item) => (
+        <Navbar.TopBarToggle key={item} isSelected={item === selected} onChange={() => setSelected(item)}>
+          {item}
+        </Navbar.TopBarToggle>
+      ))}
+    </Navbar.TopBarGroup>
+  );
+};
+
+export const TopBarToggle: Story = {
+  render: () => <TopBarToggleDemo />,
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    const group = canvas.getByRole("group", { name: "Directions" });
+    const business = within(group).getByRole("button", { name: "Business" });
+    const housing = within(group).getByRole("button", { name: "Housing" });
+
+    await expect(canvas.queryAllByRole("link")).toHaveLength(0);
+    await expect(business).toHaveAttribute("aria-pressed", "true");
+    await expect(housing).toHaveAttribute("aria-pressed", "false");
+
+    business.focus();
+    await userEvent.tab();
+    await expect(housing).toHaveFocus();
+    await userEvent.keyboard("{Enter}");
+    await expect(housing).toHaveAttribute("aria-pressed", "true");
+    await expect(business).toHaveAttribute("aria-pressed", "false");
+  },
+};
+
 type SearchStory = StoryObj<typeof Navbar.Search>;
 
 export const Search: SearchStory = {
@@ -297,6 +350,43 @@ export const SearchMobile: SearchStory = {
       <Navbar.Search {...args} />
     </div>
   ),
+};
+
+const searchColorModes = ["light", "bold", "dark"] as const;
+
+export const SearchFocus: SearchStory = {
+  args: Search.args,
+  render: (args) => (
+    <div style={{ display: "grid", gap: 16, width: 1421 }}>
+      {searchColorModes.map((mode) => (
+        <div key={mode} data-color-mode={mode}>
+          <Navbar.Search {...args} aria-label={`Search the site ${mode}`} title={`Search ${mode}`} />
+        </div>
+      ))}
+    </div>
+  ),
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+
+    for (const mode of searchColorModes) {
+      const input = canvas.getByRole("searchbox", { name: `Search the site ${mode}` });
+      const group = input.parentElement;
+
+      if (group === null) throw new Error("Search input has no group");
+      await expect(getComputedStyle(group).outlineStyle).toBe("none");
+
+      for (let step = 0; step < 10 && document.activeElement !== input; step += 1) {
+        await userEvent.tab();
+      }
+      await expect(input).toHaveFocus();
+
+      const style = getComputedStyle(group);
+
+      await expect(style.outlineStyle).toBe("solid");
+      await expect(style.outlineWidth).toBe("2px");
+      await expect(style.outlineColor).not.toBe("rgba(0, 0, 0, 0)");
+    }
+  },
 };
 
 export const SearchSubmit: SearchStory = {

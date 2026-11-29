@@ -5,7 +5,7 @@ import { css } from "@eis/dds-core/css";
 import { figmaDesign } from "@eis/storybook-utils";
 import figmaDestructive from "./__figma__/destructive/figma.json";
 import figma from "./__figma__/figma.json";
-import { Button } from ".";
+import { Button, ButtonLink } from ".";
 
 const row = css({ display: "flex", alignItems: "center", flexWrap: "wrap", gap: "4" });
 
@@ -131,4 +131,40 @@ export const Destructive: Story = {
       </Button>
     </div>
   ),
+};
+
+export const AsLink: Story = {
+  args: { onPress: fn() },
+  render: ({ onPress, children }) => (
+    <div className={row}>
+      <Button>{children}</Button>
+      <ButtonLink href="#button-link" onPress={onPress}>
+        {children}
+      </ButtonLink>
+      <ButtonLink href="#button-link-secondary" variant="secondary" iconRight={<Icon.ArrowRight />}>
+        {children}
+      </ButtonLink>
+    </div>
+  ),
+  play: async ({ args, canvasElement, userEvent }) => {
+    const canvas = within(canvasElement);
+    const [link] = canvas.getAllByRole("link", { name: "Button" });
+    const reference = canvas.getByRole("button", { name: "Button" });
+
+    if (link === undefined) throw new Error("ButtonLink is not rendered");
+    await expect(link.tagName).toBe("A");
+    await expect(link).toHaveAttribute("href", "#button-link");
+
+    const linkStyle = getComputedStyle(link);
+    const referenceStyle = getComputedStyle(reference);
+
+    await expect(linkStyle.backgroundColor).toBe(referenceStyle.backgroundColor);
+    await expect(linkStyle.height).toBe(referenceStyle.height);
+    await expect(linkStyle.textDecorationLine).toBe("none");
+
+    link.addEventListener("click", (event) => event.preventDefault());
+    link.focus();
+    await userEvent.keyboard("{Enter}");
+    await expect(args.onPress).toHaveBeenCalledOnce();
+  },
 };

@@ -1,8 +1,6 @@
 "use client";
 
-import { Button } from "@eis/dds-ui";
-
-import { useContentLinkPress } from "@/infra/content/index.client";
+import { ContentButtonView } from "@/infra/content/index.client";
 
 import type { ReactNode } from "react";
 import type { ContentButton } from "@/infra/content";
@@ -17,13 +15,6 @@ export const BlockHeroWithNumbersButtonView = ({
   button,
   iconLeft,
   iconRight,
-}: BlockHeroWithNumbersButtonViewProps) => {
-  const toPress = useContentLinkPress();
-  const onPress = toPress(button.link);
-
-  return (
-    <Button variant={button.appearance} iconLeft={iconLeft} iconRight={iconRight} onPress={onPress}>
-      {button.label}
-    </Button>
-  );
-};
+}: BlockHeroWithNumbersButtonViewProps) => (
+  <ContentButtonView button={button} iconLeft={iconLeft} iconRight={iconRight} />
+);

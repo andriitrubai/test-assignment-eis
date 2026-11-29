@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import type { ButtonVariantProps } from "@eis/dds-core/recipes";
+import type { button, ButtonVariantProps } from "@eis/dds-core/recipes";
 
 export type ButtonDefaultToneProps = {
   tone?: "default";
@@ -19,4 +19,18 @@ export type ButtonRootProps = (ButtonDefaultToneProps | ButtonDestructiveTonePro
   children?: ReactNode;
   iconLeft?: ReactNode;
   iconRight?: ReactNode;
+};
+
+export type ButtonLinkProps = ButtonRootProps & {
+  href: string;
+};
+
+export type ButtonContentProps = {
+  styles: ReturnType<typeof button>;
+  size?: ButtonVariantProps["size"];
+  iconOnly?: boolean;
+  iconLeft?: ReactNode;
+  iconRight?: ReactNode;
+  isPending?: boolean;
+  children?: ReactNode;
 };

@@ -69,15 +69,21 @@ export const LinkHover: Story = {
   args: { headlineLevel: "h2" },
   render: Default.render,
   play: async ({ canvasElement }) => {
-    const link = within(canvasElement).getByRole("link");
-    await expect(within(link).getByRole("heading", { level: 2, name: "Headline" })).toBeVisible();
+    const heading = within(canvasElement).getByRole("heading", { level: 2, name: "Headline" });
+    const link = within(heading).getByRole("link", { name: "Headline" });
+    const root = canvasElement.querySelector(".card-horizontal__root");
+    await expect(heading).toBeVisible();
+    const description = canvasElement.querySelector(".card-horizontal__description");
+    const area = description?.getBoundingClientRect();
+
+    await expect(area && document.elementFromPoint(area.left + 4, area.top + 4)).toBe(link);
     await canvasElement.querySelector("img")?.decode();
     await waitFor(async () => {
       await userEvent.unhover(link);
       await userEvent.hover(link);
-      await expect(link).toHaveAttribute("data-hovered", "true");
+      await expect(root).toHaveAttribute("data-hovered", "true");
     });
     await userEvent.unhover(link);
-    await waitFor(() => expect(link).not.toHaveAttribute("data-hovered"));
+    await waitFor(() => expect(root).not.toHaveAttribute("data-hovered"));
   },
 };

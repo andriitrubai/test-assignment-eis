@@ -66,13 +66,20 @@
     "phone": "Mobiiltelefoni nr",
     "companyName": "Ettevõtte nimi",
     "message": "Küsimus",
+    "consent": "Nõustun oma andmete töötlemisega päringule vastamiseks.",
+    "consentLinkLabel": "Isikuandmete töötlemine",
+    "consentLinkHref": "/isikuandmete-tootlemine",
     "submit": "Saada päring",
     "success": "Täname! Sinu päring on saadetud.",
     "failure": "Päringu saatmine ebaõnnestus. Proovi hiljem uuesti.",
+    "captchaFailure": "Kontroll ebaõnnestus. Proovi uuesti.",
+    "errorCount": "{count, plural, one {Vormis on # viga.} other {Vormis on # viga.}}",
     "errors": {
       "required": "Täida see väli.",
       "tooLong": "Tekst on liiga pikk.",
-      "email": "Sisesta korrektne e-posti aadress."
+      "email": "Sisesta korrektne e-posti aadress.",
+      "phone": "Sisesta korrektne telefoninumber.",
+      "consent": "Kinnita nõusolek."
     }
   },
   "blockTabs": {

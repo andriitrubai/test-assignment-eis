@@ -5,6 +5,7 @@ import {
   CheckboxButton as AriaCheckboxButton,
   CheckboxField as AriaCheckboxField,
   CheckboxGroupStateContext as AriaCheckboxGroupStateContext,
+  FieldError as AriaFieldError,
   Text as AriaText,
   composeRenderProps,
 } from "react-aria-components";
@@ -18,7 +19,7 @@ import type { CheckboxRootProps } from "./checkbox.types";
 export const CheckboxRoot = createComponent<CheckboxRootProps>()({
   element: AriaCheckboxField,
   polymorphic: false,
-  Render: (Component, { children, description, className, ...props }) => {
+  Render: (Component, { children, description, errorMessage, className, ...props }) => {
     const groupState = useContext(AriaCheckboxGroupStateContext);
     const labelled = children !== undefined && children !== null;
     const styles = checkbox({ labelled });
@@ -45,6 +46,7 @@ export const CheckboxRoot = createComponent<CheckboxRootProps>()({
               {labelled && (
                 <Typography.Text component="span" size="base" className={styles.content}>
                   {children}
+                  {props.isRequired && <span aria-hidden="true"> *</span>}
                 </Typography.Text>
               )}
             </>
@@ -56,6 +58,16 @@ export const CheckboxRoot = createComponent<CheckboxRootProps>()({
               {description}
             </Typography.Text>
           </AriaText>
+        )}
+        {labelled && (
+          <AriaFieldError className={styles.error}>
+            <span className={styles.errorIcon}>
+              <Icon.ErrorFilled size="16" />
+            </span>
+            <Typography.Text component="span" size="sm">
+              {errorMessage}
+            </Typography.Text>
+          </AriaFieldError>
         )}
       </Component>
     );

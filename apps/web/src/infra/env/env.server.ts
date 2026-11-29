@@ -9,8 +9,16 @@ export const serverEnv = {
     return envReader.url(process.env.WEB_PUBLIC_URL, "WEB_PUBLIC_URL");
   },
 
+  get directusPublicUrl(): URL {
+    return envReader.url(process.env.DIRECTUS_PUBLIC_URL, "DIRECTUS_PUBLIC_URL");
+  },
+
   get directusUrl(): URL {
     return ssrEnv.directusUrl;
+  },
+
+  get turnstileSiteKey(): string | undefined {
+    return envReader.optional(process.env.TURNSTILE_SITE_KEY);
   },
 
   get revalidateSecret(): string {

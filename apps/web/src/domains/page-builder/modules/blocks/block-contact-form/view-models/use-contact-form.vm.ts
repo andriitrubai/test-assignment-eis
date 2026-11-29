@@ -1,21 +1,29 @@
 "use client";
 
-import { useCallback, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 
 import { contactRequestFields, parseContactRequest, sendContactRequest } from "../lib/contact-request";
 
 import type { FormEvent } from "react";
 import type { ContactRequestErrors, ContactRequestField } from "../lib/contact-request";
+import type { ContactFormTurnstile } from "./use-contact-form-turnstile.vm";
 
-export type ContactFormStatus = "idle" | "pending" | "success" | "error";
+export const contactFormTrapField = "website";
+
+export type ContactFormStatus = "idle" | "invalid" | "pending" | "success" | "error" | "captcha";
 
 const readValues = (form: HTMLFormElement): Record<ContactRequestField, unknown> => {
   const data = new FormData(form);
 
-  return Object.fromEntries(contactRequestFields.map((field) => [field, data.get(field) ?? ""])) as Record<
-    ContactRequestField,
-    unknown
-  >;
+  return Object.fromEntries(
+    contactRequestFields.map((field) => [field, field === "consent" ? data.has(field) : (data.get(field) ?? "")]),
+  ) as Record<ContactRequestField, unknown>;
+};
+
+const readTrap = (form: HTMLFormElement, startedAt: number) => {
+  const website = new FormData(form).get(contactFormTrapField);
+
+  return { website: typeof website === "string" ? website : "", elapsed_ms: Date.now() - startedAt };
 };
 
 const focusField = (form: HTMLFormElement, field: ContactRequestField) => {
@@ -26,9 +34,18 @@ const focusField = (form: HTMLFormElement, field: ContactRequestField) => {
   }
 };
 
-export const useContactFormViewModel = () => {
+const noTurnstile: ContactFormTurnstile = { isEnabled: false, token: null, reset: () => undefined };
+
+export const useContactFormViewModel = (turnstile: ContactFormTurnstile = noTurnstile) => {
   const [errors, setErrors] = useState<ContactRequestErrors>({});
   const [status, setStatus] = useState<ContactFormStatus>("idle");
+  const [errorCount, setErrorCount] = useState(0);
+  const [attempt, setAttempt] = useState(0);
+  const startedAt = useRef(0);
+
+  useEffect(() => {
+    startedAt.current = Date.now();
+  }, []);
 
   const clearError = useCallback((field: ContactRequestField) => {
     setErrors((current) => {
@@ -42,34 +59,50 @@ export const useContactFormViewModel = () => {
     });
   }, []);
 
-  const submit = useCallback(async (event: FormEvent<HTMLFormElement>) => {
-    event.preventDefault();
+  const submit = useCallback(
+    async (event: FormEvent<HTMLFormElement>) => {
+      event.preventDefault();
 
-    const form = event.currentTarget;
-    const { request, errors: found } = parseContactRequest(readValues(form));
+      const form = event.currentTarget;
+      const { request, errors: found } = parseContactRequest(readValues(form));
 
-    if (request === null) {
-      setErrors(found);
-      setStatus("idle");
+      setAttempt((current) => current + 1);
 
-      const first = contactRequestFields.find((field) => found[field] !== undefined);
+      if (request === null) {
+        setErrors(found);
+        setErrorCount(Object.keys(found).length);
+        setStatus("invalid");
 
-      if (first) focusField(form, first);
+        const first = contactRequestFields.find((field) => found[field] !== undefined);
 
-      return;
-    }
+        if (first) focusField(form, first);
 
-    setErrors({});
-    setStatus("pending");
+        return;
+      }
 
-    const sent = await sendContactRequest(request);
+      setErrors({});
+      setErrorCount(0);
 
-    if (sent) {
-      form.reset();
-    }
+      if (turnstile.isEnabled && turnstile.token === null) {
+        setStatus("captcha");
+        return;
+      }
 
-    setStatus(sent ? "success" : "error");
-  }, []);
+      setStatus("pending");
 
-  return { errors, status, clearError, submit };
+      const result = await sendContactRequest(request, readTrap(form, startedAt.current), turnstile.token);
+
+      if (result === "success") {
+        form.reset();
+        startedAt.current = Date.now();
+      }
+
+      if (turnstile.isEnabled) turnstile.reset();
+
+      setStatus(result === "success" ? "success" : result === "captcha" ? "captcha" : "error");
+    },
+    [turnstile],
+  );
+
+  return { errors, errorCount, attempt, status, clearError, submit };
 };

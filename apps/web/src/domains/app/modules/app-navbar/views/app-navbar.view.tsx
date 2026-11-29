@@ -13,6 +13,7 @@ import { ItemPanelView } from "./item-panel.view";
 import { LanguageView } from "./language.view";
 import { MobileMenuView } from "./mobile-menu.view";
 import { TopLinkView } from "./top-link.view";
+import { appNavbarViewStyles as styles } from "./app-navbar.view.styles";
 
 import type { AppNavbarViewProps } from "../app-navbar.types";
 
@@ -52,6 +53,7 @@ export const AppNavbarView = ({ logo, directions, topLinks, icons }: AppNavbarVi
               style={{ width: "auto", height: logoHeight }}
               preload
               unoptimized
+              className={styles.logo}
             />
           )}
         </Navbar.Logo>

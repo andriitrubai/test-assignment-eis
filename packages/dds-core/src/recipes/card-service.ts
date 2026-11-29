@@ -42,6 +42,7 @@ export const cardService = defineSlotRecipe({
       transitionDuration: "150ms",
       transitionTimingFunction: "ease-in-out",
       "[data-hovered] > &": { opacity: "1" },
+      _highContrast: { display: "none" },
     },
     main: {
       display: "flex",

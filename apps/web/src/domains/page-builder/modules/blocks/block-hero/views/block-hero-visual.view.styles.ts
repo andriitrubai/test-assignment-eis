@@ -15,6 +15,7 @@ export const blockHeroVisualViewStyles = {
     height: "[100%]",
     overflow: "visible",
     pointerEvents: "none",
+    _highContrast: { display: "none" },
   }),
   blobsDesktop: css({
     display: { base: "none", lg: "block" },

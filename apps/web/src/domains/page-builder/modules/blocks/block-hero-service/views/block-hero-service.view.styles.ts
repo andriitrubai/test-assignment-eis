@@ -56,6 +56,7 @@ export const blockHeroServiceViewStyles = {
     fill: "boulder.primary",
     overflow: "visible",
     filter: "[blur({blurs.lg})]",
+    _highContrast: { display: "none" },
   }),
   boulderSecondary: css({
     display: { base: "none", lg: "block" },
@@ -67,5 +68,6 @@ export const blockHeroServiceViewStyles = {
     fill: "boulder.secondary",
     overflow: "visible",
     filter: "[blur(16px)]",
+    _highContrast: { display: "none" },
   }),
 };

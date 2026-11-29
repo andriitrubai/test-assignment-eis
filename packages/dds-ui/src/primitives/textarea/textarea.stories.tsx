@@ -52,6 +52,26 @@ export const Resizable: Story = {
   args: { isResizable: true, placeholder: "Placeholder" },
 };
 
+export const Required: Story = {
+  args: { isRequired: true, validationBehavior: "aria", placeholder: "Placeholder" },
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+
+    await expect(canvas.getByRole("textbox", { name: "Label" })).toBeRequired();
+    await expect(canvas.getByText("*")).toHaveAttribute("aria-hidden", "true");
+  },
+};
+
+export const Optional: Story = {
+  args: { optionalLabel: "Optional", placeholder: "Placeholder" },
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+
+    await expect(canvas.getByRole("textbox", { name: "Label (Optional)" })).not.toBeRequired();
+    await expect(canvas.getByText("(Optional)")).toBeVisible();
+  },
+};
+
 export const Invalid: Story = {
   args: { defaultValue: "Content", isInvalid: true, errorMessage: "This is an error message" },
   play: async ({ canvasElement }) => {

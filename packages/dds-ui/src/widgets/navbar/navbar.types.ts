@@ -54,6 +54,7 @@ export type NavbarLanguageSelectorProps = {
   trigger?: "menu-item" | "button";
   placement?: NavbarMenuItemVariantProps["placement"];
   popoverPlacement?: "bottom start" | "bottom end";
+  triggerLabel?: string;
 };
 
 export type NavbarLanguageOptionProps = {
@@ -97,6 +98,8 @@ export type NavbarMobileMenuFooterProps = Record<never, never>;
 export type NavbarTopBarProps = Record<never, never>;
 
 export type NavbarTopBarGroupProps = Record<never, never>;
+
+export type NavbarTopBarToggleProps = Record<never, never>;
 
 export type NavbarBarProps = Record<never, never>;
 

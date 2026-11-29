@@ -3,22 +3,24 @@
 import { useTranslations } from "next-intl";
 
 import { Icon } from "@eis/dds-assets";
-import { Button, Input, Textarea, Typography } from "@eis/dds-ui";
+import { Button, Checkbox, Input, Link, Textarea, Typography } from "@eis/dds-ui";
 
-import { useContactFormViewModel } from "../view-models/use-contact-form.vm";
+import { contactFormTrapField, useContactFormViewModel } from "../view-models/use-contact-form.vm";
 import { blockContactFormFormViewStyles as styles } from "./block-contact-form-form.view.styles";
 
 import type { ContactRequestField } from "../lib/contact-request";
 
 export const BlockContactFormFormView = () => {
   const t = useTranslations("pageBuilder.blockContactForm");
-  const { errors, status, clearError, submit } = useContactFormViewModel();
+  const { errors, errorCount, attempt, status, clearError, submit } = useContactFormViewModel();
 
   const field = (name: ContactRequestField) => {
     const error = errors[name];
 
     return {
       name,
+      isRequired: true,
+      validationBehavior: "aria" as const,
       isInvalid: error !== undefined,
       errorMessage: error === undefined ? undefined : t(`errors.${error}`),
       onChange: () => clearError(name),
@@ -38,13 +40,39 @@ export const BlockContactFormFormView = () => {
           placeholder={t("companyName")}
         />
         <Textarea {...field("message")} label={t("message")} placeholder={t("message")} />
+        <Checkbox
+          {...field("consent")}
+          value="true"
+          description={
+            <Link size="sm" href={t("consentLinkHref")}>
+              {t("consentLinkLabel")}
+            </Link>
+          }
+        >
+          {t("consent")}
+        </Checkbox>
+        <div aria-hidden="true" className={styles.trap}>
+          <label>
+            Website
+            <input type="text" name={contactFormTrapField} tabIndex={-1} autoComplete="off" defaultValue="" />
+          </label>
+        </div>
       </div>
       <div className={styles.actions}>
         <Button type="submit" className={styles.submit} iconRight={<Icon.ArrowDown />} isPending={status === "pending"}>
           {t("submit")}
         </Button>
-        <div role="status" className={styles.status}>
-          {status === "success" && <Typography.Text size="base">{t("success")}</Typography.Text>}
+        <div role="status">
+          {status === "invalid" && (
+            <span key={attempt} className={styles.srOnly}>
+              {t("errorCount", { count: errorCount })}
+            </span>
+          )}
+          {status === "success" && (
+            <Typography.Text size="base" className={styles.message}>
+              {t("success")}
+            </Typography.Text>
+          )}
           {status === "error" && (
             <Typography.Text size="base" className={styles.error}>
               {t("failure")}

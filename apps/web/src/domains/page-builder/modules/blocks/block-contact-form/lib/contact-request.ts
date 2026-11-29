@@ -2,19 +2,22 @@ import * as z from "zod";
 
 const text = (max: number) => z.string().trim().min(1).max(max);
 
+const phonePattern = /^(?=(?:\D*\d){7,15}\D*$)\(?\+?[\d\s()-]+$/;
+
 export const contactRequestSchema = z.strictObject({
   name: text(255),
   email: text(255).check(z.email()),
-  phone: text(255),
+  phone: text(255).regex(phonePattern),
   company_name: text(255),
   message: text(5000),
+  consent: z.literal(true),
 });
 
 export type ContactRequest = z.infer<typeof contactRequestSchema>;
 
 export type ContactRequestField = keyof ContactRequest;
 
-export type ContactRequestError = "required" | "tooLong" | "email";
+export type ContactRequestError = "required" | "tooLong" | "email" | "phone" | "consent";
 
 export type ContactRequestErrors = Partial<Record<ContactRequestField, ContactRequestError>>;
 
@@ -22,9 +25,15 @@ export const contactRequestFields = Object.keys(contactRequestSchema.shape) as C
 
 export const contactRequestPath = "/api/contact";
 
-const toContactRequestError = (issue: z.core.$ZodIssue): ContactRequestError => {
+export type ContactRequestTrap = {
+  website: string;
+  elapsed_ms: number;
+};
+
+const toContactRequestError = (field: ContactRequestField, issue: z.core.$ZodIssue): ContactRequestError => {
+  if (field === "consent") return "consent";
   if (issue.code === "too_big") return "tooLong";
-  if (issue.code === "invalid_format") return "email";
+  if (issue.code === "invalid_format") return field === "phone" ? "phone" : "email";
   return "required";
 };
 
@@ -43,19 +52,19 @@ export const parseContactRequest = (
     const field = issue.path[0];
 
     if (typeof field === "string" && contactRequestFields.includes(field as ContactRequestField)) {
-      errors[field as ContactRequestField] ??= toContactRequestError(issue);
+      errors[field as ContactRequestField] ??= toContactRequestError(field as ContactRequestField, issue);
     }
   }
 
   return { request: null, errors };
 };
 
-export const sendContactRequest = async (request: ContactRequest): Promise<boolean> => {
+export const sendContactRequest = async (request: ContactRequest, trap: ContactRequestTrap): Promise<boolean> => {
   try {
     const response = await fetch(contactRequestPath, {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify(request),
+      body: JSON.stringify({ ...request, ...trap }),
     });
 
     return response.ok;

@@ -4,7 +4,7 @@ export const cardService = defineSlotRecipe({
   className: "card-service",
   description: "Service card with an icon tile, keywords, a headline, a description, meta lines and an action cue",
   jsx: ["CardService"],
-  slots: ["root", "glow", "main", "icon", "text", "headline", "description", "footer", "meta"],
+  slots: ["root", "glow", "main", "icon", "text", "headline", "description", "footer", "meta", "link"],
   base: {
     root: {
       position: "relative",
@@ -74,6 +74,12 @@ export const cardService = defineSlotRecipe({
     description: {
       overflowWrap: "break-word",
     },
+    link: {
+      color: "inherit",
+      textDecoration: "none",
+      outline: "none",
+      _after: { content: '""', position: "absolute", inset: "0", zIndex: 1 },
+    },
     footer: {
       display: "flex",
       alignItems: "flex-end",
@@ -94,7 +100,7 @@ export const cardService = defineSlotRecipe({
         root: {
           cursor: "pointer",
           _hover: { bg: "bg.surface-highlight" },
-          _focusVisible: {
+          "&:has(:focus-visible)": {
             outlineStyle: "solid",
             outlineWidth: "2",
             outlineColor: "accessibility.focus-ring",

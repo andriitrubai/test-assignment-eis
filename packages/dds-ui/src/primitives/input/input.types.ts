@@ -4,6 +4,7 @@ import type { InputVariantProps } from "@eis/dds-core/recipes";
 export type InputRootProps = {
   size?: InputVariantProps["size"];
   label?: ReactNode;
+  optionalLabel?: string;
   description?: ReactNode;
   errorMessage?: ReactNode;
   placeholder?: string;

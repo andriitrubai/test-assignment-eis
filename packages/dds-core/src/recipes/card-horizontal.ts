@@ -22,7 +22,7 @@ export const cardHorizontal = defineSlotRecipe({
   className: "card-horizontal",
   description: "Card with an image, an action cue, a headline and a description, laid out in a row or a column",
   jsx: ["CardHorizontal"],
-  slots: ["root", "image", "content", "text", "headline", "description"],
+  slots: ["root", "image", "content", "text", "headline", "description", "link"],
   base: {
     root: {
       position: "relative",
@@ -63,6 +63,12 @@ export const cardHorizontal = defineSlotRecipe({
     description: {
       whiteSpace: "pre-line",
     },
+    link: {
+      color: "inherit",
+      textDecoration: "none",
+      outline: "none",
+      _after: { content: '""', position: "absolute", inset: "0", zIndex: 1 },
+    },
   },
   variants: {
     layout: {
@@ -79,7 +85,7 @@ export const cardHorizontal = defineSlotRecipe({
       true: {
         root: {
           cursor: "pointer",
-          _focusVisible: {
+          "&:has(:focus-visible)": {
             outlineStyle: "solid",
             outlineWidth: "2",
             outlineColor: "accessibility.focus-ring",

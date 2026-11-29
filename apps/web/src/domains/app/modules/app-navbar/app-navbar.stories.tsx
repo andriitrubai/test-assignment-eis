@@ -20,9 +20,10 @@ const isDesktop = () => window.matchMedia(`(min-width: ${token("breakpoints.lg")
 
 const playDesktop = async (canvasElement: HTMLElement) => {
   const canvas = within(canvasElement);
-  const housing = canvas.getByRole("link", { name: "Eluase Eestis" });
+  const housing = canvas.getByRole("button", { name: "Eluase Eestis" });
 
-  await expect(canvas.getByRole("link", { name: "Ettevõte Eestis" })).toHaveAttribute("aria-current", "page");
+  await expect(canvas.getByRole("group", { name: "Suunad" })).toBeVisible();
+  await expect(canvas.getByRole("button", { name: "Ettevõte Eestis" })).toHaveAttribute("aria-pressed", "true");
   await expect(canvas.getByRole("button", { name: "Meist" })).toBeVisible();
 
   await userEvent.click(canvas.getByRole("button", { name: "Võimalused" }));
@@ -34,14 +35,14 @@ const playDesktop = async (canvasElement: HTMLElement) => {
   await userEvent.keyboard("{Escape}");
 
   await userEvent.click(housing);
-  await waitFor(() => expect(housing).toHaveAttribute("aria-current", "page"));
+  await waitFor(() => expect(housing).toHaveAttribute("aria-pressed", "true"));
   await expect(canvas.queryByRole("button", { name: "Meist" })).toBeNull();
   await expect(canvas.getByRole("button", { name: "Võimalused" })).toBeVisible();
 };
 
 const playMobile = async (canvasElement: HTMLElement) => {
   const canvas = within(canvasElement);
-  const housing = canvas.getByRole("link", { name: "Eluase Eestis" });
+  const housing = canvas.getByRole("button", { name: "Eluase Eestis" });
 
   await userEvent.click(canvas.getByRole("button", { name: "Ava menüü" }));
   await waitFor(() => expect(canvas.getByRole("button", { name: "Võta ühendust" })).toBeVisible());
@@ -50,7 +51,7 @@ const playMobile = async (canvasElement: HTMLElement) => {
   await userEvent.click(canvas.getByRole("button", { name: "Sulge menüü" }));
 
   await userEvent.click(housing);
-  await waitFor(() => expect(housing).toHaveAttribute("aria-current", "page"));
+  await waitFor(() => expect(housing).toHaveAttribute("aria-pressed", "true"));
   await userEvent.click(canvas.getByRole("button", { name: "Ava menüü" }));
   await expect(canvas.queryByRole("button", { name: "Meist" })).toBeNull();
   await waitFor(() => expect(canvas.getByRole("button", { name: "Võimalused" })).toBeVisible());

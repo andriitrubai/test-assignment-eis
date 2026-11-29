@@ -14,6 +14,7 @@
     "directions": "Directions",
     "home": "Home page",
     "language": "Language",
+    "languageCurrent": "Language: {language}, {code}",
     "search": "Search",
     "searchLabel": "Search the site",
     "searchPlaceholder": "Enter keyword",

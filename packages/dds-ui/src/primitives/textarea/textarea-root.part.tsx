@@ -24,6 +24,7 @@ export const TextareaRoot = createComponent<TextareaRootProps>()({
       rows = 5,
       isResizable = false,
       label,
+      optionalLabel,
       description,
       errorMessage,
       placeholder,
@@ -48,6 +49,15 @@ export const TextareaRoot = createComponent<TextareaRootProps>()({
             <AriaLabel className={styles.label}>
               <Typography.Text component="span" size="sm">
                 {label}
+                {props.isRequired && <span aria-hidden="true"> *</span>}
+                {!props.isRequired && optionalLabel && (
+                  <>
+                    {" "}
+                    <Typography.Text component="span" size="sm" italic color="muted">
+                      ({optionalLabel})
+                    </Typography.Text>
+                  </>
+                )}
               </Typography.Text>
             </AriaLabel>
           )

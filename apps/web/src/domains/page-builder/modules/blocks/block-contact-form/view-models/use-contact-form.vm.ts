@@ -1,21 +1,28 @@
 "use client";
 
-import { useCallback, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 
 import { contactRequestFields, parseContactRequest, sendContactRequest } from "../lib/contact-request";
 
 import type { FormEvent } from "react";
 import type { ContactRequestErrors, ContactRequestField } from "../lib/contact-request";
 
-export type ContactFormStatus = "idle" | "pending" | "success" | "error";
+export const contactFormTrapField = "website";
+
+export type ContactFormStatus = "idle" | "invalid" | "pending" | "success" | "error";
 
 const readValues = (form: HTMLFormElement): Record<ContactRequestField, unknown> => {
   const data = new FormData(form);
 
-  return Object.fromEntries(contactRequestFields.map((field) => [field, data.get(field) ?? ""])) as Record<
-    ContactRequestField,
-    unknown
-  >;
+  return Object.fromEntries(
+    contactRequestFields.map((field) => [field, field === "consent" ? data.has(field) : (data.get(field) ?? "")]),
+  ) as Record<ContactRequestField, unknown>;
+};
+
+const readTrap = (form: HTMLFormElement, startedAt: number) => {
+  const website = new FormData(form).get(contactFormTrapField);
+
+  return { website: typeof website === "string" ? website : "", elapsed_ms: Date.now() - startedAt };
 };
 
 const focusField = (form: HTMLFormElement, field: ContactRequestField) => {
@@ -29,6 +36,13 @@ const focusField = (form: HTMLFormElement, field: ContactRequestField) => {
 export const useContactFormViewModel = () => {
   const [errors, setErrors] = useState<ContactRequestErrors>({});
   const [status, setStatus] = useState<ContactFormStatus>("idle");
+  const [errorCount, setErrorCount] = useState(0);
+  const [attempt, setAttempt] = useState(0);
+  const startedAt = useRef(0);
+
+  useEffect(() => {
+    startedAt.current = Date.now();
+  }, []);
 
   const clearError = useCallback((field: ContactRequestField) => {
     setErrors((current) => {
@@ -48,9 +62,12 @@ export const useContactFormViewModel = () => {
     const form = event.currentTarget;
     const { request, errors: found } = parseContactRequest(readValues(form));
 
+    setAttempt((current) => current + 1);
+
     if (request === null) {
       setErrors(found);
-      setStatus("idle");
+      setErrorCount(Object.keys(found).length);
+      setStatus("invalid");
 
       const first = contactRequestFields.find((field) => found[field] !== undefined);
 
@@ -60,16 +77,18 @@ export const useContactFormViewModel = () => {
     }
 
     setErrors({});
+    setErrorCount(0);
     setStatus("pending");
 
-    const sent = await sendContactRequest(request);
+    const sent = await sendContactRequest(request, readTrap(form, startedAt.current));
 
     if (sent) {
       form.reset();
+      startedAt.current = Date.now();
     }
 
     setStatus(sent ? "success" : "error");
   }, []);
 
-  return { errors, status, clearError, submit };
+  return { errors, errorCount, attempt, status, clearError, submit };
 };

@@ -76,6 +76,15 @@ describe("parseRichContent", () => {
     ]);
   });
 
+  it("opens external links in a new tab without a target attribute", () => {
+    const [block] = parseRichContent('<p><a href="https://eis.ee">e</a></p>');
+
+    expect(block).toEqual({
+      type: "paragraph",
+      children: [{ type: "link", kind: "external", href: "https://eis.ee", newTab: true, children: [text("e")] }],
+    });
+  });
+
   it("classifies links and keeps only safe ones", () => {
     const [block] = parseRichContent(
       '<p><a href="/teenused">i</a><a href="https://eis.ee" target="_blank">e</a><a href="#top">h</a><a href="mailto:info@eis.ee">m</a><a href="tel:+372 627 9700">t</a><a href="javascript:alert(1)">j</a><a href="//evil.example">p</a><a href="data:text/html,x">d</a></p>',

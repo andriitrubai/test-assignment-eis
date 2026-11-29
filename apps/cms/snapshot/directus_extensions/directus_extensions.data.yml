@@ -47,6 +47,12 @@ data:
     folder: 6b1be8b1-1452-4309-92d6-8de3c7226f06
     source: registry
     bundle: null
+  6e4a1c90-2b7d-4e85-8f16-3a9c5d7e0b42:
+    enabled: true
+    id: 6e4a1c90-2b7d-4e85-8f16-3a9c5d7e0b42
+    folder: contact-hook
+    source: local
+    bundle: 7d2c8e41-5a16-4b90-9f38-1c6e0a4b8d27
   7c1a9e24-6b0d-4f58-9a31-2e8d4c6b91aa:
     enabled: true
     id: 7c1a9e24-6b0d-4f58-9a31-2e8d4c6b91aa
@@ -56,7 +62,7 @@ data:
   7d2c8e41-5a16-4b90-9f38-1c6e0a4b8d27:
     enabled: true
     id: 7d2c8e41-5a16-4b90-9f38-1c6e0a4b8d27
-    folder: endpoint-contact
+    folder: bundle-contact
     source: local
     bundle: null
   8e2b0f35-7c1e-4069-ab42-3f9e5d7c02bb:
@@ -65,6 +71,12 @@ data:
     folder: icon
     source: local
     bundle: 7c1a9e24-6b0d-4f58-9a31-2e8d4c6b91aa
+  9a1b2c3d-4e5f-4a67-8b90-1c2d3e4f5a6b:
+    enabled: true
+    id: 9a1b2c3d-4e5f-4a67-8b90-1c2d3e4f5a6b
+    folder: contact
+    source: local
+    bundle: 7d2c8e41-5a16-4b90-9f38-1c6e0a4b8d27
   9f3c1046-8d2f-4170-bc53-40af6e8d13cc:
     enabled: true
     id: 9f3c1046-8d2f-4170-bc53-40af6e8d13cc

@@ -9,7 +9,7 @@ test.describe("site header and footer", () => {
     const header = page.getByRole("banner");
     const footer = page.getByRole("contentinfo");
 
-    await expect(header.getByRole("link", { name: "Ettevõte Eestis" })).toHaveAttribute("aria-current", "page");
+    await expect(header.getByRole("button", { name: "Ettevõte Eestis" })).toHaveAttribute("aria-pressed", "true");
     await expect(
       header.getByRole("navigation", { name: "Peamenüü" }).getByRole("button", { name: "Võimalused" }),
     ).toBeVisible();
@@ -26,7 +26,7 @@ test.describe("site header and footer", () => {
     const header = page.getByRole("banner");
     const footer = page.getByRole("contentinfo");
 
-    await expect(header.getByRole("link", { name: "Company in Estonia" })).toBeVisible();
+    await expect(header.getByRole("button", { name: "Company in Estonia" })).toBeVisible();
     await expect(
       header.getByRole("navigation", { name: "Main menu" }).getByRole("button", { name: "Opportunities" }),
     ).toBeVisible();

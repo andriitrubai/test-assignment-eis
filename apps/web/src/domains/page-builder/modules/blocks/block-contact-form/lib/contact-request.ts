@@ -22,6 +22,11 @@ export const contactRequestFields = Object.keys(contactRequestSchema.shape) as C
 
 export const contactRequestPath = "/api/contact";
 
+export type ContactRequestTrap = {
+  website: string;
+  elapsed_ms: number;
+};
+
 const toContactRequestError = (issue: z.core.$ZodIssue): ContactRequestError => {
   if (issue.code === "too_big") return "tooLong";
   if (issue.code === "invalid_format") return "email";
@@ -50,12 +55,12 @@ export const parseContactRequest = (
   return { request: null, errors };
 };
 
-export const sendContactRequest = async (request: ContactRequest): Promise<boolean> => {
+export const sendContactRequest = async (request: ContactRequest, trap: ContactRequestTrap): Promise<boolean> => {
   try {
     const response = await fetch(contactRequestPath, {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify(request),
+      body: JSON.stringify({ ...request, ...trap }),
     });
 
     return response.ok;

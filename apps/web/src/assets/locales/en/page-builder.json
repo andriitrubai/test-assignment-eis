@@ -66,6 +66,9 @@
     "phone": "Mobile phone number",
     "companyName": "Company name",
     "message": "Question",
+    "consent": "I agree to the processing of my data to answer this request.",
+    "consentLinkLabel": "Personal data processing",
+    "consentLinkHref": "/en/personal-data-processing",
     "submit": "Send request",
     "success": "Thank you! Your request has been sent.",
     "failure": "The request could not be sent. Please try again later.",
@@ -74,7 +77,8 @@
       "required": "Fill in this field.",
       "tooLong": "The text is too long.",
       "email": "Enter a valid e-mail address.",
-      "phone": "Enter a valid phone number."
+      "phone": "Enter a valid phone number.",
+      "consent": "Confirm your consent."
     }
   },
   "blockTabs": {

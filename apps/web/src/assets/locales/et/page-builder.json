@@ -66,6 +66,9 @@
     "phone": "Mobiiltelefoni nr",
     "companyName": "Ettevõtte nimi",
     "message": "Küsimus",
+    "consent": "Nõustun oma andmete töötlemisega päringule vastamiseks.",
+    "consentLinkLabel": "Isikuandmete töötlemine",
+    "consentLinkHref": "/isikuandmete-tootlemine",
     "submit": "Saada päring",
     "success": "Täname! Sinu päring on saadetud.",
     "failure": "Päringu saatmine ebaõnnestus. Proovi hiljem uuesti.",
@@ -74,7 +77,8 @@
       "required": "Täida see väli.",
       "tooLong": "Tekst on liiga pikk.",
       "email": "Sisesta korrektne e-posti aadress.",
-      "phone": "Sisesta korrektne telefoninumber."
+      "phone": "Sisesta korrektne telefoninumber.",
+      "consent": "Kinnita nõusolek."
     }
   },
   "blockTabs": {

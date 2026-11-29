@@ -80,9 +80,20 @@ const splitTrap = (body: unknown): { isTrapped: boolean; fields: unknown } => {
   return { isTrapped: isFilled || isTooFast, fields };
 };
 
+const toUpstreamHeaders = (request: Request, clientKey: string): Record<string, string> => {
+  const userAgent = request.headers.get("user-agent")?.trim().slice(0, 512);
+
+  return {
+    ...jsonHeaders,
+    ...(clientKey === "unknown" ? {} : { "x-forwarded-for": clientKey }),
+    ...(userAgent ? { "user-agent": userAgent } : {}),
+  };
+};
+
 export const createContactRequestHandler = (limiter: RateLimiter) => {
   return async (request: Request): Promise<Response> => {
-    const limited = limiter(readClientKey(request));
+    const clientKey = readClientKey(request);
+    const limited = limiter(clientKey);
 
     if (!limited.allowed) {
       return toErrorResponse(429, "Too many contact requests", { "retry-after": String(limited.retryAfterSeconds) });
@@ -109,7 +120,7 @@ export const createContactRequestHandler = (limiter: RateLimiter) => {
     try {
       const upstream = await fetch(new URL(contactRequestUpstreamPath, serverEnv.directusUrl).href, {
         method: "POST",
-        headers: jsonHeaders,
+        headers: toUpstreamHeaders(request, clientKey),
         body: JSON.stringify(parsed.data),
         cache: "no-store",
         signal: AbortSignal.timeout(upstreamTimeout),

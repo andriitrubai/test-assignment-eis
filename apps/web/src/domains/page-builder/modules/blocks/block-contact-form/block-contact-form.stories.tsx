@@ -40,15 +40,18 @@ const mockFetch = (response: () => Promise<Response>) => () => {
   };
 };
 
+const consentName = "Nõustun oma andmete töötlemisega päringule vastamiseks.";
+
 const fillForm = async (
   canvas: ReturnType<typeof within>,
-  userEvent: { type: (element: Element, text: string) => Promise<void> },
+  userEvent: { type: (element: Element, text: string) => Promise<void>; click: (element: Element) => Promise<void> },
 ) => {
   await userEvent.type(canvas.getByRole("textbox", { name: "Nimi" }), "Mari Maasikas");
   await userEvent.type(canvas.getByRole("textbox", { name: "E-post" }), "mari@example.com");
   await userEvent.type(canvas.getByRole("textbox", { name: "Mobiiltelefoni nr" }), "+372 5555 5555");
   await userEvent.type(canvas.getByRole("textbox", { name: "Ettevõtte nimi" }), "Maasikas OÜ");
   await userEvent.type(canvas.getByRole("textbox", { name: "Küsimus" }), "Soovin infot.");
+  await userEvent.click(canvas.getByRole("checkbox", { name: consentName }));
 };
 
 export const SubmitInvalid: Story = {
@@ -65,14 +68,14 @@ export const SubmitInvalid: Story = {
     await expect(canvas.getByRole("textbox", { name: "Nimi" })).toHaveFocus();
     await expect(canvas.getAllByText("Täida see väli.")).toHaveLength(4);
     await expect(canvas.getByText("Sisesta korrektne e-posti aadress.")).toBeVisible();
-    await expect(canvas.getByRole("status")).toHaveTextContent("Vormis on 5 viga.");
+    await expect(canvas.getByRole("status")).toHaveTextContent("Vormis on 6 viga.");
     await expect(globalThis.fetch).not.toHaveBeenCalled();
 
-    const announcement = within(canvas.getByRole("status")).getByText("Vormis on 5 viga.");
+    const announcement = within(canvas.getByRole("status")).getByText("Vormis on 6 viga.");
 
     await userEvent.click(canvas.getByRole("button", { name: "Saada päring" }));
 
-    await expect(canvas.getByRole("status")).toHaveTextContent("Vormis on 5 viga.");
+    await expect(canvas.getByRole("status")).toHaveTextContent("Vormis on 6 viga.");
     await expect(announcement).not.toBeInTheDocument();
     await expect(canvas.getByRole("textbox", { name: "Nimi" })).toHaveFocus();
 
@@ -108,6 +111,7 @@ export const SubmitSuccess: Story = {
       phone: "+372 5555 5555",
       company_name: "Maasikas OÜ",
       message: "Soovin infot.",
+      consent: true,
       website: "",
       elapsed_ms: expect.any(Number),
     });
@@ -163,6 +167,14 @@ export const Honeypot: Story = {
 
     await userEvent.tab();
 
+    await expect(canvas.getByRole("checkbox", { name: consentName })).toHaveFocus();
+
+    await userEvent.tab();
+
+    await expect(canvas.getByRole("link", { name: "Isikuandmete töötlemine" })).toHaveFocus();
+
+    await userEvent.tab();
+
     await expect(canvas.getByRole("button", { name: "Saada päring" })).toHaveFocus();
   },
 };
@@ -184,5 +196,35 @@ export const PhoneInvalid: Story = {
     await expect(canvas.getByText("Sisesta korrektne telefoninumber.")).toBeVisible();
     await expect(canvas.getByRole("status")).toHaveTextContent("Vormis on 1 viga.");
     await expect(globalThis.fetch).not.toHaveBeenCalled();
+  },
+};
+
+export const ConsentRequired: Story = {
+  args: blockContactFormMocks.minimal,
+  parameters: submitParameters,
+  beforeEach: mockFetch(() => Promise.resolve(new Response("{}", { status: 201 }))),
+  play: async ({ canvasElement, userEvent }) => {
+    const canvas = within(canvasElement);
+
+    await fillForm(canvas, userEvent);
+    await userEvent.click(canvas.getByRole("checkbox", { name: consentName }));
+    await userEvent.click(canvas.getByRole("button", { name: "Saada päring" }));
+
+    const consent = canvas.getByRole("checkbox", { name: consentName });
+
+    await expect(consent).toBeRequired();
+    await expect(consent).toHaveAttribute("aria-invalid", "true");
+    await expect(consent).toHaveFocus();
+    await expect(consent).toHaveAccessibleDescription("Isikuandmete töötlemine Kinnita nõusolek.");
+    await expect(canvas.getByRole("link", { name: "Isikuandmete töötlemine" })).toHaveAttribute(
+      "href",
+      "/isikuandmete-tootlemine",
+    );
+    await expect(canvas.getByRole("status")).toHaveTextContent("Vormis on 1 viga.");
+    await expect(globalThis.fetch).not.toHaveBeenCalled();
+
+    await userEvent.click(consent);
+
+    await expect(consent).not.toHaveAttribute("aria-invalid");
   },
 };

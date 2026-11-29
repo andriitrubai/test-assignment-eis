@@ -2,7 +2,7 @@ import "server-only";
 
 import { serverEnv } from "@/infra/env/index.server";
 
-import { contactRequestSchema } from "../modules/blocks/block-contact-form/lib/contact-request";
+import { contactRequestSubmissionSchema } from "../modules/blocks/block-contact-form/lib/contact-request";
 import { createRateLimiter } from "./rate-limiter.server";
 
 import type { RateLimiter } from "./rate-limiter.server";
@@ -122,7 +122,7 @@ export const createContactRequestHandler = (limiter: RateLimiter) => {
     }
 
     const { token, fields: requestFields } = splitTurnstileToken(fields);
-    const parsed = contactRequestSchema.safeParse(requestFields);
+    const parsed = contactRequestSubmissionSchema.safeParse(requestFields);
 
     if (!parsed.success) {
       return toErrorResponse(400, "The contact request is invalid");

@@ -28,6 +28,7 @@ export default defineEndpoint((router, context) => {
         company_name: parsed.data.company_name,
         message: parsed.data.message,
         consent: parsed.data.consent,
+        consent_text: parsed.data.consent_text,
         retention_until: retentionUntil(),
       };
       const id = await requests.createOne(row);

@@ -385,6 +385,7 @@ export interface ButtonEntity {
 export interface ContactRequestsEntity {
   company_name: string | null;
   consent: boolean | null;
+  consent_text: string | null;
   date_created: string | null;
   date_updated: string | null;
   email: string | null;

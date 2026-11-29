@@ -2,6 +2,8 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 
+import { useTranslations } from "next-intl";
+
 import { contactRequestFields, parseContactRequest, sendContactRequest } from "../lib/contact-request";
 
 import type { FormEvent } from "react";
@@ -37,6 +39,7 @@ const focusField = (form: HTMLFormElement, field: ContactRequestField) => {
 const noTurnstile: ContactFormTurnstile = { isEnabled: false, token: null, reset: () => undefined };
 
 export const useContactFormViewModel = (turnstile: ContactFormTurnstile = noTurnstile) => {
+  const t = useTranslations("pageBuilder.blockContactForm");
   const [errors, setErrors] = useState<ContactRequestErrors>({});
   const [status, setStatus] = useState<ContactFormStatus>("idle");
   const [errorCount, setErrorCount] = useState(0);
@@ -90,7 +93,12 @@ export const useContactFormViewModel = (turnstile: ContactFormTurnstile = noTurn
 
       setStatus("pending");
 
-      const result = await sendContactRequest(request, readTrap(form, startedAt.current), turnstile.token);
+      const result = await sendContactRequest(
+        request,
+        readTrap(form, startedAt.current),
+        t("consent"),
+        turnstile.token,
+      );
 
       if (result === "success") {
         form.reset();
@@ -101,7 +109,7 @@ export const useContactFormViewModel = (turnstile: ContactFormTurnstile = noTurn
 
       setStatus(result === "success" ? "success" : result === "captcha" ? "captcha" : "error");
     },
-    [turnstile],
+    [t, turnstile],
   );
 
   return { errors, errorCount, attempt, status, clearError, submit };

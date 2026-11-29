@@ -112,6 +112,7 @@ export const SubmitSuccess: Story = {
       company_name: "Maasikas OÜ",
       message: "Soovin infot.",
       consent: true,
+      consent_text: "Nõustun oma andmete töötlemisega päringule vastamiseks.",
       website: "",
       elapsed_ms: expect.any(Number),
     });

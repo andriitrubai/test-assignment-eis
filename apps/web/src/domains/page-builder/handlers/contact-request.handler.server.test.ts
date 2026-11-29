@@ -14,6 +14,7 @@ const valid = {
   company_name: "Maasikas OÜ",
   message: "Soovin infot.",
   consent: true,
+  consent_text: "Nõustun oma andmete töötlemisega päringule vastamiseks.",
 };
 
 const trap = { website: "", elapsed_ms: 5_000 };
@@ -89,6 +90,7 @@ describe("forwardContactRequest", () => {
     ["a wrong e-mail", JSON.stringify({ ...submitted, email: "mari" })],
     ["no consent", JSON.stringify({ ...submitted, consent: false })],
     ["a missing consent", JSON.stringify({ ...submitted, consent: undefined })],
+    ["a missing consent sentence", JSON.stringify({ ...submitted, consent_text: undefined })],
   ])("answers 400 without calling the backend for %s", async (_, body) => {
     const fetchMock = vi.fn<typeof fetch>();
     vi.stubGlobal("fetch", fetchMock);

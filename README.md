@@ -274,6 +274,32 @@ inserts, updates, and deletes those rows to match the snapshot.
 Later, if the same queries are repeated often or the index outgrows Postgres, cache repeated queries for
 a short time or move the index to an external search engine.
 
+#### Public access and preview
+
+The public policy can read the website content collections. Those
+permissions have no filter, so unpublished rows are readable without a token. `contact_requests`,
+`page_search` and `popular_searches` are not on that policy.
+
+The Directus preview URL for a page is `{{env_web_url}}/api/preview/pages/{{id}}`. It carries no
+token. The website renders that page, including unpublished blocks, for anyone who knows the id.
+`?redirect=1` sends a published page to its public path.
+
+The pages collection is not expected to hold secret information. On the website, a page whose status
+is not `published` is left out of the sitemap and has no public route, so it is not available for
+indexing. Preview URLs are not in the sitemap either. Their response sets `X-Robots-Tag: noindex, nofollow` and the page metadata sets `robots` to `noindex, nofollow`.
+
+##### Proposed solution for production
+
+Limit the public policy to published rows. Unpublished preview uses one dynamic token. The website
+creates it when an editor opens preview, for one page, with a short lifetime, and discards it after
+use or expiry. It is bound to the request that created it: the client IP, the browser User-Agent, and
+the Directus session. The preview request has to match. A link opened from another machine, another
+browser, or after logout fails.
+
+The token is sent in a POST body, not in the query string. Access logs, proxy logs, browser history
+and the Referer header store the request URL, so a token that stays out of that URL is not written
+there.
+
 ### Testing
 
 #### Setup
@@ -398,15 +424,15 @@ The config, [`eslint.config.ts`](eslint.config.ts), extends the Nx base, TypeScr
 React presets, `eslint-config-prettier` and the Storybook recommended rules. The project adds these
 rules:
 
-| Rule                                    | Enforces                                            |
-| --------------------------------------- | --------------------------------------------------- |
-| `check-file/filename-naming-convention` | kebab-case file names                               |
-| `check-file/folder-naming-convention`   | kebab-case folders, App Router syntax in `app/`     |
-| `@typescript-eslint/naming-convention`  | the case rules from [Names in code](#names-in-code) |
-| `func-style` (`expression`)             | no `function` declarations                          |
-| `prefer-arrow-callback`                 | arrow functions as callbacks                        |
-| `react/function-component-definition`   | arrow-function components                           |
-| `@nx/enforce-module-boundaries`         | allowed dependencies between projects by tag        |
+| Rule                                    | Enforces                                           |
+| --------------------------------------- | -------------------------------------------------- |
+| `check-file/filename-naming-convention` | kebab-case file names                              |
+| `check-file/folder-naming-convention`   | kebab-case folders, App Router syntax in`app/`     |
+| `@typescript-eslint/naming-convention`  | the case rules from[Names in code](#names-in-code) |
+| `func-style` (`expression`)             | no`function` declarations                          |
+| `prefer-arrow-callback`                 | arrow functions as callbacks                       |
+| `react/function-component-definition`   | arrow-function components                          |
+| `@nx/enforce-module-boundaries`         | allowed dependencies between projects by tag       |
 
 `check-file` comes from [eslint-plugin-check-file](https://github.com/dukeluo/eslint-plugin-check-file).
 ESLint runs with `--max-warnings=0`: a warning fails the run like an error.

@@ -71,8 +71,12 @@ export const LinkHover: Story = {
   play: async ({ canvasElement }) => {
     const link = within(canvasElement).getByRole("link");
     await expect(within(link).getByRole("heading", { level: 2, name: "Headline" })).toBeVisible();
-    await userEvent.hover(link);
-    await waitFor(() => expect(link).toHaveAttribute("data-hovered", "true"));
+    await canvasElement.querySelector("img")?.decode();
+    await waitFor(async () => {
+      await userEvent.unhover(link);
+      await userEvent.hover(link);
+      await expect(link).toHaveAttribute("data-hovered", "true");
+    });
     await userEvent.unhover(link);
     await waitFor(() => expect(link).not.toHaveAttribute("data-hovered"));
   },

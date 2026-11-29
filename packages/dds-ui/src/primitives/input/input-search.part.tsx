@@ -26,6 +26,7 @@ export const InputSearch = createComponent<InputSearchProps>()({
       placeholder,
       submitLabel = "Search",
       hideSubmit = false,
+      submitDisabled = false,
       clearLabel = "Clear search",
       value: valueProp,
       defaultValue = "",
@@ -68,7 +69,7 @@ export const InputSearch = createComponent<InputSearchProps>()({
             </InputAddon>
             {!hideSubmit && (
               <InputAddon>
-                <Button slot={null} size="xs" onPress={() => onSubmit?.(value)}>
+                <Button slot={null} size="xs" isDisabled={submitDisabled} onPress={() => onSubmit?.(value)}>
                   {submitLabel}
                 </Button>
               </InputAddon>

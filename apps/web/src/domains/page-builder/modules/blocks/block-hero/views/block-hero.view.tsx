@@ -10,7 +10,11 @@ import { blockHeroViewStyles as styles } from "./block-hero.view.styles";
 
 import type { BlockHeroData } from "../block-hero.schema";
 
-export const BlockHeroView = ({ supTitle, title, content, image, showSearchBar }: BlockHeroData) => {
+type BlockHeroViewProps = BlockHeroData & {
+  popular?: readonly string[];
+};
+
+export const BlockHeroView = ({ supTitle, title, content, image, showSearchBar, popular = [] }: BlockHeroViewProps) => {
   const heading = splitBlockHeroTitle(title);
 
   return (
@@ -30,7 +34,7 @@ export const BlockHeroView = ({ supTitle, title, content, image, showSearchBar }
               </Typography.Heading>
               <RichContent html={content} preset="lg" color="muted" className={styles.lead} />
             </div>
-            {showSearchBar && <BlockHeroSearchView />}
+            {showSearchBar && <BlockHeroSearchView popular={popular} />}
           </div>
           <BlockHeroVisualView image={image} />
         </div>

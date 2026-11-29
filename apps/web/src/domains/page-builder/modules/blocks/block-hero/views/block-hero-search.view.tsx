@@ -1,19 +1,24 @@
 "use client";
 
 import { useId } from "react";
-import { Input, Tag, Typography } from "@eis/dds-ui";
-import { useTranslations } from "next-intl";
+import { Tag, Typography } from "@eis/dds-ui";
+import { useLocale, useTranslations } from "next-intl";
 
-import { useBlockHeroSearchViewModel } from "../view-models/use-block-hero-search.vm";
+import { Link } from "@/infra/routing";
+
+import { toSiteSearchHref } from "../../../../lib/site-search";
+import { SiteSearchFormView } from "../../../site-search/site-search-form.view";
 
 import { blockHeroViewStyles as styles } from "./block-hero.view.styles";
 
-const topicKeys = ["loanGuarantee", "export", "digitalisation"] as const;
+type BlockHeroSearchViewProps = {
+  popular: readonly string[];
+};
 
-export const BlockHeroSearchView = () => {
+export const BlockHeroSearchView = ({ popular }: BlockHeroSearchViewProps) => {
   const t = useTranslations("pageBuilder.blockHero");
+  const locale = useLocale();
   const labelId = useId();
-  const { query, setQuery, selectTopic } = useBlockHeroSearchViewModel();
 
   return (
     <div className={styles.search}>
@@ -21,30 +26,25 @@ export const BlockHeroSearchView = () => {
         <Typography.Text id={labelId} size="sm" weight="bold" color="main">
           {t("searchLabel")}
         </Typography.Text>
-        <Input.Search
-          aria-labelledby={labelId}
-          value={query}
-          onChange={setQuery}
+        <SiteSearchFormView
+          labelId={labelId}
           submitLabel={t("searchSubmit")}
           clearLabel={t("searchClear")}
+          testId="hero-search"
         />
       </div>
-      <div className={styles.topics}>
-        <Typography.Text component="span" size="sm" color="muted">
-          {t("popular")}
-        </Typography.Text>
-        {topicKeys.map((key) => (
-          <Tag
-            key={key}
-            component="button"
-            type="button"
-            className={styles.topic}
-            onClick={() => selectTopic(t(`topics.${key}`))}
-          >
-            {t(`topics.${key}`)}
-          </Tag>
-        ))}
-      </div>
+      {popular.length > 0 && (
+        <div className={styles.topics} data-testid="hero-search-popular">
+          <Typography.Text component="span" size="sm" color="muted">
+            {t("popular")}
+          </Typography.Text>
+          {popular.map((item) => (
+            <Tag key={item} component={Link} href={toSiteSearchHref(locale, item)} className={styles.topic}>
+              {item}
+            </Tag>
+          ))}
+        </div>
+      )}
     </div>
   );
 };

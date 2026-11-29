@@ -3,12 +3,7 @@
     "searchLabel": "What are you looking for?",
     "searchSubmit": "Search",
     "searchClear": "Clear search",
-    "popular": "Popular:",
-    "topics": {
-      "loanGuarantee": "Loan guarantee",
-      "export": "Export",
-      "digitalisation": "Digitalisation"
-    }
+    "popular": "Popular:"
   },
   "blockHeroWithNumbers": {
     "breadcrumbLabel": "Breadcrumb",
@@ -86,5 +81,16 @@
     "videoLink": "Video {index} · Watch on YouTube",
     "playVideo": "Play video {index}",
     "play": "Play video: {title}"
+  },
+  "siteSearch": {
+    "title": "Search results",
+    "label": "What are you looking for?",
+    "submit": "Search",
+    "clear": "Clear search",
+    "empty": "Nothing found.",
+    "count": "{count, plural, one {# result found} other {# results found}}",
+    "popular": "Popular:",
+    "emptyTitle": "No results for “{query}”",
+    "emptyDescription": "Check the spelling or try other keywords."
   }
 }

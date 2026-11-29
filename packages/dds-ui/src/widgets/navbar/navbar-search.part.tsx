@@ -39,6 +39,10 @@ export const NavbarSearch = createComponent<NavbarSearchProps>()({
         role="search"
         className={cx(styles.root, className)}
         onSubmit={(event) => {
+          if (value.trim() === "") {
+            event.preventDefault();
+            return;
+          }
           if (onSubmit === undefined) return;
           event.preventDefault();
           onSubmit(value);
@@ -64,12 +68,12 @@ export const NavbarSearch = createComponent<NavbarSearchProps>()({
           </Button>
         </AriaSearchField>
         <span className={styles.submit}>
-          <Button type="submit" variant="secondary">
+          <Button type="submit" variant="secondary" isDisabled={value.trim() === ""}>
             {submitLabel}
           </Button>
         </span>
         <span className={styles.submitIcon}>
-          <Button type="submit" variant="primary" iconOnly aria-label={submitLabel}>
+          <Button type="submit" variant="primary" iconOnly aria-label={submitLabel} isDisabled={value.trim() === ""}>
             <Icon.Search />
           </Button>
         </span>

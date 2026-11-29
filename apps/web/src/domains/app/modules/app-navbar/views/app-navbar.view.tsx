@@ -3,7 +3,9 @@
 import Image from "next/image";
 import { Logo } from "@eis/dds-branding";
 import { Navbar } from "@eis/dds-ui";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+
+import { getPathname, siteSearchPaths } from "@/infra/routing";
 
 import { toAppNavbarPanelValue } from "../lib/app-navbar-panel";
 import { useAppNavbarViewModel } from "../view-models/use-app-navbar.vm";
@@ -20,6 +22,8 @@ const logoHeight = 40;
 
 export const AppNavbarView = ({ logo, directions, topLinks, icons }: AppNavbarViewProps) => {
   const t = useTranslations("app.navbar");
+  const locale = useLocale();
+  const searchAction = getPathname({ href: siteSearchPaths[locale], locale });
   const { directionId, items, action, selectDirection, panel, setPanel } = useAppNavbarViewModel(directions);
 
   return (
@@ -78,6 +82,9 @@ export const AppNavbarView = ({ logo, directions, topLinks, icons }: AppNavbarVi
           submitLabel={t("searchSubmit")}
           clearLabel={t("searchClear")}
           autoFocus
+          name="q"
+          method="get"
+          action={searchAction}
           data-testid="navbar-search"
         />
       </Navbar.Panel>

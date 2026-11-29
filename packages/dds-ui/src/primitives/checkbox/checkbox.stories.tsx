@@ -76,6 +76,33 @@ export const WithDescription: Story = {
   },
 };
 
+export const RequiredInvalid: Story = {
+  args: {
+    "aria-label": undefined,
+    children: "Label",
+    description: "Description",
+    isRequired: true,
+    validationBehavior: "aria",
+    isInvalid: true,
+    errorMessage: "Error message",
+  },
+  render: (args) => (
+    <div style={frame}>
+      <Checkbox {...args} />
+    </div>
+  ),
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    const input = canvas.getByRole("checkbox", { name: "Label" });
+
+    await expect(input).toBeRequired();
+    await expect(input).toBeInvalid();
+    await expect(input).toHaveAccessibleDescription("Description Error message");
+    await expect(canvas.getByText("*")).toHaveAttribute("aria-hidden", "true");
+    await expect(canvas.getByText("Error message")).toBeVisible();
+  },
+};
+
 export const Items: Story = {
   args: { "aria-label": undefined },
   render: (args) => (

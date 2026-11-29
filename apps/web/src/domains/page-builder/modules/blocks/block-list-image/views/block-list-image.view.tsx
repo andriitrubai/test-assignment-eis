@@ -5,16 +5,26 @@ import { AspectRatio, BackgroundPattern, Container, Grid, Highlight, Section, Ty
 import { ContentAsset, RichContent } from "@/infra/content/index.server";
 
 import { blockListImageViewStyles as styles } from "./block-list-image.view.styles";
+import { defaultBlockHeadingLevel, toHeadingTag } from "../../../../lib/heading-level";
 
 import type { BlockListImageData } from "../block-list-image.schema";
+import type { BlockViewProps } from "../../../../models/block-definition.model";
 
-export const BlockListImageView = ({ title, content1, content2, direction, image, items }: BlockListImageData) => {
+export const BlockListImageView = ({
+  title,
+  content1,
+  content2,
+  direction,
+  image,
+  items,
+  sectionHeadingLevel = defaultBlockHeadingLevel,
+}: BlockListImageData & BlockViewProps) => {
   return (
     <Section paddingY="md" className={styles.root}>
       <Container>
         <div className={styles.layout}>
           <div className={styles.heading}>
-            <Typography.Heading component="h2" size="xl" className={styles.title}>
+            <Typography.Heading component={toHeadingTag(2, sectionHeadingLevel)} size="xl" className={styles.title}>
               {title}
             </Typography.Heading>
             {(content1 || content2) && (

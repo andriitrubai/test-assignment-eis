@@ -4,18 +4,24 @@ import { BackgroundPattern, CardHorizontal, Container, Grid, Section, Stack, Typ
 import { toContentLinkHref } from "@/infra/content";
 
 import { blockCardsGridViewStyles as styles } from "./block-cards-grid.view.styles";
+import { defaultBlockHeadingLevel, toHeadingTag } from "../../../../lib/heading-level";
 
 import type { BlockCardsGridData } from "../block-cards-grid.schema";
+import type { BlockViewProps } from "../../../../models/block-definition.model";
 
 const imageFallbackSize = { width: 686, height: 408 };
 
-export const BlockCardsGridView = ({ title, items }: BlockCardsGridData) => {
+export const BlockCardsGridView = ({
+  title,
+  items,
+  sectionHeadingLevel = defaultBlockHeadingLevel,
+}: BlockCardsGridData & BlockViewProps) => {
   return (
     <Section paddingY="md" className={styles.root}>
       <Container>
         <Stack direction="column" gap={{ base: "12", xs: "16" }}>
           {title && (
-            <Typography.Heading component="h2" size="xl" className={styles.title}>
+            <Typography.Heading component={toHeadingTag(2, sectionHeadingLevel)} size="xl" className={styles.title}>
               {title}
             </Typography.Heading>
           )}

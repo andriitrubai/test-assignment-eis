@@ -8,3 +8,6 @@ data:
     phone: +372 5555 0101
     company_name: Näide OÜ
     message: Soovin infot laenukäenduse kohta.
+    consent: true
+    consent_text: Nõustun oma andmete töötlemisega päringule vastamiseks.
+    retention_until: "2031-11-27T17:29:01.435Z"

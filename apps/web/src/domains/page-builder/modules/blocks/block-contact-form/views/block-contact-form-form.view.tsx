@@ -51,9 +51,26 @@ export const BlockContactFormFormView = ({ turnstileSiteKey }: BlockContactFormF
           value="true"
           data-testid="contact-form-consent"
           description={
-            <Link size="sm" href={t("consentLinkHref")}>
-              {t("consentLinkLabel")}
-            </Link>
+            <span className={styles.consentNotes}>
+              <span data-testid="contact-form-data-request">
+                {t.rich("dataRequest", {
+                  email: (chunks) => (
+                    <Link size="sm" href="mailto:andmekaitse@eis.ee">
+                      {chunks}
+                    </Link>
+                  ),
+                })}
+              </span>
+              <span data-testid="contact-form-consent-details">
+                {t.rich("consentDetails", {
+                  document: (chunks) => (
+                    <Link size="sm" href={t("consentLinkHref")}>
+                      {chunks}
+                    </Link>
+                  ),
+                })}
+              </span>
+            </span>
           }
         >
           {t("consent")}

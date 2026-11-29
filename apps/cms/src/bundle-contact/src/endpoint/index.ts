@@ -2,11 +2,7 @@ import { InvalidPayloadError } from "@directus/errors";
 import { defineEndpoint } from "@directus/extensions-sdk";
 import { itemsServiceFactory, requireTurnstile, type ContactRequestsEntity, type PlainFields } from "@eis/cms-common";
 
-import { clipUserAgent, contactRequestSchema, firstForwardedAddress, retentionUntil } from "./contact-request";
-
-const senderAddress = (req: { ip?: string; get(name: string): string | undefined }): string | null => {
-  return firstForwardedAddress(req.get("x-forwarded-for")) ?? firstForwardedAddress(req.ip);
-};
+import { contactRequestSchema, retentionUntil } from "./contact-request";
 
 export default defineEndpoint((router, context) => {
   router.post("/", requireTurnstile(), async (req, res, next) => {
@@ -23,8 +19,6 @@ export default defineEndpoint((router, context) => {
       return next(new InvalidPayloadError({ reason }));
     }
 
-    const ip = senderAddress(req);
-
     try {
       const [requests] = await itemsServiceFactory(["contact_requests"], context);
       const row: Partial<PlainFields<ContactRequestsEntity>> = {
@@ -34,8 +28,7 @@ export default defineEndpoint((router, context) => {
         company_name: parsed.data.company_name,
         message: parsed.data.message,
         consent: parsed.data.consent,
-        ip,
-        user_agent: clipUserAgent(req.get("user-agent")),
+        consent_text: parsed.data.consent_text,
         retention_until: retentionUntil(),
       };
       const id = await requests.createOne(row);

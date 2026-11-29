@@ -14,6 +14,7 @@ const valid = {
   company_name: "Maasikas OÜ",
   message: "Soovin infot.",
   consent: true,
+  consent_text: "Nõustun oma andmete töötlemisega päringule vastamiseks.",
 };
 
 const trap = { website: "", elapsed_ms: 5_000 };
@@ -54,7 +55,7 @@ describe("forwardContactRequest", () => {
     expect(await response.json()).toEqual({});
   });
 
-  it("forwards only the client address and the user agent, not other request headers", async () => {
+  it("forwards only the client address, not other request headers", async () => {
     const fetchMock = vi.fn<typeof fetch>(() => Promise.resolve(new Response("{}", { status: 200 })));
     vi.stubGlobal("fetch", fetchMock);
 
@@ -70,7 +71,6 @@ describe("forwardContactRequest", () => {
     expect(fetchMock.mock.calls[0]?.[1]?.headers).toEqual({
       "content-type": "application/json",
       "x-forwarded-for": "198.51.100.7",
-      "user-agent": "Browser/1.0",
     });
   });
 
@@ -90,6 +90,7 @@ describe("forwardContactRequest", () => {
     ["a wrong e-mail", JSON.stringify({ ...submitted, email: "mari" })],
     ["no consent", JSON.stringify({ ...submitted, consent: false })],
     ["a missing consent", JSON.stringify({ ...submitted, consent: undefined })],
+    ["a missing consent sentence", JSON.stringify({ ...submitted, consent_text: undefined })],
   ])("answers 400 without calling the backend for %s", async (_, body) => {
     const fetchMock = vi.fn<typeof fetch>();
     vi.stubGlobal("fetch", fetchMock);

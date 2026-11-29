@@ -1,5 +1,8 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 
+import en from "@/assets/locales/en/page-builder.json";
+import et from "@/assets/locales/et/page-builder.json";
+
 import { parseContactRequest, sendContactRequest } from "./contact-request";
 
 const valid = {
@@ -60,6 +63,11 @@ describe("parseContactRequest", () => {
     },
   );
 
+  it("keeps the checkbox sentences that the form sends for registration", () => {
+    expect(et.blockContactForm.consent).toBe("Nõustun oma andmete töötlemisega päringule vastamiseks.");
+    expect(en.blockContactForm.consent).toBe("I agree to the processing of my data to answer this request.");
+  });
+
   it("accepts the longest allowed values", () => {
     expect(
       parseContactRequest({ ...valid, company_name: "x".repeat(255), message: "x".repeat(5000) }).errors,
@@ -75,11 +83,11 @@ describe("sendContactRequest", () => {
     const fetchMock = vi.fn<typeof fetch>(() => Promise.resolve(new Response(null, { status: 204 })));
     vi.stubGlobal("fetch", fetchMock);
 
-    await expect(sendContactRequest(request, trap)).resolves.toBe("success");
+    await expect(sendContactRequest(request, trap, et.blockContactForm.consent)).resolves.toBe("success");
     expect(fetchMock).toHaveBeenCalledExactlyOnceWith("/api/contact", {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ ...request, ...trap }),
+      body: JSON.stringify({ ...request, ...trap, consent_text: et.blockContactForm.consent }),
     });
   });
 
@@ -88,24 +96,25 @@ describe("sendContactRequest", () => {
       "fetch",
       vi.fn<typeof fetch>(() => Promise.resolve(new Response("{}", { status: 502 }))),
     );
-    await expect(sendContactRequest(request, trap)).resolves.toBe("failure");
+    await expect(sendContactRequest(request, trap, et.blockContactForm.consent)).resolves.toBe("failure");
 
     vi.stubGlobal(
       "fetch",
       vi.fn<typeof fetch>(() => Promise.reject(new TypeError("offline"))),
     );
-    await expect(sendContactRequest(request, trap)).resolves.toBe("failure");
+    await expect(sendContactRequest(request, trap, et.blockContactForm.consent)).resolves.toBe("failure");
   });
 
   it("adds the Turnstile token when there is one", async () => {
     const fetchMock = vi.fn<typeof fetch>(() => Promise.resolve(new Response("{}", { status: 201 })));
     vi.stubGlobal("fetch", fetchMock);
 
-    await sendContactRequest(request, trap, "token-1");
+    await sendContactRequest(request, trap, en.blockContactForm.consent, "token-1");
 
     expect(JSON.parse(String(fetchMock.mock.calls[0]?.[1]?.body))).toEqual({
       ...request,
       ...trap,
+      consent_text: en.blockContactForm.consent,
       turnstile_token: "token-1",
     });
   });
@@ -117,12 +126,12 @@ describe("sendContactRequest", () => {
       "fetch",
       vi.fn<typeof fetch>(() => Promise.resolve(Response.json(captcha, { status: 400 }))),
     );
-    await expect(sendContactRequest(request, trap, "token-1")).resolves.toBe("captcha");
+    await expect(sendContactRequest(request, trap, et.blockContactForm.consent, "token-1")).resolves.toBe("captcha");
 
     vi.stubGlobal(
       "fetch",
       vi.fn<typeof fetch>(() => Promise.resolve(Response.json({ errors: [{ message: "x" }] }, { status: 400 }))),
     );
-    await expect(sendContactRequest(request, trap, "token-1")).resolves.toBe("failure");
+    await expect(sendContactRequest(request, trap, et.blockContactForm.consent, "token-1")).resolves.toBe("failure");
   });
 });

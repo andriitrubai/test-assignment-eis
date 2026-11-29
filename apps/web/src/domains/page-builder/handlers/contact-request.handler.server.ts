@@ -2,7 +2,7 @@ import "server-only";
 
 import { serverEnv } from "@/infra/env/index.server";
 
-import { contactRequestSchema } from "../modules/blocks/block-contact-form/lib/contact-request";
+import { contactRequestSubmissionSchema } from "../modules/blocks/block-contact-form/lib/contact-request";
 import { createRateLimiter } from "./rate-limiter.server";
 
 import type { RateLimiter } from "./rate-limiter.server";
@@ -93,13 +93,10 @@ const splitTurnstileToken = (fields: unknown): { token: string | null; fields: u
   return { token: token || null, fields: rest };
 };
 
-const toUpstreamHeaders = (request: Request, clientKey: string): Record<string, string> => {
-  const userAgent = request.headers.get("user-agent")?.trim().slice(0, 512);
-
+const toUpstreamHeaders = (clientKey: string): Record<string, string> => {
   return {
     ...jsonHeaders,
     ...(clientKey === "unknown" ? {} : { "x-forwarded-for": clientKey }),
-    ...(userAgent ? { "user-agent": userAgent } : {}),
   };
 };
 
@@ -125,7 +122,7 @@ export const createContactRequestHandler = (limiter: RateLimiter) => {
     }
 
     const { token, fields: requestFields } = splitTurnstileToken(fields);
-    const parsed = contactRequestSchema.safeParse(requestFields);
+    const parsed = contactRequestSubmissionSchema.safeParse(requestFields);
 
     if (!parsed.success) {
       return toErrorResponse(400, "The contact request is invalid");
@@ -134,7 +131,7 @@ export const createContactRequestHandler = (limiter: RateLimiter) => {
     try {
       const upstream = await fetch(new URL(contactRequestUpstreamPath, serverEnv.directusUrl).href, {
         method: "POST",
-        headers: toUpstreamHeaders(request, clientKey),
+        headers: toUpstreamHeaders(clientKey),
         body: JSON.stringify(token ? { ...parsed.data, turnstile_token: token } : parsed.data),
         cache: "no-store",
         signal: AbortSignal.timeout(upstreamTimeout),

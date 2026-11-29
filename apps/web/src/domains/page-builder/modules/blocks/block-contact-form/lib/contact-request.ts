@@ -13,6 +13,10 @@ export const contactRequestSchema = z.strictObject({
   consent: z.literal(true),
 });
 
+export const contactRequestSubmissionSchema = contactRequestSchema.extend({
+  consent_text: text(255),
+});
+
 export type ContactRequest = z.infer<typeof contactRequestSchema>;
 
 export type ContactRequestField = keyof ContactRequest;
@@ -78,13 +82,19 @@ const isCaptchaError = async (response: Response): Promise<boolean> => {
 export const sendContactRequest = async (
   request: ContactRequest,
   trap: ContactRequestTrap,
+  consentText: string,
   turnstileToken: string | null = null,
 ): Promise<ContactRequestResult> => {
   try {
     const response = await fetch(contactRequestPath, {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ ...request, ...trap, ...(turnstileToken ? { turnstile_token: turnstileToken } : {}) }),
+      body: JSON.stringify({
+        ...request,
+        ...trap,
+        consent_text: consentText,
+        ...(turnstileToken ? { turnstile_token: turnstileToken } : {}),
+      }),
     });
 
     if (response.ok) return "success";

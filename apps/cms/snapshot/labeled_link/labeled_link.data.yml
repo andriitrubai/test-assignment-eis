@@ -18,23 +18,23 @@ data:
   "5":
     id: 5
     label: Expand to new markets
-    link: 56
+    link: 70
   "6":
     id: 6
     label: Innovate and safeguard your business
-    link: 56
+    link: 71
   "7":
     id: 7
     label: Become more sustainable
-    link: 56
+    link: 72
   "8":
     id: 8
     label: Focus areas
-    link: 56
+    link: 73
   "9":
     id: 9
     label: Defence industry
-    link: 56
+    link: 74
   "10":
     id: 10
     label: Contacts
@@ -46,23 +46,23 @@ data:
   "12":
     id: 12
     label: For individuals
-    link: 56
+    link: 79
   "13":
     id: 13
     label: For housing associations
-    link: 56
+    link: 79
   "14":
     id: 14
     label: For local municipalities
-    link: 56
+    link: 79
   "15":
     id: 15
     label: Energy performance of existing buildings
-    link: 56
+    link: 79
   "16":
     id: 16
     label: Energy efficiency of new buildings
-    link: 56
+    link: 79
   "17":
     id: 17
     label: Teadmiste arendamine
@@ -82,23 +82,23 @@ data:
   "21":
     id: 21
     label: Laieneda uutele turgudele
-    link: 56
+    link: 70
   "22":
     id: 22
     label: Innoveerida ja kaitsta äri
-    link: 56
+    link: 71
   "23":
     id: 23
     label: Muutuda kestlikumaks
-    link: 56
+    link: 72
   "24":
     id: 24
     label: Fookusvaldkonnad
-    link: 56
+    link: 73
   "25":
     id: 25
     label: Kaitsetööstus
-    link: 56
+    link: 74
   "26":
     id: 26
     label: Kontaktid
@@ -110,47 +110,47 @@ data:
   "28":
     id: 28
     label: Toetatud projektid
-    link: 56
+    link: 75
   "29":
     id: 29
     label: Tule meile tööle
-    link: 56
+    link: 76
   "30":
     id: 30
     label: KredEx Krediidikindlustus
-    link: 56
+    link: 77
   "31":
     id: 31
     label: SmartCap
-    link: 56
+    link: 78
   "32":
     id: 32
     label: Eraisikule
-    link: 56
+    link: 79
   "33":
     id: 33
     label: Korteriühistule
-    link: 56
+    link: 79
   "34":
     id: 34
     label: Kohalikule omavalitsusele
-    link: 56
+    link: 79
   "35":
     id: 35
     label: Olemasolevate hoonete energiatõhusus
-    link: 56
+    link: 79
   "36":
     id: 36
     label: Uute hoonete energiatõhusus
-    link: 56
+    link: 79
   "37":
     id: 37
     label: Rekonstrueerimise kulude kalkulaator korterühistutele
-    link: 56
+    link: 79
   "38":
     id: 38
     label: Arvutusliku energiamärgise kalkulaator projekteerijale
-    link: 56
+    link: 79
   "39":
     id: 39
     label: Kontaktid
@@ -162,11 +162,11 @@ data:
   "41":
     id: 41
     label: Toetatud projektid
-    link: 56
+    link: 75
   "42":
     id: 42
     label: Tule meile tööle
-    link: 56
+    link: 76
   "43":
     id: 43
     label: Laenukäenduse taotlusvorm

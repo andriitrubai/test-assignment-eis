@@ -93,56 +93,56 @@ data:
   "14":
     id: 14
     label: Esita taotlus
-    link: 56
+    link: 66
     appearance: primary
     icon_left: null
     icon_right: Icon.LinkExternal
   "15":
     id: 15
     label: Esita taotlus
-    link: 56
+    link: 44
     appearance: primary
     icon_left: null
     icon_right: Icon.ArrowDown
   "16":
     id: 16
     label: Tutvu teenuse lühiülevaatega (PDF)
-    link: 56
+    link: 67
     appearance: secondary
     icon_left: null
     icon_right: Icon.ArrowDown
   "17":
     id: 17
     label: Alusta esimesest teemast
-    link: 56
+    link: 68
     appearance: primary
     icon_left: null
     icon_right: Icon.ArrowDown
   "18":
     id: 18
     label: Vaata õppematerjale
-    link: 56
+    link: 65
     appearance: secondary
     icon_left: null
     icon_right: Icon.ArrowDown
   "19":
     id: 19
     label: Esita taotlus
-    link: 56
+    link: 44
     appearance: primary
     icon_left: null
     icon_right: Icon.LinkExternal
   "20":
     id: 20
     label: Esita taotlus
-    link: 56
+    link: 44
     appearance: primary
     icon_left: null
     icon_right: Icon.LinkExternal
   "21":
     id: 21
     label: Alusta esimesest teemast
-    link: 56
+    link: 44
     appearance: primary
     icon_left: null
     icon_right: Icon.LinkExternal
@@ -163,21 +163,21 @@ data:
   "24":
     id: 24
     label: How to apply?
-    link: 56
+    link: 66
     appearance: primary
     icon_left: null
     icon_right: Icon.LinkExternal
   "25":
     id: 25
     label: Contact a bank
-    link: 56
+    link: 64
     appearance: primary
     icon_left: null
     icon_right: Icon.ArrowDown
   "26":
     id: 26
     label: Read the service overview (PDF)
-    link: 56
+    link: 67
     appearance: secondary
     icon_left: null
     icon_right: Icon.ArrowDown

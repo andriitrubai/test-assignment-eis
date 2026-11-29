@@ -26,31 +26,31 @@ data:
   "5":
     id: 5
     label: Overview
-    link: 56
+    link: 10
     icon_left: null
     icon_right: Icon.ArrowRight
   "6":
     id: 6
     label: Business
-    link: 56
+    link: 14
     icon_left: null
     icon_right: Icon.ArrowRight
   "7":
     id: 7
     label: Work & Study
-    link: 56
+    link: 13
     icon_left: null
     icon_right: Icon.ArrowRight
   "8":
     id: 8
     label: Visit
-    link: 56
+    link: 12
     icon_left: null
     icon_right: Icon.ArrowRight
   "9":
     id: 9
     label: Stories
-    link: 56
+    link: 83
     icon_left: null
     icon_right: Icon.ArrowRight
   "10":
@@ -128,31 +128,31 @@ data:
   "22":
     id: 22
     label: Ülevaade
-    link: 56
+    link: 15
     icon_left: null
     icon_right: Icon.ArrowRight
   "23":
     id: 23
     label: Ettevõtlus
-    link: 56
+    link: 19
     icon_left: null
     icon_right: Icon.ArrowRight
   "24":
     id: 24
     label: Töö ja õpingud
-    link: 56
+    link: 18
     icon_left: null
     icon_right: Icon.ArrowRight
   "25":
     id: 25
     label: Külasta Eestit
-    link: 56
+    link: 17
     icon_left: null
     icon_right: Icon.ArrowRight
   "26":
     id: 26
     label: Lood
-    link: 56
+    link: 83
     icon_left: null
     icon_right: Icon.ArrowRight
   "27":

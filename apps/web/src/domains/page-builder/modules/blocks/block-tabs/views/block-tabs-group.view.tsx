@@ -7,12 +7,15 @@ import { RichContent } from "@/infra/content/index.server";
 import { BlockTabsFilesView } from "./block-tabs-files.view";
 import { BlockTabsVideoView } from "./block-tabs-video.view";
 import { blockTabsViewStyles as styles } from "./block-tabs.view.styles";
+import { toHeadingTag } from "../../../../lib/heading-level";
 
 import type { BlockTabsGroupData, BlockTabsItemData, BlockTabsVideoData } from "../block-tabs.schema";
+import type { BlockHeadingLevel } from "../../../../models/block-definition.model";
 
 type BlockTabsGroupViewProps = {
   group: BlockTabsGroupData;
   withHeading: boolean;
+  sectionHeadingLevel: BlockHeadingLevel;
 };
 
 type BlockTabsSegment =
@@ -43,27 +46,52 @@ const leadCount = (items: BlockTabsItemData[]) => {
   return index === -1 ? items.length : index;
 };
 
-const BlockTabsSegmentView = ({ segment }: { segment: BlockTabsSegment }) => {
+const BlockTabsSegmentView = ({
+  segment,
+  sectionHeadingLevel,
+}: {
+  segment: BlockTabsSegment;
+  sectionHeadingLevel: BlockHeadingLevel;
+}) => {
   switch (segment.type) {
     case "videos":
       return (
         <div className={styles.grid}>
           {segment.videos.map(({ video, index }) => (
-            <BlockTabsVideoView key={`${index}-${video.url}`} video={video} index={index} />
+            <BlockTabsVideoView
+              key={`${index}-${video.url}`}
+              video={video}
+              index={index}
+              sectionHeadingLevel={sectionHeadingLevel}
+            />
           ))}
         </div>
       );
     case "text":
       return <RichContent html={segment.content} preset="base" className={styles.lead} />;
     case "file":
-      return <BlockTabsFilesView title={null} content={null} files={[segment.file]} />;
+      return (
+        <BlockTabsFilesView
+          title={null}
+          content={null}
+          files={[segment.file]}
+          sectionHeadingLevel={sectionHeadingLevel}
+        />
+      );
     case "files":
-      return <BlockTabsFilesView title={segment.title} content={segment.content} files={segment.files} />;
+      return (
+        <BlockTabsFilesView
+          title={segment.title}
+          content={segment.content}
+          files={segment.files}
+          sectionHeadingLevel={sectionHeadingLevel}
+        />
+      );
     case "links":
       return (
         <div className={styles.section}>
           {segment.title !== null && (
-            <Typography.Heading component="h4" size="xs">
+            <Typography.Heading component={toHeadingTag(4, sectionHeadingLevel)} size="xs">
               {segment.title}
             </Typography.Heading>
           )}
@@ -93,7 +121,7 @@ const BlockTabsSegmentView = ({ segment }: { segment: BlockTabsSegment }) => {
   }
 };
 
-export const BlockTabsGroupView = ({ group, withHeading }: BlockTabsGroupViewProps) => {
+export const BlockTabsGroupView = ({ group, withHeading, sectionHeadingLevel }: BlockTabsGroupViewProps) => {
   const leads = withHeading ? group.items.slice(0, leadCount(group.items)) : [];
   const isTextOnly = leads.length === group.items.length;
   const segments = toSegments(group.items.slice(leads.length));
@@ -102,7 +130,7 @@ export const BlockTabsGroupView = ({ group, withHeading }: BlockTabsGroupViewPro
     <div className={styles.group}>
       {withHeading && (
         <Stack direction="column" gap={{ base: "4", xs: "6" }}>
-          <Typography.Heading component="h3" size="sm" className={styles.groupTitle}>
+          <Typography.Heading component={toHeadingTag(3, sectionHeadingLevel)} size="sm" className={styles.groupTitle}>
             {group.label}
           </Typography.Heading>
           {leads.map(
@@ -121,7 +149,7 @@ export const BlockTabsGroupView = ({ group, withHeading }: BlockTabsGroupViewPro
       {segments.length > 0 && (
         <div className={styles.content}>
           {segments.map((segment, index) => (
-            <BlockTabsSegmentView key={index} segment={segment} />
+            <BlockTabsSegmentView key={index} segment={segment} sectionHeadingLevel={sectionHeadingLevel} />
           ))}
         </div>
       )}

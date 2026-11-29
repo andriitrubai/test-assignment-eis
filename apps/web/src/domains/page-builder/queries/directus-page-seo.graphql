@@ -1,0 +1,8 @@
+query PageSeo($pageId: GraphQLStringOrFloat!, $language: String!) {
+  pages_translations(
+    filter: { pages_id: { id: { _eq: $pageId } }, languages_code: { code: { _eq: $language } } }
+    limit: 1
+  ) {
+    seo
+  }
+}

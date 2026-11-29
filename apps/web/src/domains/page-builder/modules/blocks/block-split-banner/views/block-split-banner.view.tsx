@@ -6,17 +6,26 @@ import { ContentAsset, RichContent } from "@/infra/content/index.server";
 
 import { BlockSplitBannerButtonView } from "./block-split-banner-button.view";
 import { blockSplitBannerViewStyles as styles } from "./block-split-banner.view.styles";
+import { defaultBlockHeadingLevel, toHeadingTag } from "../../../../lib/heading-level";
 
 import type { BlockSplitBannerData } from "../block-split-banner.schema";
+import type { BlockViewProps } from "../../../../models/block-definition.model";
 
-export const BlockSplitBannerView = ({ direction, title, content, image, buttons }: BlockSplitBannerData) => {
+export const BlockSplitBannerView = ({
+  direction,
+  title,
+  content,
+  image,
+  buttons,
+  sectionHeadingLevel = defaultBlockHeadingLevel,
+}: BlockSplitBannerData & BlockViewProps) => {
   return (
     <Section paddingY="md">
       <Container width="extended">
         <div className={cx(styles.layout, direction === "rtl" && styles.layoutReversed)}>
           <div className={styles.card} data-color-mode="bold">
             <div className={styles.text}>
-              <Typography.Heading component="h2" size="xxl" className={styles.title}>
+              <Typography.Heading component={toHeadingTag(2, sectionHeadingLevel)} size="xxl" className={styles.title}>
                 {title}
               </Typography.Heading>
               <RichContent html={content} preset="lg" />

@@ -42,7 +42,7 @@ export const blockHeroViewStyles = {
   field: css({
     display: "flex",
     flexDirection: "column",
-    gap: "[11px]",
+    gap: "3",
   }),
   topics: css({
     display: "flex",

@@ -171,6 +171,10 @@ export const Honeypot: Story = {
 
     await userEvent.tab();
 
+    await expect(canvas.getByRole("link", { name: "andmekaitse@eis.ee" })).toHaveFocus();
+
+    await userEvent.tab();
+
     await expect(canvas.getByRole("link", { name: "Isikuandmete töötlemine" })).toHaveFocus();
 
     await userEvent.tab();
@@ -215,7 +219,9 @@ export const ConsentRequired: Story = {
     await expect(consent).toBeRequired();
     await expect(consent).toHaveAttribute("aria-invalid", "true");
     await expect(consent).toHaveFocus();
-    await expect(consent).toHaveAccessibleDescription("Isikuandmete töötlemine Kinnita nõusolek.");
+    await expect(consent).toHaveAccessibleDescription(
+      "Oma isikuandmetega tutvumiseks, nende parandamiseks või kustutamiseks pöörduge aadressil andmekaitse@eis.ee . Täpsema teabe saamiseks tutvuge dokumendiga Isikuandmete töötlemine . Kinnita nõusolek.",
+    );
     await expect(canvas.getByRole("link", { name: "Isikuandmete töötlemine" })).toHaveAttribute(
       "href",
       "/isikuandmete-tootlemine",

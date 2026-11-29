@@ -65,7 +65,16 @@ export const SubmitInvalid: Story = {
     await expect(canvas.getByRole("textbox", { name: "Nimi" })).toHaveFocus();
     await expect(canvas.getAllByText("Täida see väli.")).toHaveLength(4);
     await expect(canvas.getByText("Sisesta korrektne e-posti aadress.")).toBeVisible();
+    await expect(canvas.getByRole("status")).toHaveTextContent("Vormis on 5 viga.");
     await expect(globalThis.fetch).not.toHaveBeenCalled();
+
+    const announcement = within(canvas.getByRole("status")).getByText("Vormis on 5 viga.");
+
+    await userEvent.click(canvas.getByRole("button", { name: "Saada päring" }));
+
+    await expect(canvas.getByRole("status")).toHaveTextContent("Vormis on 5 viga.");
+    await expect(announcement).not.toBeInTheDocument();
+    await expect(canvas.getByRole("textbox", { name: "Nimi" })).toHaveFocus();
 
     await userEvent.type(canvas.getByRole("textbox", { name: "Nimi" }), "Mari");
     await expect(canvas.getByRole("textbox", { name: "Nimi" })).not.toHaveAttribute("aria-invalid");
@@ -83,6 +92,7 @@ export const SubmitSuccess: Story = {
     await userEvent.click(canvas.getByRole("button", { name: "Saada päring" }));
 
     await expect(await canvas.findByText("Täname! Sinu päring on saadetud.")).toBeVisible();
+    await expect(canvas.getByRole("status")).toHaveTextContent("Täname! Sinu päring on saadetud.");
     await expect(globalThis.fetch).toHaveBeenCalledTimes(1);
     await expect(globalThis.fetch).toHaveBeenCalledWith("/api/contact", {
       method: "POST",
@@ -111,6 +121,7 @@ export const SubmitFailure: Story = {
     await userEvent.click(canvas.getByRole("button", { name: "Saada päring" }));
 
     await expect(await canvas.findByText("Päringu saatmine ebaõnnestus. Proovi hiljem uuesti.")).toBeVisible();
+    await expect(canvas.getByRole("status")).toHaveTextContent("Päringu saatmine ebaõnnestus. Proovi hiljem uuesti.");
     await expect(canvas.getByRole("textbox", { name: "Nimi" })).toHaveValue("Mari Maasikas");
   },
 };

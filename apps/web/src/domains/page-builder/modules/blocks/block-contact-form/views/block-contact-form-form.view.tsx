@@ -12,7 +12,7 @@ import type { ContactRequestField } from "../lib/contact-request";
 
 export const BlockContactFormFormView = () => {
   const t = useTranslations("pageBuilder.blockContactForm");
-  const { errors, status, clearError, submit } = useContactFormViewModel();
+  const { errors, errorCount, attempt, status, clearError, submit } = useContactFormViewModel();
 
   const field = (name: ContactRequestField) => {
     const error = errors[name];
@@ -48,8 +48,17 @@ export const BlockContactFormFormView = () => {
         <Button type="submit" className={styles.submit} iconRight={<Icon.ArrowDown />} isPending={status === "pending"}>
           {t("submit")}
         </Button>
-        <div role="status" className={styles.status}>
-          {status === "success" && <Typography.Text size="base">{t("success")}</Typography.Text>}
+        <div role="status">
+          {status === "invalid" && (
+            <span key={attempt} className={styles.srOnly}>
+              {t("errorCount", { count: errorCount })}
+            </span>
+          )}
+          {status === "success" && (
+            <Typography.Text size="base" className={styles.message}>
+              {t("success")}
+            </Typography.Text>
+          )}
           {status === "error" && (
             <Typography.Text size="base" className={styles.error}>
               {t("failure")}

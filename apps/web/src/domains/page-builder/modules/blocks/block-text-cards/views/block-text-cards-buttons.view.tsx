@@ -1,8 +1,8 @@
 "use client";
 
-import { Button, Stack } from "@eis/dds-ui";
+import { Stack } from "@eis/dds-ui";
 
-import { useContentLinkPress } from "@/infra/content/index.client";
+import { ContentButtonView } from "@/infra/content/index.client";
 
 import type { ContentButton } from "@/infra/content";
 
@@ -11,21 +11,10 @@ type BlockTextCardsButtonsViewProps = {
   className?: string;
 };
 
-export const BlockTextCardsButtonsView = ({ buttons, className }: BlockTextCardsButtonsViewProps) => {
-  const toPress = useContentLinkPress();
-
-  return (
-    <Stack direction="row" gap="3" align="center" wrap className={className}>
-      {buttons.map((button, index) => {
-        const onPress = toPress(button.link);
-        const key = `${index}-${button.label}`;
-
-        return (
-          <Button key={key} variant={button.appearance} onPress={onPress}>
-            {button.label}
-          </Button>
-        );
-      })}
-    </Stack>
-  );
-};
+export const BlockTextCardsButtonsView = ({ buttons, className }: BlockTextCardsButtonsViewProps) => (
+  <Stack direction="row" gap="3" align="center" wrap className={className}>
+    {buttons.map((button, index) => (
+      <ContentButtonView key={`${index}-${button.label}`} button={button} />
+    ))}
+  </Stack>
+);

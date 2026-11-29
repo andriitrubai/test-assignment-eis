@@ -89,7 +89,7 @@ const toInline = (node: DomNode): RichContentInline[] => {
   if (node.name === "a") {
     const link = toLink(node.attribs.href);
     if (link === null || children.length === 0) return children;
-    return [{ type: "link", ...link, newTab: node.attribs.target === "_blank", children }];
+    return [{ type: "link", ...link, newTab: link.kind === "external" || node.attribs.target === "_blank", children }];
   }
 
   if (isBlock(node)) return [{ type: "break" }, ...children, { type: "break" }];

@@ -1,0 +1,16 @@
+"use client";
+
+import { Link } from "./routing-navigation";
+
+import type { DDSUILinkProps } from "@eis/dds-ui";
+
+const externalHrefPattern = /^https?:\/\//i;
+
+const toExternalTarget = (href: string, target: string | undefined, rel: string | undefined) =>
+  externalHrefPattern.test(href) && target === undefined
+    ? { target: "_blank", rel: rel ?? "noopener noreferrer" }
+    : { target, rel };
+
+export const RoutingLink = ({ href, target, rel, ...props }: DDSUILinkProps) => (
+  <Link href={href} {...toExternalTarget(href, target, rel)} {...props} />
+);

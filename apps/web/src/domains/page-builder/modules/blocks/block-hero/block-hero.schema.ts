@@ -9,6 +9,7 @@ export const blockHeroSchema = z.object({
   image: contentImageSchema.nullable(),
   showSearchBar: z.boolean(),
   buttons: z.array(contentButtonSchema),
+  popular: z.array(z.string()).optional(),
 });
 
 export type BlockHeroData = z.infer<typeof blockHeroSchema>;

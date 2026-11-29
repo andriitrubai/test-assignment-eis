@@ -31,28 +31,6 @@ The list covers the main technologies and tools only. The full dependency list i
 - Panda CSS 2.6.0
 - Storybook 10.6.8
 
-#### Images
-
-Images are Directus files served through the asset proxy `/api/assets/<id>`
-(`apps/web/src/app/api/assets/[id]/route.ts`). Components render them with `next/image` and a
-`sizes` value, so the default Next.js loader (`/_next/image`) resizes each image to the widths the
-layout needs and converts it to WebP or AVIF. No custom loader and no Directus transform presets are
-used.
-
-Caching works through HTTP headers. Directus answers with `Cache-Control: public, max-age=2592000`
-(`ASSETS_CACHE_TTL`, 30 days by default), and the proxy passes the header on. The browser caches the
-original file, and `/_next/image` caches every resized variant for the same time. The proxy fetches
-Directus with `cache: "no-store"`. That option turns off only the Next.js data cache for the binary
-body, so Directus receives a request only on a cache miss.
-
-A file replaced in Directus under the same id stays cached until the TTL expires. An uploaded new
-file gets a new id and a new URL. To show replaced files sooner, lower `ASSETS_CACHE_TTL` in the CMS
-environment.
-
-UI icons and pictograms are React components from the DDS icon set (`@eis/dds-assets`). They follow
-`currentColor` and the theme. Editors choose an icon by name in Directus, so content does not need
-icon files.
-
 ### Backend
 
 - Directus 11.13.0
@@ -245,6 +223,28 @@ pnpm storybook:build
 | ------------------------------------- | --------------------------------------------------- |
 | `pnpm nx run @eis/dds-core:lib:watch` | Rebuilds tokens, recipes and themes on every change |
 | `pnpm nx run @eis/dds-ui:lib:watch`   | Rebuilds the component styles on every change       |
+
+#### Images
+
+Images are Directus files served through the asset proxy `/api/assets/<id>`
+(`apps/web/src/app/api/assets/[id]/route.ts`). Components render them with `next/image` and a
+`sizes` value, so the default Next.js loader (`/_next/image`) resizes each image to the widths the
+layout needs and converts it to WebP or AVIF. No custom loader and no Directus transform presets are
+used.
+
+Caching works through HTTP headers. Directus answers with `Cache-Control: public, max-age=2592000`
+(`ASSETS_CACHE_TTL`, 30 days by default), and the proxy passes the header on. The browser caches the
+original file, and `/_next/image` caches every resized variant for the same time. The proxy fetches
+Directus with `cache: "no-store"`. That option turns off only the Next.js data cache for the binary
+body, so Directus receives a request only on a cache miss.
+
+A file replaced in Directus under the same id stays cached until the TTL expires. An uploaded new
+file gets a new id and a new URL. To show replaced files sooner, lower `ASSETS_CACHE_TTL` in the CMS
+environment.
+
+UI icons and pictograms are React components from the DDS icon set (`@eis/dds-assets`). They follow
+`currentColor` and the theme. Editors choose an icon by name in Directus, so content does not need
+icon files.
 
 ### Backend
 

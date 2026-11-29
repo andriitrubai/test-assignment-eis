@@ -24,8 +24,12 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   headers: async () => [
     {
-      source: "/((?!api/preview/pages/).*)",
+      source: "/((?!api/preview/pages/|api/assets/).*)",
       headers: resolveSecurityHeaders(denyFraming),
+    },
+    {
+      source: "/api/assets/:path*",
+      headers: resolveSecurityHeaders(denyFraming).filter(({ key }) => key !== "Content-Security-Policy"),
     },
   ],
 };

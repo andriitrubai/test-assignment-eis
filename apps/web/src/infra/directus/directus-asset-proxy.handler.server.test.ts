@@ -58,6 +58,44 @@ describe("proxyDirectusAsset", () => {
     expect(response.headers.get("x-powered-by")).toBeNull();
   });
 
+  it("sandboxes documents that can run scripts", async () => {
+    const sandbox = "default-src 'none'; style-src 'unsafe-inline'; sandbox";
+
+    for (const contentType of [
+      "image/svg+xml",
+      "image/svg+xml; charset=utf-8",
+      "IMAGE/SVG+XML",
+      "text/html; charset=utf-8",
+      "application/xhtml+xml",
+      "text/xml",
+      "application/xml",
+    ]) {
+      stubFetch(() => new Response("<svg/>", { status: 200, headers: { "content-type": contentType } }));
+
+      const response = await proxyDirectusAsset(toRequest(), assetId);
+
+      expect(response.headers.get("content-security-policy"), contentType).toBe(sandbox);
+    }
+  });
+
+  it("does not sandbox images and documents that cannot run scripts", async () => {
+    for (const contentType of ["image/jpeg", "image/webp", "application/pdf", "application/octet-stream"]) {
+      stubFetch(() => new Response("bytes", { status: 200, headers: { "content-type": contentType } }));
+
+      const response = await proxyDirectusAsset(toRequest(), assetId);
+
+      expect(response.headers.get("content-security-policy"), contentType).toBeNull();
+    }
+  });
+
+  it("marks every asset response as nosniff", async () => {
+    stubFetch(() => new Response("bytes", { status: 200, headers: { "content-type": "image/png" } }));
+    expect((await proxyDirectusAsset(toRequest(), assetId)).headers.get("x-content-type-options")).toBe("nosniff");
+
+    stubFetch(() => new Response("bytes", { status: 200 }));
+    expect((await proxyDirectusAsset(toRequest(), assetId)).headers.get("x-content-type-options")).toBe("nosniff");
+  });
+
   it("forwards the allowed transform parameters and drops the others", async () => {
     const fetchMock = stubFetch(() => new Response("", { status: 200 }));
 

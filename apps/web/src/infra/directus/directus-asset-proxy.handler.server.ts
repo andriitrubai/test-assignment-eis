@@ -17,6 +17,33 @@ const returnedResponseHeaders = ["content-type", "content-length", "cache-contro
 
 const returnedDownloadHeaders = [...returnedResponseHeaders, "content-disposition"];
 
+const scriptableDocumentTypes = new Set([
+  "image/svg+xml",
+  "text/html",
+  "application/xhtml+xml",
+  "text/xml",
+  "application/xml",
+]);
+
+const sandboxPolicy = "default-src 'none'; style-src 'unsafe-inline'; sandbox";
+
+const isScriptableDocument = (contentType: string | null): boolean => {
+  const mediaType = contentType?.split(";")[0]?.trim().toLowerCase();
+
+  return mediaType !== undefined && scriptableDocumentTypes.has(mediaType);
+};
+
+const toAssetHeaders = (upstream: Headers, names: readonly string[]): Headers => {
+  const headers = copyHeaders(upstream, names);
+  headers.set("x-content-type-options", "nosniff");
+
+  if (isScriptableDocument(upstream.get("content-type"))) {
+    headers.set("content-security-policy", sandboxPolicy);
+  }
+
+  return headers;
+};
+
 const copyHeaders = (source: Headers, names: readonly string[]): Headers => {
   const headers = new Headers();
 
@@ -53,7 +80,7 @@ export const proxyDirectusAsset = async (request: Request, assetId: string): Pro
 
     return new Response(upstream.body, {
       status: upstream.status,
-      headers: copyHeaders(upstream.headers, returnedHeaders),
+      headers: toAssetHeaders(upstream.headers, returnedHeaders),
     });
   } catch {
     return toErrorResponse(502, "The CMS did not answer");

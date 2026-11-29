@@ -50,8 +50,8 @@ services:
       test: ["CMD-SHELL", "wget --spider -q http://127.0.0.1:8055/server/ping || exit 1"]
       interval: 10s
       timeout: 5s
-      retries: 10
-      start_period: 30s
+      retries: ${CMS_HEALTH_RETRIES:-10}
+      start_period: ${CMS_HEALTH_START_PERIOD:-30s}
 
   web:
     restart: "unless-stopped"

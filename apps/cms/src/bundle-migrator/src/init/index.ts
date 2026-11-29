@@ -7,6 +7,7 @@ import { defaultSnapshotConfig, includeCollectionsDataOnProd, snapshotConfigPath
 import apply from "../functions/apply";
 import diff from "../functions/diff";
 import getPhase from "../functions/get-phase";
+import isCleanDatabase from "../functions/is-clean-database";
 import loadFromDisk from "../functions/load-from-disk";
 import saveToDisk from "../functions/save-to-disk";
 import { configSchema } from "../schemas/config-schema";
@@ -81,10 +82,16 @@ export default defineHook((registerFunctions, context) => {
         let includeCollections: string[] | null = null;
 
         if (phase === "production") {
-          includeCollections = [
-            ...includeCollectionsDataOnProd,
-            ...(app.locals.snapshotConfig[phase]?.apply_data_for || []),
-          ];
+          const cleanDatabase = await isCleanDatabase(context.database, snapshot);
+
+          if (cleanDatabase) {
+            console.log("Clean production database. Applying snapshot data once.");
+          } else {
+            includeCollections = [
+              ...includeCollectionsDataOnProd,
+              ...(app.locals.snapshotConfig[phase]?.apply_data_for || []),
+            ];
+          }
         }
 
         time = new Date().getTime();

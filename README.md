@@ -130,7 +130,7 @@ Follow this order. It is the path from the presentation.
 
 8. Open **Settings → AI → Model Context Protocol**. This is the MCP server, at http://localhost:8055/mcp.
 
-9. Go back to a page and open its preview. The address is `http://localhost:3000/api/preview/pages/<id>`. It renders that page, including blocks that are not published. Save a change and reload the preview to see it. **Open page** sends a published page to its public address. From there, move through the site.
+9. Go back to a page and open its preview. The address is `http://localhost:3000/api/preview/pages/<id>`. It renders that page, including blocks that are not published. The response status is 404. That is expected: the body is the page. Save a change and reload the preview to see it. **Open page** sends a published page to its public address. From there, move through the site.
 
 10. Open http://localhost:6006. Storybook shows the components of the design system and the website.
 
@@ -375,7 +375,8 @@ permissions have no filter, so unpublished rows are readable without a token. `c
 
 The Directus preview URL for a page is `{{env_web_url}}/api/preview/pages/{{id}}`. It carries no
 token. The website renders that page, including unpublished blocks, for anyone who knows the id.
-`?redirect=1` sends a published page to its public path.
+The response status is 404. The body is still the rendered page. The status marks the address as
+not a public page. `?redirect=1` sends a published page to its public path.
 
 The pages collection is not expected to hold secret information. On the website, a page whose status
 is not `published` is left out of the sitemap and has no public route, so it is not available for

@@ -26,6 +26,7 @@ export const backgroundPattern = defineSlotRecipe({
       alignItems: "center",
       paddingInline: "8",
       pointerEvents: "none",
+      _highContrast: { display: "none" },
     },
     flex: {
       display: "flex",

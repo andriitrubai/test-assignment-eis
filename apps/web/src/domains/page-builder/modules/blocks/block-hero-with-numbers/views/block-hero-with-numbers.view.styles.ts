@@ -39,6 +39,7 @@ export const blockHeroWithNumbersViewStyles = {
     bg: "boulder.secondary",
     filter: "[blur({blurs.lg})]",
     pointerEvents: "none",
+    _highContrast: { display: "none" },
   }),
   text: css({
     position: "relative",

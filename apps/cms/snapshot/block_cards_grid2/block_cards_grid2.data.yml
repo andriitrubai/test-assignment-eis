@@ -47,14 +47,6 @@ data:
       v&otilde;i pangagarantiile. See ei ole eraldiseisev laen ega asenda panga
       finantseerimisotsust.</p>
     columns_count: 2
-  "7":
-    id: 7
-    title: Milleks laenukäendus aitab?
-    content: >-
-      <p>EISi laenuk&auml;endus on lisatagatis uuele pangalaenule, liisingule
-      v&otilde;i pangagarantiile. See ei ole eraldiseisev laen ega asenda panga
-      finantseerimisotsust.</p>
-    columns_count: 2
   "8":
     id: 8
     title: Targa tellija põhimõtted
@@ -108,13 +100,6 @@ data:
     columns_count: 2
   "14":
     id: 14
-    title: Benefits
-    content: >-
-      <p>NB! EIS surety can only serve as an additional guarantee for a new
-      obligation (bank loan, lease transaction or bank guarantee).</p>
-    columns_count: 2
-  "15":
-    id: 15
     title: Benefits
     content: >-
       <p>NB! EIS surety can only serve as an additional guarantee for a new

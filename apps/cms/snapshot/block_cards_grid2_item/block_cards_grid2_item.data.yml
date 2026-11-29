@@ -133,24 +133,6 @@ data:
     link: 56
     block_cards_grid2_id: 6
     sort: 2
-  "17":
-    id: 17
-    title: Täiendav tagatis
-    description: Aitab katta panga või liisinguandja jaoks puudu jääva tagatise.
-    icon: null
-    link: 56
-    block_cards_grid2_id: 7
-    sort: 1
-  "18":
-    id: 18
-    title: Ligipääs rahastusele
-    description: >-
-      Võimaldab ettevõttel taotleda rahastust ka siis, kui tagatisi või
-      tegutsemisajalugu napib.
-    icon: null
-    link: 56
-    block_cards_grid2_id: 7
-    sort: 2
   "19":
     id: 19
     title: Strateegia ja teostatavus
@@ -322,26 +304,6 @@ data:
     icon: null
     link: 56
     block_cards_grid2_id: 14
-    sort: 2
-  "38":
-    id: 38
-    title: Additional guarantee
-    description: >-
-      EIS surety can only serve as an additional guarantee for a new obligation
-      (bank loan, lease transaction or bank guarantee).
-    icon: null
-    link: 56
-    block_cards_grid2_id: 15
-    sort: 1
-  "39":
-    id: 39
-    title: Access to financing
-    description: >-
-      A loan guarantee is useful if a company wishes to use a bank loan, a lease
-      or bank guarantee but lacks sufficient collateral or operating history.
-    icon: null
-    link: 56
-    block_cards_grid2_id: 15
     sort: 2
   "40":
     id: 40

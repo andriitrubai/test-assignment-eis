@@ -5,8 +5,6 @@
 > Figma tokens were renamed when they were ported to Panda CSS. The file maps every Figma
 > variable to its token in code and lists the known issues in the Figma export.
 
-Work in progress.
-
 ## Tech stack
 
 The list covers the main technologies and tools only. The full dependency list is in the

@@ -299,6 +299,43 @@ export const SearchMobile: SearchStory = {
   ),
 };
 
+const searchColorModes = ["light", "bold", "dark"] as const;
+
+export const SearchFocus: SearchStory = {
+  args: Search.args,
+  render: (args) => (
+    <div style={{ display: "grid", gap: 16, width: 1421 }}>
+      {searchColorModes.map((mode) => (
+        <div key={mode} data-color-mode={mode}>
+          <Navbar.Search {...args} aria-label={`Search the site ${mode}`} title={`Search ${mode}`} />
+        </div>
+      ))}
+    </div>
+  ),
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+
+    for (const mode of searchColorModes) {
+      const input = canvas.getByRole("searchbox", { name: `Search the site ${mode}` });
+      const group = input.parentElement;
+
+      if (group === null) throw new Error("Search input has no group");
+      await expect(getComputedStyle(group).outlineStyle).toBe("none");
+
+      for (let step = 0; step < 10 && document.activeElement !== input; step += 1) {
+        await userEvent.tab();
+      }
+      await expect(input).toHaveFocus();
+
+      const style = getComputedStyle(group);
+
+      await expect(style.outlineStyle).toBe("solid");
+      await expect(style.outlineWidth).toBe("2px");
+      await expect(style.outlineColor).not.toBe("rgba(0, 0, 0, 0)");
+    }
+  },
+};
+
 export const SearchSubmit: SearchStory = {
   args: { ...Search.args, onSubmit: fn(), onValueChange: fn() },
   render: Search.render,

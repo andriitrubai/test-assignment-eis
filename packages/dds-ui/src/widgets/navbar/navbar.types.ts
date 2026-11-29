@@ -98,6 +98,8 @@ export type NavbarTopBarProps = Record<never, never>;
 
 export type NavbarTopBarGroupProps = Record<never, never>;
 
+export type NavbarTopBarToggleProps = Record<never, never>;
+
 export type NavbarBarProps = Record<never, never>;
 
 export type NavbarLogoProps = Record<never, never>;

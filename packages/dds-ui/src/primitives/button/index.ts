@@ -1,1 +1,1 @@
-export { Button } from "./namespace";
+export { Button, ButtonLink } from "./namespace";

@@ -83,7 +83,8 @@
         "cache": true,
         "dependsOn": [
           "codegen",
-          "^lib"
+          "^lib",
+          "^typecheck"
         ],
         "inputs": [
           "production",

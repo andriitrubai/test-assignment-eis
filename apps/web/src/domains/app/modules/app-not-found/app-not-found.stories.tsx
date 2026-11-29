@@ -25,6 +25,6 @@ export const Structure: Story = {
     const canvas = within(canvasElement);
 
     await expect(canvas.getByRole("heading", { level: 1, name: appNotFoundMocks.figma.title })).toBeVisible();
-    await expect(canvas.getByRole("button", { name: appNotFoundMocks.figma.homeLabel })).toBeVisible();
+    await expect(canvas.getByRole("link", { name: appNotFoundMocks.figma.homeLabel })).toHaveAttribute("href", "/");
   },
 };

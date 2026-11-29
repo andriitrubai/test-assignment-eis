@@ -1,6 +1,7 @@
 "use client";
 
-import { composeRenderProps, Link as AriaLink } from "react-aria-components";
+import { useState } from "react";
+import { Link as AriaLink } from "react-aria-components";
 import { Icon } from "@eis/dds-assets";
 import { cx } from "@eis/dds-core/css";
 import { cardMinimal } from "@eis/dds-core/recipes";
@@ -13,26 +14,37 @@ import type { CardMinimalProps } from "./card-minimal.types";
 export const CardMinimalRoot = createComponent<CardMinimalProps>()({
   element: AriaLink,
   polymorphic: false,
-  Render: (Component, { layout, headline, description, headlineLevel = "h3", className, ...props }) => {
+  Render: (Component, { layout, headline, description, headlineLevel = "h3", className, onHoverChange, ...props }) => {
     const { link: Anchor } = useDDSUIContext("CardMinimal");
     const isLink = props.href !== undefined;
     const styles = cardMinimal({ layout, interactive: isLink });
+    const rootClassName = cx(styles.root, typeof className === "string" ? className : undefined);
+    const [isHovered, setHovered] = useState(false);
+    const title = isLink ? (
+      <Component
+        className={styles.link}
+        render={(domProps) => ("href" in domProps ? <Anchor {...domProps} /> : <span {...domProps} />)}
+        onHoverChange={(value) => {
+          setHovered(value);
+          onHoverChange?.(value);
+        }}
+        {...props}
+      >
+        {headline}
+      </Component>
+    ) : (
+      headline
+    );
 
-    const renderContent = (isHovered: boolean) => (
+    const content = (
       <>
         <CardActionCue className={styles.cue} isHovered={isHovered} icon={<Icon.LinkExternal size="20" />} />
         <div className={styles.text}>
-          <Typography.Heading
-            component={headlineLevel}
-            size="sm"
-            color="main"
-            lineClamp="3"
-            className={styles.headline}
-          >
-            {headline}
+          <Typography.Heading component={headlineLevel} size="sm" color="main" className={styles.headline}>
+            {title}
           </Typography.Heading>
           {description && (
-            <Typography.Text size="base" color="muted" lineClamp="3" className={styles.description}>
+            <Typography.Text size="base" color="muted" className={styles.description}>
               {description}
             </Typography.Text>
           )}
@@ -41,21 +53,13 @@ export const CardMinimalRoot = createComponent<CardMinimalProps>()({
     );
 
     if (!isLink) {
-      return (
-        <div className={cx(styles.root, typeof className === "string" ? className : undefined)}>
-          {renderContent(false)}
-        </div>
-      );
+      return <div className={rootClassName}>{content}</div>;
     }
 
     return (
-      <Component
-        className={composeRenderProps(className, (value) => cx(styles.root, value))}
-        render={(domProps) => ("href" in domProps ? <Anchor {...domProps} /> : <span {...domProps} />)}
-        {...props}
-      >
-        {({ isHovered }) => renderContent(isHovered)}
-      </Component>
+      <div className={rootClassName} data-hovered={isHovered || undefined}>
+        {content}
+      </div>
     );
   },
 });

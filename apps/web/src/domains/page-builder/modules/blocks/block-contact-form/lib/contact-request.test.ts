@@ -36,6 +36,20 @@ describe("parseContactRequest", () => {
     });
   });
 
+  it.each(["123", "+372 55", "5555 5555 abc", "++372 5555 5555", "1234567890123456", "+372 5555 5555 ext"])(
+    "marks the phone %j as a phone error",
+    (phone) => {
+      expect(parseContactRequest({ ...valid, phone }).errors).toEqual({ phone: "phone" });
+    },
+  );
+
+  it.each(["+372 5555 5555", "55555555", "(+372) 555-5555", "+44 20 7946 0958", "1234567"])(
+    "accepts the phone %j",
+    (phone) => {
+      expect(parseContactRequest({ ...valid, phone }).errors).toBeNull();
+    },
+  );
+
   it("accepts the longest allowed values", () => {
     expect(
       parseContactRequest({ ...valid, company_name: "x".repeat(255), message: "x".repeat(5000) }).errors,
@@ -45,16 +59,17 @@ describe("parseContactRequest", () => {
 
 describe("sendContactRequest", () => {
   const request = { ...valid, name: "Mari Maasikas" };
+  const trap = { website: "", elapsed_ms: 5_000 };
 
-  it("posts the request as JSON to the contact route and reports success", async () => {
+  it("posts the request with the trap fields as JSON to the contact route and reports success", async () => {
     const fetchMock = vi.fn<typeof fetch>(() => Promise.resolve(new Response(null, { status: 204 })));
     vi.stubGlobal("fetch", fetchMock);
 
-    await expect(sendContactRequest(request)).resolves.toBe(true);
+    await expect(sendContactRequest(request, trap)).resolves.toBe(true);
     expect(fetchMock).toHaveBeenCalledExactlyOnceWith("/api/contact", {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify(request),
+      body: JSON.stringify({ ...request, ...trap }),
     });
   });
 
@@ -63,12 +78,12 @@ describe("sendContactRequest", () => {
       "fetch",
       vi.fn<typeof fetch>(() => Promise.resolve(new Response("{}", { status: 502 }))),
     );
-    await expect(sendContactRequest(request)).resolves.toBe(false);
+    await expect(sendContactRequest(request, trap)).resolves.toBe(false);
 
     vi.stubGlobal(
       "fetch",
       vi.fn<typeof fetch>(() => Promise.reject(new TypeError("offline"))),
     );
-    await expect(sendContactRequest(request)).resolves.toBe(false);
+    await expect(sendContactRequest(request, trap)).resolves.toBe(false);
   });
 });

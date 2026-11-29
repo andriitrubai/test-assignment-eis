@@ -1,4 +1,4 @@
-import { Footer } from "@eis/dds-ui";
+import { Footer, Typography } from "@eis/dds-ui";
 
 import { isExternalContentLink, toContentLinkHref } from "@/infra/content";
 
@@ -8,7 +8,11 @@ export const MenuEntryView = ({ label, link }: AppIconLink) => {
   const href = toContentLinkHref(link);
 
   return href === null ? (
-    <Footer.MenuItem isDisabled>{label}</Footer.MenuItem>
+    <li>
+      <Typography.Text component="span" size="base">
+        {label}
+      </Typography.Text>
+    </li>
   ) : (
     <Footer.MenuItem href={href} external={isExternalContentLink(link)}>
       {label}

@@ -69,10 +69,12 @@
     "submit": "Saada päring",
     "success": "Täname! Sinu päring on saadetud.",
     "failure": "Päringu saatmine ebaõnnestus. Proovi hiljem uuesti.",
+    "errorCount": "{count, plural, one {Vormis on # viga.} other {Vormis on # viga.}}",
     "errors": {
       "required": "Täida see väli.",
       "tooLong": "Tekst on liiga pikk.",
-      "email": "Sisesta korrektne e-posti aadress."
+      "email": "Sisesta korrektne e-posti aadress.",
+      "phone": "Sisesta korrektne telefoninumber."
     }
   },
   "blockTabs": {

@@ -11,6 +11,7 @@ import type {
   NavbarSearchTriggerProps,
   NavbarTopBarGroupProps,
   NavbarTopBarProps,
+  NavbarTopBarToggleProps,
   NavbarLanguageOptionProps,
   NavbarLanguageSelectorProps,
   NavbarMenuLinkProps,
@@ -31,6 +32,7 @@ import type {
 export { NavbarRoot as Root } from "./navbar-root.part";
 export { NavbarTopBar as TopBar } from "./navbar-top-bar.part";
 export { NavbarTopBarGroup as TopBarGroup } from "./navbar-top-bar-group.part";
+export { NavbarTopBarToggle as TopBarToggle } from "./navbar-top-bar-toggle.part";
 export { NavbarBar as Bar } from "./navbar-bar.part";
 export { NavbarLogo as Logo } from "./navbar-logo.part";
 export { NavbarMenu as Menu } from "./navbar-menu.part";
@@ -58,6 +60,10 @@ export { NavbarSearch as Search } from "./navbar-search.part";
 export declare namespace Root {
   type Props = NavbarRootProps;
   type Value = NavbarValue;
+}
+
+export declare namespace TopBarToggle {
+  type Props = NavbarTopBarToggleProps;
 }
 
 export declare namespace MenuLink {

@@ -65,7 +65,16 @@ export const SubmitInvalid: Story = {
     await expect(canvas.getByRole("textbox", { name: "Nimi" })).toHaveFocus();
     await expect(canvas.getAllByText("Täida see väli.")).toHaveLength(4);
     await expect(canvas.getByText("Sisesta korrektne e-posti aadress.")).toBeVisible();
+    await expect(canvas.getByRole("status")).toHaveTextContent("Vormis on 5 viga.");
     await expect(globalThis.fetch).not.toHaveBeenCalled();
+
+    const announcement = within(canvas.getByRole("status")).getByText("Vormis on 5 viga.");
+
+    await userEvent.click(canvas.getByRole("button", { name: "Saada päring" }));
+
+    await expect(canvas.getByRole("status")).toHaveTextContent("Vormis on 5 viga.");
+    await expect(announcement).not.toBeInTheDocument();
+    await expect(canvas.getByRole("textbox", { name: "Nimi" })).toHaveFocus();
 
     await userEvent.type(canvas.getByRole("textbox", { name: "Nimi" }), "Mari");
     await expect(canvas.getByRole("textbox", { name: "Nimi" })).not.toHaveAttribute("aria-invalid");
@@ -83,17 +92,24 @@ export const SubmitSuccess: Story = {
     await userEvent.click(canvas.getByRole("button", { name: "Saada päring" }));
 
     await expect(await canvas.findByText("Täname! Sinu päring on saadetud.")).toBeVisible();
+    await expect(canvas.getByRole("status")).toHaveTextContent("Täname! Sinu päring on saadetud.");
     await expect(globalThis.fetch).toHaveBeenCalledTimes(1);
     await expect(globalThis.fetch).toHaveBeenCalledWith("/api/contact", {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({
-        name: "Mari Maasikas",
-        email: "mari@example.com",
-        phone: "+372 5555 5555",
-        company_name: "Maasikas OÜ",
-        message: "Soovin infot.",
-      }),
+      body: expect.any(String),
+    });
+
+    const [, init] = (globalThis.fetch as unknown as ReturnType<typeof fn<typeof fetch>>).mock.calls[0] ?? [];
+
+    await expect(JSON.parse(String(init?.body))).toEqual({
+      name: "Mari Maasikas",
+      email: "mari@example.com",
+      phone: "+372 5555 5555",
+      company_name: "Maasikas OÜ",
+      message: "Soovin infot.",
+      website: "",
+      elapsed_ms: expect.any(Number),
     });
     await expect(canvas.getByRole("textbox", { name: "Nimi" })).toHaveValue("");
     await expect(canvas.getByRole("textbox", { name: "Küsimus" })).toHaveValue("");
@@ -111,6 +127,62 @@ export const SubmitFailure: Story = {
     await userEvent.click(canvas.getByRole("button", { name: "Saada päring" }));
 
     await expect(await canvas.findByText("Päringu saatmine ebaõnnestus. Proovi hiljem uuesti.")).toBeVisible();
+    await expect(canvas.getByRole("status")).toHaveTextContent("Päringu saatmine ebaõnnestus. Proovi hiljem uuesti.");
     await expect(canvas.getByRole("textbox", { name: "Nimi" })).toHaveValue("Mari Maasikas");
+  },
+};
+
+export const RequiredFields: Story = {
+  args: blockContactFormMocks.minimal,
+  parameters: submitParameters,
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+
+    for (const name of ["Nimi", "E-post", "Mobiiltelefoni nr", "Ettevõtte nimi", "Küsimus"]) {
+      await expect(canvas.getByRole("textbox", { name })).toBeRequired();
+    }
+  },
+};
+
+export const Honeypot: Story = {
+  args: blockContactFormMocks.minimal,
+  parameters: submitParameters,
+  play: async ({ canvasElement, userEvent }) => {
+    const canvas = within(canvasElement);
+    const trap = canvasElement.querySelector<HTMLInputElement>('input[name="website"]');
+
+    await expect(trap).not.toBeNull();
+    await expect(trap).toHaveAttribute("tabindex", "-1");
+    await expect(trap?.closest('[aria-hidden="true"]')).not.toBeNull();
+    await expect(canvas.queryByRole("textbox", { name: "Website" })).toBeNull();
+
+    await userEvent.click(canvas.getByRole("textbox", { name: "Ettevõtte nimi" }));
+    await userEvent.tab();
+
+    await expect(canvas.getByRole("textbox", { name: "Küsimus" })).toHaveFocus();
+
+    await userEvent.tab();
+
+    await expect(canvas.getByRole("button", { name: "Saada päring" })).toHaveFocus();
+  },
+};
+
+export const PhoneInvalid: Story = {
+  args: blockContactFormMocks.minimal,
+  parameters: submitParameters,
+  beforeEach: mockFetch(() => Promise.resolve(new Response("{}", { status: 201 }))),
+  play: async ({ canvasElement, userEvent }) => {
+    const canvas = within(canvasElement);
+
+    await fillForm(canvas, userEvent);
+    await userEvent.clear(canvas.getByRole("textbox", { name: "Mobiiltelefoni nr" }));
+    await userEvent.type(canvas.getByRole("textbox", { name: "Mobiiltelefoni nr" }), "123");
+    await userEvent.click(canvas.getByRole("button", { name: "Saada päring" }));
+
+    await expect(canvas.getByRole("textbox", { name: "Mobiiltelefoni nr" })).toHaveAttribute("aria-invalid", "true");
+    await expect(canvas.getByRole("textbox", { name: "Mobiiltelefoni nr" })).toHaveFocus();
+    await expect(canvas.getByText("Sisesta korrektne telefoninumber.")).toBeVisible();
+    await expect(canvas.getByRole("status")).toHaveTextContent("Vormis on 1 viga.");
+    await expect(globalThis.fetch).not.toHaveBeenCalled();
   },
 };

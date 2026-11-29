@@ -1,6 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 
 import { figmaDesign } from "@eis/storybook-utils";
+import { expect, within } from "storybook/test";
 
 import figma from "./__figma__/figma.json";
 
@@ -16,7 +17,15 @@ const meta = {
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-export const Full: Story = { args: blockTextCardsMocks.full };
+export const Full: Story = {
+  args: blockTextCardsMocks.full,
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+
+    await expect(canvas.getByRole("link", { name: "Kõik teenused" })).toHaveAttribute("href", "/teenused");
+    await expect(canvas.queryByRole("button", { name: "Kõik teenused" })).toBeNull();
+  },
+};
 
 export const Minimal: Story = { args: blockTextCardsMocks.minimal };
 

@@ -23,6 +23,7 @@ export type InputSearchProps = {
   placeholder?: string;
   submitLabel?: string;
   hideSubmit?: boolean;
+  submitDisabled?: boolean;
   clearLabel?: string;
   value?: string;
   defaultValue?: string;

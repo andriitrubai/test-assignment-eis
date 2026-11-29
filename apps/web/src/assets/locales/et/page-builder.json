@@ -3,12 +3,7 @@
     "searchLabel": "Mida sa otsid?",
     "searchSubmit": "Otsi",
     "searchClear": "Tühjenda otsing",
-    "popular": "Populaarsed:",
-    "topics": {
-      "loanGuarantee": "Laenukäendus",
-      "export": "Eksport",
-      "digitalisation": "Digitaliseerimine"
-    }
+    "popular": "Populaarsed:"
   },
   "blockHeroWithNumbers": {
     "breadcrumbLabel": "Leivapururada",
@@ -86,5 +81,16 @@
     "videoLink": "Video {index} · Vaata YouTube’is",
     "playVideo": "Esita video {index}",
     "play": "Esita video: {title}"
+  },
+  "siteSearch": {
+    "title": "Otsingu tulemused",
+    "label": "Mida sa otsid?",
+    "submit": "Otsi",
+    "clear": "Tühjenda otsing",
+    "empty": "Midagi ei leitud.",
+    "count": "{count, plural, one {Leitud # tulemus} other {Leitud # tulemust}}",
+    "popular": "Populaarsed:",
+    "emptyTitle": "Päringule „{query}“ ei leitud tulemusi",
+    "emptyDescription": "Kontrolli õigekirja või proovi teisi märksõnu."
   }
 }

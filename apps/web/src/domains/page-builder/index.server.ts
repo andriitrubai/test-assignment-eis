@@ -6,5 +6,7 @@ export * from "./modules/blocks/block-contact-form/contact-form.server";
 export * from "./modules/page-content/index.server";
 export * from "./services/page-blocks.service.server";
 export * from "./services/pages.service.server";
+export * from "./services/site-search.service.server";
 export * from "./services/page-seo.service.server";
 export * from "./lib/page-metadata";
+export * from "./modules/site-search/site-search-page.server";

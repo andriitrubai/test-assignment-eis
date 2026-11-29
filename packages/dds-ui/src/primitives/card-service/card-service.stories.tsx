@@ -89,6 +89,11 @@ export const Link: Story = {
     const link = canvas.getByRole("link");
 
     await expect(link).toHaveAttribute("href", "/teenused/laenukaeendus");
-    await expect(link).toHaveTextContent("Heading");
+    await expect(link).toHaveAccessibleName("Heading");
+    await expect(canvas.getByRole("heading", { level: 3 })).toContainElement(link);
+    const description = canvasElement.querySelector(".card-service__description");
+    const area = description?.getBoundingClientRect();
+
+    await expect(area && document.elementFromPoint(area.left + 4, area.top + 4)).toBe(link);
   },
 };

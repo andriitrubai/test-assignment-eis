@@ -13,6 +13,7 @@
     "directions": "Suunad",
     "home": "Avaleht",
     "language": "Keel",
+    "languageCurrent": "Keel: {language}, {code}",
     "search": "Otsing",
     "searchLabel": "Otsi saidilt",
     "searchPlaceholder": "Sisesta märksõna",

@@ -5,7 +5,7 @@ export const cardMinimal = defineSlotRecipe({
   description:
     "Minimal card with a headline, an optional description and an action cue, in vertical and horizontal layouts",
   jsx: ["CardMinimal"],
-  slots: ["root", "cue", "text", "headline", "description"],
+  slots: ["root", "cue", "text", "headline", "description", "link"],
   base: {
     root: {
       position: "relative",
@@ -42,6 +42,12 @@ export const cardMinimal = defineSlotRecipe({
     description: {
       overflowWrap: "break-word",
     },
+    link: {
+      color: "inherit",
+      textDecoration: "none",
+      outline: "none",
+      _after: { content: '""', position: "absolute", inset: "0", zIndex: 1 },
+    },
   },
   variants: {
     layout: {
@@ -59,7 +65,7 @@ export const cardMinimal = defineSlotRecipe({
         root: {
           cursor: "pointer",
           _hover: { bg: "bg.surface-highlight" },
-          _focusVisible: {
+          "&:has(:focus-visible)": {
             outlineStyle: "solid",
             outlineWidth: "2",
             outlineColor: "accessibility.focus-ring",

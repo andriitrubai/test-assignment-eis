@@ -36,6 +36,20 @@ describe("parseContactRequest", () => {
     });
   });
 
+  it.each(["123", "+372 55", "5555 5555 abc", "++372 5555 5555", "1234567890123456", "+372 5555 5555 ext"])(
+    "marks the phone %j as a phone error",
+    (phone) => {
+      expect(parseContactRequest({ ...valid, phone }).errors).toEqual({ phone: "phone" });
+    },
+  );
+
+  it.each(["+372 5555 5555", "55555555", "(+372) 555-5555", "+44 20 7946 0958", "1234567"])(
+    "accepts the phone %j",
+    (phone) => {
+      expect(parseContactRequest({ ...valid, phone }).errors).toBeNull();
+    },
+  );
+
   it("accepts the longest allowed values", () => {
     expect(
       parseContactRequest({ ...valid, company_name: "x".repeat(255), message: "x".repeat(5000) }).errors,

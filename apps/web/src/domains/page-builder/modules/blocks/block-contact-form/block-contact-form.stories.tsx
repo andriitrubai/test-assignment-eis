@@ -166,3 +166,23 @@ export const Honeypot: Story = {
     await expect(canvas.getByRole("button", { name: "Saada päring" })).toHaveFocus();
   },
 };
+
+export const PhoneInvalid: Story = {
+  args: blockContactFormMocks.minimal,
+  parameters: submitParameters,
+  beforeEach: mockFetch(() => Promise.resolve(new Response("{}", { status: 201 }))),
+  play: async ({ canvasElement, userEvent }) => {
+    const canvas = within(canvasElement);
+
+    await fillForm(canvas, userEvent);
+    await userEvent.clear(canvas.getByRole("textbox", { name: "Mobiiltelefoni nr" }));
+    await userEvent.type(canvas.getByRole("textbox", { name: "Mobiiltelefoni nr" }), "123");
+    await userEvent.click(canvas.getByRole("button", { name: "Saada päring" }));
+
+    await expect(canvas.getByRole("textbox", { name: "Mobiiltelefoni nr" })).toHaveAttribute("aria-invalid", "true");
+    await expect(canvas.getByRole("textbox", { name: "Mobiiltelefoni nr" })).toHaveFocus();
+    await expect(canvas.getByText("Sisesta korrektne telefoninumber.")).toBeVisible();
+    await expect(canvas.getByRole("status")).toHaveTextContent("Vormis on 1 viga.");
+    await expect(globalThis.fetch).not.toHaveBeenCalled();
+  },
+};

@@ -44,6 +44,8 @@ services:
       WEB_PUBLIC_URL: ${WEB_PUBLIC_URL:-http://localhost:3000}
       WEB_INTERNAL_URL: ${WEB_INTERNAL_URL:-http://web:3000}
       REVALIDATE_SECRET: ${REVALIDATE_SECRET:-local-development-revalidate-secret}
+      CORS_ENABLED: "true"
+      CORS_ORIGIN: ${WEB_PUBLIC_URL:-http://localhost:3000}
       CONTENT_SECURITY_POLICY_DIRECTIVES__FRAME_SRC: "'self',${WEB_PUBLIC_URL:-http://localhost:3000}"
     volumes:
       - ./apps/cms/uploads:/directus/uploads

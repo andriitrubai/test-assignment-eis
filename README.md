@@ -280,6 +280,13 @@ environment applies that snapshot on its next start. The generate also writes Ty
 `GET /migrator-api/diff` shows the pending diff. `GET /migrator-api/apply` applies the snapshot
 again without a restart. Outside development those routes require an admin session.
 
+#### Blocks
+
+A page translation is an ordered list of blocks. A block reflects appearance: how a region looks and
+which pieces an editor fills in. It is not bound to the content. The same block can hold different
+subjects, and the same set of blocks can build any page. An editor chooses a block for the look the
+page needs.
+
 #### Search
 
 `GET /search?lang=et&q=laen` searches the published pages of that site language. `lang` is `et` or `en`

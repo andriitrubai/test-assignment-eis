@@ -24,6 +24,7 @@ export const InputRoot = createComponent<InputRootProps>()({
     {
       size = "md",
       label,
+      optionalLabel,
       description,
       errorMessage,
       placeholder,
@@ -50,6 +51,15 @@ export const InputRoot = createComponent<InputRootProps>()({
             <AriaLabel className={styles.label}>
               <Typography.Text component="span" size="sm">
                 {label}
+                {props.isRequired && <span aria-hidden="true"> *</span>}
+                {!props.isRequired && optionalLabel && (
+                  <>
+                    {" "}
+                    <Typography.Text component="span" size="sm" italic color="muted">
+                      ({optionalLabel})
+                    </Typography.Text>
+                  </>
+                )}
               </Typography.Text>
             </AriaLabel>
           )

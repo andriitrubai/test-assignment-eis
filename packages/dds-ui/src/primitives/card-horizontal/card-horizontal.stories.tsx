@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import { expect, userEvent, within } from "storybook/test";
+import { expect, userEvent, waitFor, within } from "storybook/test";
 import { css } from "@eis/dds-core/css";
 import { figmaDesign } from "@eis/storybook-utils";
 import photoHorizontal from "./__figma__/card-photo-horizontal.jpg";
@@ -71,9 +71,13 @@ export const LinkHover: Story = {
   play: async ({ canvasElement }) => {
     const link = within(canvasElement).getByRole("link");
     await expect(within(link).getByRole("heading", { level: 2, name: "Headline" })).toBeVisible();
-    await userEvent.hover(link);
-    await expect(link).toHaveAttribute("data-hovered", "true");
+    await canvasElement.querySelector("img")?.decode();
+    await waitFor(async () => {
+      await userEvent.unhover(link);
+      await userEvent.hover(link);
+      await expect(link).toHaveAttribute("data-hovered", "true");
+    });
     await userEvent.unhover(link);
-    await expect(link).not.toHaveAttribute("data-hovered");
+    await waitFor(() => expect(link).not.toHaveAttribute("data-hovered"));
   },
 };

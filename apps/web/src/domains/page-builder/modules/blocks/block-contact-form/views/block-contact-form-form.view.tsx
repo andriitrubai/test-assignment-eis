@@ -19,6 +19,8 @@ export const BlockContactFormFormView = () => {
 
     return {
       name,
+      isRequired: true,
+      validationBehavior: "aria" as const,
       isInvalid: error !== undefined,
       errorMessage: error === undefined ? undefined : t(`errors.${error}`),
       onChange: () => clearError(name),
@@ -28,6 +30,9 @@ export const BlockContactFormFormView = () => {
   return (
     <form className={styles.form} noValidate onSubmit={submit}>
       <div className={styles.fields}>
+        <Typography.Text size="sm" color="muted">
+          {t("requiredLegend")}
+        </Typography.Text>
         <Input.Root {...field("name")} autoComplete="name" label={t("name")} placeholder={t("name")} />
         <Input.Root {...field("email")} type="email" autoComplete="email" label={t("email")} placeholder={t("email")} />
         <Input.Root {...field("phone")} type="tel" autoComplete="tel" label={t("phone")} placeholder={t("phone")} />

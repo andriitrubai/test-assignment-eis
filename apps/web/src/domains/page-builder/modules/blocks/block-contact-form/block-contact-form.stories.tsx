@@ -114,3 +114,17 @@ export const SubmitFailure: Story = {
     await expect(canvas.getByRole("textbox", { name: "Nimi" })).toHaveValue("Mari Maasikas");
   },
 };
+
+export const RequiredFields: Story = {
+  args: blockContactFormMocks.minimal,
+  parameters: submitParameters,
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+
+    for (const name of ["Nimi", "E-post", "Mobiiltelefoni nr", "Ettevõtte nimi", "Küsimus"]) {
+      await expect(canvas.getByRole("textbox", { name })).toBeRequired();
+    }
+
+    await expect(canvas.getByText("* kohustuslik väli")).toBeVisible();
+  },
+};

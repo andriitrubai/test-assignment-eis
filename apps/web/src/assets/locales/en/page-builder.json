@@ -66,6 +66,7 @@
     "phone": "Mobile phone number",
     "companyName": "Company name",
     "message": "Question",
+    "requiredLegend": "* required field",
     "submit": "Send request",
     "success": "Thank you! Your request has been sent.",
     "failure": "The request could not be sent. Please try again later.",

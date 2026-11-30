@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 
-const paths = ["/", "/teenused", "/teenused/laenukaeendus", "/meist"];
+import { readSitemap } from "./support/sitemap";
 
 const visibleBlurLayersScript = `[...document.querySelectorAll("body *")]
   .filter((element) => getComputedStyle(element).filter.includes("blur") || element.hasAttribute("filter"))
@@ -11,15 +11,17 @@ for (const colorScheme of ["dark", "light"] as const) {
   test.describe(`forced colors, ${colorScheme} theme`, () => {
     test.use({ forcedColors: "active", colorScheme });
 
-    for (const path of paths) {
-      test(`hides decorative blobs on ${path}`, async ({ page }) => {
-        await page.goto(path);
+    test("hides decorative blobs on every sitemap page", async ({ page, request }) => {
+      test.setTimeout(120_000);
 
-        const visibleBlurLayers = await page.evaluate<string[]>(visibleBlurLayersScript);
+      for (const item of await readSitemap(request)) {
+        await test.step(item.path, async () => {
+          await page.goto(item.path);
 
-        expect(visibleBlurLayers).toEqual([]);
-      });
-    }
+          expect.soft(await page.evaluate<string[]>(visibleBlurLayersScript), item.path).toEqual([]);
+        });
+      }
+    });
   });
 }
 

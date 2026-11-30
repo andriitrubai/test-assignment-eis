@@ -1,10 +1,8 @@
 import { expect, test } from "@playwright/test";
 
-import { sitePages } from "./support/pages";
+import { filterSitemapPages, readSitemap } from "./support/sitemap";
 
 import type { Page } from "@playwright/test";
-
-const servicePages = sitePages.filter(({ path }) => path.startsWith("/teenused/"));
 
 const accordionTriggers = (page: Page) => page.getByTestId("content-accordion").locator("button[aria-expanded]");
 
@@ -22,27 +20,51 @@ const readTriggers = (page: Page) =>
   );
 
 test.describe("accordion triggers", () => {
-  for (const { name, path } of servicePages) {
-    test(`${name} points every trigger to an existing element, collapsed and expanded`, async ({ page }) => {
-      await page.goto(path);
+  test.describe.configure({ timeout: 120_000 });
 
-      const triggers = accordionTriggers(page);
-      const count = await triggers.count();
+  test("every accordion points each trigger to an existing element, collapsed and expanded", async ({
+    page,
+    request,
+  }) => {
+    const pages = await filterSitemapPages(page, await readSitemap(request), '[data-testid="content-accordion"]');
 
-      test.info().annotations.push({ type: "triggers", description: String(count) });
+    expect(pages.length).toBeGreaterThan(0);
 
-      const collapsed = await readTriggers(page);
+    for (const { path } of pages) {
+      await test.step(path, async () => {
+        await page.goto(path);
 
-      expect(collapsed.filter(({ targetExists }) => !targetExists)).toEqual([]);
+        const triggers = accordionTriggers(page);
+        const count = await triggers.count();
 
-      for (let index = 0; index < count; index += 1) {
-        await triggers.nth(index).click();
-      }
+        const collapsed = await readTriggers(page);
 
-      const expanded = await readTriggers(page);
+        expect
+          .soft(
+            collapsed.filter(({ targetExists }) => !targetExists),
+            path,
+          )
+          .toEqual([]);
 
-      expect(expanded.filter(({ expanded: state }) => state !== "true")).toEqual([]);
-      expect(expanded.filter(({ targetExists }) => !targetExists)).toEqual([]);
-    });
-  }
+        for (let index = 0; index < count; index += 1) {
+          await triggers.nth(index).click();
+        }
+
+        const expanded = await readTriggers(page);
+
+        expect
+          .soft(
+            expanded.filter(({ expanded: state }) => state !== "true"),
+            path,
+          )
+          .toEqual([]);
+        expect
+          .soft(
+            expanded.filter(({ targetExists }) => !targetExists),
+            path,
+          )
+          .toEqual([]);
+      });
+    }
+  });
 });

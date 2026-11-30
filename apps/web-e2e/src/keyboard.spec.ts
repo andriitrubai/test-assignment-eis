@@ -1,9 +1,12 @@
 import { expect, test } from "@playwright/test";
 
 import { tabTo } from "./support/keyboard";
+import { findSitemapPage, readSitemap } from "./support/sitemap";
 
 test.describe("keyboard journey", () => {
-  test("skip link, menu, hub, filter, service page and form without a pointer", async ({ page }) => {
+  test("skip link, menu, hub, filter, service page and form without a pointer", async ({ page, request }) => {
+    const hubPath = (await findSitemapPage(page, await readSitemap(request), '[data-testid="catalog-filters"]')).path;
+
     await page.goto("/");
 
     await page.keyboard.press("Tab");
@@ -17,11 +20,7 @@ test.describe("keyboard journey", () => {
     await page.keyboard.press("Enter");
     await expect(trigger).toHaveAttribute("aria-expanded", "true");
 
-    const hubLink = page
-      .getByTestId("navbar-panel")
-      .getByTestId("navbar-megamenu-link")
-      .and(page.getByRole("link", { disabled: false }))
-      .first();
+    const hubLink = page.getByTestId("navbar-panel").locator(`[data-testid="navbar-megamenu-link"][href="${hubPath}"]`);
 
     await tabTo(page, hubLink);
     await page.keyboard.press("Enter");

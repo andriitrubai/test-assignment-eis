@@ -77,8 +77,14 @@ export const navbarMenuItem = defineSlotRecipe({
       },
       "top-menu-bar": {
         root: {
+          flexShrink: "1",
+          minWidth: "0",
           paddingInline: "1.5",
           [selected]: { color: "fg.main" },
+        },
+        label: {
+          whiteSpace: "normal",
+          textAlign: "center",
         },
         indicator: {
           bottom: "0",

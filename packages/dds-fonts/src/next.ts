@@ -9,6 +9,7 @@ export const aino = localFont({
   ],
   variable: "--font-aino",
   display: "swap",
+  preload: false,
 });
 
 export const ainoHeadline = localFont({
@@ -17,6 +18,7 @@ export const ainoHeadline = localFont({
   style: "normal",
   variable: "--font-aino-headline",
   display: "swap",
+  preload: false,
 });
 
 export const inter = localFont({

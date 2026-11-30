@@ -2,7 +2,17 @@ import { workspaceRoot } from "@nx/devkit";
 import { nxE2EPreset } from "@nx/playwright/preset";
 import { defineConfig, devices } from "@playwright/test";
 
-const desktopOnlySpecs = ["**/app.spec.ts", "**/keyboard.spec.ts", "**/search.spec.ts"];
+const desktopOnlySpecs = [
+  "**/app.spec.ts",
+  "**/keyboard.spec.ts",
+  "**/search.spec.ts",
+  "**/navigation-desktop.spec.ts",
+  "**/language.spec.ts",
+  "**/catalog.spec.ts",
+  "**/reduced-motion.spec.ts",
+];
+
+const mobileOnlySpecs = ["**/navigation-mobile.spec.ts"];
 
 const baseURL = process.env["BASE_URL"] ?? "http://localhost:3000";
 
@@ -24,6 +34,7 @@ export default defineConfig({
     {
       name: "desktop",
       use: { ...devices["Desktop Chrome"], viewport: { width: 1440, height: 900 } },
+      testIgnore: mobileOnlySpecs,
     },
     {
       name: "mobile",

@@ -3,11 +3,11 @@ import { execFileSync } from "node:child_process";
 import { expect, test } from "@playwright/test";
 
 import { sleep, submitContactForm } from "./support/contact";
+import { findSitemapPage, readSitemap } from "./support/sitemap";
 
 import type { Locator, Page } from "@playwright/test";
 
 const databaseContainer = process.env["E2E_DATABASE_CONTAINER"] ?? "eis-database-1";
-const servicePath = "/teenused/laenukaeendus";
 const marker = `e2e-${String(Date.now())}`;
 const minimumSubmitDelayMs = 3_500;
 
@@ -45,9 +45,17 @@ const openContactPopup = async (page: Page, isMobile: boolean) => {
   await page.getByRole("navigation", { name: "Mobiilimenüü" }).getByRole("button", { name, exact: true }).click();
 };
 
+let formPath: string | undefined;
+
+test.beforeEach(async ({ page, request }) => {
+  formPath ??= (await findSitemapPage(page, await readSitemap(request), '[data-testid="contact-form"]')).path;
+});
+
+const openFormPage = (page: Page) => page.goto(formPath ?? "/");
+
 test.describe("contact form", () => {
   test("announces the errors of an empty submit in the live region", async ({ page }) => {
-    await page.goto(servicePath);
+    await openFormPage(page);
 
     const form = page.getByTestId("contact-form");
 
@@ -57,8 +65,29 @@ test.describe("contact form", () => {
     await expect(form.locator('[aria-invalid="true"]')).toHaveCount(6);
   });
 
+  test("moves the focus to an error summary that links every invalid field", async ({ page }) => {
+    await openFormPage(page);
+
+    const form = page.getByTestId("contact-form");
+
+    await form.getByTestId("contact-form-submit").click();
+
+    const summary = form.getByTestId("contact-form-error-summary");
+    const links = summary.getByRole("link");
+
+    await expect(summary).toBeFocused();
+    await expect(links).toHaveCount(await form.locator('[aria-invalid="true"]').count());
+
+    const href = (await links.first().getAttribute("href")) ?? "";
+
+    await page.keyboard.press("Tab");
+    await expect(links.first()).toBeFocused();
+    await page.keyboard.press("Enter");
+    await expect(page.locator(`[id="${href.slice(1)}"]`)).toBeFocused();
+  });
+
   test("reports only the missing consent when every other field is valid", async ({ page }, testInfo) => {
-    await page.goto(servicePath);
+    await openFormPage(page);
 
     const form = page.getByTestId("contact-form");
 
@@ -76,7 +105,7 @@ test.describe("contact form", () => {
     const email = `${marker}-${testInfo.project.name}@example.test`;
 
     try {
-      await page.goto(servicePath);
+      await openFormPage(page);
 
       const form = page.getByTestId("contact-form");
 

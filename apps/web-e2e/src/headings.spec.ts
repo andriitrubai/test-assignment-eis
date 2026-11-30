@@ -1,47 +1,59 @@
 import { expect, test } from "@playwright/test";
 
-const seededPaths = [
-  "/",
-  "/en",
-  "/teenused",
-  "/teenused/laenukaeendus",
-  "/teenused/tark-tellija",
-  "/teenused/digitaliseerimise-teekaardi-noustamis-ja-arendustegevuste-toetus",
-  "/meist/kontaktid",
-];
+import { readSitemap } from "./support/sitemap";
+
+import type { Page } from "@playwright/test";
+
+const readHeadingLevels = (page: Page) =>
+  page
+    .locator("h1, h2, h3, h4, h5, h6")
+    .evaluateAll((headings) => headings.map((heading) => Number(heading.tagName.slice(1))));
+
+const skippedLevels = (levels: readonly number[]) =>
+  levels.filter((level, index) => index > 0 && level - (levels[index - 1] ?? 0) > 1);
+
+const danglingControls = (page: Page) =>
+  page
+    .locator("[aria-controls]:not(nextjs-portal *)")
+    .evaluateAll((elements) =>
+      elements
+        .map((element) => element.getAttribute("aria-controls") ?? "")
+        .filter((id) => id === "" || document.getElementById(id) === null),
+    );
 
 test.describe("page structure", () => {
-  for (const path of seededPaths) {
-    test(`${path} has exactly one h1`, async ({ page }) => {
-      await page.goto(path);
+  test.describe.configure({ timeout: 120_000 });
 
-      await expect(page.getByRole("heading", { level: 1, includeHidden: true })).toHaveCount(1);
-    });
+  test("every sitemap page has exactly one h1", async ({ page, request }) => {
+    for (const item of await readSitemap(request)) {
+      await test.step(item.path, async () => {
+        await page.goto(item.path);
 
-    test(`${path} has no skipped heading levels`, async ({ page }) => {
-      await page.goto(path);
+        await expect.soft(page.getByRole("heading", { level: 1, includeHidden: true }), item.path).toHaveCount(1);
+      });
+    }
+  });
 
-      const levels = await page
-        .locator("h1, h2, h3, h4, h5, h6")
-        .evaluateAll((headings) => headings.map((heading) => Number(heading.tagName.slice(1))));
-      const jumps = levels.filter((level, index) => index > 0 && level - (levels[index - 1] ?? 0) > 1);
+  test("every sitemap page starts with h1 and skips no heading level", async ({ page, request }) => {
+    for (const item of await readSitemap(request)) {
+      await test.step(item.path, async () => {
+        await page.goto(item.path);
 
-      expect(levels[0]).toBe(1);
-      expect(jumps).toEqual([]);
-    });
+        const levels = await readHeadingLevels(page);
 
-    test(`${path} has no dangling aria-controls`, async ({ page }) => {
-      await page.goto(path);
+        expect.soft(levels[0], item.path).toBe(1);
+        expect.soft(skippedLevels(levels), item.path).toEqual([]);
+      });
+    }
+  });
 
-      const references = await page.locator("[aria-controls]:not(nextjs-portal *)").evaluateAll((elements) =>
-        elements.map((element) => {
-          const id = element.getAttribute("aria-controls") ?? "";
+  test("every sitemap page has no dangling aria-controls", async ({ page, request }) => {
+    for (const item of await readSitemap(request)) {
+      await test.step(item.path, async () => {
+        await page.goto(item.path);
 
-          return { id, exists: id !== "" && element.ownerDocument.getElementById(id) !== null };
-        }),
-      );
-
-      expect(references.filter(({ exists }) => !exists)).toEqual([]);
-    });
-  }
+        expect.soft(await danglingControls(page), item.path).toEqual([]);
+      });
+    }
+  });
 });

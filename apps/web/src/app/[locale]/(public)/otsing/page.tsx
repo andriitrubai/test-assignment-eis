@@ -1,9 +1,15 @@
 import { notFound } from "next/navigation";
-import { getLocale } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 
 import { SiteSearchPage } from "@/domains/page-builder/index.server";
 
 import type { App } from "@/infra/types";
+
+export const generateMetadata = async (): Promise<App.Metadata> => {
+  const t = await getTranslations("pageBuilder.siteSearch");
+
+  return { title: t("title") };
+};
 
 const Page: App.Page<"/[locale]/otsing"> = async ({ searchParams }) => {
   const [locale, params] = await Promise.all([getLocale(), searchParams]);

@@ -1,5 +1,7 @@
 "use client";
 
+import "@/infra/validation";
+
 import { DDSUIContextProvider } from "@eis/dds-ui";
 
 import { DirectusClientProvider } from "@/infra/directus/index.client";

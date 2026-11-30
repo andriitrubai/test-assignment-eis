@@ -58,7 +58,9 @@ describe("buildSecurityHeaders", () => {
     expect(headerValue(headers, "Strict-Transport-Security")).toBe("max-age=63072000");
     expect(headerValue(headers, "X-Content-Type-Options")).toBe("nosniff");
     expect(headerValue(headers, "Referrer-Policy")).toBe("strict-origin-when-cross-origin");
-    expect(headerValue(headers, "Permissions-Policy")).toContain("camera=()");
+    expect(headerValue(headers, "Permissions-Policy")).toBe(
+      "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+    );
   });
 
   it("sends X-Frame-Options only when framing is denied", () => {

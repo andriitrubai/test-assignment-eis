@@ -40,6 +40,12 @@ describe("RichContent", () => {
     expect(html).not.toContain("/en/en/");
   });
 
+  it("keeps internal asset links free of the locale prefix", () => {
+    const html = render('<p><a href="/api/assets/0470453d-bf2b-4530-8612-2ec2755049aa">a</a></p>', "en");
+
+    expect(html).toContain('href="/api/assets/0470453d-bf2b-4530-8612-2ec2755049aa"');
+  });
+
   it("opens new-tab links safely and marks external ones", () => {
     const html = render('<p><a href="https://eis.ee" target="_blank">e</a> <a href="mailto:info@eis.ee">m</a></p>');
 

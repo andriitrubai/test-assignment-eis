@@ -1,9 +1,8 @@
 import "server-only";
 
-import { hasLocale } from "next-intl";
 import { RichText } from "@eis/dds-ui";
 
-import { Link, routing } from "@/infra/routing";
+import { isRouteHref, Link, toLocalizedHref } from "@/infra/routing";
 
 import { parseRichContent } from "./rich-content.parser.server";
 
@@ -30,14 +29,8 @@ export type RichContentLinkProps = Omit<RichContentLinkNode, "type" | "children"
 
 type RichContentLinkRenderer = (props: RichContentLinkProps) => ReactNode;
 
-const toLocalizedHref = (href: string) => {
-  const [, segment = "", ...rest] = href.split("/");
-
-  return hasLocale(routing.locales, segment) ? { locale: segment, href: `/${rest.join("/")}` } : { href };
-};
-
 const DefaultLink: RichContentLinkRenderer = ({ kind, href, newTab, children, ...target }) => {
-  if (kind === "internal") {
+  if (kind === "internal" && isRouteHref(href)) {
     return (
       <RichText.Link component={Link} {...toLocalizedHref(href)} {...target}>
         {children}

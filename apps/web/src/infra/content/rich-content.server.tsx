@@ -2,7 +2,7 @@ import "server-only";
 
 import { RichText } from "@eis/dds-ui";
 
-import { Link, toLocalizedHref } from "@/infra/routing";
+import { isRouteHref, Link, toLocalizedHref } from "@/infra/routing";
 
 import { parseRichContent } from "./rich-content.parser.server";
 
@@ -30,7 +30,7 @@ export type RichContentLinkProps = Omit<RichContentLinkNode, "type" | "children"
 type RichContentLinkRenderer = (props: RichContentLinkProps) => ReactNode;
 
 const DefaultLink: RichContentLinkRenderer = ({ kind, href, newTab, children, ...target }) => {
-  if (kind === "internal") {
+  if (kind === "internal" && isRouteHref(href)) {
     return (
       <RichText.Link component={Link} {...toLocalizedHref(href)} {...target}>
         {children}

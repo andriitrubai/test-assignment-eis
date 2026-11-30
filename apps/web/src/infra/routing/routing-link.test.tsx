@@ -38,4 +38,11 @@ describe("RoutingLink", () => {
     expect(html).toContain('target="_blank"');
     expect(html).toContain('rel="noopener noreferrer"');
   });
+
+  it("keeps asset and file hrefs free of the locale prefix", () => {
+    const html = render("/api/assets/0470453d-bf2b-4530-8612-2ec2755049aa?download=true");
+
+    expect(html).toContain('href="/api/assets/0470453d-bf2b-4530-8612-2ec2755049aa?download=true"');
+    expect(render("/sitemap.xml")).toContain('href="/sitemap.xml"');
+  });
 });

@@ -64,8 +64,14 @@ export const SubmitInvalid: Story = {
     await userEvent.type(canvas.getByRole("textbox", { name: "E-post" }), "mari");
     await userEvent.click(canvas.getByRole("button", { name: "Saada päring" }));
 
+    const summary = canvas.getByRole("group", { name: "Vormis on 6 viga." });
+
     await expect(canvas.getByRole("textbox", { name: "Nimi" })).toHaveAttribute("aria-invalid", "true");
-    await expect(canvas.getByRole("textbox", { name: "Nimi" })).toHaveFocus();
+    await expect(summary).toHaveFocus();
+    await expect(within(summary).getAllByRole("link")).toHaveLength(6);
+    await expect(
+      within(summary).getByRole("link", { name: "E-post: Sisesta korrektne e-posti aadress." }),
+    ).toBeVisible();
     await expect(canvas.getAllByText("Täida see väli.")).toHaveLength(4);
     await expect(canvas.getByText("Sisesta korrektne e-posti aadress.")).toBeVisible();
     await expect(canvas.getByRole("status")).toHaveTextContent("Vormis on 6 viga.");
@@ -77,10 +83,15 @@ export const SubmitInvalid: Story = {
 
     await expect(canvas.getByRole("status")).toHaveTextContent("Vormis on 6 viga.");
     await expect(announcement).not.toBeInTheDocument();
-    await expect(canvas.getByRole("textbox", { name: "Nimi" })).toHaveFocus();
+    await expect(canvas.getByRole("group", { name: "Vormis on 6 viga." })).toHaveFocus();
+    await expect(canvas.getByRole("link", { name: "Nimi: Täida see väli." })).toHaveAttribute(
+      "href",
+      `#${canvas.getByRole("textbox", { name: "Nimi" }).id}`,
+    );
 
     await userEvent.type(canvas.getByRole("textbox", { name: "Nimi" }), "Mari");
     await expect(canvas.getByRole("textbox", { name: "Nimi" })).not.toHaveAttribute("aria-invalid");
+    await expect(canvas.getByRole("group", { name: "Vormis on 5 viga." })).toBeVisible();
   },
 };
 
@@ -196,8 +207,14 @@ export const PhoneInvalid: Story = {
     await userEvent.type(canvas.getByRole("textbox", { name: "Mobiiltelefoni nr" }), "123");
     await userEvent.click(canvas.getByRole("button", { name: "Saada päring" }));
 
-    await expect(canvas.getByRole("textbox", { name: "Mobiiltelefoni nr" })).toHaveAttribute("aria-invalid", "true");
-    await expect(canvas.getByRole("textbox", { name: "Mobiiltelefoni nr" })).toHaveFocus();
+    const phone = canvas.getByRole("textbox", { name: "Mobiiltelefoni nr" });
+    const summary = canvas.getByRole("group", { name: "Vormis on 1 viga." });
+
+    await expect(phone).toHaveAttribute("aria-invalid", "true");
+    await expect(summary).toHaveFocus();
+    await expect(
+      within(summary).getByRole("link", { name: "Mobiiltelefoni nr: Sisesta korrektne telefoninumber." }),
+    ).toHaveAttribute("href", `#${phone.id}`);
     await expect(canvas.getByText("Sisesta korrektne telefoninumber.")).toBeVisible();
     await expect(canvas.getByRole("status")).toHaveTextContent("Vormis on 1 viga.");
     await expect(globalThis.fetch).not.toHaveBeenCalled();
@@ -219,7 +236,7 @@ export const ConsentRequired: Story = {
 
     await expect(consent).toBeRequired();
     await expect(consent).toHaveAttribute("aria-invalid", "true");
-    await expect(consent).toHaveFocus();
+    await expect(canvas.getByRole("group", { name: "Vormis on 1 viga." })).toHaveFocus();
     await expect(consent).toHaveAccessibleDescription(
       "Oma isikuandmetega tutvumiseks, nende parandamiseks või kustutamiseks pöörduge aadressil andmekaitse@eis.ee . Täpsema teabe saamiseks tutvuge dokumendiga Isikuandmete töötlemine . Kinnita nõusolek.",
     );

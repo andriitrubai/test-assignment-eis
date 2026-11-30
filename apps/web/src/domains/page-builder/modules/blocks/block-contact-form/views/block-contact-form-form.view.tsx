@@ -1,5 +1,7 @@
 "use client";
 
+import { useId } from "react";
+
 import { useTranslations } from "next-intl";
 
 import { Icon } from "@eis/dds-assets";
@@ -7,6 +9,7 @@ import { Button, Checkbox, Input, Link, Textarea, Typography } from "@eis/dds-ui
 
 import { contactFormTrapField, useContactFormViewModel } from "../view-models/use-contact-form.vm";
 import { useContactFormTurnstile } from "../view-models/use-contact-form-turnstile.vm";
+import { BlockContactFormErrorSummaryView } from "./block-contact-form-error-summary.view";
 import { blockContactFormFormViewStyles as styles } from "./block-contact-form-form.view.styles";
 
 import type { ContactRequestField } from "../lib/contact-request";
@@ -18,12 +21,17 @@ type BlockContactFormFormViewProps = {
 export const BlockContactFormFormView = ({ turnstileSiteKey }: BlockContactFormFormViewProps) => {
   const t = useTranslations("pageBuilder.blockContactForm");
   const { containerRef, turnstile } = useContactFormTurnstile(turnstileSiteKey);
-  const { errors, errorCount, attempt, status, clearError, submit } = useContactFormViewModel(turnstile);
+  const { errors, errorCount, attempt, status, formRef, summaryRef, clearError, focusErrorField, submit } =
+    useContactFormViewModel(turnstile);
+  const idPrefix = useId();
+  const fieldId = (name: ContactRequestField) => `${idPrefix}-${name}`;
+  const summaryCount = Object.keys(errors).length;
 
   const field = (name: ContactRequestField) => {
     const error = errors[name];
 
     return {
+      id: fieldId(name),
       name,
       isRequired: true,
       validationBehavior: "aria" as const,
@@ -34,7 +42,16 @@ export const BlockContactFormFormView = ({ turnstileSiteKey }: BlockContactFormF
   };
 
   return (
-    <form className={styles.form} noValidate onSubmit={submit} data-testid="contact-form">
+    <form ref={formRef} className={styles.form} noValidate onSubmit={submit} data-testid="contact-form">
+      {status === "invalid" && summaryCount > 0 && (
+        <BlockContactFormErrorSummaryView
+          errors={errors}
+          count={summaryCount}
+          summaryRef={summaryRef}
+          fieldId={fieldId}
+          onFieldPress={focusErrorField}
+        />
+      )}
       <div className={styles.fields}>
         <Input.Root {...field("name")} autoComplete="name" label={t("name")} placeholder={t("name")} />
         <Input.Root {...field("email")} type="email" autoComplete="email" label={t("email")} placeholder={t("email")} />

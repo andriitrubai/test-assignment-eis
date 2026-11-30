@@ -45,9 +45,19 @@ export const useContactFormViewModel = (turnstile: ContactFormTurnstile = noTurn
   const [errorCount, setErrorCount] = useState(0);
   const [attempt, setAttempt] = useState(0);
   const startedAt = useRef(0);
+  const formRef = useRef<HTMLFormElement>(null);
+  const summaryRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     startedAt.current = Date.now();
+  }, []);
+
+  useEffect(() => {
+    if (status === "invalid") summaryRef.current?.focus();
+  }, [status, attempt]);
+
+  const focusErrorField = useCallback((field: ContactRequestField) => {
+    if (formRef.current) focusField(formRef.current, field);
   }, []);
 
   const clearError = useCallback((field: ContactRequestField) => {
@@ -75,10 +85,6 @@ export const useContactFormViewModel = (turnstile: ContactFormTurnstile = noTurn
         setErrors(found);
         setErrorCount(Object.keys(found).length);
         setStatus("invalid");
-
-        const first = contactRequestFields.find((field) => found[field] !== undefined);
-
-        if (first) focusField(form, first);
 
         return;
       }
@@ -112,5 +118,5 @@ export const useContactFormViewModel = (turnstile: ContactFormTurnstile = noTurn
     [t, turnstile],
   );
 
-  return { errors, errorCount, attempt, status, clearError, submit };
+  return { errors, errorCount, attempt, status, formRef, summaryRef, clearError, focusErrorField, submit };
 };

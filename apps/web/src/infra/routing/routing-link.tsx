@@ -1,5 +1,6 @@
 "use client";
 
+import { toLocalizedHref } from "./routing-href";
 import { Link } from "./routing-navigation";
 
 import type { DDSUILinkProps } from "@eis/dds-ui";
@@ -12,5 +13,5 @@ const toExternalTarget = (href: string, target: string | undefined, rel: string 
     : { target, rel };
 
 export const RoutingLink = ({ href, target, rel, ...props }: DDSUILinkProps) => (
-  <Link href={href} {...toExternalTarget(href, target, rel)} {...props} />
+  <Link {...toLocalizedHref(href)} {...toExternalTarget(href, target, rel)} {...props} />
 );

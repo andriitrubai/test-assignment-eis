@@ -1,17 +1,21 @@
 import { expect, test } from "@playwright/test";
 
 import { wcagAxe } from "./support/axe";
-import { sitePages } from "./support/pages";
+import { readSitemap } from "./support/sitemap";
 
 test.describe("axe wcag2a, wcag2aa, wcag21a, wcag21aa, wcag22aa", () => {
-  for (const sitePage of sitePages) {
-    test(`${sitePage.name} (${sitePage.path}) has no violations`, async ({ page }) => {
-      await page.goto(sitePage.path);
-      await expect(page.locator("html")).toHaveAttribute("lang", sitePage.lang);
+  test.describe.configure({ timeout: 300_000 });
 
-      const results = await wcagAxe(page).analyze();
+  test("every sitemap page has no violations", async ({ page, request }) => {
+    for (const item of await readSitemap(request)) {
+      await test.step(item.path, async () => {
+        await page.goto(item.path);
+        await expect.soft(page.locator("html"), item.path).toHaveAttribute("lang", item.locale);
 
-      expect(results.violations).toEqual([]);
-    });
-  }
+        const results = await wcagAxe(page).analyze();
+
+        expect.soft(results.violations, item.path).toEqual([]);
+      });
+    }
+  });
 });

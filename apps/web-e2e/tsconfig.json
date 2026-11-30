@@ -3,6 +3,7 @@
   "compilerOptions": {
     "outDir": "out-tsc",
     "tsBuildInfoFile": "out-tsc/tsconfig.tsbuildinfo",
+    "lib": ["es2022", "dom", "dom.iterable"],
     "types": ["node"]
   },
   "include": ["src/**/*.ts", "playwright.config.ts"],

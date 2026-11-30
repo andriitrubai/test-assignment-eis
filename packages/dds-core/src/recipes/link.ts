@@ -35,7 +35,7 @@ export const link = defineSlotRecipe({
     },
     label: {
       minWidth: "0",
-      lineClamp: 1,
+      overflowWrap: "anywhere",
       textDecorationThickness: "[0.1em]",
       textUnderlineOffset: "[{spacing.0.5}]",
     },

@@ -45,7 +45,7 @@ jobs:
           NX_DAEMON: "false"
 
   check:
-    name: Lint and types
+    name: Format, lint, types and audit
     runs-on: ubuntu-latest
     timeout-minutes: 30
     # A pull request from this repository already runs on its push. Forks have no push event.
@@ -68,6 +68,9 @@ jobs:
         env:
           HUSKY: "0"
 
+      - name: Format
+        run: pnpm format:check
+
       - name: Lint
         run: pnpm lint
         env:
@@ -77,3 +80,7 @@ jobs:
         run: pnpm typecheck
         env:
           NX_DAEMON: "false"
+
+      - name: Audit production dependencies
+        run: pnpm audit --prod
+        continue-on-error: true

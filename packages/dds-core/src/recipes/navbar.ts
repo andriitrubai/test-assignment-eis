@@ -27,10 +27,9 @@ export const navbar = defineSlotRecipe({
     topBar: {
       display: "flex",
       justifyContent: "center",
-      height: "11",
+      minHeight: "11",
       paddingInline: "layout.page-padding-x.extended",
       bg: "bg.surface",
-      overflow: "hidden",
     },
     topBarContent: {
       display: "flex",
@@ -45,7 +44,8 @@ export const navbar = defineSlotRecipe({
       display: "flex",
       alignItems: "center",
       gap: "3",
-      height: "11",
+      minWidth: "0",
+      minHeight: "11",
       "&:first-child": { flex: { lg: "1" } },
       "&:not(:first-child)": { display: { base: "none", lg: "flex" } },
     },

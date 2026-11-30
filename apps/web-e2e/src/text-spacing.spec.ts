@@ -59,3 +59,30 @@ for (const viewport of viewports) {
     }
   });
 }
+
+test.describe("top bar at 320px with text spacing", () => {
+  test.use({ viewport: { width: 320, height: 640 } });
+
+  for (const path of ["/", "/en"]) {
+    test(`${path} keeps every direction toggle inside the viewport`, async ({ page }) => {
+      await page.goto(path);
+      await page.addStyleTag({ content: textSpacing });
+
+      const toggles = page.locator('[data-origin-component="Navbar.TopBarToggle"]');
+      await expect(toggles.first()).toBeVisible();
+
+      const outside = await toggles.evaluateAll((elements) =>
+        elements
+          .filter((element) => {
+            const box = element.getBoundingClientRect();
+            const label = element.firstElementChild;
+
+            return box.left < 0 || box.right > 320 || (label !== null && label.scrollWidth > label.clientWidth + 1);
+          })
+          .map((element) => (element.textContent ?? "").trim()),
+      );
+
+      expect(outside).toEqual([]);
+    });
+  }
+});

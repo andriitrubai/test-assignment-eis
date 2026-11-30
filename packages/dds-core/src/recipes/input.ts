@@ -98,6 +98,19 @@ export const input = defineSlotRecipe({
       left: { addons: { gap: "2" } },
       right: { addons: { gap: "1" } },
     },
+    search: {
+      true: {
+        field: {
+          "&:has(input[data-focus-visible])": {
+            outlineStyle: "solid",
+            outlineWidth: "2",
+            outlineColor: "accessibility.focus-ring",
+            outlineOffset: "0.5",
+          },
+        },
+      },
+      false: {},
+    },
     skeleton: {
       true: {
         field: {
@@ -108,6 +121,6 @@ export const input = defineSlotRecipe({
       },
     },
   },
-  defaultVariants: { size: "md", skeleton: false },
-  staticCss: [{ skeleton: ["*"] }],
+  defaultVariants: { size: "md", skeleton: false, search: false },
+  staticCss: [{ skeleton: ["*"], search: ["*"] }],
 });

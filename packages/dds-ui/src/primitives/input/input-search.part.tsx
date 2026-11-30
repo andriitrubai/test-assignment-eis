@@ -37,7 +37,7 @@ export const InputSearch = createComponent<InputSearchProps>()({
     },
   ) => {
     const [value, setValue] = useControllableState({ prop: valueProp, defaultProp: defaultValue, onChange });
-    const styles = input({ size });
+    const styles = input({ size, search: true });
 
     return (
       <Component

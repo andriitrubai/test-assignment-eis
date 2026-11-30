@@ -19,7 +19,7 @@ export const BreadcrumbItem = createComponent<BreadcrumbItemProps>()({
     const current = isCurrent ?? isLast;
     const styles = breadcrumb({ variant });
     const text = (
-      <Typography.Text component="span" size="sm" lineClamp="1">
+      <Typography.Text component="span" size="sm">
         {children}
       </Typography.Text>
     );

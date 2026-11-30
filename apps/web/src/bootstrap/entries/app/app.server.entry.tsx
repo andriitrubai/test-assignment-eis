@@ -1,5 +1,7 @@
 import "server-only";
 
+import "@/infra/validation";
+
 import { NextIntlClientProvider } from "next-intl";
 
 import { cx } from "@eis/dds-core/css";

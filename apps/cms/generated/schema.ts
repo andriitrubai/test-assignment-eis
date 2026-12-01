@@ -863,10 +863,21 @@ export interface NavigationItemLevel3LabeledLinkEntity {
   sort: number | null;
 }
 
+export interface PageSearchEntity {
+  body: string | null;
+  description: string | null;
+  id: number;
+  language: string;
+  page: number | PagesEntity;
+  page_type: string | null;
+  search_vector: any | null;
+  title: string | null;
+}
+
 export interface PagesEntity {
   date_created: string | null;
   date_updated: string | null;
-  env_web_url: string | null;
+  env_cms_url: string | null;
   id: number;
   parent: number | PagesEntity | null;
   service_details: number | ServiceDetailsEntity | null;
@@ -887,14 +898,12 @@ export interface PagesTranslationsEntity {
   title: string | null;
 }
 
-export interface PageSearchEntity {
-  body: string | null;
-  description: string | null;
+export interface PagesTranslationsBlocksEntity {
+  collection: string | null;
   id: number;
-  language: string;
-  page: number | PagesEntity | null;
-  page_type: string | null;
-  title: string | null;
+  item: string | BlockHeroEntity | BlockHeroWithNumbersEntity | BlockHeroServiceEntity | BlockCardsGridEntity | BlockCardsGrid2Entity | BlockTextCardsEntity | BlockListImageEntity | BlockSplitBannerEntity | BlockSplitContentEntity | BlockContentEntity | BlockCtaEntity | BlockTabsEntity | BlockServicesCatalogEntity | BlockAttachmentsEntity | BlockContactFormEntity | null;
+  pages_translations_id: number | PagesTranslationsEntity | null;
+  sort: number | null;
 }
 
 export interface PopularSearchesEntity {
@@ -904,12 +913,14 @@ export interface PopularSearchesEntity {
   sort: number | null;
 }
 
-export interface PagesTranslationsBlocksEntity {
-  collection: string | null;
+export interface PreviewTokensEntity {
+  expires: string;
   id: number;
-  item: string | BlockHeroEntity | BlockHeroWithNumbersEntity | BlockHeroServiceEntity | BlockCardsGridEntity | BlockCardsGrid2Entity | BlockTextCardsEntity | BlockListImageEntity | BlockSplitBannerEntity | BlockSplitContentEntity | BlockContentEntity | BlockCtaEntity | BlockTabsEntity | BlockServicesCatalogEntity | BlockAttachmentsEntity | BlockContactFormEntity | null;
-  pages_translations_id: number | PagesTranslationsEntity | null;
-  sort: number | null;
+  ip: string;
+  session_token: string;
+  token_hash: string;
+  user: string;
+  user_agent: string;
 }
 
 export interface RevalidationLogEntity {
@@ -1124,6 +1135,7 @@ export type Schema = {
   pages_translations: PagesTranslationsEntity;
   pages_translations_blocks: PagesTranslationsBlocksEntity;
   popular_searches: PopularSearchesEntity;
+  preview_tokens: PreviewTokensEntity;
   revalidation_log: RevalidationLogEntity;
   service_details: ServiceDetailsEntity;
   service_details_translations: ServiceDetailsTranslationsEntity;

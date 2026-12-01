@@ -27,8 +27,8 @@ data:
     seo:
       title: Ettevõte Eestis | EIS
       meta_description: >-
-        Aitame ettevõtetel areneda, laieneda välisturgudele ja kujundada
-        paremat elukeskkonda.
+        Aitame ettevõtetel areneda, laieneda välisturgudele ja kujundada paremat
+        elukeskkonda.
       focus_keyphrase: ""
       og_image: ""
       sitemap:
@@ -431,5 +431,39 @@ data:
         priority: "0.5"
         change_frequency: weekly
       no_index: false
+      no_follow: false
+      additional_fields: {}
+  "23":
+    id: 23
+    pages_id: 12
+    languages_code: en-US
+    slug: draft-preview
+    title: Draft preview
+    seo:
+      title: Draft preview
+      meta_description: A draft page for checking the preview window.
+      focus_keyphrase: ""
+      og_image: ""
+      sitemap:
+        priority: "0.5"
+        change_frequency: weekly
+      no_index: true
+      no_follow: false
+      additional_fields: {}
+  "24":
+    id: 24
+    pages_id: 12
+    languages_code: et-EE
+    slug: mustandi-eelvaade
+    title: Mustandi eelvaade
+    seo:
+      title: Mustandi eelvaade
+      meta_description: Mustandileht eelvaate akna kontrollimiseks.
+      focus_keyphrase: ""
+      og_image: ""
+      sitemap:
+        priority: "0.5"
+        change_frequency: weekly
+      no_index: true
       no_follow: false
       additional_fields: {}

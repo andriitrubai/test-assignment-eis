@@ -1,0 +1,31 @@
+collection:
+  collection: preview_tokens
+  meta:
+    accountability: all
+    archive_app_filter: true
+    archive_field: null
+    archive_value: null
+    collapse: open
+    collection: preview_tokens
+    color: null
+    display_template: null
+    group: null
+    hidden: true
+    icon: timer
+    item_duplication_fields: null
+    note: >-
+      Hash of a short-lived preview token, bound to the IP and user agent that
+      must be sent with it. Rows are deleted when the token expires.
+    preview_url: null
+    singleton: false
+    sort: 23
+    sort_field: null
+    translations:
+      - language: en-US
+        plural: Preview tokens
+        singular: Preview token
+        translation: Preview token
+    unarchive_value: null
+    versioning: false
+  schema:
+    name: preview_tokens

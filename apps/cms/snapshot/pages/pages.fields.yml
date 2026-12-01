@@ -16,7 +16,7 @@ fields:
       readonly: true
       required: false
       searchable: true
-      sort: 3
+      sort: 4
       special: null
       translations: null
       validation: null
@@ -82,7 +82,7 @@ fields:
       readonly: false
       required: false
       searchable: true
-      sort: 4
+      sort: 5
       special: null
       translations: null
       validation: null
@@ -123,7 +123,7 @@ fields:
       readonly: true
       required: false
       searchable: true
-      sort: 10
+      sort: 11
       special:
         - user-created
       translations: null
@@ -165,7 +165,7 @@ fields:
       readonly: true
       required: false
       searchable: true
-      sort: 11
+      sort: 12
       special:
         - date-created
       translations: null
@@ -207,7 +207,7 @@ fields:
       readonly: true
       required: false
       searchable: true
-      sort: 12
+      sort: 13
       special:
         - user-updated
       translations: null
@@ -249,7 +249,7 @@ fields:
       readonly: true
       required: false
       searchable: true
-      sort: 13
+      sort: 14
       special:
         - date-updated
       translations: null
@@ -295,7 +295,7 @@ fields:
       readonly: false
       required: false
       searchable: true
-      sort: 14
+      sort: 15
       special:
         - translations
       translations: null
@@ -329,7 +329,7 @@ fields:
       readonly: false
       required: false
       searchable: true
-      sort: 6
+      sort: 7
       special:
         - alias
         - no-data
@@ -364,7 +364,7 @@ fields:
       readonly: false
       required: false
       searchable: true
-      sort: 8
+      sort: 9
       special:
         - m2o
       translations: null
@@ -419,7 +419,7 @@ fields:
       readonly: false
       required: true
       searchable: true
-      sort: 5
+      sort: 6
       special: null
       translations: null
       validation: null
@@ -469,7 +469,7 @@ fields:
       readonly: false
       required: false
       searchable: true
-      sort: 9
+      sort: 10
       special:
         - m2o
       translations: null
@@ -517,7 +517,7 @@ fields:
       readonly: false
       required: false
       searchable: true
-      sort: 7
+      sort: 8
       special:
         - alias
         - no-data
@@ -525,46 +525,6 @@ fields:
       validation: null
       validation_message: null
       width: full
-  - collection: pages
-    field: env_web_url
-    type: string
-    meta:
-      collection: pages
-      conditions: null
-      display: null
-      display_options: null
-      field: env_web_url
-      group: null
-      hidden: true
-      interface: input
-      note: null
-      options: null
-      readonly: true
-      required: false
-      searchable: false
-      sort: 2
-      special: null
-      translations: null
-      validation: null
-      validation_message: null
-      width: full
-    schema:
-      name: env_web_url
-      table: pages
-      data_type: character varying
-      default_value: null
-      max_length: 255
-      numeric_precision: null
-      numeric_scale: null
-      is_nullable: true
-      is_unique: false
-      is_indexed: false
-      is_primary_key: false
-      is_generated: false
-      generation_expression: null
-      has_auto_increment: false
-      foreign_key_table: null
-      foreign_key_column: null
   - collection: pages
     field: open_page
     type: alias
@@ -589,7 +549,7 @@ fields:
           - icon: open_in_new
             label: Open page
             type: primary
-            url: "{{env_web_url}}/api/preview/pages/{{id}}?redirect=1"
+            url: "{{env_cms_url}}/api/preview/pages/{{id}}"
       readonly: false
       required: false
       searchable: false
@@ -601,3 +561,43 @@ fields:
       validation: null
       validation_message: null
       width: full
+  - collection: pages
+    field: env_cms_url
+    type: string
+    meta:
+      collection: pages
+      conditions: null
+      display: null
+      display_options: null
+      field: env_cms_url
+      group: null
+      hidden: true
+      interface: input
+      note: null
+      options: null
+      readonly: true
+      required: false
+      searchable: false
+      sort: 2
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: env_cms_url
+      table: pages
+      data_type: character varying
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null

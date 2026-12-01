@@ -4,7 +4,8 @@ data:
     first_name: Admin
     last_name: User
     email: admin@example.com
-    password: null
+    password: >-
+      $argon2id$v=19$m=65536,t=3,p=4$4VHq0Drn4E+NCq53gEkXew$9kX399TaIVoDw8m4uE+miW38x17vU+G15OtUU3c5RT4
     location: null
     title: null
     description: null
@@ -15,8 +16,8 @@ data:
     status: active
     role: fceb9eba-1bbd-4240-b137-50c7881501a3
     token: null
-    last_access: null
-    last_page: null
+    last_access: "2026-12-01T22:00:31.488Z"
+    last_page: /settings/data-model/pages
     provider: default
     external_identifier: null
     auth_data: null
@@ -42,6 +43,35 @@ data:
     tfa_secret: null
     status: active
     role: 3b0cb174-119f-4f04-9dd5-eb93a5a92688
+    token: D6lofBhuPskMUQO61Rh1pcT_tqYj0NfWnxSxqEMHcEY
+    last_access: null
+    last_page: null
+    provider: default
+    external_identifier: null
+    auth_data: null
+    email_notifications: true
+    appearance: null
+    theme_dark: null
+    theme_light: null
+    theme_light_overrides: null
+    theme_dark_overrides: null
+    text_direction: auto
+  c6e0f4d2-7b39-4f81-9025-3d8c0b1f6e42:
+    id: c6e0f4d2-7b39-4f81-9025-3d8c0b1f6e42
+    first_name: Website
+    last_name: Reader
+    email: null
+    password: null
+    location: null
+    title: null
+    description: null
+    tags: null
+    avatar: null
+    language: null
+    tfa_secret: null
+    status: active
+    role: b5d9e3c1-6a28-4e70-8f14-2c7b9a0e5d31
+    token: Vs9dqlBsLIswOmBqKM0EEPzidZdF85kLUJVIPL_sw_E
     last_access: null
     last_page: null
     provider: default

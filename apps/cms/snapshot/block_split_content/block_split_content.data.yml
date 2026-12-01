@@ -33,3 +33,11 @@ data:
       implementation</li> <li>the progress and results of both consultancy and
       development activities are documented in a form that allows for written
       reproduction</li> </ul>
+  "3":
+    id: 3
+    title: Draft preview
+    content: <p>This page is a draft and is only available in the preview.</p>
+  "4":
+    id: 4
+    title: Mustandi eelvaade
+    content: <p>See leht on mustand ja on nähtav ainult eelvaates.</p>

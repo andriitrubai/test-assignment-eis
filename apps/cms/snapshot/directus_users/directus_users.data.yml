@@ -43,7 +43,6 @@ data:
     tfa_secret: null
     status: active
     role: 3b0cb174-119f-4f04-9dd5-eb93a5a92688
-    token: D6lofBhuPskMUQO61Rh1pcT_tqYj0NfWnxSxqEMHcEY
     last_access: null
     last_page: null
     provider: default
@@ -71,7 +70,6 @@ data:
     tfa_secret: null
     status: active
     role: b5d9e3c1-6a28-4e70-8f14-2c7b9a0e5d31
-    token: Vs9dqlBsLIswOmBqKM0EEPzidZdF85kLUJVIPL_sw_E
     last_access: null
     last_page: null
     provider: default

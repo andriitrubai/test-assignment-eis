@@ -19,3 +19,12 @@ paths = [
   '''^README\.md$''',
   '''^apps/cms/snapshot/directus_users/directus_users\.data\.yml$''',
 ]
+
+[[allowlists]]
+description = "Static user tokens and preview sessions captured in the snapshot, then removed."
+condition = "AND"
+commits = ["1c618061358ce4dda46d4f2152acdc0d7b8c919e"]
+paths = [
+  '''^apps/cms/snapshot/directus_users/directus_users\.data\.yml$''',
+  '''^apps/cms/snapshot/preview_tokens/preview_tokens\.data\.yml$''',
+]

@@ -11,7 +11,9 @@ const saveToDisk = async (snapshotConfig: ConfigSchema, context: EndpointExtensi
   const snapshot = await createSnapshot(context);
 
   const phase = getPhase();
-  const ignoreDataFor = snapshotConfig?.[phase]?.ignore_collections || [];
+  const phaseConfig = snapshotConfig?.[phase];
+  const ignoreDataFor = phaseConfig?.ignore_collections || [];
+  const ignoreFields = phaseConfig?.ignore_fields || {};
 
   if (ignoreDataFor.length > 0) {
     snapshot.data = Object.fromEntries(
@@ -19,6 +21,18 @@ const saveToDisk = async (snapshotConfig: ConfigSchema, context: EndpointExtensi
         return !ignoreDataFor.includes(collection);
       }),
     );
+  }
+
+  for (const [collection, fields] of Object.entries(ignoreFields)) {
+    const rows = snapshot.data[collection];
+
+    if (!rows || fields.length === 0) continue;
+
+    for (const item of Object.values(rows)) {
+      for (const field of fields) {
+        delete item[field];
+      }
+    }
   }
 
   await clearFolder(snapshotFolder);

@@ -300,8 +300,9 @@ shows a toolbar with **Generate Snapshot**.
 #### Data model
 
 The data model lives in `apps/cms/snapshot/`, one folder of YAML files per collection, plus
-`root.yml`. `apps/cms/snapshot.config.json` says which collection data to skip or apply for
-`development` and `production` (`PHASE` in `.env`).
+`root.yml`. `apps/cms/snapshot.config.json` says which collection data to skip, which fields to
+leave out of a row, or which collections to apply for `development` and `production`
+(`PHASE` in `.env`).
 
 On every CMS start the migrator compares that snapshot with the database and applies the difference.
 Schema changes always apply. In development, collection rows apply too. In production only the

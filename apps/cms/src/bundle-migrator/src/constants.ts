@@ -20,10 +20,12 @@ export const includeCollectionsDataOnProd = [
 export const defaultSnapshotConfig: ConfigSchema = {
   production: {
     ignore_collections: [],
+    ignore_fields: {},
     apply_data_for: [],
   },
   development: {
     ignore_collections: [],
+    ignore_fields: {},
     apply_data_for: [],
   },
 };

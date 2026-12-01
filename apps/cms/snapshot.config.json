@@ -1,6 +1,9 @@
 {
   "production": {
-    "ignore_collections": ["page_search"],
+    "ignore_collections": ["page_search", "preview_tokens"],
+    "ignore_fields": {
+      "directus_users": ["token"]
+    },
     "apply_data_for": [
       "directus_translations",
       "directus_presets",
@@ -10,6 +13,9 @@
     ]
   },
   "development": {
-    "ignore_collections": ["revalidation_log", "page_search"]
+    "ignore_collections": ["revalidation_log", "page_search", "preview_tokens"],
+    "ignore_fields": {
+      "directus_users": ["token"]
+    }
   }
 }

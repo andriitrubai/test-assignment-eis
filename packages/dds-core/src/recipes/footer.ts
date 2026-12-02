@@ -172,7 +172,7 @@ export const footer = defineSlotRecipe({
       columnGap: "8",
       rowGap: "4",
       width: { base: "100%", xs: "auto" },
-      whiteSpace: "nowrap",
+      whiteSpace: { base: "normal", xs: "nowrap" },
     },
     link: {
       borderRadius: "xs",

@@ -1,6 +1,7 @@
 import "server-only";
 
 import { serverEnv } from "@/infra/env/index.server";
+import { toBearerHeaders } from "@/shared/lib/http";
 
 import { contactRequestSubmissionSchema } from "../modules/blocks/block-contact-form/lib/contact-request";
 import { createRateLimiter } from "./rate-limiter.server";
@@ -96,6 +97,7 @@ const splitTurnstileToken = (fields: unknown): { token: string | null; fields: u
 const toUpstreamHeaders = (clientKey: string): Record<string, string> => {
   return {
     ...jsonHeaders,
+    ...toBearerHeaders(serverEnv.websiteToken),
     ...(clientKey === "unknown" ? {} : { "x-forwarded-for": clientKey }),
   };
 };

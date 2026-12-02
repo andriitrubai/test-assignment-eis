@@ -7,11 +7,16 @@ import { GraphqlError, toGraphqlError } from "./graphql.error";
 
 import type { OperationVariables, TypedDocumentNode } from "@apollo/client";
 
-export const createGraphqlServer = (resolveEndpoint: () => string) => {
+export type GraphqlHeaders = Record<string, string>;
+
+export const createGraphqlServer = (
+  resolveEndpoint: () => string,
+  resolveHeaders: () => GraphqlHeaders = () => ({}),
+) => {
   const { getClient, PreloadQuery } = registerApolloClient(() => {
     return new ApolloClient({
       cache: new InMemoryCache(),
-      link: new HttpLink({ uri: resolveEndpoint() }),
+      link: new HttpLink({ uri: resolveEndpoint(), headers: resolveHeaders() }),
     });
   });
 

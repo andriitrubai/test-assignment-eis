@@ -549,7 +549,7 @@ fields:
           - icon: open_in_new
             label: Open page
             type: primary
-            url: "{{env_cms_url}}/api/preview/pages/{{id}}"
+            url: "{{env_cms_url}}/api/preview/pages/{{id}}?redirect=1"
       readonly: false
       required: false
       searchable: false

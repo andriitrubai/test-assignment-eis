@@ -54,6 +54,12 @@ test.beforeEach(async ({ page, request }) => {
 const openFormPage = (page: Page) => page.goto(formPath ?? "/");
 
 test.describe("contact form", () => {
+  test("explains the required-field asterisk", async ({ page }) => {
+    await openFormPage(page);
+
+    await expect(page.getByTestId("contact-form-required-hint")).toContainText("(*)");
+  });
+
   test("announces the errors of an empty submit in the live region", async ({ page }) => {
     await openFormPage(page);
 

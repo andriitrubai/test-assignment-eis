@@ -18,6 +18,7 @@ const toRequest = (body?: string): Request => {
 
 beforeEach(() => {
   vi.stubEnv("DIRECTUS_URL", "http://cms:8055");
+  vi.stubEnv("WEBSITE_TOKEN", "website-token");
 });
 
 afterEach(() => {
@@ -39,7 +40,7 @@ describe("proxyDirectusGraphql", () => {
     expect(await response.text()).toBe('{"data":{}}');
   });
 
-  it("does not forward request headers", async () => {
+  it("sends the website token instead of the visitor's headers", async () => {
     const fetchMock = vi.fn<typeof fetch>(() => Promise.resolve(new Response("{}", { status: 200 })));
     vi.stubGlobal("fetch", fetchMock);
 
@@ -51,7 +52,10 @@ describe("proxyDirectusGraphql", () => {
 
     await proxyDirectusGraphql(request);
 
-    expect(fetchMock.mock.calls[0]?.[1]?.headers).toEqual({ "content-type": "application/json" });
+    expect(fetchMock.mock.calls[0]?.[1]?.headers).toEqual({
+      "content-type": "application/json",
+      authorization: "Bearer website-token",
+    });
   });
 
   it("keeps the status of a Directus error", async () => {

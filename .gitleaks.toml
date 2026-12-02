@@ -28,3 +28,9 @@ paths = [
   '''^apps/cms/snapshot/directus_users/directus_users\.data\.yml$''',
   '''^apps/cms/snapshot/preview_tokens/preview_tokens\.data\.yml$''',
 ]
+
+[[allowlists]]
+description = "A fake JWT in the preview tests: header {\"alg\":\"HS256\"}, payload {\"id\":\"1\"}, signature the word signature."
+condition = "AND"
+regexes = ['''eyJhbGciOiJIUzI1NiJ9\.eyJpZCI6IjEifQ\.c2lnbmF0dXJl''']
+paths = ['''^apps/web/src/domains/page-builder/(lib/page-preview-session|handlers/page-preview\.handler\.server)\.test\.ts$''']

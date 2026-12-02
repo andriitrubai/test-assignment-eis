@@ -21,6 +21,10 @@ export const serverEnv = {
     return envReader.optional(process.env.TURNSTILE_SITE_KEY);
   },
 
+  get websiteToken(): string {
+    return envReader.required(process.env.WEBSITE_TOKEN, "WEBSITE_TOKEN");
+  },
+
   get revalidateSecret(): string {
     return envReader.required(process.env.REVALIDATE_SECRET, "REVALIDATE_SECRET");
   },

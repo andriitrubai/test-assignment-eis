@@ -29,6 +29,7 @@ const toRequest = (body: string, headers?: HeadersInit): Request => {
 
 beforeEach(() => {
   vi.stubEnv("DIRECTUS_URL", "http://cms:8055");
+  vi.stubEnv("WEBSITE_TOKEN", "website-token");
   forwardContactRequest = createContactRequestHandler(createRateLimiter(contactRequestRateLimit));
 });
 
@@ -48,14 +49,14 @@ describe("forwardContactRequest", () => {
     expect(fetchMock.mock.calls[0]?.[0]).toBe("http://cms:8055/contact");
     expect(fetchMock.mock.calls[0]?.[1]).toMatchObject({
       method: "POST",
-      headers: { "content-type": "application/json" },
+      headers: { "content-type": "application/json", authorization: "Bearer website-token" },
       body: JSON.stringify({ ...valid, name: "Mari Maasikas" }),
     });
     expect(response.status).toBe(201);
     expect(await response.json()).toEqual({});
   });
 
-  it("forwards only the client address, not other request headers", async () => {
+  it("forwards only the client address and the website token, not other request headers", async () => {
     const fetchMock = vi.fn<typeof fetch>(() => Promise.resolve(new Response("{}", { status: 200 })));
     vi.stubGlobal("fetch", fetchMock);
 
@@ -70,6 +71,7 @@ describe("forwardContactRequest", () => {
 
     expect(fetchMock.mock.calls[0]?.[1]?.headers).toEqual({
       "content-type": "application/json",
+      authorization: "Bearer website-token",
       "x-forwarded-for": "198.51.100.7",
     });
   });
@@ -80,7 +82,10 @@ describe("forwardContactRequest", () => {
 
     await forwardContactRequest(toRequest(JSON.stringify(submitted)));
 
-    expect(fetchMock.mock.calls[0]?.[1]?.headers).toEqual({ "content-type": "application/json" });
+    expect(fetchMock.mock.calls[0]?.[1]?.headers).toEqual({
+      "content-type": "application/json",
+      authorization: "Bearer website-token",
+    });
   });
 
   it.each([

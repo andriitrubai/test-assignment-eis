@@ -2,6 +2,7 @@ import "server-only";
 
 import { serverEnv } from "@/infra/env/index.server";
 
+import { toWebsiteAuthHeaders } from "./directus-auth.server";
 import {
   isDirectusAssetDownload,
   isDirectusAssetId,
@@ -62,6 +63,16 @@ const toErrorResponse = (status: number, message: string): Response => {
   return Response.json({ errors: [{ message }] }, { status });
 };
 
+const toUpstreamHeaders = (source: Headers): Headers => {
+  const headers = copyHeaders(source, forwardedRequestHeaders);
+
+  for (const [name, value] of Object.entries(toWebsiteAuthHeaders())) {
+    headers.set(name, value);
+  }
+
+  return headers;
+};
+
 export const proxyDirectusAsset = async (request: Request, assetId: string): Promise<Response> => {
   if (!isDirectusAssetId(assetId)) {
     return toErrorResponse(400, "The asset id is not valid");
@@ -73,7 +84,7 @@ export const proxyDirectusAsset = async (request: Request, assetId: string): Pro
 
   try {
     const upstream = await fetch(toDirectusAssetUrl(serverEnv.directusUrl, assetId, search), {
-      headers: copyHeaders(request.headers, forwardedRequestHeaders),
+      headers: toUpstreamHeaders(request.headers),
       cache: "no-store",
       signal: AbortSignal.timeout(upstreamTimeout),
     });

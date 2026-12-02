@@ -5,13 +5,14 @@ import { cache } from "react";
 import { serverEnv } from "@/infra/env/index.server";
 import { routing } from "@/infra/routing";
 
-import { pagesRepository } from "../repositories/directus-pages.repository.server";
+import { createPreviewPagesRepository, pagesRepository } from "../repositories/directus-pages.repository.server";
 import { buildPageIndex } from "../lib/page-index";
 import { createPagePathResolver } from "../lib/page-path";
 import { findTranslatedPathIn, resolvePageIn, toRequestPath } from "../lib/page-resolve";
 import { toPageId } from "../lib/page-revalidation";
 import { toPageSitemapEntries } from "../lib/page-sitemap";
 
+import type { PagePreviewAuth } from "../lib/page-preview-session";
 import type { PageIndex } from "../models/page-tree.model";
 import type { PageSitemapEntry, ResolvedPage } from "../models/page.model";
 import type { PagePathResolver } from "@/infra/content";
@@ -32,14 +33,18 @@ export const findPageByPath = async (locale: Locale, path: string): Promise<Reso
   return resolvePageIn(await getPageIndex(), locale, path);
 };
 
-export const findPreviewPage = async (id: string, locale: Locale): Promise<ResolvedPage | null> => {
+export const findPreviewPage = async (
+  id: string,
+  locale: Locale,
+  auth: PagePreviewAuth,
+): Promise<ResolvedPage | null> => {
   const pageId = toPageId({ id });
 
   if (pageId === null) {
     return null;
   }
 
-  const [node, index] = await Promise.all([pagesRepository.findNodeById(pageId), getPageIndex()]);
+  const [node, index] = await Promise.all([createPreviewPagesRepository(auth).findNodeById(pageId), getPageIndex()]);
   const title = node?.translations[locale]?.title;
 
   if (node === null || title === undefined) {

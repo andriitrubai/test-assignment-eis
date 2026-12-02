@@ -1,7 +1,7 @@
 import "server-only";
 
 import { serverEnv } from "@/infra/env/index.server";
-import { toBearerHeaders } from "@/shared/lib/http";
+import { readBody, toBearerHeaders } from "@/shared/lib/http";
 
 import { contactRequestSubmissionSchema } from "../modules/blocks/block-contact-form/lib/contact-request";
 import { createRateLimiter } from "./rate-limiter.server";
@@ -32,33 +32,6 @@ const readClientKey = (request: Request): string => {
   const forwarded = request.headers.get("x-forwarded-for")?.split(",").at(-1)?.trim();
 
   return forwarded || request.headers.get("x-real-ip")?.trim() || "unknown";
-};
-
-const readBody = async (request: Request, limit: number): Promise<string | null> => {
-  if (Number(request.headers.get("content-length")) > limit) return null;
-  if (!request.body) return "";
-
-  const reader = request.body.getReader();
-  const decoder = new TextDecoder();
-  let size = 0;
-  let text = "";
-
-  for (;;) {
-    const { done, value } = await reader.read();
-
-    if (done) break;
-
-    size += value.byteLength;
-
-    if (size > limit) {
-      await reader.cancel();
-      return null;
-    }
-
-    text += decoder.decode(value, { stream: true });
-  }
-
-  return text + decoder.decode();
 };
 
 const parseJson = (text: string): unknown => {

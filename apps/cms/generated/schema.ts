@@ -1030,6 +1030,7 @@ export interface SettingsSeoTranslationsEntity {
   languages_code: string | LanguagesEntity | null;
   seo: Json | null;
   settings_id: number | SettingsEntity | null;
+  title_suffix: string | null;
 }
 
 export interface SettingsSocialLinkEntity {

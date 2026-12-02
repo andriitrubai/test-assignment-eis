@@ -44,7 +44,7 @@ export const buildContentSecurityPolicy = ({
 
 export const buildSecurityHeaders = (options: SecurityHeadersOptions): SecurityHeader[] => [
   { key: "Content-Security-Policy", value: buildContentSecurityPolicy(options) },
-  { key: "Strict-Transport-Security", value: "max-age=63072000" },
+  { key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains" },
   { key: "X-Content-Type-Options", value: "nosniff" },
   { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
   {

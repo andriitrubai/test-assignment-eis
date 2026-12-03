@@ -2,6 +2,7 @@ query SiteSeo($language: String!) {
   settings {
     seo_translations(filter: { languages_code: { code: { _eq: $language } } }, limit: 1) {
       seo
+      title_suffix
     }
   }
 }

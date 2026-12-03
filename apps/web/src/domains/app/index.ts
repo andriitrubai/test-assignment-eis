@@ -8,3 +8,5 @@ export * from "./schemas/app-link.schema";
 export * from "./schemas/app-settings.schema";
 export type * from "./types/site-files.types";
 export * from "./lib/site-icons";
+export * from "./lib/site-title";
+export type * from "./types/site-seo.types";

@@ -7,7 +7,7 @@ import {
 import { defineEndpoint } from "@directus/extensions-sdk";
 
 import { previewClientIpHeader, previewUserAgentHeader, readPassedIdentity } from "../preview-access";
-import { isPreviewPageId, toFrontendPreviewUrl, toPreviewPostDocument } from "../preview-post";
+import { isPreviewPageId, toFrontendPreviewUrl, toFrontendRedirectUrl, toPreviewPostDocument } from "../preview-post";
 import { createPreviewToken } from "../preview-tokens";
 
 import type { ClientIdentity } from "../preview-access";
@@ -88,6 +88,18 @@ export default defineEndpoint((router, { database }) => {
 
     if (!isPreviewPageId(pageId)) {
       next(new InvalidPayloadError({ reason: "The page id is not valid" }));
+      return;
+    }
+
+    if (request.query["redirect"] === "1") {
+      const location = toFrontendRedirectUrl(process.env.WEB_PUBLIC_URL ?? "", pageId);
+
+      if (!location) {
+        next(new ServiceUnavailableError({ service: "preview", reason: "WEB_PUBLIC_URL is not set" }));
+        return;
+      }
+
+      res.status(302).set("Cache-Control", "no-store").redirect(location);
       return;
     }
 

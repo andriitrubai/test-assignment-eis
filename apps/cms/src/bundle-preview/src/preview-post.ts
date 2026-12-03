@@ -18,6 +18,12 @@ export const toFrontendPreviewUrl = (webPublicUrl: string, pageId: string): stri
   }
 };
 
+export const toFrontendRedirectUrl = (webPublicUrl: string, pageId: string): string | null => {
+  const previewUrl = toFrontendPreviewUrl(webPublicUrl, pageId);
+
+  return previewUrl === null ? null : `${previewUrl}?redirect=1`;
+};
+
 const escapeHtml = (value: string): string => {
   return value.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 };

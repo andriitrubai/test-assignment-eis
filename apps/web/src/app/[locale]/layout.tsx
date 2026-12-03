@@ -1,7 +1,7 @@
 import { getLocale, getMessages } from "next-intl/server";
 
 import { AppRootEntry } from "@/bootstrap/entries/app/app.root.entry";
-import { getSiteFiles, getSiteSeo, toSiteIcons } from "@/domains/app/index.server";
+import { getSiteFiles, getSiteSeo, toSiteIcons, toTitleTemplate } from "@/domains/app/index.server";
 import { defaultSiteName } from "@/domains/page-builder/index.server";
 import { serverEnv } from "@/infra/env/index.server";
 import { routing } from "@/infra/routing";
@@ -14,7 +14,7 @@ export const generateMetadata = async (): Promise<App.Metadata> => {
 
   return {
     metadataBase: serverEnv.webPublicUrl,
-    title: { default: siteSeo.title ?? defaultSiteName, template: `%s | ${defaultSiteName}` },
+    title: { default: siteSeo.title ?? defaultSiteName, template: toTitleTemplate(siteSeo.titleSuffix) },
     description: siteSeo.description ?? undefined,
     icons: toSiteIcons(favicon),
   };

@@ -265,10 +265,6 @@ type Query {
   settings_header_translations_link_with_icon_by_id(id: ID!, version: String): settings_header_translations_link_with_icon
   settings_header_translations_link_with_icon_aggregated(groupBy: [String], filter: settings_header_translations_link_with_icon_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [settings_header_translations_link_with_icon_aggregated!]!
   settings_header_translations_link_with_icon_by_version(version: String!, id: ID!): version_settings_header_translations_link_with_icon
-  settings_seo_translations(filter: settings_seo_translations_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [settings_seo_translations!]!
-  settings_seo_translations_by_id(id: ID!, version: String): settings_seo_translations
-  settings_seo_translations_aggregated(groupBy: [String], filter: settings_seo_translations_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [settings_seo_translations_aggregated!]!
-  settings_seo_translations_by_version(version: String!, id: ID!): version_settings_seo_translations
   social_link(filter: social_link_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [social_link!]!
   social_link_by_id(id: ID!, version: String): social_link
   social_link_aggregated(groupBy: [String], filter: social_link_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [social_link_aggregated!]!
@@ -277,6 +273,10 @@ type Query {
   settings_social_link_by_id(id: ID!, version: String): settings_social_link
   settings_social_link_aggregated(groupBy: [String], filter: settings_social_link_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [settings_social_link_aggregated!]!
   settings_social_link_by_version(version: String!, id: ID!): version_settings_social_link
+  settings_seo_translations(filter: settings_seo_translations_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): [settings_seo_translations!]!
+  settings_seo_translations_by_id(id: ID!, version: String): settings_seo_translations
+  settings_seo_translations_aggregated(groupBy: [String], filter: settings_seo_translations_filter, limit: Int, offset: Int, page: Int, search: String, sort: [String]): [settings_seo_translations_aggregated!]!
+  settings_seo_translations_by_version(version: String!, id: ID!): version_settings_seo_translations
 }
 
 type Subscription {
@@ -348,9 +348,9 @@ type Subscription {
   settings_footer_translations_link_with_icon_2_mutated(event: EventEnum): settings_footer_translations_link_with_icon_2_mutated
   settings_footer_translations_link_with_icon_3_mutated(event: EventEnum): settings_footer_translations_link_with_icon_3_mutated
   settings_header_translations_link_with_icon_mutated(event: EventEnum): settings_header_translations_link_with_icon_mutated
-  settings_seo_translations_mutated(event: EventEnum): settings_seo_translations_mutated
   social_link_mutated(event: EventEnum): social_link_mutated
   settings_social_link_mutated(event: EventEnum): settings_social_link_mutated
+  settings_seo_translations_mutated(event: EventEnum): settings_seo_translations_mutated
 }
 
 """The `Boolean` scalar type represents `true` or `false`."""
@@ -402,7 +402,7 @@ union block_content_sidebar_items_item_union = block_content_sidebar_item_kv | b
 
 union block_tabs_group_blocks_item_union = block_tabs_text | block_tabs_card | block_tabs_links | block_tabs_files
 
-union pages_translations_blocks_item_union = block_hero | block_cards_grid | block_text_cards | block_list_image | block_split_banner | block_split_content | block_hero_with_numbers | block_cta | block_cards_grid2 | block_services_catalog | block_content | block_hero_service | block_contact_form | block_attachments | block_tabs
+union pages_translations_blocks_item_union = block_hero | block_hero_with_numbers | block_hero_service | block_cards_grid | block_cards_grid2 | block_text_cards | block_list_image | block_split_banner | block_split_content | block_content | block_cta | block_tabs | block_services_catalog | block_attachments | block_contact_form
 
 type abstract_link {
   id: ID!
@@ -3138,6 +3138,7 @@ type settings_seo_translations {
   languages_code(filter: languages_filter, sort: [String], limit: Int, offset: Int, page: Int, search: String): languages
   seo: JSON
   seo_func: count_functions
+  title_suffix: String
 }
 
 type settings_seo_translations_aggregated {
@@ -3158,6 +3159,7 @@ type settings_seo_translations_aggregated_count {
   settings_id: Int
   languages_code: Int
   seo: Int
+  title_suffix: Int
 }
 
 type settings_seo_translations_aggregated_fields {
@@ -3887,6 +3889,7 @@ type version_settings_seo_translations {
   languages_code: JSON
   seo: JSON
   seo_func: count_functions
+  title_suffix: String
 }
 
 """"""
@@ -4907,20 +4910,20 @@ input pages_translations_blocks_filter {
   _and: [pages_translations_blocks_filter]
   _or: [pages_translations_blocks_filter]
   item__block_hero: block_hero_filter
+  item__block_hero_with_numbers: block_hero_with_numbers_filter
+  item__block_hero_service: block_hero_service_filter
   item__block_cards_grid: block_cards_grid_filter
+  item__block_cards_grid2: block_cards_grid2_filter
   item__block_text_cards: block_text_cards_filter
   item__block_list_image: block_list_image_filter
   item__block_split_banner: block_split_banner_filter
   item__block_split_content: block_split_content_filter
-  item__block_hero_with_numbers: block_hero_with_numbers_filter
-  item__block_cta: block_cta_filter
-  item__block_cards_grid2: block_cards_grid2_filter
-  item__block_services_catalog: block_services_catalog_filter
   item__block_content: block_content_filter
-  item__block_hero_service: block_hero_service_filter
-  item__block_contact_form: block_contact_form_filter
-  item__block_attachments: block_attachments_filter
+  item__block_cta: block_cta_filter
   item__block_tabs: block_tabs_filter
+  item__block_services_catalog: block_services_catalog_filter
+  item__block_attachments: block_attachments_filter
+  item__block_contact_form: block_contact_form_filter
 }
 
 """"""
@@ -4934,20 +4937,20 @@ input pages_translations_blocks_quantifier_filter {
   _some: pages_translations_blocks_filter
   _none: pages_translations_blocks_filter
   item__block_hero: block_hero_filter
+  item__block_hero_with_numbers: block_hero_with_numbers_filter
+  item__block_hero_service: block_hero_service_filter
   item__block_cards_grid: block_cards_grid_filter
+  item__block_cards_grid2: block_cards_grid2_filter
   item__block_text_cards: block_text_cards_filter
   item__block_list_image: block_list_image_filter
   item__block_split_banner: block_split_banner_filter
   item__block_split_content: block_split_content_filter
-  item__block_hero_with_numbers: block_hero_with_numbers_filter
-  item__block_cta: block_cta_filter
-  item__block_cards_grid2: block_cards_grid2_filter
-  item__block_services_catalog: block_services_catalog_filter
   item__block_content: block_content_filter
-  item__block_hero_service: block_hero_service_filter
-  item__block_contact_form: block_contact_form_filter
-  item__block_attachments: block_attachments_filter
+  item__block_cta: block_cta_filter
   item__block_tabs: block_tabs_filter
+  item__block_services_catalog: block_services_catalog_filter
+  item__block_attachments: block_attachments_filter
+  item__block_contact_form: block_contact_form_filter
 }
 
 input pages_translations_filter {
@@ -5218,6 +5221,7 @@ input settings_seo_translations_filter {
   languages_code: languages_filter
   seo: string_filter_operators
   seo_func: count_function_filter_operators
+  title_suffix: string_filter_operators
   _and: [settings_seo_translations_filter]
   _or: [settings_seo_translations_filter]
 }
@@ -5229,6 +5233,7 @@ input settings_seo_translations_quantifier_filter {
   languages_code: languages_filter
   seo: string_filter_operators
   seo_func: count_function_filter_operators
+  title_suffix: string_filter_operators
   _and: [settings_seo_translations_filter]
   _or: [settings_seo_translations_filter]
   _some: settings_seo_translations_filter

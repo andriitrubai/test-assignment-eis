@@ -4,7 +4,7 @@ import { cache } from "react";
 
 import { siteSeoRepository } from "../repositories/directus-site-seo.repository.server";
 
-import type { SeoFields } from "@/infra/content";
+import type { SiteSeo } from "../types/site-seo.types";
 import type { Locale } from "next-intl";
 
-export const getSiteSeo = cache(async (locale: Locale): Promise<SeoFields> => siteSeoRepository.findSiteSeo(locale));
+export const getSiteSeo = cache(async (locale: Locale): Promise<SiteSeo> => siteSeoRepository.findSiteSeo(locale));

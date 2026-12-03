@@ -5,7 +5,10 @@ import { fileURLToPath } from "node:url";
 const directusUrl = process.env.DIRECTUS_URL ?? "http://localhost:8055";
 const target = join(dirname(fileURLToPath(import.meta.url)), "../src/infra/directus/schema.graphql");
 
-const response = await fetch(new URL("/server/specs/graphql/", directusUrl));
+const websiteToken = process.env.WEBSITE_TOKEN?.trim();
+const headers = websiteToken ? { authorization: `Bearer ${websiteToken}` } : {};
+
+const response = await fetch(new URL("/server/specs/graphql/", directusUrl), { headers });
 
 if (!response.ok) {
   throw new Error(`Directus answered ${response.status} for the GraphQL schema at ${directusUrl}`);

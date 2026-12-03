@@ -17,7 +17,7 @@ COPY . .
 RUN --mount=type=cache,id=pnpm-store,target=/pnpm/store pnpm install --offline --frozen-lockfile
 
 FROM workspace AS build
-RUN pnpm --filter @eis/bundle-migrator --filter @eis/bundle-dds-icons --filter @eis/hook-constraints --filter @eis/hook-revalidate --filter @eis/bundle-contact --filter @eis/bundle-search --filter @eis/inline-form-interface build
+RUN pnpm --filter @eis/bundle-migrator --filter @eis/bundle-dds-icons --filter @eis/hook-constraints --filter @eis/hook-revalidate --filter @eis/bundle-contact --filter @eis/bundle-preview --filter @eis/bundle-search --filter @eis/inline-form-interface build
 
 FROM directus/directus:11.13.0
 

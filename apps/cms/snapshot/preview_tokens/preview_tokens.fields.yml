@@ -1,0 +1,282 @@
+fields:
+  - collection: preview_tokens
+    field: id
+    type: integer
+    meta:
+      collection: preview_tokens
+      conditions: null
+      display: null
+      display_options: null
+      field: id
+      group: null
+      hidden: true
+      interface: input
+      note: null
+      options: null
+      readonly: true
+      required: false
+      searchable: true
+      sort: 1
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: id
+      table: preview_tokens
+      data_type: integer
+      default_value: nextval('preview_tokens_id_seq'::regclass)
+      max_length: null
+      numeric_precision: 32
+      numeric_scale: 0
+      is_nullable: false
+      is_unique: true
+      is_indexed: false
+      is_primary_key: true
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: true
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: preview_tokens
+    field: token_hash
+    type: string
+    meta:
+      collection: preview_tokens
+      conditions: null
+      display: null
+      display_options: null
+      field: token_hash
+      group: null
+      hidden: true
+      interface: input
+      note: SHA-256 of the preview token. The token itself is not stored.
+      options: null
+      readonly: true
+      required: true
+      searchable: true
+      sort: 2
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: token_hash
+      table: preview_tokens
+      data_type: character varying
+      default_value: null
+      max_length: 64
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: true
+      is_indexed: true
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: preview_tokens
+    field: session_token
+    type: string
+    meta:
+      collection: preview_tokens
+      conditions: null
+      display: null
+      display_options: null
+      field: session_token
+      group: null
+      hidden: true
+      interface: input
+      note: Directus session deleted together with this row.
+      options: null
+      readonly: true
+      required: true
+      searchable: false
+      sort: 3
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: session_token
+      table: preview_tokens
+      data_type: character varying
+      default_value: null
+      max_length: 64
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: true
+      is_indexed: true
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: preview_tokens
+    field: ip
+    type: string
+    meta:
+      collection: preview_tokens
+      conditions: null
+      display: null
+      display_options: null
+      field: ip
+      group: null
+      hidden: false
+      interface: input
+      note: Client IP that must be sent with the token.
+      options: null
+      readonly: true
+      required: true
+      searchable: true
+      sort: 4
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: ip
+      table: preview_tokens
+      data_type: character varying
+      default_value: null
+      max_length: 45
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: preview_tokens
+    field: user_agent
+    type: string
+    meta:
+      collection: preview_tokens
+      conditions: null
+      display: null
+      display_options: null
+      field: user_agent
+      group: null
+      hidden: false
+      interface: input
+      note: User-Agent that must be sent with the token.
+      options: null
+      readonly: true
+      required: true
+      searchable: false
+      sort: 5
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: user_agent
+      table: preview_tokens
+      data_type: character varying
+      default_value: null
+      max_length: 1024
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: preview_tokens
+    field: expires
+    type: timestamp
+    meta:
+      collection: preview_tokens
+      conditions: null
+      display: datetime
+      display_options:
+        relative: true
+      field: expires
+      group: null
+      hidden: false
+      interface: datetime
+      note: The row and the Directus session are deleted after this moment.
+      options: null
+      readonly: true
+      required: true
+      searchable: true
+      sort: 6
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: expires
+      table: preview_tokens
+      data_type: timestamp with time zone
+      default_value: null
+      max_length: null
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: false
+      is_indexed: true
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: preview_tokens
+    field: user
+    type: uuid
+    meta:
+      collection: preview_tokens
+      conditions: null
+      display: user
+      display_options: null
+      field: user
+      group: null
+      hidden: false
+      interface: input
+      note: The CMS user this preview token acts as.
+      options: null
+      readonly: true
+      required: true
+      searchable: true
+      sort: 7
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: user
+      table: preview_tokens
+      data_type: uuid
+      default_value: null
+      max_length: null
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null

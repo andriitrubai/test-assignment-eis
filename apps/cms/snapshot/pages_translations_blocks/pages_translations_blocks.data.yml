@@ -539,3 +539,15 @@ data:
     item: "6"
     sort: 6
     collection: block_contact_form
+  "93":
+    id: 93
+    pages_translations_id: 23
+    item: "3"
+    sort: 1
+    collection: block_split_content
+  "94":
+    id: 94
+    pages_translations_id: 24
+    item: "4"
+    sort: 1
+    collection: block_split_content

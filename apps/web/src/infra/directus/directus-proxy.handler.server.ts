@@ -3,6 +3,7 @@ import "server-only";
 import { serverEnv } from "@/infra/env/index.server";
 import { createGraphqlAllowList } from "@/infra/graphql/index.server";
 
+import { toWebsiteAuthHeaders } from "./directus-auth.server";
 import { toDirectusGraphqlUrl } from "./directus-endpoints";
 import * as generated from "./generated/graphql";
 
@@ -70,7 +71,7 @@ export const proxyDirectusGraphql = async (request: Request): Promise<Response> 
   try {
     const upstream = await fetch(toDirectusGraphqlUrl(serverEnv.directusUrl), {
       method: "POST",
-      headers: jsonHeaders,
+      headers: { ...jsonHeaders, ...toWebsiteAuthHeaders() },
       body,
       cache: "no-store",
       signal: AbortSignal.timeout(upstreamTimeout),

@@ -8,6 +8,12 @@
   "link": {
     "newTab": "opens in a new tab"
   },
+  "previewExpired": {
+    "code": "401",
+    "title": "The preview has expired",
+    "description": "A preview link is valid for 10 minutes and only in the browser where it was opened. Open the preview again from the CMS.",
+    "homeLink": "Back to the home page"
+  },
   "shell": {
     "skipToContent": "Skip to main content"
   },

@@ -25,3 +25,7 @@ export const toPagePreviewRenderPath = (
 
   return `/api/preview/pages/${id}/${locale}`;
 };
+
+export const isPagePreviewRedirect = (searchParams: URLSearchParams): boolean => {
+  return searchParams.get("redirect") === "1";
+};

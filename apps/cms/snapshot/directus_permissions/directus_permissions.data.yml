@@ -12,7 +12,12 @@ data:
     id: 2
     collection: block_cards_grid
     action: read
-    permissions: null
+    permissions:
+      $FOLLOW(pages_translations_blocks, item, collection):
+        pages_translations_id:
+          pages_id:
+            status:
+              _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -21,7 +26,13 @@ data:
     id: 3
     collection: block_cards_grid_item
     action: read
-    permissions: null
+    permissions:
+      block_cards_grid_id:
+        $FOLLOW(pages_translations_blocks, item, collection):
+          pages_translations_id:
+            pages_id:
+              status:
+                _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -30,7 +41,12 @@ data:
     id: 6
     collection: block_hero
     action: read
-    permissions: null
+    permissions:
+      $FOLLOW(pages_translations_blocks, item, collection):
+        pages_translations_id:
+          pages_id:
+            status:
+              _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -39,7 +55,13 @@ data:
     id: 7
     collection: block_hero_button
     action: read
-    permissions: null
+    permissions:
+      block_hero_id:
+        $FOLLOW(pages_translations_blocks, item, collection):
+          pages_translations_id:
+            pages_id:
+              status:
+                _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -48,7 +70,12 @@ data:
     id: 8
     collection: block_list_image
     action: read
-    permissions: null
+    permissions:
+      $FOLLOW(pages_translations_blocks, item, collection):
+        pages_translations_id:
+          pages_id:
+            status:
+              _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -57,7 +84,13 @@ data:
     id: 9
     collection: block_list_image_item
     action: read
-    permissions: null
+    permissions:
+      block_list_image_id:
+        $FOLLOW(pages_translations_blocks, item, collection):
+          pages_translations_id:
+            pages_id:
+              status:
+                _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -66,7 +99,12 @@ data:
     id: 10
     collection: block_split_banner
     action: read
-    permissions: null
+    permissions:
+      $FOLLOW(pages_translations_blocks, item, collection):
+        pages_translations_id:
+          pages_id:
+            status:
+              _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -75,7 +113,13 @@ data:
     id: 11
     collection: block_split_banner_button
     action: read
-    permissions: null
+    permissions:
+      block_split_banner_id:
+        $FOLLOW(pages_translations_blocks, item, collection):
+          pages_translations_id:
+            pages_id:
+              status:
+                _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -84,7 +128,12 @@ data:
     id: 12
     collection: block_text_cards
     action: read
-    permissions: null
+    permissions:
+      $FOLLOW(pages_translations_blocks, item, collection):
+        pages_translations_id:
+          pages_id:
+            status:
+              _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -93,7 +142,13 @@ data:
     id: 13
     collection: block_text_cards_button
     action: read
-    permissions: null
+    permissions:
+      block_text_cards_id:
+        $FOLLOW(pages_translations_blocks, item, collection):
+          pages_translations_id:
+            pages_id:
+              status:
+                _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -102,7 +157,13 @@ data:
     id: 14
     collection: block_text_cards_item
     action: read
-    permissions: null
+    permissions:
+      block_text_cards_id:
+        $FOLLOW(pages_translations_blocks, item, collection):
+          pages_translations_id:
+            pages_id:
+              status:
+                _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -138,7 +199,9 @@ data:
     id: 18
     collection: pages
     action: read
-    permissions: null
+    permissions:
+      status:
+        _eq: published
     validation: null
     presets: null
     fields: >-
@@ -148,7 +211,10 @@ data:
     id: 19
     collection: pages_translations
     action: read
-    permissions: null
+    permissions:
+      pages_id:
+        status:
+          _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -157,7 +223,11 @@ data:
     id: 20
     collection: pages_translations_blocks
     action: read
-    permissions: null
+    permissions:
+      pages_translations_id:
+        pages_id:
+          status:
+            _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -320,7 +390,12 @@ data:
     id: 38
     collection: block_cards_grid2
     action: read
-    permissions: null
+    permissions:
+      $FOLLOW(pages_translations_blocks, item, collection):
+        pages_translations_id:
+          pages_id:
+            status:
+              _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -329,7 +404,13 @@ data:
     id: 39
     collection: block_cards_grid2_item
     action: read
-    permissions: null
+    permissions:
+      block_cards_grid2_id:
+        $FOLLOW(pages_translations_blocks, item, collection):
+          pages_translations_id:
+            pages_id:
+              status:
+                _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -338,7 +419,12 @@ data:
     id: 40
     collection: block_cta
     action: read
-    permissions: null
+    permissions:
+      $FOLLOW(pages_translations_blocks, item, collection):
+        pages_translations_id:
+          pages_id:
+            status:
+              _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -347,7 +433,13 @@ data:
     id: 41
     collection: block_cta_button
     action: read
-    permissions: null
+    permissions:
+      block_cta_id:
+        $FOLLOW(pages_translations_blocks, item, collection):
+          pages_translations_id:
+            pages_id:
+              status:
+                _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -356,7 +448,12 @@ data:
     id: 42
     collection: block_hero_with_numbers
     action: read
-    permissions: null
+    permissions:
+      $FOLLOW(pages_translations_blocks, item, collection):
+        pages_translations_id:
+          pages_id:
+            status:
+              _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -365,7 +462,13 @@ data:
     id: 43
     collection: block_hero_with_numbers_button
     action: read
-    permissions: null
+    permissions:
+      block_hero_with_numbers_id:
+        $FOLLOW(pages_translations_blocks, item, collection):
+          pages_translations_id:
+            pages_id:
+              status:
+                _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -374,7 +477,13 @@ data:
     id: 44
     collection: block_hero_with_numbers_item
     action: read
-    permissions: null
+    permissions:
+      block_hero_with_numbers_id:
+        $FOLLOW(pages_translations_blocks, item, collection):
+          pages_translations_id:
+            pages_id:
+              status:
+                _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -383,7 +492,12 @@ data:
     id: 45
     collection: block_services_catalog
     action: read
-    permissions: null
+    permissions:
+      $FOLLOW(pages_translations_blocks, item, collection):
+        pages_translations_id:
+          pages_id:
+            status:
+              _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -392,7 +506,12 @@ data:
     id: 46
     collection: block_content
     action: read
-    permissions: null
+    permissions:
+      $FOLLOW(pages_translations_blocks, item, collection):
+        pages_translations_id:
+          pages_id:
+            status:
+              _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -401,7 +520,12 @@ data:
     id: 47
     collection: block_hero_service
     action: read
-    permissions: null
+    permissions:
+      $FOLLOW(pages_translations_blocks, item, collection):
+        pages_translations_id:
+          pages_id:
+            status:
+              _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -410,7 +534,13 @@ data:
     id: 48
     collection: block_hero_service_button
     action: read
-    permissions: null
+    permissions:
+      block_hero_service_id:
+        $FOLLOW(pages_translations_blocks, item, collection):
+          pages_translations_id:
+            pages_id:
+              status:
+                _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -437,7 +567,12 @@ data:
     id: 51
     collection: block_attachments
     action: read
-    permissions: null
+    permissions:
+      $FOLLOW(pages_translations_blocks, item, collection):
+        pages_translations_id:
+          pages_id:
+            status:
+              _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -446,7 +581,13 @@ data:
     id: 52
     collection: block_attachments_files
     action: read
-    permissions: null
+    permissions:
+      block_attachments_id:
+        $FOLLOW(pages_translations_blocks, item, collection):
+          pages_translations_id:
+            pages_id:
+              status:
+                _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -455,7 +596,13 @@ data:
     id: 53
     collection: block_attachments_labeled_link
     action: read
-    permissions: null
+    permissions:
+      block_attachments_id:
+        $FOLLOW(pages_translations_blocks, item, collection):
+          pages_translations_id:
+            pages_id:
+              status:
+                _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -464,7 +611,12 @@ data:
     id: 54
     collection: block_contact_form
     action: read
-    permissions: null
+    permissions:
+      $FOLLOW(pages_translations_blocks, item, collection):
+        pages_translations_id:
+          pages_id:
+            status:
+              _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -473,7 +625,13 @@ data:
     id: 55
     collection: block_contact_form_item
     action: read
-    permissions: null
+    permissions:
+      block_contact_form_id:
+        $FOLLOW(pages_translations_blocks, item, collection):
+          pages_translations_id:
+            pages_id:
+              status:
+                _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -482,7 +640,14 @@ data:
     id: 56
     collection: block_contact_form_item_link_with_icon
     action: read
-    permissions: null
+    permissions:
+      block_contact_form_item_id:
+        block_contact_form_id:
+          $FOLLOW(pages_translations_blocks, item, collection):
+            pages_translations_id:
+              pages_id:
+                status:
+                  _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -491,7 +656,14 @@ data:
     id: 57
     collection: block_content_item_alert
     action: read
-    permissions: null
+    permissions:
+      $FOLLOW(block_content_items, item, collection):
+        block_content_id:
+          $FOLLOW(pages_translations_blocks, item, collection):
+            pages_translations_id:
+              pages_id:
+                status:
+                  _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -500,7 +672,14 @@ data:
     id: 58
     collection: block_content_item_rich
     action: read
-    permissions: null
+    permissions:
+      $FOLLOW(block_content_items, item, collection):
+        block_content_id:
+          $FOLLOW(pages_translations_blocks, item, collection):
+            pages_translations_id:
+              pages_id:
+                status:
+                  _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -509,7 +688,14 @@ data:
     id: 59
     collection: block_content_item_rich_collapsible
     action: read
-    permissions: null
+    permissions:
+      $FOLLOW(block_content_items, item, collection):
+        block_content_id:
+          $FOLLOW(pages_translations_blocks, item, collection):
+            pages_translations_id:
+              pages_id:
+                status:
+                  _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -518,7 +704,13 @@ data:
     id: 60
     collection: block_content_items
     action: read
-    permissions: null
+    permissions:
+      block_content_id:
+        $FOLLOW(pages_translations_blocks, item, collection):
+          pages_translations_id:
+            pages_id:
+              status:
+                _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -527,7 +719,14 @@ data:
     id: 61
     collection: block_content_sidebar_item_btn
     action: read
-    permissions: null
+    permissions:
+      $FOLLOW(block_content_sidebar_items, item, collection):
+        block_content_id:
+          $FOLLOW(pages_translations_blocks, item, collection):
+            pages_translations_id:
+              pages_id:
+                status:
+                  _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -536,7 +735,14 @@ data:
     id: 62
     collection: block_content_sidebar_item_kv
     action: read
-    permissions: null
+    permissions:
+      $FOLLOW(block_content_sidebar_items, item, collection):
+        block_content_id:
+          $FOLLOW(pages_translations_blocks, item, collection):
+            pages_translations_id:
+              pages_id:
+                status:
+                  _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -545,7 +751,13 @@ data:
     id: 63
     collection: block_content_sidebar_items
     action: read
-    permissions: null
+    permissions:
+      block_content_id:
+        $FOLLOW(pages_translations_blocks, item, collection):
+          pages_translations_id:
+            pages_id:
+              status:
+                _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -554,7 +766,12 @@ data:
     id: 64
     collection: block_split_content
     action: read
-    permissions: null
+    permissions:
+      $FOLLOW(pages_translations_blocks, item, collection):
+        pages_translations_id:
+          pages_id:
+            status:
+              _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -563,7 +780,12 @@ data:
     id: 65
     collection: block_tabs
     action: read
-    permissions: null
+    permissions:
+      $FOLLOW(pages_translations_blocks, item, collection):
+        pages_translations_id:
+          pages_id:
+            status:
+              _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -572,7 +794,13 @@ data:
     id: 66
     collection: block_tabs_group
     action: read
-    permissions: null
+    permissions:
+      block_tabs_id:
+        $FOLLOW(pages_translations_blocks, item, collection):
+          pages_translations_id:
+            pages_id:
+              status:
+                _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -581,7 +809,14 @@ data:
     id: 67
     collection: block_tabs_group_blocks
     action: read
-    permissions: null
+    permissions:
+      block_tabs_group_id:
+        block_tabs_id:
+          $FOLLOW(pages_translations_blocks, item, collection):
+            pages_translations_id:
+              pages_id:
+                status:
+                  _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -590,7 +825,15 @@ data:
     id: 68
     collection: block_tabs_text
     action: read
-    permissions: null
+    permissions:
+      $FOLLOW(block_tabs_group_blocks, item, collection):
+        block_tabs_group_id:
+          block_tabs_id:
+            $FOLLOW(pages_translations_blocks, item, collection):
+              pages_translations_id:
+                pages_id:
+                  status:
+                    _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -599,7 +842,15 @@ data:
     id: 69
     collection: block_tabs_card
     action: read
-    permissions: null
+    permissions:
+      $FOLLOW(block_tabs_group_blocks, item, collection):
+        block_tabs_group_id:
+          block_tabs_id:
+            $FOLLOW(pages_translations_blocks, item, collection):
+              pages_translations_id:
+                pages_id:
+                  status:
+                    _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -608,7 +859,15 @@ data:
     id: 70
     collection: block_tabs_links
     action: read
-    permissions: null
+    permissions:
+      $FOLLOW(block_tabs_group_blocks, item, collection):
+        block_tabs_group_id:
+          block_tabs_id:
+            $FOLLOW(pages_translations_blocks, item, collection):
+              pages_translations_id:
+                pages_id:
+                  status:
+                    _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -617,7 +876,16 @@ data:
     id: 71
     collection: block_tabs_links_labeled_link
     action: read
-    permissions: null
+    permissions:
+      block_tabs_links_id:
+        $FOLLOW(block_tabs_group_blocks, item, collection):
+          block_tabs_group_id:
+            block_tabs_id:
+              $FOLLOW(pages_translations_blocks, item, collection):
+                pages_translations_id:
+                  pages_id:
+                    status:
+                      _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -626,7 +894,15 @@ data:
     id: 72
     collection: block_tabs_files
     action: read
-    permissions: null
+    permissions:
+      $FOLLOW(block_tabs_group_blocks, item, collection):
+        block_tabs_group_id:
+          block_tabs_id:
+            $FOLLOW(pages_translations_blocks, item, collection):
+              pages_translations_id:
+                pages_id:
+                  status:
+                    _eq: published
     validation: null
     presets: null
     fields: "*"
@@ -635,7 +911,16 @@ data:
     id: 73
     collection: block_tabs_files_files
     action: read
-    permissions: null
+    permissions:
+      block_tabs_files_id:
+        $FOLLOW(block_tabs_group_blocks, item, collection):
+          block_tabs_group_id:
+            block_tabs_id:
+              $FOLLOW(pages_translations_blocks, item, collection):
+                pages_translations_id:
+                  pages_id:
+                    status:
+                      _eq: published
     validation: null
     presets: null
     fields: "*"

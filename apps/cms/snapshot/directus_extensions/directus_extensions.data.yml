@@ -113,9 +113,27 @@ data:
     folder: hook-revalidate
     source: local
     bundle: null
+  d4b8e2a6-1c70-4f93-8a25-6e0c3b7d9f14:
+    enabled: true
+    id: d4b8e2a6-1c70-4f93-8a25-6e0c3b7d9f14
+    folder: bundle-preview
+    source: local
+    bundle: null
+  e5c9f3b7-2d81-4a04-9b36-7f1d4c8e0a25:
+    enabled: true
+    id: e5c9f3b7-2d81-4a04-9b36-7f1d4c8e0a25
+    folder: preview-hook
+    source: local
+    bundle: d4b8e2a6-1c70-4f93-8a25-6e0c3b7d9f14
   f3a91c72-6e04-4b8d-a157-9c2d8e0b4f61:
     enabled: true
     id: f3a91c72-6e04-4b8d-a157-9c2d8e0b4f61
     folder: hook-constraints
     source: local
     bundle: null
+  f6d0a4c8-3e92-4b15-8c47-8a2e5d9f1b36:
+    enabled: true
+    id: f6d0a4c8-3e92-4b15-8c47-8a2e5d9f1b36
+    folder: api/preview
+    source: local
+    bundle: d4b8e2a6-1c70-4f93-8a25-6e0c3b7d9f14

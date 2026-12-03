@@ -8,6 +8,12 @@
   "link": {
     "newTab": "avaneb uues aknas"
   },
+  "previewExpired": {
+    "code": "401",
+    "title": "Eelvaade on aegunud",
+    "description": "Eelvaate link kehtib 10 minutit ja ainult brauseris, kus see avati. Ava eelvaade uuesti sisuhaldussüsteemist.",
+    "homeLink": "Tagasi avalehele"
+  },
   "shell": {
     "skipToContent": "Vaata peasisu"
   },

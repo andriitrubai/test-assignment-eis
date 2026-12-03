@@ -22,6 +22,7 @@ const sentHeaders = (fetchMock: ReturnType<typeof stubFetch>): Headers => {
 
 beforeEach(() => {
   vi.stubEnv("DIRECTUS_URL", "http://cms:8055");
+  vi.stubEnv("WEBSITE_TOKEN", "website-token");
 });
 
 afterEach(() => {
@@ -128,7 +129,7 @@ describe("proxyDirectusAsset", () => {
     expect(inline.headers.get("content-type")).toBe("application/pdf");
   });
 
-  it("forwards the negotiation headers and no credentials of the visitor", async () => {
+  it("forwards the negotiation headers and the website token, not the credentials of the visitor", async () => {
     const fetchMock = stubFetch(() => new Response("", { status: 200 }));
 
     await proxyDirectusAsset(
@@ -145,7 +146,7 @@ describe("proxyDirectusAsset", () => {
 
     expect(headers.get("accept")).toBe("image/avif,image/webp");
     expect(headers.get("if-none-match")).toBe('W/"abc"');
-    expect(headers.get("authorization")).toBeNull();
+    expect(headers.get("authorization")).toBe("Bearer website-token");
     expect(headers.get("cookie")).toBeNull();
   });
 

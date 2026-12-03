@@ -1,6 +1,7 @@
 import "server-only";
 
 import { serverEnv } from "@/infra/env/index.server";
+import { toBearerHeaders } from "@/shared/lib/http";
 
 import { toSiteSearchResponse } from "../lib/site-search";
 
@@ -28,7 +29,11 @@ export const searchSite = async (
     url.searchParams.set("q", query);
   }
 
-  const response = await fetch(url, { signal: AbortSignal.timeout(upstreamTimeout), ...cache });
+  const response = await fetch(url, {
+    headers: toBearerHeaders(serverEnv.websiteToken),
+    signal: AbortSignal.timeout(upstreamTimeout),
+    ...cache,
+  });
   const body: unknown = await response.json().catch(() => null);
 
   if (!response.ok) {

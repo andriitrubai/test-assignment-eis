@@ -54,6 +54,12 @@ export const findPreviewPage = async (
   return { id: node.id, title, paths: index.pages.find((page) => page.id === node.id)?.paths ?? {} };
 };
 
+export const findPublicPagePath = async (id: string, locale: Locale): Promise<string | null> => {
+  const page = (await getPageIndex()).pages.find((candidate) => candidate.id === id);
+
+  return page?.paths[locale] ?? null;
+};
+
 export const findPageRedirect = async (locale: Locale, slug: readonly string[] | undefined): Promise<string | null> => {
   return (await getPageIndex()).findRedirect(locale, toRequestPath(slug));
 };

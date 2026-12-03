@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { toPagePreviewRenderPath } from "./page-preview-path";
+import { isPagePreviewRedirect, toPagePreviewRenderPath } from "./page-preview-path";
 
 const locales = ["et", "en"] as const;
 
@@ -37,5 +37,14 @@ describe("toPagePreviewRenderPath", () => {
     "/api/preview/pages/12/en/x",
   ])("ignores %s", (pathname) => {
     expect(toRenderPath(pathname)).toBeNull();
+  });
+});
+
+describe("isPagePreviewRedirect", () => {
+  it("is true only for redirect=1", () => {
+    expect(isPagePreviewRedirect(new URLSearchParams("redirect=1&locale=en"))).toBe(true);
+    expect(isPagePreviewRedirect(new URLSearchParams(""))).toBe(false);
+    expect(isPagePreviewRedirect(new URLSearchParams("redirect=true"))).toBe(false);
+    expect(isPagePreviewRedirect(new URLSearchParams("redirect=0"))).toBe(false);
   });
 });

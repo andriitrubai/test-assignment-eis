@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { isPreviewPageId, toFrontendPreviewUrl, toPreviewPostDocument } from "./preview-post";
+import { isPreviewPageId, toFrontendPreviewUrl, toFrontendRedirectUrl, toPreviewPostDocument } from "./preview-post";
 
 describe("isPreviewPageId", () => {
   it("accepts a positive integer id", () => {
@@ -15,6 +15,16 @@ describe("toFrontendPreviewUrl", () => {
     expect(toFrontendPreviewUrl("http://localhost:3000", "15")).toBe("http://localhost:3000/api/preview/pages/15");
     expect(toFrontendPreviewUrl("http://localhost:3000/", "15")).toBe("http://localhost:3000/api/preview/pages/15");
     expect(toFrontendPreviewUrl("not a url", "15")).toBeNull();
+  });
+});
+
+describe("toFrontendRedirectUrl", () => {
+  it("builds the website redirect address for Open page", () => {
+    expect(toFrontendRedirectUrl("http://localhost:3000/", "15")).toBe(
+      "http://localhost:3000/api/preview/pages/15?redirect=1",
+    );
+    expect(toFrontendRedirectUrl("http://localhost:3000", "15/et")).toBeNull();
+    expect(toFrontendRedirectUrl("not a url", "15")).toBeNull();
   });
 });
 

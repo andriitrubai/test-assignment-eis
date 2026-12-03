@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { AppNotFoundView } from "@/domains/app/index.server";
 import {
   findPreviewPage,
+  findPublicPagePath,
   getPagePreviewAuth,
   PageContent,
   PagePreviewExpiredError,
@@ -33,6 +34,16 @@ const Page: App.Page<"/api/preview/pages/[id]/[locale]"> = async ({ params, sear
     notFound();
   }
 
+  if (query.redirect === "1") {
+    const publicPath = await findPublicPagePath(id, locale);
+
+    if (publicPath === null) {
+      notFound();
+    }
+
+    redirect({ href: publicPath, locale });
+  }
+
   const auth = await getPagePreviewAuth();
 
   if (auth === null) {
@@ -53,16 +64,6 @@ const Page: App.Page<"/api/preview/pages/[id]/[locale]"> = async ({ params, sear
 
   if (!page) {
     notFound();
-  }
-
-  const publicPath = page.paths[locale];
-
-  if (query.redirect === "1") {
-    if (publicPath === undefined) {
-      notFound();
-    }
-
-    redirect({ href: publicPath, locale });
   }
 
   return (

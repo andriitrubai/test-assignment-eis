@@ -1,0 +1,74 @@
+{
+  "name": "@eis/bundle-preview",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Directus bundle that issues a short-lived preview token for the signed-in user and checks its IP and browser.",
+  "author": {
+    "name": "Andrii Trubai",
+    "email": "andrii.trubai@zagroza.agency"
+  },
+  "license": "ISC",
+  "directus:extension": {
+    "type": "bundle",
+    "path": {
+      "app": "../../extensions/bundle-preview/app.js",
+      "api": "../../extensions/bundle-preview/api.js"
+    },
+    "host": "^11.13.0",
+    "entries": [
+      {
+        "type": "hook",
+        "name": "preview-hook",
+        "source": "src/hook/index.ts"
+      },
+      {
+        "type": "endpoint",
+        "name": "api/preview",
+        "source": "src/endpoint/index.ts"
+      }
+    ]
+  },
+  "scripts": {
+    "build": "mkdir -p ../../extensions/bundle-preview && directus-extension build && cp package.json ../../extensions/bundle-preview/",
+    "dev": "mkdir -p ../../extensions/bundle-preview && cp package.json ../../extensions/bundle-preview/ && directus-extension build -w --no-minify"
+  },
+  "nx": {
+    "tags": [
+      "type:cms"
+    ],
+    "targets": {
+      "build": {
+        "command": "mkdir -p ../../extensions/bundle-preview && directus-extension build && cp package.json ../../extensions/bundle-preview/",
+        "options": {
+          "cwd": "{projectRoot}"
+        },
+        "cache": true,
+        "outputs": [
+          "{workspaceRoot}/apps/cms/extensions/bundle-preview"
+        ]
+      },
+      "dev": {
+        "command": "mkdir -p ../../extensions/bundle-preview && cp package.json ../../extensions/bundle-preview/ && directus-extension build -w --no-minify",
+        "options": {
+          "cwd": "{projectRoot}"
+        },
+        "continuous": true
+      }
+    }
+  },
+  "dependencies": {
+    "jsonwebtoken": "9.0.2"
+  },
+  "devDependencies": {
+    "@directus/errors": "2.0.5",
+    "@directus/extensions": "3.0.12",
+    "@directus/extensions-sdk": "17.0.0",
+    "@directus/types": "13.3.0",
+    "@types/express": "4.17.21",
+    "@types/jsonwebtoken": "9.0.10",
+    "@types/node": "catalog:",
+    "knex": "3.1.0",
+    "vitest": "catalog:"
+  }
+}

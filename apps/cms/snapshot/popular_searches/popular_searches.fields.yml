@@ -26,7 +26,7 @@ fields:
       name: id
       table: popular_searches
       data_type: integer
-      default_value: "nextval('popular_searches_id_seq'::regclass)"
+      default_value: nextval('popular_searches_id_seq'::regclass)
       max_length: null
       numeric_precision: 32
       numeric_scale: 0

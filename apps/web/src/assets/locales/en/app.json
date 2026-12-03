@@ -5,6 +5,12 @@
     "description": "It looks like the page you are looking for has gone missing. Go back to the home page to find the information you need.",
     "homeLink": "Back to the home page"
   },
+  "previewExpired": {
+    "code": "401",
+    "title": "The preview has expired",
+    "description": "A preview link is valid for 10 minutes and only in the browser where it was opened. Open the preview again from the CMS.",
+    "homeLink": "Back to the home page"
+  },
   "shell": {
     "skipToContent": "Skip to main content"
   },

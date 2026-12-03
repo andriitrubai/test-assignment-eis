@@ -49,6 +49,9 @@
       "path": "./apps/cms/src/bundle-contact"
     },
     {
+      "path": "./apps/cms/src/bundle-preview"
+    },
+    {
       "path": "./apps/cms/src/bundle-search"
     },
     {

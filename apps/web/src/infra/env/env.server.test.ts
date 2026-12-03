@@ -45,6 +45,18 @@ describe("serverEnv", () => {
     expect(() => serverEnv.directusPublicUrl).toThrow("DIRECTUS_PUBLIC_URL is required but not set");
   });
 
+  it("reads the website token", () => {
+    vi.stubEnv("WEBSITE_TOKEN", " website-token ");
+
+    expect(serverEnv.websiteToken).toBe("website-token");
+  });
+
+  it("requires the website token", () => {
+    vi.stubEnv("WEBSITE_TOKEN", "");
+
+    expect(() => serverEnv.websiteToken).toThrow("WEBSITE_TOKEN is required but not set");
+  });
+
   it("requires the revalidation secret", () => {
     vi.stubEnv("REVALIDATE_SECRET", "");
 

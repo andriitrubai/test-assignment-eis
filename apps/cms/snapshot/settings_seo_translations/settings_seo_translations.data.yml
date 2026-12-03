@@ -14,6 +14,7 @@ data:
       no_index: false
       no_follow: false
       additional_fields: {}
+    title_suffix: "| EIS"
   "2":
     id: 2
     settings_id: 1
@@ -29,3 +30,4 @@ data:
       no_index: false
       no_follow: false
       additional_fields: {}
+    title_suffix: "| EIS"

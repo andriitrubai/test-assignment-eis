@@ -1,49 +1,75 @@
 import { hasLocale } from "next-intl";
+import { getTranslations } from "next-intl/server";
 import { notFound } from "next/navigation";
 
-import { findPreviewPage, PageContent } from "@/domains/page-builder/index.server";
+import { AppNotFoundView } from "@/domains/app/index.server";
+import {
+  findPreviewPage,
+  findPublicPagePath,
+  getPagePreviewAuth,
+  PageContent,
+  PagePreviewExpiredError,
+} from "@/domains/page-builder/index.server";
 import { redirect, routing } from "@/infra/routing";
 
 import type { App } from "@/infra/types";
 
-type Props = App.PageProps<"/api/preview/pages/[id]/[locale]">;
-
 export const dynamic = "force-dynamic";
 
-const loadPreview = async ({ params }: Props) => {
-  const { id, locale } = await params;
+const PreviewExpired = async () => {
+  const t = await getTranslations("app.previewExpired");
 
-  if (!hasLocale(routing.locales, locale)) {
-    return null;
-  }
-
-  const page = await findPreviewPage(id, locale);
-
-  return page ? { locale, page } : null;
+  return (
+    <main>
+      <title>{t("title")}</title>
+      <AppNotFoundView code={t("code")} title={t("title")} description={t("description")} homeLabel={t("homeLink")} />
+    </main>
+  );
 };
 
-const Page: App.Page<"/api/preview/pages/[id]/[locale]"> = async (props) => {
-  const [preview, searchParams] = await Promise.all([loadPreview(props), props.searchParams]);
+const Page: App.Page<"/api/preview/pages/[id]/[locale]"> = async ({ params, searchParams }) => {
+  const [{ id, locale }, query] = await Promise.all([params, searchParams]);
 
-  if (!preview) {
+  if (!hasLocale(routing.locales, locale)) {
     notFound();
   }
 
-  const { locale, page } = preview;
-  const publicPath = page.paths[locale];
+  if (query.redirect === "1") {
+    const publicPath = await findPublicPagePath(id, locale);
 
-  if (searchParams.redirect === "1") {
-    if (publicPath === undefined) {
+    if (publicPath === null) {
       notFound();
     }
 
     redirect({ href: publicPath, locale });
   }
 
+  const auth = await getPagePreviewAuth();
+
+  if (auth === null) {
+    return <PreviewExpired />;
+  }
+
+  let page: Awaited<ReturnType<typeof findPreviewPage>>;
+
+  try {
+    page = await findPreviewPage(id, locale, auth);
+  } catch (error) {
+    if (error instanceof PagePreviewExpiredError) {
+      return <PreviewExpired />;
+    }
+
+    throw error;
+  }
+
+  if (!page) {
+    notFound();
+  }
+
   return (
     <>
       <title>{page.title}</title>
-      <PageContent page={page} locale={locale} includeUnpublished />
+      <PageContent page={page} locale={locale} preview={auth} />
     </>
   );
 };

@@ -2,26 +2,30 @@ import "server-only";
 
 import { findBlockError } from "../lib/find-block-error";
 import { siteBlockRegistry } from "../registry/site-block-registry";
-import { pageBlocksRepository } from "../repositories/directus-page-blocks.repository.server";
+import {
+  createPreviewPageBlocksRepository,
+  pageBlocksRepository,
+} from "../repositories/directus-page-blocks.repository.server";
 
 import { findPageByPath, getPageIndex, getPagePathResolver } from "./pages.service.server";
 import { getSearchPopular } from "./site-search.service.server";
 
 import type { Block } from "../models/block.model";
-import type { PageBlocksOptions } from "../repositories/page-blocks.repository";
+import type { PagePreviewAuth } from "../lib/page-preview-session";
 import type { Locale } from "next-intl";
 
-export const getPageBlocks = async (pageId: string, locale: Locale, options?: PageBlocksOptions): Promise<Block[]> => {
+export const getPageBlocks = async (pageId: string, locale: Locale, preview?: PagePreviewAuth): Promise<Block[]> => {
   const [index, resolvePagePath] = await Promise.all([getPageIndex(), getPagePathResolver()]);
+  const repository = preview === undefined ? pageBlocksRepository : createPreviewPageBlocksRepository(preview);
 
-  const blocks = await pageBlocksRepository.findPageBlocks(
+  const blocks = await repository.findPageBlocks(
     pageId,
     locale,
     {
       resolvePagePath,
       pageTrail: index.findTrail(locale, pageId),
     },
-    options,
+    { includeUnpublished: preview !== undefined },
   );
 
   return withSearchPopular(blocks, locale);

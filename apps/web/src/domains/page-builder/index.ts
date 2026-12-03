@@ -9,6 +9,7 @@ export * from "./lib/block-key";
 export * from "./lib/block-registry";
 export * from "./lib/define-block";
 export * from "./lib/find-block-error";
+export * from "./lib/page-preview-session";
 export * from "./lib/parse-block";
 export * from "./registry/site-block-registry";
 export * from "./modules/blocks/blocks-renderer/index";

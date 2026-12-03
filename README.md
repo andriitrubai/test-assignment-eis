@@ -128,7 +128,7 @@ Follow this order. It is the path from the presentation.
 
 8. Open **Settings → AI → Model Context Protocol**. This is the MCP server, at http://localhost:8055/mcp.
 
-9. Go back to a page and open its preview. The address is `http://localhost:3000/api/preview/pages/<id>`. It renders that page, including blocks that are not published. The response status is 404. That is expected: the body is the page. Save a change and reload the preview to see it. **Open page** sends a published page to its public address. From there, move through the site.
+9. Go back to a page and open its preview. Directus opens `http://localhost:8055/api/preview/pages/<id>` and posts a 10-minute token for the signed-in user to `http://localhost:3000/api/preview/pages/<id>`. The token is not in the URL. **Open page** opens the same Directus address.
 
 10. Open http://localhost:6006. Storybook shows the components of the design system and the website.
 
@@ -300,8 +300,9 @@ shows a toolbar with **Generate Snapshot**.
 #### Data model
 
 The data model lives in `apps/cms/snapshot/`, one folder of YAML files per collection, plus
-`root.yml`. `apps/cms/snapshot.config.json` says which collection data to skip or apply for
-`development` and `production` (`PHASE` in `.env`).
+`root.yml`. `apps/cms/snapshot.config.json` says which collection data to skip, which fields to
+leave out of a row, or which collections to apply for `development` and `production`
+(`PHASE` in `.env`).
 
 On every CMS start the migrator compares that snapshot with the database and applies the difference.
 Schema changes always apply. In development, collection rows apply too. In production only the
@@ -367,30 +368,20 @@ to `WEB_PUBLIC_URL`. The 60-second `revalidate` remains the fallback when Redis 
 
 #### Public access and preview
 
-The public policy can read the website content collections. Those
-permissions have no filter, so unpublished rows are readable without a token. `contact_requests`,
-`page_search` and `popular_searches` are not on that policy.
+Anonymous requests cannot read content. The website server sends `WEBSITE_TOKEN` as
+`Authorization: Bearer`. That token can read a page only when its status is `published`, and a block
+only when the block belongs to such a page. `contact_requests`, `page_search` and `popular_searches`
+are not on that policy.
 
-The Directus preview URL for a page is `{{env_web_url}}/api/preview/pages/{{id}}`. It carries no
-token. The website renders that page, including unpublished blocks, for anyone who knows the id.
-The response status is 404. The body is still the rendered page. The status marks the address as
-not a public page. `?redirect=1` sends a published page to its public path.
+Preview does not use this token. The Directus preview address is
+`{{env_cms_url}}/api/preview/pages/{{id}}`. A signed-in editor who opens it receives a token for their
+own user, valid for 10 minutes, so drafts follow that user's permissions. The CMS stores the token
+hash with the browser IP and User-Agent, then posts `token` and `expiresAt` to
+`${WEB_PUBLIC_URL}/api/preview/pages/<id>`. The token is not in the URL.
 
-The pages collection is not expected to hold secret information. On the website, a page whose status
-is not `published` is left out of the sitemap and has no public route, so it is not available for
-indexing. Preview URLs are not in the sitemap either. Their response sets `X-Robots-Tag: noindex, nofollow` and the page metadata sets `robots` to `noindex, nofollow`.
-
-##### Proposed solution for production
-
-Limit the public policy to published rows. Unpublished preview uses one dynamic token. The website
-creates it when an editor opens preview, for one page, with a short lifetime, and discards it after
-use or expiry. It is bound to the request that created it: the client IP, the browser User-Agent, and
-the Directus session. The preview request has to match. A link opened from another machine, another
-browser, or after logout fails.
-
-The token is sent in a POST body, not in the query string. Access logs, proxy logs, browser history
-and the Referer header store the request URL, so a token that stays out of that URL is not written
-there.
+The CMS accepts that token only when the request repeats the stored IP and User-Agent in
+`x-preview-client-ip` and `x-preview-user-agent`. A request without those headers, or with different
+values, is rejected. The token stays valid until the 10 minutes end, then it is deleted.
 
 ### Testing
 

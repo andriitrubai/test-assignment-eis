@@ -46,23 +46,23 @@ data:
   "12":
     id: 12
     label: For individuals
-    link: 79
+    link: 85
   "13":
     id: 13
     label: For housing associations
-    link: 79
+    link: 86
   "14":
     id: 14
     label: For local municipalities
-    link: 79
+    link: 87
   "15":
     id: 15
     label: Energy performance of existing buildings
-    link: 79
+    link: 88
   "16":
     id: 16
     label: Energy efficiency of new buildings
-    link: 79
+    link: 89
   "17":
     id: 17
     label: Teadmiste arendamine
@@ -126,31 +126,31 @@ data:
   "32":
     id: 32
     label: Eraisikule
-    link: 79
+    link: 85
   "33":
     id: 33
     label: Korteriühistule
-    link: 79
+    link: 86
   "34":
     id: 34
     label: Kohalikule omavalitsusele
-    link: 79
+    link: 87
   "35":
     id: 35
     label: Olemasolevate hoonete energiatõhusus
-    link: 79
+    link: 88
   "36":
     id: 36
     label: Uute hoonete energiatõhusus
-    link: 79
+    link: 89
   "37":
     id: 37
     label: Rekonstrueerimise kulude kalkulaator korterühistutele
-    link: 79
+    link: 90
   "38":
     id: 38
     label: Arvutusliku energiamärgise kalkulaator projekteerijale
-    link: 79
+    link: 91
   "39":
     id: 39
     label: Kontaktid

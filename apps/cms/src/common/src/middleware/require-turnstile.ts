@@ -17,7 +17,7 @@ const readToken = (body: unknown, field: string): string | null => {
 };
 
 const senderAddress = (req: Request): string | null => {
-  const forwarded = req.get("x-forwarded-for")?.split(",")[0]?.trim();
+  const forwarded = req.get("x-forwarded-for")?.split(",").at(-1)?.trim();
   const address = forwarded || req.ip?.trim();
   if (!address) return null;
 

@@ -4,6 +4,8 @@ const text = (max: number) => z.string().trim().min(1).max(max);
 
 const correspondenceRetentionYears = 5;
 
+export const contactTurnstileAction = "contact";
+
 export const consentTextVersions = [
   { version: "et-1", text: "Nõustun oma andmete töötlemisega päringule vastamiseks." },
   { version: "en-1", text: "I agree to the processing of my data to answer this request." },

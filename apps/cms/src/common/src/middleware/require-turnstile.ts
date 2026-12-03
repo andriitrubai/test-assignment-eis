@@ -24,7 +24,7 @@ const senderAddress = (req: Request): string | null => {
   return address.slice(0, 64);
 };
 
-const turnstileAccepts = async (secret: string, token: string, ip: string | null): Promise<boolean> => {
+const turnstileAccepts = async (secret: string, token: string, ip: string | null, action: string): Promise<boolean> => {
   const body = new URLSearchParams({ secret, response: token });
 
   if (ip) body.set("remoteip", ip);
@@ -34,15 +34,20 @@ const turnstileAccepts = async (secret: string, token: string, ip: string | null
 
     if (!response.ok) return false;
 
-    const payload = (await response.json()) as { success?: boolean };
+    const payload = (await response.json()) as { success?: boolean; action?: string };
 
-    return payload.success === true;
+    return payload.success === true && payload.action === action;
   } catch {
     return false;
   }
 };
 
-export const requireTurnstile = (field = "turnstile_token") => {
+type TurnstileOptions = {
+  action: string;
+  field?: string;
+};
+
+export const requireTurnstile = ({ action, field = "turnstile_token" }: TurnstileOptions) => {
   return async (req: Request, _res: unknown, next: NextFunction) => {
     const secret = turnstileSecret();
 
@@ -52,7 +57,7 @@ export const requireTurnstile = (field = "turnstile_token") => {
     }
 
     const token = readToken(req.body, field);
-    const accepted = token !== null && (await turnstileAccepts(secret, token, senderAddress(req)));
+    const accepted = token !== null && (await turnstileAccepts(secret, token, senderAddress(req), action));
 
     if (!accepted) {
       next(new CaptchaValidationError());

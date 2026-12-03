@@ -7,6 +7,7 @@ import { figmaDesign } from "@eis/storybook-utils";
 import figma from "./__figma__/figma.json";
 
 import { blockContactFormMocks } from "./block-contact-form.mock";
+import { contactTurnstileAction } from "./view-models/use-contact-form-turnstile.vm";
 import { BlockContactFormView } from "./views/block-contact-form.view";
 
 const meta = {
@@ -295,7 +296,12 @@ export const CaptchaSuccess: Story = {
 
     await expect(window.turnstile?.render).toHaveBeenCalledWith(
       expect.any(HTMLElement),
-      expect.objectContaining({ sitekey: turnstileSiteKey, theme: "auto", size: "flexible" }),
+      expect.objectContaining({
+        sitekey: turnstileSiteKey,
+        action: contactTurnstileAction,
+        theme: "auto",
+        size: "flexible",
+      }),
     );
 
     await fillForm(canvas, userEvent);

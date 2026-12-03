@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Directus bundle that stores contact requests, limits their body, and deletes expired correspondence.",
+  "description": "Directus bundle that stores contact requests, limits their body and rate, and deletes expired correspondence.",
   "author": {
     "name": "Andrii Trubai",
     "email": "andrii.trubai@zagroza.agency"

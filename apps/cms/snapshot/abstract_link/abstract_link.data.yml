@@ -7,7 +7,7 @@ data:
   "2":
     id: 2
     type: phone
-    raw_url: 53 000 000
+    raw_url: +372 53 000 000
     page: null
   "3":
     id: 3
@@ -37,7 +37,7 @@ data:
   "8":
     id: 8
     type: phone
-    raw_url: 53 000 000
+    raw_url: +372 53 000 000
     page: null
   "9":
     id: 9
@@ -393,10 +393,46 @@ data:
   "83":
     id: 83
     type: raw_url
-    raw_url: https://e-estonia.com/success-stories/
+    raw_url: https://e-estonia.com/story/
     page: null
   "84":
     id: 84
     type: raw_url
     raw_url: https://www.youtube.com/watch?v=MJkmt4a4WQ8
+    page: null
+  "85":
+    id: 85
+    type: raw_url
+    raw_url: https://eis.ee/avaleht-elamumajandus/finantseerimine-eraisikule/
+    page: null
+  "86":
+    id: 86
+    type: raw_url
+    raw_url: https://eis.ee/avaleht-elamumajandus/finantseerimine-korteriuhistule/
+    page: null
+  "87":
+    id: 87
+    type: raw_url
+    raw_url: >-
+      https://eis.ee/avaleht-elamumajandus/finantseerimine-kohalikule-omavalitsusele/
+    page: null
+  "88":
+    id: 88
+    type: raw_url
+    raw_url: https://eis.ee/avaleht-elamumajandus/olemasolevate-hoonete-energiatohusus/
+    page: null
+  "89":
+    id: 89
+    type: raw_url
+    raw_url: https://eis.ee/avaleht-elamumajandus/uute-hoonete-energiatohusus/
+    page: null
+  "90":
+    id: 90
+    type: raw_url
+    raw_url: https://eis.ee/rekonstrueerimise-kulude-kalkulaator-korteruhistutele/
+    page: null
+  "91":
+    id: 91
+    type: raw_url
+    raw_url: https://eis.ee/arvutusliku-energiamargise-kalkulaator-projekteerijale/
     page: null

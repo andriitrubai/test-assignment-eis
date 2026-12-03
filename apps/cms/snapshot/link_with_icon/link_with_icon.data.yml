@@ -1,13 +1,13 @@
 data:
   "1":
     id: 1
-    label: Tatari 1, Tallinn 10116, Estoniat
-    link: 1
+    label: Tatari 1, Tallinn 10116, Estonia
+    link: 7
     icon_left: Icon.LocationPin
     icon_right: null
   "2":
     id: 2
-    label: "53 000 000  (E-R: 9.00-17.00)"
+    label: "+372 53 000 000  (E-R: 9.00-17.00)"
     link: 2
     icon_left: Icon.Phone
     icon_right: null
@@ -109,7 +109,7 @@ data:
     icon_right: null
   "19":
     id: 19
-    label: "53 000 000  (E-R: 9.00-17.00)"
+    label: "+372 53 000 000  (E-R: 9.00-17.00)"
     link: 8
     icon_left: Icon.Phone
     icon_right: null

@@ -38,7 +38,7 @@ data:
       Digitaliseerimise, automatiseerimise ja küberturvalisuse teemaline
       nõustamine.
     icon: null
-    link: 57
+    link: null
     block_cards_grid2_id: 2
     sort: 1
   "6":
@@ -46,7 +46,7 @@ data:
     title: Arendustegevus
     description: Teekaardis kavandatud lahenduste väljatöötamine ja kasutusele võtmine.
     icon: null
-    link: 57
+    link: null
     block_cards_grid2_id: 2
     sort: 2
   "7":
@@ -78,7 +78,7 @@ data:
     title: Teadlikkus
     description: Teadlikkus digitaliseerituse hetkeolukorrast.
     icon: null
-    link: 57
+    link: null
     block_cards_grid2_id: 4
     sort: 1
   "11":
@@ -86,7 +86,7 @@ data:
     title: Uued lahendused
     description: Lahendused innovaatiliseks ärimudeliks.
     icon: null
-    link: 57
+    link: null
     block_cards_grid2_id: 4
     sort: 2
   "12":
@@ -94,7 +94,7 @@ data:
     title: Lisandväärtus
     description: Tõhusamad protsessid ning suurem toodete ja teenuste väärtus.
     icon: null
-    link: 57
+    link: null
     block_cards_grid2_id: 4
     sort: 3
   "13":
@@ -104,7 +104,7 @@ data:
       Digitaliseerimise, automatiseerimise ja küberturvalisuse teemaline
       nõustamine.
     icon: null
-    link: 57
+    link: null
     block_cards_grid2_id: 5
     sort: 1
   "14":
@@ -112,7 +112,7 @@ data:
     title: Arendustegevus
     description: Teekaardis kavandatud lahenduste väljatöötamine ja kasutusele võtmine.
     icon: null
-    link: 57
+    link: null
     block_cards_grid2_id: 5
     sort: 2
   "15":
@@ -120,7 +120,7 @@ data:
     title: Täiendav tagatis
     description: Aitab katta panga või liisinguandja jaoks puudu jääva tagatise.
     icon: null
-    link: 64
+    link: null
     block_cards_grid2_id: 6
     sort: 1
   "16":
@@ -130,7 +130,7 @@ data:
       Võimaldab ettevõttel taotleda rahastust ka siis, kui tagatisi või
       tegutsemisajalugu napib.
     icon: null
-    link: 64
+    link: null
     block_cards_grid2_id: 6
     sort: 2
   "19":
@@ -140,7 +140,7 @@ data:
       Seab selged eesmärgid ja nõuded, tunneb turgu ning hindab tehnilisi
       võimalusi.
     icon: null
-    link: 65
+    link: null
     block_cards_grid2_id: 8
     sort: 1
   "20":
@@ -148,7 +148,7 @@ data:
     title: Inimesed ja ajastus
     description: Kaasab õiged inimesed õigel ajal.
     icon: null
-    link: 65
+    link: null
     block_cards_grid2_id: 8
     sort: 2
   "21":
@@ -156,7 +156,7 @@ data:
     title: Majandus ja riskijuhtimine
     description: Arvestab kogukulude ja ROI-ga, kaardistab riskid ning ennetab neid.
     icon: null
-    link: 65
+    link: null
     block_cards_grid2_id: 8
     sort: 3
   "22":
@@ -198,7 +198,7 @@ data:
     title: Advisory service
     description: Consultancy on digitalisation, automation and cybersecurity.
     icon: null
-    link: 57
+    link: null
     block_cards_grid2_id: 10
     sort: 1
   "27":
@@ -209,7 +209,7 @@ data:
       cybersecurity solutions planned in the roadmap and aimed at their
       implementation.
     icon: null
-    link: 57
+    link: null
     block_cards_grid2_id: 10
     sort: 2
   "28":
@@ -245,7 +245,7 @@ data:
       Awareness of the current state of digitalisation and automation and of the
       primary level of cybersecurity.
     icon: null
-    link: 57
+    link: null
     block_cards_grid2_id: 12
     sort: 1
   "32":
@@ -253,7 +253,7 @@ data:
     title: New solutions
     description: Preconditions for the implementation of digital state solutions.
     icon: null
-    link: 57
+    link: null
     block_cards_grid2_id: 12
     sort: 2
   "33":
@@ -263,7 +263,7 @@ data:
       More effective processes and a greater added value of products and
       services.
     icon: null
-    link: 57
+    link: null
     block_cards_grid2_id: 12
     sort: 3
   "34":
@@ -271,7 +271,7 @@ data:
     title: Advisory service
     description: Consultancy on digitalisation, automation and cybersecurity.
     icon: null
-    link: 57
+    link: null
     block_cards_grid2_id: 13
     sort: 1
   "35":
@@ -282,7 +282,7 @@ data:
       cybersecurity solutions planned in the roadmap and aimed at their
       implementation.
     icon: null
-    link: 57
+    link: null
     block_cards_grid2_id: 13
     sort: 2
   "36":
@@ -292,7 +292,7 @@ data:
       EIS surety can only serve as an additional guarantee for a new obligation
       (bank loan, lease transaction or bank guarantee).
     icon: null
-    link: 64
+    link: null
     block_cards_grid2_id: 14
     sort: 1
   "37":
@@ -302,7 +302,7 @@ data:
       A loan guarantee is useful if a company wishes to use a bank loan, a lease
       or bank guarantee but lacks sufficient collateral or operating history.
     icon: null
-    link: 64
+    link: null
     block_cards_grid2_id: 14
     sort: 2
   "40":
@@ -312,7 +312,7 @@ data:
       Sets clear goals and requirements, knows the market, and assesses
       technical options.
     icon: null
-    link: 65
+    link: null
     block_cards_grid2_id: 16
     sort: 1
   "41":
@@ -320,7 +320,7 @@ data:
     title: People and timing
     description: Involves the right people at the right time.
     icon: null
-    link: 65
+    link: null
     block_cards_grid2_id: 16
     sort: 2
   "42":
@@ -330,6 +330,6 @@ data:
       Takes total cost and ROI into account, maps risks, and works to prevent
       them.
     icon: null
-    link: 65
+    link: null
     block_cards_grid2_id: 16
     sort: 3

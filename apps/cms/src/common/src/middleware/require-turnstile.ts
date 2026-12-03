@@ -4,6 +4,9 @@ import { CaptchaValidationError } from "../errors/captcha-validation-error";
 
 const siteVerifyUrl = "https://challenges.cloudflare.com/turnstile/v0/siteverify";
 
+// Published by Cloudflare. Accepts any token and does not return the widget action.
+const turnstileTestingSecret = "1x0000000000000000000000000000000AA";
+
 const turnstileSecret = (): string => process.env.TURNSTILE_SECRET_KEY?.trim() ?? "";
 
 const readToken = (body: unknown, field: string): string | null => {
@@ -36,7 +39,10 @@ const turnstileAccepts = async (secret: string, token: string, ip: string | null
 
     const payload = (await response.json()) as { success?: boolean; action?: string };
 
-    return payload.success === true && payload.action === action;
+    if (payload.success !== true) return false;
+    if (secret === turnstileTestingSecret) return true;
+
+    return payload.action === action;
   } catch {
     return false;
   }

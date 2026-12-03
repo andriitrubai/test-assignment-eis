@@ -13,6 +13,8 @@ export const blockHeroViewStyles = {
     gap: { base: "12", lg: "14" },
   }),
   content: css({
+    position: "relative",
+    zIndex: "1",
     display: "flex",
     flexDirection: "column",
     flex: { base: "none", lg: "1" },

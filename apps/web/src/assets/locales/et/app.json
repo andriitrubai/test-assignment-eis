@@ -5,6 +5,9 @@
     "description": "Tundub, et otsitud leht on kaduma läinud. Mine tagasi avalehele ja leia endale vajalik info.",
     "homeLink": "Tagasi avalehele"
   },
+  "link": {
+    "newTab": "avaneb uues aknas"
+  },
   "previewExpired": {
     "code": "401",
     "title": "Eelvaade on aegunud",

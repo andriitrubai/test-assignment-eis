@@ -65,8 +65,16 @@ test.describe("response headers", () => {
     expect(headers["permissions-policy"]).not.toContain("browsing-topics");
   });
 
-  test("a page preview is never cached or indexed", async ({ request }) => {
+  test("a page preview without the CMS token is rejected, never cached or indexed", async ({ request }) => {
     const response = await request.get("/api/preview/pages/999999999");
+
+    expect(response.status()).toBe(401);
+    expect(response.headers()["x-robots-tag"]).toBe("noindex, nofollow");
+    expect(response.headers()["cache-control"]).toContain("no-store");
+  });
+
+  test("open page of an unknown page answers 404 without the CMS token", async ({ request }) => {
+    const response = await request.get("/api/preview/pages/999999999?redirect=1", { maxRedirects: 0 });
 
     expect(response.status()).toBe(404);
     expect(response.headers()["x-robots-tag"]).toBe("noindex, nofollow");

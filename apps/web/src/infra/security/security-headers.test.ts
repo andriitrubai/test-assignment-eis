@@ -55,7 +55,7 @@ describe("buildSecurityHeaders", () => {
   it("returns the hardening headers", () => {
     const headers = buildSecurityHeaders(production);
 
-    expect(headerValue(headers, "Strict-Transport-Security")).toBe("max-age=63072000");
+    expect(headerValue(headers, "Strict-Transport-Security")).toBe("max-age=63072000; includeSubDomains");
     expect(headerValue(headers, "X-Content-Type-Options")).toBe("nosniff");
     expect(headerValue(headers, "Referrer-Policy")).toBe("strict-origin-when-cross-origin");
     expect(headerValue(headers, "Permissions-Policy")).toBe(

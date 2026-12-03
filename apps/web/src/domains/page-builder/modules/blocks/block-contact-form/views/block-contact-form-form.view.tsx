@@ -53,6 +53,9 @@ export const BlockContactFormFormView = ({ turnstileSiteKey }: BlockContactFormF
         />
       )}
       <div className={styles.fields}>
+        <Typography.Text size="sm" color="muted" data-testid="contact-form-required-hint">
+          {t("requiredHint")}
+        </Typography.Text>
         <Input.Root {...field("name")} autoComplete="name" label={t("name")} placeholder={t("name")} />
         <Input.Root {...field("email")} type="email" autoComplete="email" label={t("email")} placeholder={t("email")} />
         <Input.Root {...field("phone")} type="tel" autoComplete="tel" label={t("phone")} placeholder={t("phone")} />

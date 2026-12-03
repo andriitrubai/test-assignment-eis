@@ -6,10 +6,14 @@ import { RoutingLink } from "./routing-link";
 
 import type { Locale } from "next-intl";
 
-const render = (href: string, locale: Locale = "en") =>
+const messages = { app: { link: { newTab: "opens in a new tab" } } };
+
+const render = (href: string, locale: Locale = "en", ariaLabel?: string) =>
   renderToStaticMarkup(
-    <NextIntlClientProvider locale={locale} messages={{}}>
-      <RoutingLink href={href}>link</RoutingLink>
+    <NextIntlClientProvider locale={locale} messages={messages}>
+      <RoutingLink href={href} aria-label={ariaLabel}>
+        link
+      </RoutingLink>
     </NextIntlClientProvider>,
   );
 
@@ -37,6 +41,18 @@ describe("RoutingLink", () => {
     expect(html).toContain('href="https://eis.ee"');
     expect(html).toContain('target="_blank"');
     expect(html).toContain('rel="noopener noreferrer"');
+  });
+
+  it("announces that a link opens in a new tab", () => {
+    expect(render("https://eis.ee")).toContain(" (opens in a new tab)</span>");
+    expect(render("/teenused")).not.toContain("opens in a new tab");
+  });
+
+  it("appends the new tab note to an aria-label instead of the content", () => {
+    const html = render("https://eis.ee", "en", "LinkedIn");
+
+    expect(html).toContain('aria-label="LinkedIn (opens in a new tab)"');
+    expect(html).not.toContain(" (opens in a new tab)</span>");
   });
 
   it("keeps asset and file hrefs free of the locale prefix", () => {

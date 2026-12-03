@@ -23,9 +23,11 @@ const readClippedText = (page: Page) =>
             (node) => node.nodeType === nodeType && (node.textContent ?? "").trim() !== "",
           );
           const clipsBlock = style?.overflowY !== "visible" || style.webkitLineClamp !== "none";
+          const isVisuallyHidden = style?.position === "absolute" && style.clip === "rect(0px, 0px, 0px, 0px)";
 
           return (
             style?.display !== "none" &&
+            !isVisuallyHidden &&
             hasText &&
             clipsBlock &&
             element.clientHeight > 0 &&

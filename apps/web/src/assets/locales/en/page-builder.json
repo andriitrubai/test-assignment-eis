@@ -56,6 +56,7 @@
     "externalLink": "External link"
   },
   "blockContactForm": {
+    "requiredHint": "Fields marked with an asterisk (*) are required.",
     "name": "Name",
     "email": "E-mail",
     "phone": "Mobile phone number",

@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 
-import { toPagePreviewRenderPath } from "@/domains/page-builder/lib/page-preview-path";
+import { isPagePreviewRedirect, toPagePreviewRenderPath } from "@/domains/page-builder/lib/page-preview-path";
 import { isPreviewToken, previewTokenCookie } from "@/domains/page-builder/lib/page-preview-session";
 import { serverEnv } from "@/infra/env/index.server";
 import { routing } from "@/infra/routing/routing.config";
@@ -30,7 +30,9 @@ const rejectPagePreview = (): NextResponse => {
 };
 
 const rewritePagePreview = (request: NextRequest, renderPath: string): NextResponse => {
-  if (!isPreviewToken(request.cookies.get(previewTokenCookie)?.value)) {
+  const hasPreviewToken = isPreviewToken(request.cookies.get(previewTokenCookie)?.value);
+
+  if (!hasPreviewToken && !isPagePreviewRedirect(request.nextUrl.searchParams)) {
     return rejectPagePreview();
   }
 

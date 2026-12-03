@@ -14,16 +14,6 @@ data:
     block_hero_service_id: 2
     button_id: 16
     sort: 2
-  "4":
-    id: 4
-    block_hero_service_id: 3
-    button_id: 17
-    sort: 1
-  "5":
-    id: 5
-    block_hero_service_id: 3
-    button_id: 18
-    sort: 2
   "6":
     id: 6
     block_hero_service_id: 4

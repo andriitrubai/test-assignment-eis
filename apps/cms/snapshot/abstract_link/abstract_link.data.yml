@@ -31,8 +31,8 @@ data:
     page: null
   "7":
     id: 7
-    type: page
-    raw_url: null
+    type: raw_url
+    raw_url: https://maps.app.goo.gl/TuHyrGR28qaRnGF6A
     page: 1
   "8":
     id: 8
@@ -132,7 +132,7 @@ data:
   "27":
     id: 27
     type: phone
-    raw_url: 627 9700
+    raw_url: +372 627 9700
     page: null
   "28":
     id: 28
@@ -157,7 +157,7 @@ data:
   "32":
     id: 32
     type: phone
-    raw_url: 627 9700
+    raw_url: +372 627 9700
     page: null
   "33":
     id: 33
@@ -207,7 +207,7 @@ data:
   "42":
     id: 42
     type: phone
-    raw_url: 627 9700
+    raw_url: +372 627 9700
     page: null
   "43":
     id: 43
@@ -217,7 +217,7 @@ data:
   "44":
     id: 44
     type: raw_url
-    raw_url: https://serviceportal.eis.ee/
+    raw_url: https://etoetus.rtk.ee/
     page: null
   "45":
     id: 45
@@ -394,4 +394,9 @@ data:
     id: 83
     type: raw_url
     raw_url: https://e-estonia.com/success-stories/
+    page: null
+  "84":
+    id: 84
+    type: raw_url
+    raw_url: https://www.youtube.com/watch?v=MJkmt4a4WQ8
     page: null

@@ -2,8 +2,11 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 
+export const contactTurnstileAction = "contact";
+
 type TurnstileOptions = {
   sitekey: string;
+  action: typeof contactTurnstileAction;
   theme: "auto";
   size: "flexible";
   callback: (token: string) => void;
@@ -70,6 +73,7 @@ export const useContactFormTurnstile = (siteKey: string | undefined) => {
 
         const id = api.render(container, {
           sitekey: siteKey,
+          action: contactTurnstileAction,
           theme: "auto",
           size: "flexible",
           callback: (value) => setToken(value),

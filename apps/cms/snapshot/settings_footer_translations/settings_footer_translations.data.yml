@@ -11,9 +11,7 @@ data:
       consciousness, and independent thinking.</p>
     column2_title: Explore
     column3_title: Discover Estonia
-    copyright: >-
-      <p>Managed by Estonian <a href="/en">Business and Innovation
-      Agency</a>.</p>
+    copyright: <p>Managed by Estonian Business and Innovation Agency.</p>
   "2":
     id: 2
     settings_id: 1
@@ -26,6 +24,4 @@ data:
       keskkonnateadlikkuse ja iseseisva m&otilde;tlemise eestvedaja.</p>
     column2_title: Avasta
     column3_title: Avasta Eestit
-    copyright: >-
-      <p>Haldab Ettev&otilde;tluse ja <a href="/">Innovatsiooni
-      Sihtasutus</a>.</p>
+    copyright: <p>Haldab Ettev&otilde;tluse ja Innovatsiooni Sihtasutus.</p>

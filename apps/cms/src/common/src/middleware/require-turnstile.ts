@@ -4,6 +4,9 @@ import { CaptchaValidationError } from "../errors/captcha-validation-error";
 
 const siteVerifyUrl = "https://challenges.cloudflare.com/turnstile/v0/siteverify";
 
+// Published by Cloudflare. Accepts any token and does not return the widget action.
+const turnstileTestingSecret = "1x0000000000000000000000000000000AA";
+
 const turnstileSecret = (): string => process.env.TURNSTILE_SECRET_KEY?.trim() ?? "";
 
 const readToken = (body: unknown, field: string): string | null => {
@@ -17,14 +20,14 @@ const readToken = (body: unknown, field: string): string | null => {
 };
 
 const senderAddress = (req: Request): string | null => {
-  const forwarded = req.get("x-forwarded-for")?.split(",")[0]?.trim();
+  const forwarded = req.get("x-forwarded-for")?.split(",").at(-1)?.trim();
   const address = forwarded || req.ip?.trim();
   if (!address) return null;
 
   return address.slice(0, 64);
 };
 
-const turnstileAccepts = async (secret: string, token: string, ip: string | null): Promise<boolean> => {
+const turnstileAccepts = async (secret: string, token: string, ip: string | null, action: string): Promise<boolean> => {
   const body = new URLSearchParams({ secret, response: token });
 
   if (ip) body.set("remoteip", ip);
@@ -34,15 +37,23 @@ const turnstileAccepts = async (secret: string, token: string, ip: string | null
 
     if (!response.ok) return false;
 
-    const payload = (await response.json()) as { success?: boolean };
+    const payload = (await response.json()) as { success?: boolean; action?: string };
 
-    return payload.success === true;
+    if (payload.success !== true) return false;
+    if (secret === turnstileTestingSecret) return true;
+
+    return payload.action === action;
   } catch {
     return false;
   }
 };
 
-export const requireTurnstile = (field = "turnstile_token") => {
+type TurnstileOptions = {
+  action: string;
+  field?: string;
+};
+
+export const requireTurnstile = ({ action, field = "turnstile_token" }: TurnstileOptions) => {
   return async (req: Request, _res: unknown, next: NextFunction) => {
     const secret = turnstileSecret();
 
@@ -52,7 +63,7 @@ export const requireTurnstile = (field = "turnstile_token") => {
     }
 
     const token = readToken(req.body, field);
-    const accepted = token !== null && (await turnstileAccepts(secret, token, senderAddress(req)));
+    const accepted = token !== null && (await turnstileAccepts(secret, token, senderAddress(req), action));
 
     if (!accepted) {
       next(new CaptchaValidationError());

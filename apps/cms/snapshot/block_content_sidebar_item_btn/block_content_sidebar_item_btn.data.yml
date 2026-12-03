@@ -13,3 +13,13 @@ data:
     id: 3
     button: 21
     description: null
+  "4":
+    id: 4
+    button: 28
+    description: null
+  "5":
+    id: 5
+    button: 28
+    description: >-
+      SME limit EUR 25 million; up to EUR 2.25 million for a large enterprise.
+      The exact coverage and fee depend on the terms of the transaction.

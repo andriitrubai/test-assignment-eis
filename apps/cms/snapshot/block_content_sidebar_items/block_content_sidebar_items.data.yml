@@ -143,3 +143,33 @@ data:
     item: "3"
     sort: 6
     collection: block_content_sidebar_item_btn
+  "25":
+    id: 25
+    block_content_id: 25
+    item: "21"
+    sort: 1
+    collection: block_content_sidebar_item_kv
+  "26":
+    id: 26
+    block_content_id: 25
+    item: "22"
+    sort: 2
+    collection: block_content_sidebar_item_kv
+  "27":
+    id: 27
+    block_content_id: 25
+    item: "23"
+    sort: 3
+    collection: block_content_sidebar_item_kv
+  "28":
+    id: 28
+    block_content_id: 25
+    item: "24"
+    sort: 4
+    collection: block_content_sidebar_item_kv
+  "29":
+    id: 29
+    block_content_id: 25
+    item: "4"
+    sort: 5
+    collection: block_content_sidebar_item_btn

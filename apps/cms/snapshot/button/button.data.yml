@@ -117,7 +117,7 @@ data:
     link: 68
     appearance: primary
     icon_left: null
-    icon_right: Icon.ArrowDown
+    icon_right: Icon.LinkExternal
   "18":
     id: 18
     label: Vaata õppematerjale
@@ -181,3 +181,17 @@ data:
     appearance: secondary
     icon_left: null
     icon_right: Icon.ArrowDown
+  "27":
+    id: 27
+    label: Start with the first topic
+    link: 84
+    appearance: primary
+    icon_left: null
+    icon_right: Icon.LinkExternal
+  "28":
+    id: 28
+    label: Submit an application
+    link: 44
+    appearance: primary
+    icon_left: null
+    icon_right: Icon.LinkExternal

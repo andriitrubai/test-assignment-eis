@@ -79,3 +79,19 @@ data:
     id: 20
     title: Status
     value: Open
+  "21":
+    id: 21
+    title: Maximum grant
+    value: 35,000
+  "22":
+    id: 22
+    title: Self-financing
+    value: 30%–50%
+  "23":
+    id: 23
+    title: Total grant amount
+    value: 2,500,000
+  "24":
+    id: 24
+    title: Information session held
+    value: 06.10.2025

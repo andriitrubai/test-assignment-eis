@@ -6,7 +6,7 @@ data:
     slug: company-in-estonia
     title: Company in Estonia
     seo:
-      title: Company in Estonia | EIS
+      title: Company in Estonia
       meta_description: >-
         We help companies grow, expand into foreign markets, and shape a better
         living environment.
@@ -25,7 +25,7 @@ data:
     slug: ettevote-eestis
     title: Ettevõte Eestis
     seo:
-      title: Ettevõte Eestis | EIS
+      title: Ettevõte Eestis
       meta_description: >-
         Aitame ettevõtetel areneda, laieneda välisturgudele ja kujundada paremat
         elukeskkonda.
@@ -200,7 +200,7 @@ data:
     slug: about-the-organisation
     title: About the organisation
     seo:
-      title: About the organisation | EIS
+      title: About the organisation
       meta_description: >-
         Enterprise Estonia develops entrepreneurship and the living environment,
         helping to increase the international competitiveness of the Estonian
@@ -220,7 +220,7 @@ data:
     slug: meist
     title: Meist
     seo:
-      title: Meist | EIS
+      title: Meist
       meta_description: >-
         EISi eesmärk on edendada ettevõtlust ja Eesti rahvusvahelist
         konkurentsivõimet, suurendada atraktiivsust äri-, investeerimis-,
@@ -318,7 +318,7 @@ data:
     slug: grow-as-a-business
     title: Grow as a business
     seo:
-      title: Grow as a business | EIS
+      title: Grow as a business
       meta_description: >-
         Set ambitious goals, learn new skills, and successfully deliver your
         projects.

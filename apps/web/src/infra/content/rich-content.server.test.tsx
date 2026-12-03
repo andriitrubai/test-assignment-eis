@@ -8,7 +8,7 @@ const { RichContent } = await import("./rich-content.server");
 
 const render = (html: string | null, locale: "et" | "en" = "et") =>
   renderToStaticMarkup(
-    <NextIntlClientProvider locale={locale} messages={{}}>
+    <NextIntlClientProvider locale={locale} messages={{ app: { link: { newTab: "avaneb uues aknas" } } }}>
       <RichContent html={html} preset="lg" color="muted" />
     </NextIntlClientProvider>,
   );
@@ -51,7 +51,8 @@ describe("RichContent", () => {
 
     expect(html).toMatch(/<a[^>]*href="https:\/\/eis.ee"[^>]*target="_blank"[^>]*rel="noopener noreferrer"/);
     expect(html).toContain("rich-text__linkIcon");
-    expect(html).toMatch(/<a[^>]*href="mailto:info@eis.ee"/);
+    expect(html).toContain(" (avaneb uues aknas)</span>");
+    expect(html).toMatch(/<a[^>]*href="mailto:info@eis.ee"[^>]*>m<\/a>/);
   });
 
   it("drops hostile markup", () => {

@@ -5,6 +5,9 @@
     "description": "It looks like the page you are looking for has gone missing. Go back to the home page to find the information you need.",
     "homeLink": "Back to the home page"
   },
+  "link": {
+    "newTab": "opens in a new tab"
+  },
   "previewExpired": {
     "code": "401",
     "title": "The preview has expired",

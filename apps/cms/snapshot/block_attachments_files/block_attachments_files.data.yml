@@ -54,11 +54,6 @@ data:
     block_attachments_id: 2
     directus_files_id: 8c915548-bf21-4794-854f-345df24312bb
     sort: 1
-  "12":
-    id: 12
-    block_attachments_id: 2
-    directus_files_id: e2b28c20-edb9-48f7-b0c7-23b34efec762
-    sort: 2
   "13":
     id: 13
     block_attachments_id: 3
@@ -184,11 +179,6 @@ data:
     block_attachments_id: 5
     directus_files_id: 8c915548-bf21-4794-854f-345df24312bb
     sort: 1
-  "38":
-    id: 38
-    block_attachments_id: 5
-    directus_files_id: e2b28c20-edb9-48f7-b0c7-23b34efec762
-    sort: 2
   "39":
     id: 39
     block_attachments_id: 6

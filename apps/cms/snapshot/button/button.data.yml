@@ -103,7 +103,7 @@ data:
     link: 44
     appearance: primary
     icon_left: null
-    icon_right: Icon.ArrowDown
+    icon_right: Icon.LinkExternal
   "16":
     id: 16
     label: Tutvu teenuse lühiülevaatega (PDF)
@@ -173,7 +173,7 @@ data:
     link: 64
     appearance: primary
     icon_left: null
-    icon_right: Icon.ArrowDown
+    icon_right: Icon.LinkExternal
   "26":
     id: 26
     label: Read the service overview (PDF)

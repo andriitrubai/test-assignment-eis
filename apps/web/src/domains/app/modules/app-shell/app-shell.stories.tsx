@@ -1,10 +1,12 @@
-import { expect, within } from "storybook/test";
+import { token } from "@eis/dds-core/tokens";
+import { expect, waitFor, within } from "storybook/test";
 
 import { AppFooterView } from "../app-footer/views/app-footer.view";
 import { toAppNavbarIcons } from "../app-navbar/lib/app-navbar-icons.server";
 import { AppNavbarView } from "../app-navbar/views/app-navbar.view";
 import { appSettingsMocks } from "../../schemas/app-settings.mock";
 
+import { navbarScrollOffsetVar } from "./lib/app-shell-navbar";
 import { AppShellView } from "./views/app-shell.view";
 
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
@@ -49,5 +51,26 @@ export const ShortPage: Story = {
 
     await expect(canvas.getByRole("main")).toHaveTextContent("Lehe sisu");
     await expect(Math.round(footerElement.getBoundingClientRect().bottom)).toBe(window.innerHeight);
+  },
+};
+
+const toScrollOffset = (height: number) => `calc(${height}px + ${token.var("spacing.layout.navbar.scroll-gap")})`;
+
+export const NavbarScrollOffset: Story = {
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    const root = canvasElement.ownerDocument.documentElement;
+    const navbar = canvas.getByRole("main").previousElementSibling as HTMLElement;
+    const readOffset = () => root.style.getPropertyValue(navbarScrollOffsetVar);
+    const designHeight = navbar.getBoundingClientRect().height;
+
+    await waitFor(() => expect(readOffset()).toBe(toScrollOffset(designHeight)));
+    await expect(Number.parseFloat(getComputedStyle(root).scrollPaddingTop)).toBeGreaterThan(designHeight);
+
+    navbar.style.paddingBottom = "40px";
+    await waitFor(() => expect(readOffset()).toBe(toScrollOffset(designHeight + 40)));
+
+    navbar.style.paddingBottom = "";
+    await waitFor(() => expect(readOffset()).toBe(toScrollOffset(designHeight)));
   },
 };

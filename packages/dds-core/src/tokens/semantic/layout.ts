@@ -26,6 +26,10 @@ export const spacing = defineSemanticTokens.spacing({
       md: { description: "default", value: "{spacing.16}" },
       sm: { description: "Extended hero sections", value: "{spacing.4}" },
     },
+    navbar: {
+      "bar-offset": { description: "Navbar: offset between the top bar and the glass bar", value: "{spacing.4}" },
+      "scroll-gap": { description: "Navbar: gap between the navbar and a scrolled-to element", value: "{spacing.2}" },
+    },
     "stack-gap": {
       xs: {
         description: "Use: between interactive cards in the carrousel",
@@ -78,6 +82,19 @@ export const sizes = defineSemanticTokens.sizes({
     "content-max-width": {
       default: { value: "{sizes.container.6xl}" },
       extended: { value: "{sizes.container.7xl}" },
+    },
+    navbar: {
+      "top-bar-height": { description: "Navbar: minimum height of the top bar", value: "{sizes.11}" },
+      "bar-height": { description: "Navbar: minimum height of the glass bar", value: "{sizes.14}" },
+      height: {
+        description: "Navbar: total height of the top bar, the glass bar offset and the glass bar",
+        value:
+          "calc({sizes.layout.navbar.top-bar-height} + {spacing.layout.navbar.bar-offset} + {sizes.layout.navbar.bar-height})",
+      },
+      "scroll-offset-fallback": {
+        description: "Navbar: design-height scroll padding, used until the measured --navbar-scroll-offset is set",
+        value: "calc({sizes.layout.navbar.height} + {spacing.layout.navbar.scroll-gap})",
+      },
     },
   },
   "application-layout": {
